@@ -30,6 +30,10 @@ source: chapters/红楼梦/063.md
 ## 互文
 
 - 第63回 · 推论 · 隐喻 → [[薛宝钗]] — 任是无情也动人
+- 跨书 · 推论 · 互文 → [jpm-name-mengyulou](/jinpingmei/imagery/jpm-name-mengyulou) — 牡丹富贵 ↔ 玉楼虚设
+- 跨书 · 推论 · 互文 → [jpm-obj-putaojia](/jinpingmei/imagery/jpm-obj-putaojia) — 牡丹艳冠群芳 ↔ 葡萄架纵欲
+- 跨书 · 推论 · 互文 → [xyj-place-wuzhuangguan](/xiyouji/imagery/xyj-place-wuzhuangguan) — 牡丹极艳 ↔ 五庄观长生园
+- 跨书 · 推论 · 互文 → [jpm-obj-hongpao](/jinpingmei/imagery/jpm-obj-hongpao) — 牡丹极艳 ↔ 蟒袍僭服
 
 ## 评析
 

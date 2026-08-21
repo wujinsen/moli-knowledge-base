@@ -65,6 +65,8 @@ source: chapters/金瓶梅/词话本/001.md
 - 第60回 · 推论 · 流转 → [jpm-obj-yinzi](/jinpingmei/imagery/jpm-obj-yinzi)（极盛·热） — 白银聚敛与崩解
 - 第14回 · 推论 · 互文 → [jpm-name-pinger](/jinpingmei/imagery/jpm-name-pinger)（聚敛·热） — 瓶儿之财注入西门府
 - 跨书 · 推论 · 互文 → [hl-p-25](/honglou/imagery/hl-p-25) — 夺命绳索 ↔ 及到多时眼闭了
+- 跨书 · 推论 · 互文 → [xyj-place-pingding](/xiyouji/imagery/xyj-place-pingding) — 堆金积玉 ↔ 金角银角
+- 跨书 · 推论 · 互文 → [hl-env-daguanyuan](/honglou/imagery/hl-env-daguanyuan) — 财夺命绳索 ↔ 大观园极盛容器
 
 ## 评析
 

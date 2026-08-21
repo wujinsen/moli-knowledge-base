@@ -55,6 +55,9 @@ source: chapters/西游记/014.md
 - 第14回 · 推论 · 互文 → [xyj-place-liangjie](/xiyouji/imagery/xyj-place-liangjie) — 五行山/两界山，凡圣之界
 - 第14回 · 推论 · 互文 → [xyj-dan-jingu](/xiyouji/imagery/xyj-dan-jingu) — 定心二具：压帖与紧箍
 - 跨书 · 推论 · 互文 → [hl-myth-stone](/honglou/imagery/hl-myth-stone) — 金字压帖 ↔ 女娲弃石历劫
+- 跨书 · 推论 · 互文 → [hl-f-03](/honglou/imagery/hl-f-03) — 压帖收心 ↔ 梅花签自甘心
+- 跨书 · 推论 · 互文 → [jpm-name-handaoguo](/jinpingmei/imagery/jpm-name-handaoguo) — 金公 ↔ 韩「道」国无道
+- 跨书 · 推论 · 互文 → [hl-s-jin](/honglou/imagery/hl-s-jin) — 金公压帖 ↔ 金玉之金
 
 ## 评析
 

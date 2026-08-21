@@ -25,6 +25,8 @@ summary: "潇湘馆竹、黛玉气节与愁绪。"
 
 - 第17回 · 推论 · 象征 → [[林黛玉]] — 潇湘馆竹、黛玉气节与愁绪。
 - 跨书 · 推论 · 互文 → [xyj-dan-mumu](/xiyouji/imagery/xyj-dan-mumu) — 湘妃竹 ↔ 木母
+- 跨书 · 推论 · 互文 → [xyj-place-xiaoleiyin](/xiyouji/imagery/xyj-place-xiaoleiyin) — 潇湘竹孤高 ↔ 小雷音假佛
+- 跨书 · 推论 · 互文 → [jpm-tune-pipa](/jinpingmei/imagery/jpm-tune-pipa) — 湘妃竹泪 ↔ 盲女琵琶
 
 ## 评析
 

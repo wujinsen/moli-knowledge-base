@@ -1,0 +1,67 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import JingzhouCut from '../../components/JingzhouCut.tsx';
+import { getJingzhouCut } from '../../lib/jingzhouCut';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('jingzhou'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getJingzhouCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 荆州纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">荆</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">荆州纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 四阶段 · 江陵三截易手` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      沿着江陵的争夺把全书切成孕育、鼎立、逆转、尾声。小说「荆州」多等于江陵城，不是一州政区，也不做宋杰兵争 GIS。
+      总览见 <a href={`/${meta.slug}/topics/荆州纵切`} class="hover:underline" style="color: var(--accent)">荆州纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <JingzhouCut index={cut} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 三国演义.jingzhou.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本第31–85回为主线 · 祁山为失荆后的单线注脚 ·
+    <a href={`/${meta.slug}/campaign?chapter=75`} class="hover:underline" style="color: var(--accent)">地图第75回</a>
+    ·
+    <a href={`/${meta.slug}/l/${encodeURIComponent('江陵')}`} class="hover:underline" style="color: var(--accent)">江陵</a>
+    ·
+    <a href={`/${meta.slug}/i/${encodeURIComponent('隆中对')}`} class="hover:underline" style="color: var(--accent)">隆中对</a>
+    ·
+    <a href={`/${meta.slug}/liang`} class="hover:underline" style="color: var(--accent)">粮草纵切</a>
+    ·
+    <a href={`/${meta.slug}/hanzhong`} class="hover:underline" style="color: var(--accent)">汉中纵切</a>
+    ·
+    <a href={`/${meta.slug}/sima`} class="hover:underline" style="color: var(--accent)">司马氏链</a>
+  </div>
+</Base>

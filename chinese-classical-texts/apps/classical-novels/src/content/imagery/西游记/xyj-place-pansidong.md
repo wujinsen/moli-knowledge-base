@@ -26,6 +26,8 @@ source: chapters/西游记/072.md
 
 - 第72回 · 推论 · 隐喻 → [[猪八戒]] — 盘丝洞七女妖（姹女）以丝缠人、以情耗阳；第72回木母忘形落底。
 - 跨书 · 推论 · 互文 → [hl-s-fengyue](/honglou/imagery/hl-s-fengyue) — 盘丝色陷 ↔ 风月宝鉴
+- 跨书 · 推论 · 互文 → [hl-s-luohua](/honglou/imagery/hl-s-luohua) — 丝缠元阳 ↔ 落花飘零
+- 跨书 · 推论 · 互文 → [jpm-name-wangliuer](/jinpingmei/imagery/jpm-name-wangliuer) — 盘丝色陷 ↔ 以色事人
 
 ## 评析
 

@@ -40,6 +40,8 @@ const placeIdSet = new Set(placeIds);
 const chipLinkCtx: ChipLinkContext = linkCtx ?? { placeIds: placeIdSet };
 const hasDetailFields =
   outcome || costumes.length > 0 || keyItems.length > 0 || (bookSlug && likes.length > 0);
+const cardTextKey = (s: string) => s.replace(/[。．\s]/g, '');
+const showSummary = Boolean(summary) && (!outcome || cardTextKey(summary) !== cardTextKey(outcome));
 ---
 
 <div class="bestiary-card bestiary-card--compact">
@@ -55,7 +57,7 @@ const hasDetailFields =
       {displaySub && <p class="bestiary-card-sub">{displaySub}</p>}
     </header>
 
-    {summary && <p class="bestiary-card-summary">{summary}</p>}
+    {showSummary && <p class="bestiary-card-summary">{summary}</p>}
 
     {
       hasDetailFields && (

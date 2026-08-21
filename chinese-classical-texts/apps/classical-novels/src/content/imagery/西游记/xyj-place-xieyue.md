@@ -25,6 +25,9 @@ source: chapters/西游记/001.md
 ## 互文
 
 - 第1回 · 推论 · 隐喻 → [[孙悟空]] — 灵台方寸山斜月三星洞，「斜月三星」拆字即「心」——修心起点。
+- 跨书 · 推论 · 互文 → [hl-f-01](/honglou/imagery/hl-f-01) — 斜月三星心 ↔ 芙蓉花签
+- 跨书 · 推论 · 互文 → [hl-p-30](/honglou/imagery/hl-p-30) — 心字情关 ↔ 桃花伤悼
+- 跨书 · 推论 · 互文 → [jpm-name-songhuilian](/jinpingmei/imagery/jpm-name-songhuilian) — 斜月心字 ↔ 惠莲心死
 
 ## 评析
 

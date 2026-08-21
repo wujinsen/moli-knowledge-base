@@ -27,6 +27,9 @@ source: chapters/西游记/074.md
 ## 互文
 
 - 第74回 · 推论 · 隐喻 → [[孙悟空]] — 狮驼岭三魔（青狮/白象/大鹏）实力最强、几陷绝境；喻修行将成时的大魔考。
+- 跨书 · 推论 · 互文 → [hl-j-09](/honglou/imagery/hl-j-09) — 最险魔考 ↔ 王熙凤末世凡鸟
+- 跨书 · 推论 · 互文 → [jpm-name-ximenqing](/jinpingmei/imagery/jpm-name-ximenqing) — 三魔并峙 ↔ 纵欲暴亡
+- 跨书 · 推论 · 互文 → [hl-p-03](/honglou/imagery/hl-p-03) — 狮驼岭最险 ↔ 枉凝眉虚妄
 
 ## 评析
 

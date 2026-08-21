@@ -43,6 +43,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[秦可卿]] — 情天情海，情海情天
 - 第5回 · 互文 → [[hl-j-12]]
 - 跨书 · 推论 · 互文 → [jpm-obj-honghua](/jinpingmei/imagery/jpm-obj-honghua) — 情海情天 ↔ 欲海亏空反噬
+- 跨书 · 推论 · 互文 → [xyj-place-bopo](/xiyouji/imagery/xyj-place-bopo) — 好事终宿孽 ↔ 波月洞情移
+- 跨书 · 推论 · 互文 → [jpm-obj-hanjin](/jinpingmei/imagery/jpm-obj-hanjin) — 情海情天 ↔ 逾墙信物
 
 ## 评析
 

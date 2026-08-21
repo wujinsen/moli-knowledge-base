@@ -95,6 +95,8 @@ source: chapters/金瓶梅/001.md
 - 第1回 · 推论 · 互文 → [jpm-tune-erba](/jinpingmei/imagery/jpm-tune-erba)（欲起·热） — 色谶总括，与四贪词并置
 - 第1回 · 推论 · 互文 → [jpm-obj-cai](/jinpingmei/imagery/jpm-obj-cai)（聚敛·热） — 四贪词「财」坐标
 - 跨书 · 推论 · 互文 → [hl-p-02](/honglou/imagery/hl-p-02) — 四贪词 ↔ 好了歌色空坐标
+- 跨书 · 推论 · 互文 → [xyj-dan-wuxing](/xiyouji/imagery/xyj-dan-wuxing) — 酒色财气四贪 ↔ 五行归位
+- 跨书 · 推论 · 互文 → [hl-p-27](/honglou/imagery/hl-p-27) — 酒色财气 ↔ 五美吟命薄
 
 ## 评析
 

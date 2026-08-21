@@ -25,6 +25,9 @@ source: chapters/西游记/022.md
 
 - 第22回 · 推论 · 隐喻 → [[沙僧]] — 流沙河收沙僧（土/黄婆）；鹅毛不浮的弱水，喻浊念难渡、须土德调和。
 - 跨书 · 推论 · 互文 → [hl-s-shuini](/honglou/imagery/hl-s-shuini) — 弱水三千 ↔ 水/泥清浊
+- 跨书 · 推论 · 互文 → [hl-p-10](/honglou/imagery/hl-p-10) — 流沙弱水 ↔ 秋窗风雨
+- 跨书 · 推论 · 互文 → [jpm-obj-piao](/jinpingmei/imagery/jpm-obj-piao) — 流沙收土 ↔ 皮袄遗物争夺
+- 跨书 · 推论 · 互文 → [hl-p-24](/honglou/imagery/hl-p-24) — 流沙弱水 ↔ 寒塘鹤影
 
 ## 评析
 

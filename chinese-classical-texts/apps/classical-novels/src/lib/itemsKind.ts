@@ -13,11 +13,17 @@ const KIND_LABEL: Record<ItemKind, string> = {
 export function kindLabel(kind: ItemKind, book?: string): string {
   if (kind === 'artifact' && (book === '三国演义' || book === 'sanguo')) return '名物';
   if (kind === 'custom' && (book === '三国演义' || book === 'sanguo')) return '职官';
+  if (kind === 'artifact' && (book === '水浒传' || book === 'shuihu')) return '名物';
+  if (kind === 'artifact' && (book === '封神演义' || book === 'fengshen')) return '法宝';
+  if (kind === 'custom' && (book === '水浒传' || book === 'shuihu')) return '刑律';
+  if (kind === 'dish' && (book === '水浒传' || book === 'shuihu')) return '菜酒';
   return KIND_LABEL[kind];
 }
 
 export function itemsIndexTitle(book: string): string {
   if (book === '西游记') return '法宝谱系';
   if (book === '三国演义') return '兵器名物';
+  if (book === '水浒传') return '刑律刺配';
+  if (book === '封神演义') return '法宝谱系';
   return '名物百科';
 }

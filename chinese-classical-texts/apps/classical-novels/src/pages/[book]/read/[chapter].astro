@@ -10,6 +10,7 @@ import { relatedItemsForChapter } from '../../../lib/crosslinks';
 import { relatedImageryForChapter } from '../../../lib/shiIndex';
 import { listReaderChapters, shouldShowChapterSummary } from '../../../lib/readerChapters';
 import { defaultEditionForChapter, hasMultipleEditions, readChapterPath } from '../../../lib/editions';
+import { ordinalLabel, readerUnitFor } from '../../../lib/readerUnit';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -97,9 +98,10 @@ const characterIds = new Set(
 );
 
 const tocChapters = await listReaderChapters(book, slug);
+const unit = readerUnitFor(book);
 ---
 
-<Base title={`${book} 第${n}回`} bookSlug={slug} bookName={book} features={features} readerWide>
+<Base title={`${book} ${ordinalLabel(n, unit)}`} bookSlug={slug} bookName={book} features={features} readerWide>
   <div
     class="reader-shell"
     id="reader-shell"
@@ -143,18 +145,18 @@ const tocChapters = await listReaderChapters(book, slug);
     <ReaderControls />
 
     <div class="reader-topbar mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm" data-pagefind-ignore>
-      <ReaderToc chapters={tocChapters} current={n} indexHref={`/${slug}`} />
+      <ReaderToc chapters={tocChapters} current={n} indexHref={`/${slug}`} unit={unit} />
       {ed && <span>· {ed}</span>}
     </div>
 
     <article
       class="reader-article"
       data-pagefind-body
-      data-pagefind-meta={`title:第${n}回 ${entry.data.title}`}
+      data-pagefind-meta={`title:${ordinalLabel(n, unit)} ${entry.data.title}`}
       data-pagefind-filter={pfFilter}
     >
       <header class="reader-header mb-8 border-b pb-4">
-        <p class="brand text-sm">第 {n} 回</p>
+        <p class="brand text-sm">{ordinalLabel(n, unit)}</p>
         <h1 class="mt-1 text-2xl font-bold leading-snug sm:text-3xl">{entry.data.title}</h1>
         {shouldShowChapterSummary(entry.data.title, entry.data.summary) && (
           <p class="mt-3 text-sm leading-relaxed">{entry.data.summary}</p>
@@ -178,7 +180,7 @@ const tocChapters = await listReaderChapters(book, slug);
       />
     </article>
 
-    <ReaderNav slug={slug} bookName={book} number={n} total={total} prev={prev} next={next} />
+    <ReaderNav slug={slug} bookName={book} number={n} total={total} prev={prev} next={next} unit={unit} />
   </div>
 </Base>
 

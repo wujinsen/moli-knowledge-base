@@ -58,6 +58,8 @@ npm run dev
 | `python scripts/prefill_scan.py [书] [--min N]` | `/prefill`：背景概念预扫（只报告，避免重复概念页） |
 | `python scripts/import_chapters.py <书>` | 把已有知识库原文导入 chapters |
 | `python scripts/build_relations.py [书]` | `/graph`：生成 relations.json |
+| `python scripts/build_fengshen_bang.py` | `/fengshen/bang`：第99回神位表 JSON |
+| `python scripts/seed_fengshen_items.py` | 封神法宝种子 + 十绝/诛仙/万仙阵 JSON |
 | `python scripts/trust_guard.py [书]` | `/guard`：内容出处校验（防幻觉） |
 | `python scripts/lint_report.py [书] [--json]` | `/lint`：分级体检 + 主动建议（只报告） |
 | `python scripts/clean_chapter_items.py [书]` | 从 items[] 剔除 location 重复 |

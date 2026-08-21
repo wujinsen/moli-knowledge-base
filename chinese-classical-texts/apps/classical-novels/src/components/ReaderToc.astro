@@ -1,40 +1,149 @@
 ---
 import BackLink from './BackLink.astro';
 import type { ReaderChapterItem } from '../lib/readerChapters';
+import { groupByTaleJuan, juanOptionLabel } from '../lib/liaozhaiTales';
+import { groupByJingBu, jingBuOptionLabel } from '../lib/shanhaiJing';
+import { ordinalLabel, type ReaderUnit } from '../lib/readerUnit';
 
 interface Props {
   chapters: ReaderChapterItem[];
   current: number;
   indexHref: string;
+  unit?: ReaderUnit;
 }
 
-const { chapters, current, indexHref } = Astro.props;
+const { chapters, current, indexHref, unit = '回' } = Astro.props;
+const tocWord = unit === '篇' ? '篇目' : unit === '卷' ? '卷目' : unit === '经' ? '经目' : '回目';
+const groups = unit === '篇' ? groupByTaleJuan(chapters) : unit === '经' ? groupByJingBu(chapters) : null;
+const groupWord = unit === '经' ? '部' : '卷';
+const itemWord = unit === '经' ? '经' : '篇';
+const groupLabel = (g: { juan: number; from: number; to: number; bu?: string }) =>
+  unit === '经' && g.bu ? jingBuOptionLabel({ bu: g.bu, from: g.from, to: g.to }) : juanOptionLabel(g);
+const currentJuan = groups?.find((g) => g.items.some((c) => c.number === current))?.juan;
+const currentGroup = groups?.find((g) => g.juan === currentJuan) ?? groups?.[0];
 ---
 
-<div class="reader-toc" data-pagefind-ignore>
-  <BackLink href={indexHref} label="回目" variant="reader" compact />
+<div
+  class="reader-toc"
+  data-pagefind-ignore
+  data-reader-toc={groups ? 'juan' : 'flat'}
+>
+  <BackLink href={indexHref} label={tocWord} variant="reader" compact />
   <span class="reader-toc-sep" aria-hidden="true">·</span>
-  <label class="reader-toc-picker">
-    <span class="reader-toc-picker-label">选择目录</span>
-    <select class="reader-toc-select" aria-label="跳转到指定回目">
-      {
-        chapters.map((c) => (
-          <option value={c.href} selected={c.number === current}>
-            {`第${c.number}回 · ${c.title}`}
-          </option>
-        ))
-      }
-    </select>
-  </label>
+  {
+    groups && currentGroup ? (
+      <>
+        <label class="reader-toc-picker">
+          <span class="reader-toc-picker-label">{groupWord}</span>
+          <select class="reader-toc-select reader-toc-select-juan" data-toc-role="juan" aria-label={`选择${groupWord}`}>
+            {groups.map((g) => (
+              <option value={String(g.juan)} selected={g.juan === currentJuan}>
+                {groupLabel(g)}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label class="reader-toc-picker">
+          <span class="reader-toc-picker-label">{itemWord}</span>
+          <select class="reader-toc-select reader-toc-select-tale" data-toc-role="tale" aria-label={`跳转到指定${itemWord}目`}>
+            {currentGroup.items.map((c) => (
+              <option value={c.href} selected={c.number === current}>
+                {`${ordinalLabel(c.number, unit)} · ${c.title}`}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label class="reader-toc-picker reader-toc-picker-search">
+          <span class="reader-toc-picker-label">搜</span>
+          <input
+            class="reader-toc-search"
+            type="search"
+            list="reader-toc-dl"
+            placeholder={`${itemWord}题 / ${itemWord}次`}
+            aria-label={`按${itemWord}题或${itemWord}次跳转`}
+            data-toc-unit={itemWord}
+            autocomplete="off"
+          />
+          <datalist id="reader-toc-dl">
+            {chapters.map((c) => (
+              <option value={`${ordinalLabel(c.number, unit)} · ${c.title}`} />
+            ))}
+          </datalist>
+        </label>
+        <textarea hidden class="reader-toc-groups" aria-hidden="true">{JSON.stringify(groups)}</textarea>
+      </>
+    ) : (
+      <label class="reader-toc-picker">
+        <span class="reader-toc-picker-label">选择目录</span>
+        <select class="reader-toc-select" aria-label={`跳转到指定${tocWord}`}>
+          {chapters.map((c) => (
+            <option value={c.href} selected={c.number === current}>
+              {`${ordinalLabel(c.number, unit)} · ${c.title}`}
+            </option>
+          ))}
+        </select>
+      </label>
+    )
+  }
 </div>
 
 <script>
-  document.querySelectorAll('.reader-toc-select').forEach((el) => {
-    el.addEventListener('change', () => {
-      const sel = el as HTMLSelectElement;
-      const url = sel.value;
-      if (url && url !== window.location.pathname) {
-        window.location.href = url;
+  type TocItem = { number: number; title: string; href: string };
+  type TocGroup = { juan: number; from: number; to: number; items: TocItem[] };
+
+  function go(url: string) {
+    if (url && url !== window.location.pathname) window.location.href = url;
+  }
+
+  function resolveSearch(q: string, items: TocItem[], unitWord: string): string | undefined {
+    const t = q.trim();
+    if (!t) return;
+    const labeled = items.find((c) => `第${c.number}${unitWord} · ${c.title}` === t || c.title === t);
+    if (labeled) return labeled.href;
+    const asNum = Number(t.replace(/^第/, '').replace(new RegExp(`${unitWord}$`), ''));
+    if (Number.isInteger(asNum)) {
+      const byN = items.find((c) => c.number === asNum);
+      if (byN) return byN.href;
+    }
+    const hits = items.filter((c) => c.title.includes(t));
+    if (hits.length === 1) return hits[0].href;
+  }
+
+  document.querySelectorAll('.reader-toc').forEach((root) => {
+    const jsonEl = root.querySelector<HTMLTextAreaElement>('.reader-toc-groups');
+    const raw = jsonEl?.value?.trim() || jsonEl?.textContent?.trim() || '';
+    let groups: TocGroup[] = [];
+    try {
+      groups = raw ? (JSON.parse(raw) as TocGroup[]) : [];
+    } catch {
+      groups = [];
+    }
+    const allItems = groups.flatMap((g) => g.items);
+    const juanSel = root.querySelector<HTMLSelectElement>('select[data-toc-role="juan"]');
+    const taleSel = root.querySelector<HTMLSelectElement>('select[data-toc-role="tale"]');
+    const search = root.querySelector<HTMLInputElement>('.reader-toc-search');
+
+    juanSel?.addEventListener('change', () => {
+      const g = groups.find((x) => x.juan === Number(juanSel.value));
+      if (g?.items[0]) go(g.items[0].href);
+    });
+
+    taleSel?.addEventListener('change', () => go(taleSel.value));
+
+    root.querySelectorAll<HTMLSelectElement>('.reader-toc-select').forEach((el) => {
+      if (el.dataset.tocRole) return;
+      el.addEventListener('change', () => go(el.value));
+    });
+
+    const jumpFromSearch = () => {
+      const href = resolveSearch(search?.value ?? '', allItems, search?.dataset.tocUnit || '篇');
+      if (href) go(href);
+    };
+    search?.addEventListener('change', jumpFromSearch);
+    search?.addEventListener('keydown', (ev) => {
+      if (ev.key === 'Enter') {
+        ev.preventDefault();
+        jumpFromSearch();
       }
     });
   });

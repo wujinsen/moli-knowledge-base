@@ -26,6 +26,8 @@ summary: "元宵灯市与灯楼笑赏是西门府极盛的标志物；火树银�
 
 - 第15回 · 推论 · 象征 → [[李瓶儿]]（极盛·热） — 元宵灯市、灯楼笑赏是西门府繁华极盛的物象;灯火愈炽，散尽愈近。
 - 跨书 · 推论 · 互文 → [hl-env-daguanyuan](/honglou/imagery/hl-env-daguanyuan) — 极盛灯市 ↔ 大观园容器
+- 跨书 · 推论 · 互文 → [hl-p-33](/honglou/imagery/hl-p-33) — 放灯元宵 ↔ 炮竹化灰谶
+- 跨书 · 推论 · 互文 → [xyj-place-jisaiguo](/xiyouji/imagery/xyj-place-jisaiguo) — 元宵灯极盛 ↔ 祭赛国扫塔
 
 ## 评析
 

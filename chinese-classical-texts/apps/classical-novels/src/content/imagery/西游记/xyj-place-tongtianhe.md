@@ -36,6 +36,7 @@ source: chapters/西游记/049.md
 - 跨书 · 推论 · 互文 → [hl-myth-jiangzhu](/honglou/imagery/hl-myth-jiangzhu) — 渡河即渡心 ↔ 还泪之约
 - 跨书 · 推论 · 互文 → [hl-s-shuini](/honglou/imagery/hl-s-shuini) — 水火相济 ↔ 水/泥清浊
 - 跨书 · 推论 · 互文 → [hl-p-24](/honglou/imagery/hl-p-24) — 渡心之水 ↔ 寒塘鹤影
+- 跨书 · 推论 · 互文 → [hl-f-06](/honglou/imagery/hl-f-06) — 通天河流水 ↔ 桃花花签
 
 ## 评析
 

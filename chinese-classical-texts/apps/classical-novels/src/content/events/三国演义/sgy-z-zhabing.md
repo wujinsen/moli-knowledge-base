@@ -48,3 +48,4 @@ source: chapters/三国演义/106.md
 
 - 智计谱：[/sanguo/zhi?focus=sgy-z-zhabing](/sanguo/zhi?focus=sgy-z-zhabing)
 - [[司马懿]] · [[曹爽]] · [[曹睿]]
+- 司马氏链：[/sanguo/sima](/sanguo/sima)

@@ -1,0 +1,125 @@
+{
+  "book": "水浒传",
+  "slug": "shuihu",
+  "title": "金钱纵切",
+  "quote": "为人仗义疏财，人皆称他做孝义黑三郎",
+  "quote_chapter": 18,
+  "note": "银两是潜规则，不是金瓶交易账。打点挂刑律；疏财是宋江、柴进的江湖声名；军粮走庄院与破城关目。不建白银 SNA，不开银两顶栏。",
+  "chipTitle": "钱关节点",
+  "chips": [
+    { "chapter": 9, "label": "柴进书银", "note": "打点管营" },
+    { "chapter": 16, "label": "生辰纲", "note": "十万贯不义之财" },
+    { "chapter": 18, "label": "及时雨", "note": "仗义疏财" },
+    { "chapter": 50, "label": "祝家庄", "note": "庄院钱粮" },
+    { "chapter": 67, "label": "大名府", "note": "开库装车" }
+  ],
+  "phases": [
+    {
+      "id": "dadian",
+      "title": "打点",
+      "mood": "人情",
+      "range": [8, 9],
+      "summary": "刺配路上的银与书：张教头买上告下；柴进两封书下管营差拨，再送二十五两。杀威棒可寄下，靠的是人情不是律典。"
+    },
+    {
+      "id": "shucai",
+      "title": "疏财",
+      "mood": "声名",
+      "range": [18, 21],
+      "summary": "宋江出场即「仗义疏财」「及时雨」。外宅楼房、满头珠翠，是同一套散财养人。不是金瓶西门府流水。"
+    },
+    {
+      "id": "junliang",
+      "title": "军粮",
+      "mood": "扩张",
+      "range": [16, 67],
+      "summary": "生辰纲是不义之财入山；祝家庄、大名府是打开庄院府库。走大事记，不做成物价网络。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "xiushu",
+      "phase": "dadian",
+      "chapter": 8,
+      "title": "买上告下",
+      "impact": "林冲下开封府狱，家里送饭「一面使钱」。丈人张教头「亦来买上告下，使用财帛」。银两先于杀威棒，写在刑律之前。",
+      "people": ["林冲"],
+      "places": ["汴京"],
+      "source": "chapters/水浒传/008.md"
+    },
+    {
+      "id": "chaijin-shu",
+      "phase": "dadian",
+      "chapter": 9,
+      "title": "柴进书至管营",
+      "impact": "柴进写两封书：「牢城管营、差拨亦与柴进交厚，可将这两封书去下，必然看觑教头。」再将二十五两一锭大银送林冲，五两赍发公人。打点是书+银，见刑律刺配。",
+      "people": ["柴进", "林冲"],
+      "places": ["沧州"],
+      "source": "chapters/水浒传/009.md"
+    },
+    {
+      "id": "shengchen",
+      "phase": "junliang",
+      "chapter": 16,
+      "title": "十万贯生辰纲",
+      "impact": "梁中书收买「十万贯庆贺生辰礼物」。公孙胜说「这北京生辰纲是不义之财，取之何碍」。黄泥冈取纲，是梁山第一笔大宗财货，不是疏财。",
+      "people": ["晁盖", "吴用", "杨志"],
+      "places": ["黄泥冈", "大名府"],
+      "source": "chapters/水浒传/016.md",
+      "event": "sh-e-shengchen"
+    },
+    {
+      "id": "shujiang-shu",
+      "phase": "shucai",
+      "chapter": 18,
+      "title": "仗义疏财",
+      "impact": "宋江出场：「为人仗义疏财，人皆称他做孝义黑三郎。」周全人性命，散施棺材药饵，「山东、河北闻名，都称他做及时雨」。银两在这里是声名，不是账本。",
+      "people": ["宋江"],
+      "places": ["郓城县"],
+      "source": "chapters/水浒传/018.md"
+    },
+    {
+      "id": "waizhai",
+      "phase": "shucai",
+      "chapter": 21,
+      "title": "外宅楼房",
+      "impact": "阎婆撮合，宋江「就县西巷内，讨了一所楼房，置办些家火什物」，没半月「打扮得阎婆惜满头珠翠，遍体金玉」。疏财落到外宅，招文袋一挟就变成杀惜。",
+      "people": ["宋江", "阎婆惜"],
+      "places": ["郓城县"],
+      "source": "chapters/水浒传/021.md",
+      "event": "sh-e-shaxi"
+    },
+    {
+      "id": "zhujia-qian",
+      "phase": "junliang",
+      "chapter": 50,
+      "title": "祝家庄钱粮",
+      "impact": "三打祝家庄后，庄院人马钱粮并入山寨。扈三娘被擒，嫁王英。扩张靠的是打下庄院，不另建军需表。",
+      "people": ["宋江", "扈三娘", "吴用"],
+      "places": ["祝家庄"],
+      "source": "chapters/水浒传/050.md",
+      "event": "sh-e-zhujia"
+    },
+    {
+      "id": "daming-ku",
+      "phase": "junliang",
+      "chapter": 67,
+      "title": "大名开库",
+      "impact": "破大名后「把大名府库藏打开，应有金银宝物都装载上车子；又开仓廒，将粮米济满城百姓了，余者亦装载上车，将梁山泊贮用」。军粮与济民写在同一句。",
+      "people": ["宋江", "吴用", "卢俊义"],
+      "places": ["大名府"],
+      "source": "chapters/水浒传/067.md"
+    },
+    {
+      "id": "qianliang-xing",
+      "phase": "junliang",
+      "chapter": 71,
+      "title": "计开钱粮",
+      "impact": "石碣排座次后计开职司：柴进等掌管钱粮。银两从打点、疏财收成山寨编制。职司在石碣页，不写入人物身份。",
+      "people": ["柴进", "宋江"],
+      "places": ["梁山泊"],
+      "source": "chapters/水浒传/071.md",
+      "event": "sh-e-zuoci"
+    }
+  ]
+}

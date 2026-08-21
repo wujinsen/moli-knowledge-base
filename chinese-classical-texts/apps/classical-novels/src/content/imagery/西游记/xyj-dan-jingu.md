@@ -27,6 +27,9 @@ source: chapters/西游记/014.md
 
 - 第14回 · 推论 · 象征 → [[孙悟空]] — 紧箍儿与紧箍咒（定心真言）专定心猿，喻以戒律约束狂心。
 - 跨书 · 推论 · 互文 → [hl-s-yu](/honglou/imagery/hl-s-yu) — 紧箍定心 ↔ 通灵宝玉证命
+- 跨书 · 推论 · 互文 → [hl-j-02](/honglou/imagery/hl-j-02) — 戒律收心 ↔ 金簪雪里埋
+- 跨书 · 推论 · 互文 → [jpm-obj-husengyao](/jinpingmei/imagery/jpm-obj-husengyao) — 紧箍定心 ↔ 胡僧药纵欲
+- 跨书 · 推论 · 互文 → [hl-j-03](/honglou/imagery/hl-j-03) — 紧箍定心 ↔ 元春盛宠束缚
 
 ## 评析
 

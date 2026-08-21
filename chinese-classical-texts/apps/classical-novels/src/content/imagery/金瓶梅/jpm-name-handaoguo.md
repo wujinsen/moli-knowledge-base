@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[韩道国]]（聚敛·热） — 「韩道国」谐「憨道国/汉盗国」——纵妻王六儿与西门庆私通以图利。
+- 跨书 · 推论 · 互文 → [hl-p-19](/honglou/imagery/hl-p-19) — 汉盗纵妻 ↔ 中山狼无情
+- 跨书 · 推论 · 互文 → [xyj-place-wudidong](/xiyouji/imagery/xyj-place-wudidong) — 汉盗纵妻 ↔ 无底洞色陷
+- 跨书 · 推论 · 互文 → [xyj-dan-jinzi](/xiyouji/imagery/xyj-dan-jinzi) — 韩「道」国无道 ↔ 金公
 
 ## 评析
 

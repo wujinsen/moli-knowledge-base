@@ -20,6 +20,7 @@ locations:
 characters:
 - 周瑜
 - 曹操
+- 蒋干
 prev: sgy-z-shezhan
 next: sgy-z-caochuan
 tags:
@@ -49,4 +50,4 @@ source: chapters/三国演义/045.md
 
 - 智计谱：[/sanguo/zhi?focus=sgy-z-jianggan](/sanguo/zhi?focus=sgy-z-jianggan)
 - 战役：[/sanguo/campaign?event=sgy-e-chibi](/sanguo/campaign?event=sgy-e-chibi)
-- [[周瑜]] · [[曹操]]
+- [[周瑜]] · [[曹操]] · [[蒋干]]

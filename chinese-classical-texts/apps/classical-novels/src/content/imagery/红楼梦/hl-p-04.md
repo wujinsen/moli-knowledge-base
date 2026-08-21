@@ -41,6 +41,9 @@ source: chapters/红楼梦/038.md
 
 - 第38回 · 作 → [[贾宝玉]] — 螃蟹咏
 - 第38回 · 推论 · 隐喻 → [[贾宝玉]] — 持螯狂态讽权贵，暗写贾府败象
+- 跨书 · 推论 · 互文 → [jpm-name-yingbojue](/jinpingmei/imagery/jpm-name-yingbojue) — 饕餮帮闲 ↔ 应白嚼
+- 跨书 · 推论 · 互文 → [jpm-name-changzhijie](/jinpingmei/imagery/jpm-name-changzhijie) — 为钱亡 ↔ 常时借
+- 跨书 · 推论 · 互文 → [xyj-place-xiliang](/xiyouji/imagery/xyj-place-xiliang) — 螃蟹讽喻 ↔ 西梁女国情关
 
 ## 评析
 

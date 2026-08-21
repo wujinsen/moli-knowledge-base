@@ -29,7 +29,7 @@ const { bookSlug, items, sectionId = 'catalog', sectionTitle = '全部', showFol
             href={`/${bookSlug}/i/${encodeURIComponent(entry.data.id)}`}
             name={entry.data.name}
             kind={kind}
-            subtype={bookSlug === 'sanguo' && kind === 'custom' ? undefined : entry.data.type}
+            subtype={(bookSlug === 'sanguo' || bookSlug === 'shuihu') && kind === 'custom' ? undefined : entry.data.type}
             summary={entry.data.summary}
             tags={entry.data.tags}
             bookSlug={bookSlug}

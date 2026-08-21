@@ -34,4 +34,4 @@ source: chapters/三国演义/076.md
 
 ## 相关链接
 
-地理战役：`/sanguo/campaign?event=sgy-e-maicheng`
+地理战役：`/sanguo/campaign?event=sgy-e-maicheng` · 忠义：[/sanguo/zhongyi?focus=maicheng](/sanguo/zhongyi?focus=maicheng) · 荆州：[/sanguo/jingzhou](/sanguo/jingzhou)

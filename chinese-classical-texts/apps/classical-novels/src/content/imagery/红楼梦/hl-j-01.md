@@ -45,6 +45,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[林黛玉]] — 判词谶语
 - 第64回 · 推论 · 互文 → [hl-p-27](/honglou/imagery/hl-p-27) — 咏絮才于五美吟中翻案
 - 跨书 · 推论 · 互文 → [jpm-tune-erba](/jinpingmei/imagery/jpm-tune-erba) — 咏絮才/玉带林 ↔ 色谶红颜
+- 跨书 · 推论 · 互文 → [xyj-dan-chanv](/xiyouji/imagery/xyj-dan-chanv) — 黛玉判咏絮 ↔ 姹女真汞
+- 跨书 · 推论 · 互文 → [xyj-dan-qianhong](/xiyouji/imagery/xyj-dan-qianhong) — 黛玉判词 ↔ 铅汞姹女
 
 ## 评析
 

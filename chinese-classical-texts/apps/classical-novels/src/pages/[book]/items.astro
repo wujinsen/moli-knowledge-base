@@ -28,7 +28,7 @@ const meta = book.data;
 const items = await loadBookItems(meta.book);
 const grouped = groupByKind(items);
 const indexTitle = itemsIndexTitle(meta.book);
-const isArtifactHub = meta.book === '西游记' || meta.book === '三国演义';
+const isArtifactHub = meta.book === '西游记' || meta.book === '三国演义' || meta.book === '水浒传' || meta.book === '封神演义';
 const modules = materialModulesForBook(meta.slug, meta.features);
 const crossIndex = getItemsCrossIndex(meta.slug);
 const extraTopics = hubExtraTopics(meta.slug);
@@ -55,7 +55,9 @@ function hubInference(m: (typeof modules)[0]) {
       isArtifactHub
         ? meta.book === '三国演义'
           ? `共 ${grouped.artifact.length} 件名物 · ${grouped.custom.length} 条职官 · 章回 / 人物交叉检索`
-          : `共 ${items.length} 条 · 章回 / 人物交叉检索`
+          : meta.book === '水浒传'
+            ? `共 ${grouped.custom.length} 条刑律 · ${grouped.artifact.length} 件具名兵器 · 挂名物目录，不开民俗顶栏`
+            : `共 ${items.length} 条 · 章回 / 人物交叉检索`
         : `共 ${items.length} 条 · 选一模块进入，或走交叉索引汇总检索`
     }
   </p>
@@ -73,7 +75,7 @@ function hubInference(m: (typeof modules)[0]) {
               glyph={m.glyph}
               title={m.title}
               desc={m.desc}
-              count={grouped[m.kind].length}
+              count={meta.slug === 'shuihu' && m.key === 'artifacts' ? grouped.custom.length : grouped[m.kind].length}
               subHref={inf?.href}
               subLabel={inf?.label}
             />

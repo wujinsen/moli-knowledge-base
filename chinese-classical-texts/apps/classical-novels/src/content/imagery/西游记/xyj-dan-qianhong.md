@@ -29,6 +29,10 @@ chapters:
 
 - 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 真铅即元神（婴儿），真汞即元精（姹女），铅汞相投乃结丹之本。
 - 推论 · 互文 → [xyj-dan-chanv](/xiyouji/imagery/xyj-dan-chanv)
+- 跨书 · 推论 · 互文 → [hl-myth-jiangzhu](/honglou/imagery/hl-myth-jiangzhu) — 铅汞姹女 ↔ 绛珠还泪
+- 跨书 · 推论 · 互文 → [hl-p-27](/honglou/imagery/hl-p-27) — 真汞消耗 ↔ 五美命薄
+- 跨书 · 推论 · 互文 → [jpm-name-chunmei](/jinpingmei/imagery/jpm-name-chunmei) — 铅汞交媾 ↔ 春尽梅残
+- 跨书 · 推论 · 互文 → [hl-j-01](/honglou/imagery/hl-j-01) — 铅汞姹女 ↔ 黛玉判词
 
 ## 评析
 

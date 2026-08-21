@@ -33,6 +33,10 @@ source: chapters/金瓶梅/017.md
 
 - 推论 · 谐音 → [[李瓶儿]]（聚敛·热） — 「瓶」喻容器、聚财而易碎；瓶满则倾。
 - 推论 · 流转 → [[西门庆]]（聚敛·热） — 携花家、梁府财货注入西门府，是财富暴涨的主源。
+- 跨书 · 推论 · 互文 → [hl-j-10](/honglou/imagery/hl-j-10) — 瓶满则倾 ↔ 巧姐势败
+- 跨书 · 推论 · 互文 → [hl-j-04](/honglou/imagery/hl-j-04) — 瓶碎聚散 ↔ 探春远嫁
+- 跨书 · 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 瓶中儿夭 ↔ 婴儿未结
+- 跨书 · 推论 · 互文 → [hl-f-08](/honglou/imagery/hl-f-08) — 瓶儿母子 ↔ 并蒂难成
 
 ## 评析
 

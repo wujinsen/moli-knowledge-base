@@ -1,0 +1,63 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import JingzhouCut from '../../components/JingzhouCut.tsx';
+import { getSimaCut } from '../../lib/simaCut';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('sima'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getSimaCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 司马氏链`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">司</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">司马氏链</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 潜伏 / 抗衡 / 秉政 / 代魏` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      不盯刘备曹操，盯懿、师、昭、炎怎么收割英雄时代。文学掾在第39回。司马徽是另一人。不另造志传页。
+      总览见 <a href={`/${meta.slug}/topics/司马氏链`} class="hover:underline" style="color: var(--accent)">司马氏链</a>
+      ·
+      <a href={`/${meta.slug}/hanzhong`} class="hover:underline" style="color: var(--accent)">汉中纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <JingzhouCut index={cut} idPrefix="sm" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 三国演义.sima.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本第39、75、107、109、114、119回为主 ·
+    <a href={`/${meta.slug}/e/sgy-z-zhabing`} class="hover:underline" style="color: var(--accent)">诈病赚曹爽</a>
+    ·
+    <a href={`/${meta.slug}/e/sgy-e-guiyi`} class="hover:underline" style="color: var(--accent)">三分归晋</a>
+    ·
+    <a href={`/${meta.slug}/zhi`} class="hover:underline" style="color: var(--accent)">智计谱</a>
+  </div>
+</Base>

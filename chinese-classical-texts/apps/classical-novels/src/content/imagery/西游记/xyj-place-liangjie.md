@@ -25,6 +25,9 @@ source: chapters/西游记/014.md
 ## 互文
 
 - 第13回 · 推论 · 隐喻 → [[孙悟空]] — 五行山（两界山）压心猿五百年；山名「两界」，喻凡圣之界、放心收心之关。
+- 跨书 · 推论 · 互文 → [hl-j-04](/honglou/imagery/hl-j-04) — 两界收心 ↔ 探春远嫁分离
+- 跨书 · 推论 · 互文 → [hl-f-04](/honglou/imagery/hl-f-04) — 凡圣两界 ↔ 杏花远嫁签
+- 跨书 · 推论 · 互文 → [jpm-name-mengyulou](/jinpingmei/imagery/jpm-name-mengyulou) — 两界分离关 ↔ 孟玉楼改嫁善终
 
 ## 评析
 

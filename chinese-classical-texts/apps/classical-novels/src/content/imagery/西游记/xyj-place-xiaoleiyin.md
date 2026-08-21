@@ -26,6 +26,8 @@ source: chapters/西游记/065.md
 
 - 第65回 · 推论 · 隐喻 → [[孙悟空]] — 黄眉怪假设小雷音寺、伪作如来；真假难辨之地，喻认假为真之大障。
 - 跨书 · 推论 · 互文 → [hl-p-16](/honglou/imagery/hl-p-16) — 认假为真 ↔ 虚名利过洁
+- 跨书 · 推论 · 互文 → [hl-s-zhu](/honglou/imagery/hl-s-zhu) — 小雷音假佛 ↔ 潇湘竹孤高
+- 跨书 · 推论 · 互文 → [jpm-obj-guancai](/jinpingmei/imagery/jpm-obj-guancai) — 小雷音假佛 ↔ 棺木丧仪
 
 ## 评析
 

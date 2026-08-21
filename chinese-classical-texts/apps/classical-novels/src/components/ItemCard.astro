@@ -15,8 +15,8 @@ const kindLabel: Record<Props['kind'], string> = {
   medicine: '医药',
   dish: '饮食',
   costume: '服饰',
-  custom: bookSlug === 'sanguo' ? '职官' : '民俗',
-  artifact: bookSlug === 'sanguo' ? '名物' : '法宝',
+  custom: bookSlug === 'sanguo' ? '职官' : bookSlug === 'shuihu' ? '刑律' : '民俗',
+  artifact: bookSlug === 'sanguo' || bookSlug === 'shuihu' ? '名物' : '法宝',
 };
 
 const kindColor: Record<Props['kind'], string> = {

@@ -4,8 +4,10 @@ const graphLabels = {
   zh: {
     filterAll: '全部',
     filterStratum: '社会圈层',
+    filterOffice: '职司',
     filterFaction: '阵营明细',
     filterView: '分类视图',
+    quickOffice: '快捷职司',
     sidebarFilter: '图谱分类筛选',
     nodes: '节点',
     edges: '关系',
@@ -57,8 +59,10 @@ const graphLabels = {
   en: {
     filterAll: 'All',
     filterStratum: 'Social stratum',
+    filterOffice: 'Office',
     filterFaction: 'By faction',
     filterView: 'Filter view',
+    quickOffice: 'Offices',
     sidebarFilter: 'Graph filters',
     nodes: 'nodes',
     edges: 'edges',
@@ -110,8 +114,10 @@ const graphLabels = {
   ja: {
     filterAll: 'すべて',
     filterStratum: '社会圈层',
+    filterOffice: '職司',
     filterFaction: '陣営別',
     filterView: '分類ビュー',
+    quickOffice: '職司',
     sidebarFilter: 'グラフフィルタ',
     nodes: 'ノード',
     edges: '関係',

@@ -43,6 +43,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[王熙凤]] — 凡鸟合「凤」字；一从二令三人木拆「休」字谶。
 - 第5回 · 推论 · 预示 → [[王熙凤]] — 判词谶语
 - 第5回 · 互文 → [[hl-p-09]]
+- 跨书 · 推论 · 互文 → [xyj-place-shituoling](/xiyouji/imagery/xyj-place-shituoling) — 末世凡鸟 ↔ 狮驼岭最险魔考
+- 跨书 · 推论 · 互文 → [jpm-name-wudianen](/jinpingmei/imagery/jpm-name-wudianen) — 哭向金陵 ↔ 无点恩
+- 跨书 · 推论 · 互文 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 熙凤凡鸟机关 ↔ 心猿不定
 
 ## 评析
 

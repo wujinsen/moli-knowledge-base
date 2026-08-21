@@ -26,6 +26,7 @@ chapters:
 - 推论 · 象征 → [[花子虚]]（欲起·冷） — 花子虚之名谐「花子虚」,繁华虚妄如镜花水月;其财其妻终归西门庆，一场空。
 - 跨书 · 推论 · 互文 → [hl-s-fengyue](/honglou/imagery/hl-s-fengyue) — 镜花水月 ↔ 风月宝鉴
 - 跨书 · 推论 · 互文 → [hl-p-03](/honglou/imagery/hl-p-03) — 繁华虚妄 ↔ 水中月镜中花
+- 跨书 · 推论 · 互文 → [hl-p-06](/honglou/imagery/hl-p-06) — 镜花水月 ↔ 姽婳幻战
 
 ## 评析
 

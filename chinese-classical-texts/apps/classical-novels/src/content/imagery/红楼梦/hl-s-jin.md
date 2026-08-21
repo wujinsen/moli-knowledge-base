@@ -25,6 +25,8 @@ summary: "金锁、金玉良缘之「金」。"
 
 - 第3回 · 推论 · 象征 → [[薛宝钗]] — 金锁、金玉良缘之「金」。
 - 跨书 · 推论 · 互文 → [jpm-name-jinlian](/jinpingmei/imagery/jpm-name-jinlian) — 金锁良缘 ↔ 金莲内斗之刀
+- 跨书 · 推论 · 互文 → [xyj-dan-kanli](/xiyouji/imagery/xyj-dan-kanli) — 金玉 ↔ 坎离水火既济
+- 跨书 · 推论 · 互文 → [xyj-dan-jinzi](/xiyouji/imagery/xyj-dan-jinzi) — 金玉之金 ↔ 金公压帖
 
 ## 评析
 

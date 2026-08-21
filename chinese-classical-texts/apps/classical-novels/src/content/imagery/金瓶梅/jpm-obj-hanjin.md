@@ -25,6 +25,8 @@ chapters:
 
 - 推论 · 象征 → [[潘金莲]]（极盛·热） — 汗巾、香囊、并头莲簪等是西门府男女私情的信物;物小而系命运起落。
 - 跨书 · 推论 · 互文 → [hl-s-furong](/honglou/imagery/hl-s-furong) — 逾墙信物 ↔ 诔文奠祭
+- 跨书 · 推论 · 互文 → [hl-p-18](/honglou/imagery/hl-p-18) — 汗巾私情信物 ↔ 好事终宿孽
+- 跨书 · 推论 · 互文 → [xyj-place-bopo](/xiyouji/imagery/xyj-place-bopo) — 汗巾私情 ↔ 波月情移
 
 ## 评析
 

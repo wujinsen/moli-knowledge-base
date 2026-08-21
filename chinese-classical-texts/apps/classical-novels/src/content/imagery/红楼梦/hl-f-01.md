@@ -37,6 +37,9 @@ source: chapters/红楼梦/063.md
 
 - 第63回 · 推论 · 隐喻 → [[林黛玉]] — 莫怨东风当自嗟
 - 第63回 · 推论 · 互文 → [[hl-s-furong]] — 占得芙蓉，与芙蓉象征互证
+- 跨书 · 推论 · 互文 → [xyj-place-xieyue](/xiyouji/imagery/xyj-place-xieyue) — 莫怨东风 ↔ 斜月三星心
+- 跨书 · 推论 · 互文 → [jpm-tune-jiwen](/jinpingmei/imagery/jpm-tune-jiwen) — 芙蓉签莫怨东风 ↔ 祭文挽歌
+- 跨书 · 推论 · 互文 → [jpm-name-sunxuee](/jinpingmei/imagery/jpm-name-sunxuee) — 芙蓉花签清冷 ↔ 雪娥易消
 
 ## 评析
 

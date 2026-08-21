@@ -8019,6 +8019,24 @@
       "slug": "shuihu",
       "count": 0,
       "entries": []
+    },
+    "liaozhai": {
+      "book": "聊斋志异",
+      "slug": "liaozhai",
+      "count": 0,
+      "entries": []
+    },
+    "fengshen": {
+      "book": "封神演义",
+      "slug": "fengshen",
+      "count": 0,
+      "entries": []
+    },
+    "shanhai": {
+      "book": "山海经",
+      "slug": "shanhai",
+      "count": 0,
+      "entries": []
     }
   }
 }

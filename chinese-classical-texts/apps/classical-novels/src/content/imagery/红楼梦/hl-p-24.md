@@ -116,6 +116,8 @@ source: chapters/红楼梦/076.md
 - 第76回 · 推论 · 互文 → [hl-p-01](/honglou/imagery/hl-p-01) — 葬花魂扣葬花吟
 - 第70回 · 推论 · 互文 → [hl-p-14](/honglou/imagery/hl-p-14) — 诗社传统延续至凄清中秋
 - 跨书 · 推论 · 互文 → [xyj-place-tongtianhe](/xiyouji/imagery/xyj-place-tongtianhe) — 冷月葬花魂 ↔ 通天大水
+- 跨书 · 推论 · 互文 → [jpm-tune-shanpoyang](/jinpingmei/imagery/jpm-tune-shanpoyang) — 冷月葬花魂 ↔ 山坡羊幽怨
+- 跨书 · 推论 · 互文 → [xyj-place-liusha](/xiyouji/imagery/xyj-place-liusha) — 寒塘鹤影 ↔ 流沙弱水
 
 ## 评析
 

@@ -16,8 +16,10 @@
   水浒传金批: daizhige/集藏/小说/金圣叹批评本水浒传.txt
     （贯华堂七十回+楔子；入库按全传回次：楔子=1，金批第N回=N+1，共71回。
      序与《读第五才子书法》不进 chapters）
+  聊斋志异: daizhige/集藏/小说/聊斋志异.txt（十二卷本，近铸雪斋；一篇一页；自序不进 chapters）
+  封神演义: daizhige/集藏/演义/封神演义.txt（百回；目录有「叁」；文件头「陈仲琳」作假说）
 
-用法: python scripts/import_chapters.py [红楼梦|…|水浒传|水浒传金批|三国演义嘉靖本|all|金瓶梅全部]
+用法: python scripts/import_chapters.py [红楼梦|…|水浒传|水浒传金批|聊斋志异|封神演义|三国演义嘉靖本|all|金瓶梅全部]
 """
 from __future__ import annotations
 
@@ -105,6 +107,18 @@ SOURCES: dict[str, dict] = {
         "book": "水浒传",
         "out_subdir": "金圣叹七十回",
     },
+    "聊斋志异": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "小说" / "聊斋志异.txt",
+        "edition": "十二卷本",
+        "kind": "liaozhai_txt",
+        "book": "聊斋志异",
+    },
+    "封神演义": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "演义" / "封神演义.txt",
+        "edition": "百回本",
+        "kind": "daizhige_txt",
+        "book": "封神演义",
+    },
 }
 
 ZIPI = re.compile(r"【([^】]+)】")
@@ -112,12 +126,12 @@ ZIPI = re.compile(r"【([^】]+)】")
 # 正文回目标题在同 line，或仅「第X回」且下一行是回目
 # 「回」后空格可缺（水浒第56回：第五十六  回吴用使…）
 CHAPTER_HEAD = re.compile(
-    r"^第\s*([一二三四五六七八九十百零〇两\d]+)\s*回[　\s]*(.{2,})$"
+    r"^第\s*([一二三四五六七八九十百零〇两三叁\d]+)\s*回[　\s]*(.{2,})$"
 )
 CHAPTER_ONLY = re.compile(
-    r"^第\s*([一二三四五六七八九十百零〇两\d]+)\s*回\s*$"
+    r"^第\s*([一二三四五六七八九十百零〇两三叁\d]+)\s*回\s*$"
 )
-CN_DIGIT = {"零": 0, "〇": 0, "一": 1, "二": 2, "三": 3, "四": 4, "五": 5,
+CN_DIGIT = {"零": 0, "〇": 0, "一": 1, "二": 2, "三": 3, "叁": 3, "四": 4, "五": 5,
             "六": 6, "七": 7, "八": 8, "九": 9, "两": 2}
 XYJ_FNAME = re.compile(r"^(\d+)\s+(.+)\.txt$", re.I)
 JPM_TEX = re.compile(r"^JPM(\d+)\.tex$", re.I)
@@ -765,6 +779,10 @@ def import_book(key: str) -> int:
         n = import_jiajing_sgy(book, src, edition, out_subdir)
     elif kind == "jinpi_shuihu":
         n = import_jinpi_shuihu(book, src, edition, out_subdir)
+    elif kind == "liaozhai_txt":
+        from import_liaozhai import import_liaozhai
+
+        n = import_liaozhai(dry=False)
     else:
         raise SystemExit(f"未知 kind: {kind}")
     dest = CHAPTER_DIR / book / out_subdir if out_subdir else CHAPTER_DIR / book

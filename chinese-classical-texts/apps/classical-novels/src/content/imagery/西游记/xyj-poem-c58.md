@@ -57,6 +57,9 @@ source: chapters/西游记/058.md
 - 第58回 · 推论 · 互文 → [xyj-dan-erxin](/xiyouji/imagery/xyj-dan-erxin) — 诗直点二心，与六耳猕猴互证
 - 第58回 · 推论 · 互文 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 无心诀、婴儿圣胎，修心收束
 - 第58回 · 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 静养婴儿结圣胎
+- 跨书 · 推论 · 互文 → [hl-p-21](/honglou/imagery/hl-p-21) — 婴儿圣胎 ↔ 香菱永团圆
+- 跨书 · 推论 · 互文 → [jpm-name-xiaogeer](/jinpingmei/imagery/jpm-name-xiaogeer) — 圣胎 ↔ 孝哥出家偿业
+- 跨书 · 推论 · 互文 → [hl-s-meihua](/honglou/imagery/hl-s-meihua) — 二心搅乱 ↔ 梅花清寒
 
 ## 评析
 

@@ -122,6 +122,8 @@ source: chapters/红楼梦/063.md
 
 - 第5回 · 推论 · 互文 → [[hl-j-13]] — 晴雯判词谶语在芙蓉—诔链中兑现
 - 跨书 · 推论 · 互文 → [jpm-obj-hanjin](/jinpingmei/imagery/jpm-obj-hanjin) — 芙蓉诔祭 ↔ 汗巾私情信物
+- 跨书 · 推论 · 互文 → [xyj-place-jisaiguo](/xiyouji/imagery/xyj-place-jisaiguo) — 芙蓉诔枢纽 ↔ 扫塔辨冤
+- 跨书 · 推论 · 互文 → [xyj-dan-chanv](/xiyouji/imagery/xyj-dan-chanv) — 芙蓉花神 ↔ 姹女
 
 ## 评析
 

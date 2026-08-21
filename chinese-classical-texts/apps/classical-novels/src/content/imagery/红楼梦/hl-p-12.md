@@ -45,6 +45,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[贾探春]] — 远嫁海疆
 - 第5回 · 互文 → [[hl-j-04]]
 - 跨书 · 推论 · 互文 → [jpm-obj-piao](/jinpingmei/imagery/jpm-obj-piao) — 分骨肉 ↔ 皮袄遗物争夺
+- 跨书 · 推论 · 互文 → [xyj-dan-erxin](/xiyouji/imagery/xyj-dan-erxin) — 分骨肉 ↔ 二心搅乱
+- 跨书 · 推论 · 互文 → [jpm-name-mengyulou](/jinpingmei/imagery/jpm-name-mengyulou) — 分骨肉远嫁 ↔ 玉楼易主
 
 ## 评析
 

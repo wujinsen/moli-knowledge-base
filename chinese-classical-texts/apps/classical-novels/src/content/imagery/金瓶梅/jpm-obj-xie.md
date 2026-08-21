@@ -26,6 +26,9 @@ source: chapters/金瓶梅/008.md
 
 - 推论 · 隐喻 → [[潘金莲]]（欲起·热） — 三寸金莲的绣鞋，是勾引与私情的载体（情挑、量鞋、藏鞋）。
 - 跨书 · 推论 · 互文 → [xyj-place-xiliang](/xiyouji/imagery/xyj-place-xiliang) — 金莲情挑 ↔ 女儿国情关
+- 跨书 · 推论 · 互文 → [hl-j-13](/honglou/imagery/hl-j-13) — 三寸绣鞋 ↔ 晴雯判词
+- 跨书 · 推论 · 互文 → [hl-s-luohua](/honglou/imagery/hl-s-luohua) — 三寸金莲鞋 ↔ 落花柳絮
+- 跨书 · 推论 · 互文 → [hl-j-07](/honglou/imagery/hl-j-07) — 金莲绣鞋 ↔ 迎春误嫁
 
 ## 评析
 

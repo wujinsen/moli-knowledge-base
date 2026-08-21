@@ -1,0 +1,78 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import FengshenZhen from '../../components/FengshenZhen.tsx';
+import { getFengshenZhen } from '../../lib/fengshenZhen';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('zhen'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const zhen = getFengshenZhen(meta.slug);
+const shijue = zhen?.arrays.find((a) => a.id === 'shijue');
+const zhuxian = zhen?.arrays.find((a) => a.id === 'zhuxian');
+const wanxian = zhen?.arrays.find((a) => a.id === 'wanxian');
+---
+
+<Base title={`${meta.book} · 阵谱`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">阵</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">阵谱</h1>
+        <p class="mt-2 text-sm">
+          十绝 · 诛仙 · 万仙
+          {shijue && zhuxian && wanxian
+            ? ` · 第${shijue.chapters[0]}–${wanxian.chapters[wanxian.chapters.length - 1]}回`
+            : ''}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      阐截斗法三阵。这是小说层表，不是商周军阵图，也不一次建成十天君、多宝、金灵人物页。
+      总览见
+      <a href={`/${meta.slug}/topics/十绝阵`} class="hover:underline" style="color: var(--accent)">十绝</a>
+      ·
+      <a href={`/${meta.slug}/topics/诛仙阵`} class="hover:underline" style="color: var(--accent)">诛仙</a>
+      ·
+      <a href={`/${meta.slug}/topics/万仙阵`} class="hover:underline" style="color: var(--accent)">万仙</a>
+      · 法宝 <a href={`/${meta.slug}/items`} class="hover:underline" style="color: var(--accent)">法宝谱系</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {zhen ? (
+      <FengshenZhen index={zhen} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 封神演义.zhen.json，请运行 python scripts/seed_fengshen_items.py。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    殆知阁百回本
+    <a href={`/${meta.slug}/read/45`} class="hover:underline" style="color: var(--accent)">第45回</a>
+    ·
+    <a href={`/${meta.slug}/read/73`} class="hover:underline" style="color: var(--accent)">第73回</a>
+    ·
+    <a href={`/${meta.slug}/read/82`} class="hover:underline" style="color: var(--accent)">第82回</a>
+    ·
+    <a href={`/${meta.slug}/e/fs-e-shijue`} class="hover:underline" style="color: var(--accent)">十绝关目</a>
+    ·
+    <a href={`/${meta.slug}/e/fs-e-zhuxian`} class="hover:underline" style="color: var(--accent)">诛仙关目</a>
+    ·
+    <a href={`/${meta.slug}/e/fs-e-wanxian`} class="hover:underline" style="color: var(--accent)">万仙关目</a>
+    ·
+    <a href={`/${meta.slug}/lieguo`} class="hover:underline" style="color: var(--accent)">列国</a>
+    ·
+    <a href={`/${meta.slug}/bang`} class="hover:underline" style="color: var(--accent)">封神榜</a>
+  </div>
+</Base>

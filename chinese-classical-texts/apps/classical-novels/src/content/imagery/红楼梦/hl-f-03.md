@@ -44,6 +44,9 @@ source: chapters/红楼梦/063.md
 - 第63回 · 推论 · 隐喻 → [[李纨]] — 竹篱茅舍自甘心
 - 第63回 · 推论 · 互文 → [[hl-s-meihua]] — 占得梅花，合稻香村
 - 第63回 · 推论 · 互文 → [hl-p-28](/honglou/imagery/hl-p-28) — 芦雪咏红梅后占签互证
+- 跨书 · 推论 · 互文 → [jpm-name-chunmei](/jinpingmei/imagery/jpm-name-chunmei) — 竹篱茅舍自甘心 ↔ 春梅书名梅
+- 跨书 · 推论 · 互文 → [xyj-dan-jinzi](/xiyouji/imagery/xyj-dan-jinzi) — 茅舍自甘心 ↔ 金字压帖定心
+- 跨书 · 推论 · 互文 → [xyj-dan-jindan](/xiyouji/imagery/xyj-dan-jindan) — 梅花签自甘心 ↔ 金丹换骨
 
 ## 评析
 

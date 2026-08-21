@@ -67,6 +67,7 @@ source: chapters/金瓶梅/词话本/001.md
 - 跨书 · 推论 · 互文 → [hl-p-09](/honglou/imagery/hl-p-09) — 气焰雷火 ↔ 聪明累才高命薄
 - 跨书 · 推论 · 互文 → [xyj-place-huoyanshan](/xiyouji/imagery/xyj-place-huoyanshan) — 气焰雷火 ↔ 心头火焰山
 - 跨书 · 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 雷火气焰 ↔ 婴儿三昧真火
+- 跨书 · 推论 · 互文 → [xyj-dan-baguelu](/xiyouji/imagery/xyj-dan-baguelu) — 斗气通神 ↔ 八卦炉火淬炼
 
 ## 评析
 

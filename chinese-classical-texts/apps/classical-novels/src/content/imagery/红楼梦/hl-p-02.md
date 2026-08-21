@@ -57,6 +57,7 @@ source: chapters/红楼梦/001.md
 - 跨书 · 推论 · 互文 → [jpm-obj-guanmian](/jinpingmei/imagery/jpm-obj-guanmian) — 看得破 ↔ 世人都晓神仙好
 - 跨书 · 推论 · 互文 → [xyj-verse-xinjing](/xiyouji/imagery/xyj-verse-xinjing) — 神仙好 ↔ 照见五蕴皆空
 - 跨书 · 推论 · 互文 → [jpm-tune-baojuan](/jinpingmei/imagery/jpm-tune-baojuan) — 盛衰归空 ↔ 尼姑宣卷画外音
+- 跨书 · 推论 · 互文 → [jpm-name-buzhidao](/jinpingmei/imagery/jpm-name-buzhidao) — 色空 ↔ 结拜速朽
 
 ## 评析
 

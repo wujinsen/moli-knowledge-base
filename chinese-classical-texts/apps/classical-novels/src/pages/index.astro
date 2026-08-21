@@ -4,7 +4,7 @@ import { THEME_BY_SLUG, modulesFor } from '../lib/books';
 import { getBooks } from '../lib/getBooks';
 import type { BookSlug } from '../lib/i18n/types';
 
-const order = ['honglou', 'xiyouji', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu'];
+const order = ['honglou', 'xiyouji', 'fengshen', 'shanhai', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu', 'liaozhai'];
 const books = (await getBooks()).sort(
   (a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug),
 );
@@ -22,7 +22,7 @@ const booksMissing = books.length === 0;
     <p class="mx-auto max-w-2xl text-base leading-relaxed text-muted">
       <span data-i18n="lead1">以 raw 只读真相源为根，LLM 维护的人物、关系、名物与版本图谱。</span>
       <br class="hidden sm:block" />
-      <span data-i18n="lead2">一部贵族挽歌，一程神魔修心，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义。</span>
+      <span data-i18n="lead2">一部贵族挽歌，一程神魔修心，一榜商周封神，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义，一部花妖狐鬼。</span>
     </p>
   </section>
 

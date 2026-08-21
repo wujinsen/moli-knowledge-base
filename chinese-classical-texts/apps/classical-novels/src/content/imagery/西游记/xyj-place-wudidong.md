@@ -28,6 +28,8 @@ source: chapters/西游记/080.md
 
 - 第80回 · 推论 · 隐喻 → [[唐僧]] — 金鼻白毛老鼠精居无底洞，欲配唐僧元阳；洞名「无底」，喻色欲深陷难填。
 - 跨书 · 推论 · 互文 → [jpm-obj-se](/jinpingmei/imagery/jpm-obj-se) — 欲壑无底 ↔ 色·刮骨钢刀
+- 跨书 · 推论 · 互文 → [hl-j-07](/honglou/imagery/hl-j-07) — 无底洞色陷 ↔ 迎春中山狼
+- 跨书 · 推论 · 互文 → [jpm-name-handaoguo](/jinpingmei/imagery/jpm-name-handaoguo) — 欲壑无底 ↔ 憨道国牟利
 
 ## 评析
 

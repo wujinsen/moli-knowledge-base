@@ -5,12 +5,12 @@ import Breadcrumb from '../../components/Breadcrumb.astro';
 import MaterialModuleNav from '../../components/MaterialModuleNav.astro';
 import MaterialCatalog from '../../components/MaterialCatalog.astro';
 import { groupByKind, loadBookItems } from '../../lib/items';
-import { hasMaterialFeature, materialCrumbs, topicHubForModule } from '../../lib/materialModules';
+import { materialCrumbs, topicHubForModule } from '../../lib/materialModules';
 
 export async function getStaticPaths() {
   const books = await getBooks();
   return books
-    .filter((b) => hasMaterialFeature(b.data.features, 'custom'))
+    .filter((b) => b.data.features.includes('custom'))
     .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
 }
 

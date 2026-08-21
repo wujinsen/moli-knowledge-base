@@ -26,6 +26,8 @@ source: chapters/金瓶梅/021.md
 
 - 推论 · 预示 → [[潘金莲]]（极盛·热） — 筵席间盲女弹唱，曲词暗合在座者的情爱与命运。
 - 跨书 · 推论 · 互文 → [hl-p-10](/honglou/imagery/hl-p-10) — 琵琶画外音 ↔ 秋窗风雨悲音
+- 跨书 · 推论 · 互文 → [hl-p-23](/honglou/imagery/hl-p-23) — 筵席画外音 ↔ 咏菊秋心
+- 跨书 · 推论 · 互文 → [hl-s-zhu](/honglou/imagery/hl-s-zhu) — 盲女琵琶 ↔ 湘妃竹泪
 
 ## 评析
 

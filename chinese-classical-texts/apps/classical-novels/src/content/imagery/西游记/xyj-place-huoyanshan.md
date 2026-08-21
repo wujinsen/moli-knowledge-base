@@ -34,6 +34,9 @@ source: chapters/西游记/061.md
 - 推论 · 隐喻 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 火焰山即心头无明业火；火本悟空蹬翻丹炉而起，火由心生。
 - 第61回 · 推论 · 隐喻 → [[孙悟空]] — 三调芭蕉扇（真水）方熄——心火须真水方济。
 - 跨书 · 推论 · 互文 → [jpm-obj-qi](/jinpingmei/imagery/jpm-obj-qi) — 无明业火 ↔ 四贪气·雷火
+- 跨书 · 推论 · 互文 → [hl-p-26](/honglou/imagery/hl-p-26) — 火焰山业火 ↔ 芦雪夜争联
+- 跨书 · 推论 · 互文 → [hl-s-bing](/honglou/imagery/hl-s-bing) — 火焰山业火 ↔ 冷香晶莹
+- 跨书 · 推论 · 互文 → [hl-f-07](/honglou/imagery/hl-f-07) — 火焰山业火 ↔ 荼蘼花事了
 
 ## 评析
 

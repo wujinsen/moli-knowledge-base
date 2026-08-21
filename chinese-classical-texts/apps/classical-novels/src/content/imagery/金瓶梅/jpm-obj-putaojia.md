@@ -37,6 +37,8 @@ source: chapters/金瓶梅/027.md
 - 第27回 · 推论 · 隐喻 → [[西门庆]]（极盛·热） — 第27回醉闹葡萄架，纵欲的巅峰场域。
 - 第27回 · 推论 · 影射 → [[潘金莲]]（极盛·热） — 欲望的极致与庇荫倾覆。
 - 跨书 · 推论 · 互文 → [hl-env-daguanyuan](/honglou/imagery/hl-env-daguanyuan) — 纵欲极盛 ↔ 青春乌托邦
+- 跨书 · 推论 · 互文 → [hl-f-02](/honglou/imagery/hl-f-02) — 葡萄架纵欲 ↔ 牡丹艳冠
+- 跨书 · 推论 · 互文 → [hl-p-14](/honglou/imagery/hl-p-14) — 葡萄架纵欲 ↔ 柳絮飘泊
 
 ## 评析
 

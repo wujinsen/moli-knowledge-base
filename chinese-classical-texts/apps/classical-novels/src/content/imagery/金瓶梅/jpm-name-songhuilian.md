@@ -34,6 +34,9 @@ source: chapters/金瓶梅/026.md
 
 - 第26回 · 推论 · 影射 → [[西门庆]]（极盛·热） — 命贱如草、可怜，被玩弄而自缢；预演府中女子的悲剧。
 - 第26回 · 推论 · 隐喻 → [[来旺]]（极盛·冷） — 夫为仆、妻遭夺，来旺被构陷充军。
+- 跨书 · 推论 · 互文 → [hl-j-07](/honglou/imagery/hl-j-07) — 惠莲自缢 ↔ 迎春中山狼
+- 跨书 · 推论 · 互文 → [hl-j-13](/honglou/imagery/hl-j-13) — 惠莲自缢 ↔ 晴雯夭逝
+- 跨书 · 推论 · 互文 → [xyj-place-xieyue](/xiyouji/imagery/xyj-place-xieyue) — 惠莲心死 ↔ 斜月心字
 
 ## 评析
 

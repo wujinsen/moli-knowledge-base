@@ -25,6 +25,8 @@ source: chapters/西游记/014.md
 
 - 第14回 · 推论 · 吟 → [[孙悟空]] — 第14回〈心猿归正，六贼无踪〉，回前诗直点「心即猿猴」。
 - 跨书 · 推论 · 互文 → [hl-p-06](/honglou/imagery/hl-p-06) — 佛即心兮 ↔ 姽婳挽战
+- 跨书 · 推论 · 互文 → [jpm-name-huazixu](/jinpingmei/imagery/jpm-name-huazixu) — 心即佛 ↔ 花子虚
+- 跨书 · 推论 · 互文 → [hl-p-19](/honglou/imagery/hl-p-19) — 心猿归正 ↔ 喜冤家反噬
 
 ## 评析
 

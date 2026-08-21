@@ -37,6 +37,9 @@ source: chapters/红楼梦/005.md
 
 - 第5回 · 对应判词 → [[贾探春]] — 远嫁海疆/和番，清明涕送为经典诠释。
 - 第5回 · 推论 · 预示 → [[贾探春]] — 判词谶语
+- 跨书 · 推论 · 互文 → [xyj-place-liangjie](/xiyouji/imagery/xyj-place-liangjie) — 千里东风一梦遥 ↔ 两界山凡圣关
+- 跨书 · 推论 · 互文 → [jpm-name-pinger](/jinpingmei/imagery/jpm-name-pinger) — 探春远嫁分骨 ↔ 瓶碎聚散
+- 跨书 · 推论 · 互文 → [xyj-dan-yima](/xiyouji/imagery/xyj-dan-yima) — 探春远嫁飘泊 ↔ 意马难驭
 
 ## 评析
 

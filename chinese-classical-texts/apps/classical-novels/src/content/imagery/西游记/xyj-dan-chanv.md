@@ -32,6 +32,9 @@ source: chapters/西游记/072.md
 - 第72回 · 推论 · 隐喻 → [[蜘蛛精]] — 「姹女」即真汞，喻消耗元阳的杂念；盘丝洞七女。
 - 第72回 · 推论 · 相克 → [xyj-dan-mumu](/xiyouji/imagery/xyj-dan-mumu) — 第72回〈盘丝洞姹女求阳，木母忘形落底〉——杂念耗木母之精。
 - 跨书 · 推论 · 互文 → [hl-myth-jiangzhu](/honglou/imagery/hl-myth-jiangzhu) — 盘丝姹女 ↔ 绛珠还泪
+- 跨书 · 推论 · 互文 → [hl-j-01](/honglou/imagery/hl-j-01) — 姹女真汞 ↔ 黛玉判咏絮
+- 跨书 · 推论 · 互文 → [jpm-obj-se](/jinpingmei/imagery/jpm-obj-se) — 姹女真汞 ↔ 四贪之色
+- 跨书 · 推论 · 互文 → [hl-s-furong](/honglou/imagery/hl-s-furong) — 姹女 ↔ 芙蓉花神
 
 ## 评析
 

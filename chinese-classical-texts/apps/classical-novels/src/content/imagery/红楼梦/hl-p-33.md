@@ -59,6 +59,9 @@ source: chapters/红楼梦/022.md
 - 第22回 · 作 → [[薛宝钗]] — 更香七律，贾政叹非福寿之兆
 - 第22回 · 推论 · 互文 → [hl-p-32](/honglou/imagery/hl-p-32) — 上元灯节谜谶，与暖香坞灯谜同属谶语载体
 - 第22回 · 推论 · 互文 → [hl-f-02](/honglou/imagery/hl-f-02) — 宝钗更香谜，冷香/更漏之谶
+- 跨书 · 推论 · 互文 → [jpm-obj-deng](/jinpingmei/imagery/jpm-obj-deng) — 上元灯谜 ↔ 灯市极盛
+- 跨书 · 推论 · 互文 → [xyj-dan-baguelu](/xiyouji/imagery/xyj-dan-baguelu) — 炮竹化灰谶 ↔ 八卦炉火
+- 跨书 · 推论 · 互文 → [xyj-dan-jingubang](/xiyouji/imagery/xyj-dan-jingubang) — 炮竹化灰 ↔ 金箍棒收放
 
 ## 评析
 

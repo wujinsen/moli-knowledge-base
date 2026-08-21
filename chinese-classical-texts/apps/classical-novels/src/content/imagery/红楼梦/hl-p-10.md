@@ -69,6 +69,8 @@ source: chapters/红楼梦/045.md
 - 第45回 · 推论 · 象征 → [[hl-s-zhu]] — 潇湘秋夜、风雨孤灯
 - 第45回 · 推论 · 隐喻 → [[林黛玉]] — 秋窗孤灯自伤，与葬花一脉
 - 跨书 · 推论 · 互文 → [jpm-tune-pipa](/jinpingmei/imagery/jpm-tune-pipa) — 潇湘秋夜 ↔ 筵席琵琶谶
+- 跨书 · 推论 · 互文 → [xyj-place-liusha](/xiyouji/imagery/xyj-place-liusha) — 秋窗风雨 ↔ 流沙弱水
+- 跨书 · 推论 · 互文 → [jpm-tune-shanpoyang](/jinpingmei/imagery/jpm-tune-shanpoyang) — 秋窗风雨 ↔ 山坡羊幽怨
 
 ## 评析
 

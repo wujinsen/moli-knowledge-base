@@ -157,6 +157,8 @@ source: chapters/红楼梦/050.md
 - 第50回 · 推论 · 互文 → [hl-p-29](/honglou/imagery/hl-p-29) — 罚宝玉栊翠庵乞梅
 - 第50回 · 推论 · 互文 → [hl-p-32](/honglou/imagery/hl-p-32) — 联句后贾母倡暖香坞灯谜
 - 跨书 · 推论 · 互文 → [xyj-dan-yima](/xiyouji/imagery/xyj-dan-yima) — 即景联句 ↔ 渡水意马
+- 跨书 · 推论 · 互文 → [xyj-place-huoyanshan](/xiyouji/imagery/xyj-place-huoyanshan) — 芦雪夜争联 ↔ 火焰山业火
+- 跨书 · 推论 · 互文 → [jpm-tune-yuanxiao](/jinpingmei/imagery/jpm-tune-yuanxiao) — 芦雪寒联 ↔ 元宵乐极哀生
 
 ## 评析
 

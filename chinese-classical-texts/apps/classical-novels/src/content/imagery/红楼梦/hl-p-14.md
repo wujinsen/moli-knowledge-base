@@ -112,6 +112,9 @@ source: chapters/红楼梦/070.md
 - 第70回 · 推论 · 隐喻 → [[林黛玉]] — 唐多令：粉堕香残，春事将残
 - 第70回 · 推论 · 隐喻 → [[史湘云]] — 空挂纤纤缕，漂泊无着
 - 第70回 · 推论 · 隐喻 → [[薛宝钗]] — 好风凭借力，借势而上
+- 跨书 · 推论 · 互文 → [xyj-place-huangfengling](/xiyouji/imagery/xyj-place-huangfengling) — 柳絮飘泊 ↔ 三昧神风昏蔽
+- 跨书 · 推论 · 互文 → [xyj-dan-yima](/xiyouji/imagery/xyj-dan-yima) — 柳絮飘泊 ↔ 意马难驭
+- 跨书 · 推论 · 互文 → [jpm-obj-putaojia](/jinpingmei/imagery/jpm-obj-putaojia) — 柳絮飘泊 ↔ 葡萄架纵欲
 
 ## 评析
 

@@ -59,6 +59,8 @@ source: chapters/西游记/100.md
 - 第100回 · 推论 · 互文 → [xyj-place-lingshan](/xiyouji/imagery/xyj-place-lingshan) — 正果归大觉，灵山行程圆满
 - 第100回 · 推论 · 互文 → [xyj-poem-wuzizhenjing](/xiyouji/imagery/xyj-poem-wuzizhenjing) — 色空还寂，续无字经之辨
 - 跨书 · 推论 · 互文 → [hl-p-07](/honglou/imagery/hl-p-07) — 五行色空还寂 ↔ 飞鸟各投林总收
+- 跨书 · 推论 · 互文 → [hl-p-11](/honglou/imagery/hl-p-11) — 五圣收束 ↔ 恨无常盛宠
+- 跨书 · 推论 · 互文 → [jpm-obj-guanmian](/jinpingmei/imagery/jpm-obj-guanmian) — 五行色空 ↔ 骷髅败絮
 
 ## 评析
 

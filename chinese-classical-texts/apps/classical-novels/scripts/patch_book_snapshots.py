@@ -31,7 +31,10 @@ def patch(book: str) -> None:
             "count": len(entries),
             "entries": json_safe(entries),
         }
-        out_path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        payload = json.dumps(data, ensure_ascii=False, indent=2) + "\n"
+        tmp = out_path.with_suffix(out_path.suffix + ".tmp")
+        tmp.write_text(payload, encoding="utf-8")
+        tmp.replace(out_path)
         print(f"  {name}: {slug}={len(entries)} → {out_path.name}")
 
 

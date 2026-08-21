@@ -70,13 +70,22 @@ const stanceClass = (s: string) =>
   }
 
   {
-    meta.slug === 'xiyouji' && meta.features.includes('compare') && (
+    meta.slug === 'xiyouji' && (
       <div class="mb-6 flex flex-wrap gap-2">
-        <a href={`/${meta.slug}/compare`} class="chip" style="color: var(--accent)">
-          版本对勘 · 世德堂 vs 通本
-        </a>
-        <a href={`/${meta.slug}/topics/世德堂与通本异文`} class="chip" style="color: var(--primary)">
-          版本学专题 →
+        {
+          meta.features.includes('compare') && (
+            <>
+              <a href={`/${meta.slug}/compare`} class="chip" style="color: var(--accent)">
+                版本对勘 · 世德堂 vs 通本
+              </a>
+              <a href={`/${meta.slug}/topics/世德堂与通本异文`} class="chip" style="color: var(--primary)">
+                版本学专题 →
+              </a>
+            </>
+          )
+        }
+        <a href="/fengshen/topics/跨书哪吒对照" class="chip" style="color: var(--accent)">
+          封神哪吒对照（分书）
         </a>
       </div>
     )
@@ -116,8 +125,26 @@ const stanceClass = (s: string) =>
         <a href="/sanguozhi/topics/清人补表补志目录" class="chip" style="color: var(--primary)">
           清人补表补志目录 →
         </a>
+        <a href="/sanguozhi/topics/史层纵切总览" class="chip" style="color: var(--primary)">
+          史层纵切 →
+        </a>
+        <a href="/sanguozhi/topics/司马氏无专传" class="chip" style="color: var(--primary)">
+          司马氏无专传 →
+        </a>
+        <a href="/sanguozhi/topics/南中即其渠率" class="chip" style="color: var(--primary)">
+          南中即其渠率 →
+        </a>
         <a href={`/${meta.slug}/topics/嘉靖本与毛评本`} class="chip" style="color: var(--primary)">
           嘉靖 / 毛评 →
+        </a>
+        <a href={`/${meta.slug}/topics/志传与花关索`} class="chip" style="color: var(--primary)">
+          志传 / 花关索 →
+        </a>
+        <a href={`/${meta.slug}/campaign?geo=shi`} class="chip" style="color: var(--accent)">
+          战役地图 · 史地 →
+        </a>
+        <a href={`/${meta.slug}/topics/历法`} class="chip" style="color: var(--primary)">
+          历法 →
         </a>
         <a href={`/${meta.slug}/topics/读三国志法`} class="chip" style="color: var(--primary)">
           读三国志法 →
@@ -147,6 +174,9 @@ const stanceClass = (s: string) =>
         <a href={`/${meta.slug}/topics/招安公案`} class="chip" style="color: var(--accent)">
           招安公案 →
         </a>
+        <a href={`/${meta.slug}/topics/忠义题署`} class="chip" style="color: var(--primary)">
+          忠义题署 →
+        </a>
         <a href="/jinpingmei/c/武松" class="chip" style="color: var(--accent)">
           金瓶武松页（分书对照）
         </a>
@@ -155,6 +185,12 @@ const stanceClass = (s: string) =>
         </a>
         <a href={`/${meta.slug}/xing`} class="chip" style="color: var(--primary)">
           石碣 · 职司 →
+        </a>
+        <a href={`/${meta.slug}/pindi`} class="chip" style="color: var(--accent)">
+          金批品第 →
+        </a>
+        <a href={`/${meta.slug}/artifacts`} class="chip" style="color: var(--primary)">
+          刑律刺配 →
         </a>
         <a href={`/${meta.slug}/topics/星宿座次`} class="chip" style="color: var(--primary)">
           星宿座次 →
@@ -169,8 +205,146 @@ const stanceClass = (s: string) =>
         <a href={`/${meta.slug}/topics/读第五才子书法`} class="chip" style="color: var(--primary)">
           读第五才子书法 →
         </a>
+        <a href={`/${meta.slug}/topics/水浒学纵切`} class="chip" style="color: var(--primary)">
+          水浒学纵切 →
+        </a>
+        <a href={`/${meta.slug}/jiu`} class="chip" style="color: var(--primary)">
+          酒纵切 →
+        </a>
+        <a href={`/${meta.slug}/qian`} class="chip" style="color: var(--primary)">
+          金钱纵切 →
+        </a>
+        <a href={`/${meta.slug}/nv`} class="chip" style="color: var(--primary)">
+          女性纵切 →
+        </a>
         <a href={`/${meta.slug}/topics/武松杀嫂金水对照`} class="chip" style="color: var(--accent)">
           武松杀嫂 · 金水对照
+        </a>
+      </div>
+    )
+  }
+
+  {
+    meta.slug === 'liaozhai' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/十二卷与青柯亭`} class="chip" style="color: var(--primary)">
+          十二卷 / 青柯亭 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          蒲松龄 →
+        </a>
+        <a href={`/${meta.slug}/topics/志怪谱系`} class="chip" style="color: var(--accent)">
+          志怪谱系
+        </a>
+        <a href={`/${meta.slug}/topics/女聊斋`} class="chip" style="color: var(--accent)">
+          女聊斋（拟作）
+        </a>
+        <a href={`/${meta.slug}/topics/俚曲与剧作`} class="chip" style="color: var(--accent)">
+          俚曲 / 剧作
+        </a>
+        <a href={`/${meta.slug}/yishi`} class="chip" style="color: var(--primary)">
+          异史氏曰 →
+        </a>
+        <a href={`/${meta.slug}/topics/科举讽喻`} class="chip" style="color: var(--accent)">
+          科举讽喻
+        </a>
+        <a href={`/${meta.slug}/topics/人狐婚`} class="chip" style="color: var(--accent)">
+          人狐婚
+        </a>
+        <a href={`/${meta.slug}/topics/冥讼`} class="chip" style="color: var(--accent)">
+          冥讼
+        </a>
+        <a href={`/${meta.slug}/topics/花妖对照`} class="chip" style="color: var(--accent)">
+          花妖对照
+        </a>
+        <a href={`/${meta.slug}/read/1`} class="chip" style="color: var(--primary)">
+          第1篇 考城隍 →
+        </a>
+        <a href={`/${meta.slug}/bestiary`} class="chip" style="color: var(--accent)">
+          人物妖怪图鉴 →
+        </a>
+      </div>
+    )
+  }
+
+  {
+    meta.slug === 'fengshen' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          作者公案 →
+        </a>
+        <a href={`/${meta.slug}/topics/平话与史记`} class="chip" style="color: var(--accent)">
+          平话 / 史记关目
+        </a>
+        <a href={`/${meta.slug}/topics/版本与底本`} class="chip" style="color: var(--accent)">
+          版本与底本
+        </a>
+        <a href={`/${meta.slug}/bang`} class="chip" style="color: var(--primary)">
+          封神榜 →
+        </a>
+        <a href={`/${meta.slug}/lieguo`} class="chip" style="color: var(--primary)">
+          列国表 →
+        </a>
+        <a href={`/${meta.slug}/topics/封神榜总览`} class="chip" style="color: var(--accent)">
+          封神榜总览
+        </a>
+        <a href={`/${meta.slug}/topics/列国总览`} class="chip" style="color: var(--accent)">
+          列国总览
+        </a>
+        <a href={`/${meta.slug}/zhen`} class="chip" style="color: var(--primary)">
+          阵谱 →
+        </a>
+        <a href={`/${meta.slug}/items`} class="chip" style="color: var(--accent)">
+          法宝
+        </a>
+        <a href={`/${meta.slug}/topics/阐截两教`} class="chip" style="color: var(--accent)">
+          阐截两教
+        </a>
+        <a href={`/${meta.slug}/topics/哪吒成道`} class="chip" style="color: var(--accent)">
+          哪吒成道
+        </a>
+        <a href={`/${meta.slug}/topics/跨书哪吒对照`} class="chip" style="color: var(--accent)">
+          跨书哪吒对照
+        </a>
+        <a href={`/${meta.slug}/read/1`} class="chip" style="color: var(--primary)">
+          第1回 →
+        </a>
+        <a href={`/${meta.slug}/bestiary`} class="chip" style="color: var(--accent)">
+          人物图鉴 →
+        </a>
+      </div>
+    )
+  }
+
+  {
+    meta.slug === 'shanhai' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/十八篇与郭注`} class="chip" style="color: var(--primary)">
+          十八篇 / 郭注 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          禹益假说 →
+        </a>
+        <a href={`/${meta.slug}/topics/志怪谱系`} class="chip" style="color: var(--accent)">
+          志怪谱系
+        </a>
+        <a href={`/${meta.slug}/read/1`} class="chip" style="color: var(--primary)">
+          第1经 南山经 →
+        </a>
+        <a href={`/${meta.slug}/bestiary`} class="chip" style="color: var(--accent)">
+          神兽图鉴 →
+        </a>
+        <a href={`/${meta.slug}/places`} class="chip" style="color: var(--accent)">
+          名山 →
         </a>
       </div>
     )

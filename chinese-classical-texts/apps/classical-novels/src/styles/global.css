@@ -102,6 +102,54 @@
   --line: #d4cbb8;
 }
 
+/* 聊斋志异 · 夜墨 + 狐火青（不与西游金、水浒褐绿、三国朱旗撞车） */
+[data-book="liaozhai"] {
+  --paper: #ece8dc;
+  --paper-2: #f6f2e8;
+  --ink: #1a1c1e;
+  --ink-soft: #5a5e62;
+  --primary: #2a5c62;
+  --primary-soft: #4a8890;
+  --accent: #8a4a3a;
+  --gold: #c4a070;
+  --seal: #7a3a42;
+  --line: #d8d0c0;
+}
+
+/* 封神演义 · 商周朱金（不与西游金、三国朱旗撞车） */
+[data-book="fengshen"] {
+  --paper: #f3ead8;
+  --paper-2: #faf3e4;
+  --ink: #1c1610;
+  --ink-soft: #5c5246;
+  --primary: #8a2a22;
+  --primary-soft: #b45c3c;
+  --accent: #6a4a1c;
+  --gold: #c49a3c;
+  --seal: #9a2a2a;
+  --line: #e2d4b8;
+}
+
+/* 山海经 · 山海青铜 */
+[data-book="shanhai"] {
+  --paper: #ece6d4;
+  --paper-2: #f5f0e2;
+  --ink: #1a1c16;
+  --ink-soft: #5a5c50;
+  --primary: #1e4a42;
+  --primary-soft: #3a7a6a;
+  --accent: #8a5a28;
+  --gold: #c4a060;
+  --seal: #6a3a28;
+  --line: #d8d0bc;
+}
+
+.guo-note {
+  color: var(--ink-soft);
+  font-size: 0.85em;
+  margin: 0 0.15em;
+}
+
 /* 全站正文字号（非阅读器页） */
 :root {
   --type-xs: 0.875rem;
@@ -1528,6 +1576,284 @@ html:has(.reader-shell[data-reader-theme="dark"]) {
   line-height: 1.75;
 }
 
+.entity-hero--portrait {
+  display: grid;
+  gap: 1.15rem;
+  margin-top: 0.35rem;
+  align-items: start;
+}
+.entity-hero--portrait > astro-island,
+.entity-hero--portrait > .entity-portrait {
+  min-width: 0;
+}
+@media (min-width: 768px) {
+  .entity-hero--portrait {
+    grid-template-columns: minmax(18rem, 24rem) minmax(0, 1fr);
+    column-gap: 1.5rem;
+  }
+}
+@media (min-width: 1100px) {
+  .entity-hero--portrait {
+    grid-template-columns: minmax(20rem, 26rem) minmax(0, 1fr);
+  }
+}
+.entity-hero-copy {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+.entity-hero--portrait .entity-hero-copy .mt-3 {
+  margin-top: 0.15rem;
+}
+.entity-hero--portrait .entity-spec-dl {
+  margin-top: 0.85rem;
+}
+@media (min-width: 768px) {
+  .entity-hero--portrait .entity-spec-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (min-width: 1100px) {
+  .entity-hero--portrait .entity-spec-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.entity-portrait {
+  margin: 0;
+  min-width: 0;
+}
+.entity-portrait img:not(.portrait-lightbox-img) {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(38rem, 78vh);
+  object-fit: contain;
+  object-position: top center;
+  border-radius: 0.45rem;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  background:
+    linear-gradient(180deg, color-mix(in srgb, var(--paper) 88%, var(--paper-2)), var(--paper-2));
+}
+.portrait-stage {
+  position: relative;
+}
+.portrait-thumb {
+  cursor: zoom-in;
+}
+.portrait-lightbox {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  padding: 2.5rem 3.2rem 1.25rem;
+  border: 0;
+  background: transparent;
+  color: inherit;
+}
+.portrait-lightbox::backdrop {
+  background: rgba(28, 22, 18, 0.72);
+}
+.portrait-lightbox[open] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+}
+.entity-portrait .portrait-lightbox-img,
+.portrait-lightbox-img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: min(92vw, 56rem);
+  max-height: min(82vh, 58rem);
+  object-fit: contain;
+  border-radius: 0.4rem;
+  border: 1px solid color-mix(in srgb, var(--paper) 40%, transparent);
+  background: var(--paper-2);
+}
+.portrait-lightbox .portrait-nav {
+  z-index: 1;
+}
+.portrait-lightbox-close {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.9rem;
+  z-index: 2;
+  width: 2.1rem;
+  height: 2.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--paper-2) 92%, transparent);
+  color: var(--ink);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.portrait-lightbox-close:hover {
+  background: var(--paper-2);
+}
+.portrait-lightbox-cap {
+  width: min(92vw, 42rem);
+  padding: 0.55rem 0.15rem 0;
+}
+.portrait-lightbox-cap .entity-portrait-scene,
+.portrait-lightbox-cap .entity-portrait-scene a,
+.portrait-lightbox-cap .entity-portrait-costume,
+.portrait-lightbox-cap .entity-portrait-quote,
+.portrait-lightbox-cap .entity-portrait-kicker {
+  color: #f4efe6;
+}
+.portrait-lightbox-cap .entity-portrait-scene a:hover {
+  text-decoration: underline;
+}
+.portrait-lightbox-cap .entity-portrait-credit {
+  color: rgba(244, 239, 230, 0.65);
+}
+.portrait-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 1;
+  width: 2rem;
+  height: 2.4rem;
+  border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+  border-radius: 0.3rem;
+  background: color-mix(in srgb, var(--paper-2) 88%, transparent);
+  color: var(--primary);
+  font-size: 1.35rem;
+  line-height: 1;
+  cursor: pointer;
+}
+.portrait-nav:hover {
+  border-color: color-mix(in srgb, var(--primary) 40%, var(--line));
+  background: var(--paper-2);
+}
+.portrait-nav--prev {
+  left: 0.4rem;
+}
+.portrait-nav--next {
+  right: 0.4rem;
+}
+.entity-portrait figcaption {
+  margin-top: 0.7rem;
+}
+.entity-portrait-scene {
+  margin: 0 0 0.3rem;
+  font-size: var(--type-sm);
+  font-weight: 650;
+  line-height: 1.5;
+  color: var(--ink);
+}
+.entity-portrait-scene a {
+  color: var(--primary);
+  text-decoration: none;
+}
+.entity-portrait-scene a:hover {
+  text-decoration: underline;
+}
+.entity-portrait-kicker {
+  display: inline-block;
+  margin-right: 0.45rem;
+  font-size: var(--type-xs);
+  font-weight: var(--type-label-weight);
+  color: color-mix(in srgb, var(--ink) 48%, var(--ink-soft));
+}
+.entity-portrait-costume {
+  margin: 0 0 0.35rem;
+  font-size: var(--type-xs);
+  line-height: 1.55;
+  color: var(--primary);
+}
+.entity-portrait-quote {
+  margin: 0 0 0.4rem;
+  font-size: var(--type-xs);
+  line-height: 1.65;
+  color: var(--ink);
+}
+.entity-portrait-credit {
+  margin: 0;
+  font-size: var(--type-xs);
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--ink) 58%, var(--ink-soft));
+}
+.portrait-dots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: 0.65rem;
+}
+.portrait-dots button {
+  margin: 0;
+  padding: 0.12rem 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--line) 85%, transparent);
+  border-radius: 999px;
+  background: var(--paper-2);
+  color: color-mix(in srgb, var(--ink) 62%, var(--ink-soft));
+  font-size: var(--type-xs);
+  line-height: 1.4;
+  cursor: pointer;
+}
+.portrait-dots button.is-active {
+  border-color: color-mix(in srgb, var(--primary) 42%, var(--line));
+  background: color-mix(in srgb, var(--primary) 12%, var(--paper-2));
+  color: var(--primary);
+  font-weight: 650;
+}
+
+.entity-relations-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-bottom: 0.35rem;
+}
+.entity-relations-graph {
+  font-size: var(--type-sm);
+  color: var(--accent);
+  text-decoration: none;
+}
+.entity-relations-graph:hover {
+  text-decoration: underline;
+}
+.entity-relations-hint {
+  margin: 0 0 0.75rem;
+  font-size: var(--type-xs);
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--ink) 52%, var(--ink-soft));
+}
+.entity-rel-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+.entity-rel-group {
+  display: grid;
+  grid-template-columns: 4.5rem minmax(0, 1fr);
+  gap: 0.45rem 0.75rem;
+  align-items: start;
+}
+.entity-rel-type {
+  padding-top: 0.22rem;
+  font-size: var(--type-xs);
+  font-weight: var(--type-label-weight);
+  color: color-mix(in srgb, var(--primary) 78%, var(--ink-soft));
+  letter-spacing: 0.04em;
+}
+.entity-rel-group ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
 .entity-spec-dl {
   display: flex;
   flex-direction: column;
@@ -1757,6 +2083,31 @@ a.linked-item-chip:hover {
 
 .entity-detail-prose li:last-child {
   margin-bottom: 0;
+}
+
+.entity-detail-prose table,
+.content-page .prose-cn table {
+  width: 100%;
+  margin: 0.75rem 0 1.1rem;
+  border-collapse: collapse;
+  font-size: var(--type-sm);
+}
+.entity-detail-prose th,
+.entity-detail-prose td,
+.content-page .prose-cn th,
+.content-page .prose-cn td {
+  text-align: left;
+  padding: 0.45rem 0.7rem 0.45rem 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--line) 88%, transparent);
+  vertical-align: top;
+  line-height: 1.6;
+}
+.entity-detail-prose th,
+.content-page .prose-cn th {
+  font-size: var(--type-xs);
+  font-weight: var(--type-label-weight);
+  color: color-mix(in srgb, var(--primary) 78%, var(--ink-soft));
+  white-space: nowrap;
 }
 
 .entity-detail-prose a,
@@ -2513,6 +2864,31 @@ a.linked-item-chip:hover {
     4px 4px,
     4px 4px;
   background-repeat: no-repeat;
+}
+.reader-toc-select-juan {
+  max-width: 11.5rem;
+}
+.reader-toc-select-tale {
+  max-width: min(18rem, 56vw);
+}
+.reader-toc-search {
+  font-family: var(--font-serif);
+  font-size: var(--reader-ui-xs);
+  width: 8.5rem;
+  max-width: 42vw;
+  padding: 0.28rem 0.55rem;
+  border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--reader-line) 85%, transparent);
+  background: color-mix(in srgb, var(--reader-bg) 88%, var(--reader-line));
+  color: var(--reader-ink);
+}
+.reader-toc-search:hover,
+.reader-toc-search:focus {
+  border-color: var(--reader-primary);
+  outline: none;
+}
+.reader-toc-search::placeholder {
+  color: color-mix(in srgb, var(--reader-ink-soft) 80%, transparent);
 }
 .reader-toc-select:hover,
 .reader-toc-select:focus {

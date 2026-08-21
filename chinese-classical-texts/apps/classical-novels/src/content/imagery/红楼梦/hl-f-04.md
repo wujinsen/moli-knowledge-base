@@ -30,6 +30,9 @@ source: chapters/红楼梦/063.md
 ## 互文
 
 - 第63回 · 推论 · 隐喻 → [[贾探春]] — 日边红杏倚云栽
+- 跨书 · 推论 · 互文 → [xyj-place-liangjie](/xiyouji/imagery/xyj-place-liangjie) — 远嫁红杏 ↔ 两界分离关
+- 跨书 · 推论 · 互文 → [jpm-obj-piao](/jinpingmei/imagery/jpm-obj-piao) — 杏花远嫁 ↔ 遗物流转
+- 跨书 · 推论 · 互文 → [jpm-name-lijiaoer](/jinpingmei/imagery/jpm-name-lijiaoer) — 杏花远嫁 ↔ 李娇儿归院
 
 ## 评析
 

@@ -50,6 +50,18 @@
       "weight": 52
     },
     {
+      "id": "刘高",
+      "type": "character",
+      "faction": "朝廷",
+      "weight": 48
+    },
+    {
+      "id": "刘高妻",
+      "type": "character",
+      "faction": "朝廷",
+      "weight": 40
+    },
+    {
       "id": "单廷圭",
       "type": "character",
       "faction": "地煞",
@@ -65,7 +77,7 @@
       "id": "史进",
       "type": "character",
       "faction": "天罡",
-      "weight": 70
+      "weight": 75
     },
     {
       "id": "吕方",
@@ -77,7 +89,7 @@
       "id": "吴用",
       "type": "character",
       "faction": "天罡",
-      "weight": 88
+      "weight": 90
     },
     {
       "id": "周通",
@@ -197,7 +209,7 @@
       "id": "戴宗",
       "type": "character",
       "faction": "天罡",
-      "weight": 56
+      "weight": 68
     },
     {
       "id": "扈三娘",
@@ -221,7 +233,7 @@
       "id": "晁盖",
       "type": "character",
       "faction": "梁山",
-      "weight": 80
+      "weight": 86
     },
     {
       "id": "曹正",
@@ -233,7 +245,7 @@
       "id": "朱仝",
       "type": "character",
       "faction": "天罡",
-      "weight": 50
+      "weight": 58
     },
     {
       "id": "朱富",
@@ -263,6 +275,18 @@
       "id": "李俊",
       "type": "character",
       "faction": "天罡",
+      "weight": 50
+    },
+    {
+      "id": "李固",
+      "type": "character",
+      "faction": "市井",
+      "weight": 50
+    },
+    {
+      "id": "李师师",
+      "type": "character",
+      "faction": "市井",
       "weight": 50
     },
     {
@@ -338,10 +362,16 @@
       "weight": 92
     },
     {
+      "id": "林娘子",
+      "type": "character",
+      "faction": "市井",
+      "weight": 48
+    },
+    {
       "id": "柴进",
       "type": "character",
       "faction": "天罡",
-      "weight": 64
+      "weight": 72
     },
     {
       "id": "樊瑞",
@@ -380,6 +410,12 @@
       "weight": 44
     },
     {
+      "id": "潘巧云",
+      "type": "character",
+      "faction": "市井",
+      "weight": 52
+    },
+    {
       "id": "潘金莲",
       "type": "character",
       "faction": "市井",
@@ -402,6 +438,12 @@
       "type": "character",
       "faction": "地煞",
       "weight": 48
+    },
+    {
+      "id": "王伦",
+      "type": "character",
+      "faction": "梁山",
+      "weight": 58
     },
     {
       "id": "王婆",
@@ -449,7 +491,7 @@
       "id": "秦明",
       "type": "character",
       "faction": "天罡",
-      "weight": 52
+      "weight": 66
     },
     {
       "id": "穆弘",
@@ -485,7 +527,7 @@
       "id": "花荣",
       "type": "character",
       "faction": "天罡",
-      "weight": 60
+      "weight": 74
     },
     {
       "id": "萧让",
@@ -560,6 +602,12 @@
       "weight": 44
     },
     {
+      "id": "贾氏",
+      "type": "character",
+      "faction": "市井",
+      "weight": 44
+    },
+    {
       "id": "邓飞",
       "type": "character",
       "faction": "地煞",
@@ -590,6 +638,12 @@
       "weight": 40
     },
     {
+      "id": "郑屠",
+      "type": "character",
+      "faction": "市井",
+      "weight": 46
+    },
+    {
       "id": "郝思文",
       "type": "character",
       "faction": "地煞",
@@ -608,6 +662,18 @@
       "weight": 44
     },
     {
+      "id": "金翠莲",
+      "type": "character",
+      "faction": "市井",
+      "weight": 42
+    },
+    {
+      "id": "阎婆惜",
+      "type": "character",
+      "faction": "市井",
+      "weight": 55
+    },
+    {
       "id": "阮小七",
       "type": "character",
       "faction": "天罡",
@@ -624,6 +690,12 @@
       "type": "character",
       "faction": "天罡",
       "weight": 46
+    },
+    {
+      "id": "陆谦",
+      "type": "character",
+      "faction": "朝廷",
+      "weight": 50
     },
     {
       "id": "陈达",
@@ -672,6 +744,12 @@
       "type": "character",
       "faction": "朝廷",
       "weight": 72
+    },
+    {
+      "id": "高衙内",
+      "type": "character",
+      "faction": "朝廷",
+      "weight": 52
     },
     {
       "id": "魏定国",
@@ -778,6 +856,42 @@
       "contradiction": false
     },
     {
+      "source": "刘高",
+      "target": "刘高妻",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "刘高",
+      "target": "宋江",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "刘高",
+      "target": "花荣",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "刘高",
+      "target": "黄信",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "刘高妻",
+      "target": "宋江",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "刘高妻",
+      "target": "王英",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "单廷圭",
       "target": "宋江",
       "type": "同僚",
@@ -808,6 +922,42 @@
       "contradiction": false
     },
     {
+      "source": "卢俊义",
+      "target": "贾氏",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "卢俊义",
+      "target": "李固",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "史进",
+      "target": "朱武",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "史进",
+      "target": "陈达",
+      "type": "结拜",
+      "contradiction": false
+    },
+    {
+      "source": "史进",
+      "target": "杨春",
+      "type": "结拜",
+      "contradiction": false
+    },
+    {
+      "source": "史进",
+      "target": "鲁智深",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
       "source": "史进",
       "target": "宋江",
       "type": "同僚",
@@ -835,6 +985,18 @@
       "source": "吴用",
       "target": "宋江",
       "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "吴用",
+      "target": "公孙胜",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "吴用",
+      "target": "花荣",
+      "type": "朋友",
       "contradiction": false
     },
     {
@@ -970,6 +1132,12 @@
       "contradiction": false
     },
     {
+      "source": "宋万",
+      "target": "王伦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
       "source": "宋江",
       "target": "晁盖",
       "type": "朋友",
@@ -997,6 +1165,30 @@
       "source": "宋江",
       "target": "高俅",
       "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "宋江",
+      "target": "花荣",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "宋江",
+      "target": "柴进",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "宋江",
+      "target": "阎婆惜",
+      "type": "情人",
+      "contradiction": false
+    },
+    {
+      "source": "宋江",
+      "target": "李师师",
+      "type": "朋友",
       "contradiction": false
     },
     {
@@ -1074,6 +1266,24 @@
     {
       "source": "戴宗",
       "target": "宋江",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "戴宗",
+      "target": "李逵",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "戴宗",
+      "target": "吴用",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "戴宗",
+      "target": "公孙胜",
       "type": "同僚",
       "contradiction": false
     },
@@ -1138,6 +1348,24 @@
       "contradiction": false
     },
     {
+      "source": "晁盖",
+      "target": "林冲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "晁盖",
+      "target": "杨志",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "晁盖",
+      "target": "王伦",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "曹正",
       "target": "宋江",
       "type": "同僚",
@@ -1159,6 +1387,30 @@
       "source": "朱仝",
       "target": "宋江",
       "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "朱仝",
+      "target": "晁盖",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "朱仝",
+      "target": "雷横",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "朱仝",
+      "target": "吴用",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "朱仝",
+      "target": "李逵",
+      "type": "仇敌",
       "contradiction": false
     },
     {
@@ -1198,12 +1450,6 @@
       "contradiction": false
     },
     {
-      "source": "朱武",
-      "target": "史进",
-      "type": "朋友",
-      "contradiction": false
-    },
-    {
       "source": "朱贵",
       "target": "宋江",
       "type": "同僚",
@@ -1231,6 +1477,24 @@
       "source": "李俊",
       "target": "宋江",
       "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李固",
+      "target": "贾氏",
+      "type": "情人",
+      "contradiction": false
+    },
+    {
+      "source": "李固",
+      "target": "燕青",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "李师师",
+      "target": "燕青",
+      "type": "朋友",
       "contradiction": false
     },
     {
@@ -1283,12 +1547,6 @@
     },
     {
       "source": "李逵",
-      "target": "戴宗",
-      "type": "同僚",
-      "contradiction": false
-    },
-    {
-      "source": "李逵",
       "target": "高俅",
       "type": "仇敌",
       "contradiction": false
@@ -1312,6 +1570,12 @@
       "contradiction": false
     },
     {
+      "source": "杜迁",
+      "target": "王伦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
       "source": "杨志",
       "target": "鲁智深",
       "type": "同僚",
@@ -1327,12 +1591,6 @@
       "source": "杨志",
       "target": "高俅",
       "type": "仇敌",
-      "contradiction": false
-    },
-    {
-      "source": "杨志",
-      "target": "晁盖",
-      "type": "敌对",
       "contradiction": false
     },
     {
@@ -1361,6 +1619,18 @@
     },
     {
       "source": "杨雄",
+      "target": "石秀",
+      "type": "结拜",
+      "contradiction": false
+    },
+    {
+      "source": "杨雄",
+      "target": "潘巧云",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "杨雄",
       "target": "宋江",
       "type": "同僚",
       "contradiction": false
@@ -1379,19 +1649,55 @@
     },
     {
       "source": "林冲",
+      "target": "高衙内",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "林冲",
+      "target": "陆谦",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "林冲",
+      "target": "王伦",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "林冲",
       "target": "宋江",
       "type": "同僚",
       "contradiction": false
     },
     {
       "source": "林冲",
-      "target": "晁盖",
-      "type": "同僚",
+      "target": "柴进",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "林冲",
+      "target": "林娘子",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "林娘子",
+      "target": "高衙内",
+      "type": "敌对",
       "contradiction": false
     },
     {
       "source": "柴进",
-      "target": "宋江",
+      "target": "李逵",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "柴进",
+      "target": "花荣",
       "type": "同僚",
       "contradiction": false
     },
@@ -1510,6 +1816,12 @@
       "contradiction": false
     },
     {
+      "source": "潘巧云",
+      "target": "石秀",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
       "source": "潘金莲",
       "target": "西门庆",
       "type": "情人",
@@ -1531,6 +1843,12 @@
       "source": "焦挺",
       "target": "李逵",
       "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "燕青",
+      "target": "卢俊义",
+      "type": "主仆",
       "contradiction": false
     },
     {
@@ -1612,8 +1930,32 @@
       "contradiction": false
     },
     {
+      "source": "石秀",
+      "target": "戴宗",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
       "source": "秦明",
       "target": "宋江",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "秦明",
+      "target": "花荣",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "秦明",
+      "target": "黄信",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "秦明",
+      "target": "呼延灼",
       "type": "同僚",
       "contradiction": false
     },
@@ -1673,7 +2015,7 @@
     },
     {
       "source": "花荣",
-      "target": "宋江",
+      "target": "黄信",
       "type": "同僚",
       "contradiction": false
     },
@@ -1834,6 +2176,18 @@
       "contradiction": false
     },
     {
+      "source": "郑屠",
+      "target": "鲁智深",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "郑屠",
+      "target": "金翠莲",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
       "source": "郝思文",
       "target": "宋江",
       "type": "同僚",
@@ -1858,6 +2212,12 @@
       "contradiction": false
     },
     {
+      "source": "金翠莲",
+      "target": "鲁智深",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
       "source": "阮小七",
       "target": "宋江",
       "type": "同僚",
@@ -1872,6 +2232,18 @@
     {
       "source": "阮小五",
       "target": "宋江",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "陆谦",
+      "target": "高俅",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "陆谦",
+      "target": "高衙内",
       "type": "同僚",
       "contradiction": false
     },
@@ -1936,15 +2308,27 @@
       "contradiction": false
     },
     {
-      "source": "魏定国",
-      "target": "宋江",
-      "type": "同僚",
+      "source": "高俅",
+      "target": "高衙内",
+      "type": "父子",
       "contradiction": false
     },
     {
-      "source": "鲁智深",
-      "target": "史进",
-      "type": "朋友",
+      "source": "高俅",
+      "target": "陆谦",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "高衙内",
+      "target": "高俅",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "魏定国",
+      "target": "宋江",
+      "type": "同僚",
       "contradiction": false
     },
     {
@@ -1968,12 +2352,6 @@
     {
       "source": "黄信",
       "target": "宋江",
-      "type": "同僚",
-      "contradiction": false
-    },
-    {
-      "source": "黄信",
-      "target": "秦明",
       "type": "同僚",
       "contradiction": false
     },

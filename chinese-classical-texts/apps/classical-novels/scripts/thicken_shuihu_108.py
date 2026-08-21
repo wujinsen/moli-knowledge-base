@@ -16,7 +16,7 @@ from _common import CONTENT, DATA_DIR, parse_frontmatter
 BOOK = "水浒传"
 CHAR = CONTENT / "characters" / BOOK
 CHAP = CONTENT / "chapters" / BOOK
-SKIP = {"宋江", "卢俊义", "吴用", "林冲", "鲁智深", "武松", "杨志", "李逵"}
+SKIP = {"宋江", "卢俊义", "吴用", "林冲", "鲁智深", "武松", "杨志", "李逵", "史进", "花荣", "秦明", "柴进", "戴宗"}
 STAR_RE = re.compile(r"^(?:天|地).{1,2}星$")
 HTML_RE = re.compile(r"<[^>]+>")
 FM_RE = re.compile(r"^---\s*\n.*?\n---\s*\n?", re.S)

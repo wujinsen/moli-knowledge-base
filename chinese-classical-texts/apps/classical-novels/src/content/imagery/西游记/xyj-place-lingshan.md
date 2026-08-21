@@ -50,6 +50,9 @@ source: chapters/西游记/100.md
 - 第85回 · 推论 · 互文 → [xyj-verse-lingshanxin](/xiyouji/imagery/xyj-verse-lingshanxin) — 灵山在心头，与西天互证
 - 第85回 · 推论 · 隐喻 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 雷音只在眼下，心净即至
 - 跨书 · 推论 · 互文 → [hl-myth-taixu](/honglou/imagery/hl-myth-taixu) — 大雷音寺 ↔ 太虚幻境薄命司
+- 跨书 · 推论 · 互文 → [hl-j-03](/honglou/imagery/hl-j-03) — 灵山证果 ↔ 宫闱虎兕
+- 跨书 · 推论 · 互文 → [jpm-tune-baojuan](/jinpingmei/imagery/jpm-tune-baojuan) — 灵山证果 ↔ 宝卷因果
+- 跨书 · 推论 · 互文 → [hl-p-13](/honglou/imagery/hl-p-13) — 灵山证果 ↔ 留余庆积德
 
 ## 评析
 

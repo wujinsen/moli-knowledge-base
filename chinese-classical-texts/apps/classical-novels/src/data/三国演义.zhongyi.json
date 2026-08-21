@@ -1,0 +1,213 @@
+{
+  "book": "三国演义",
+  "slug": "sanguo",
+  "title": "忠义关目链",
+  "quote": "不求同年同月同日生，只愿同年同月同日死",
+  "quote_chapter": 1,
+  "note": "跟踪「义」从桃园誓到伐吴私仇，再到司马门假忠。桃园、华容、过五关是演义。第77回玉泉是小说内神化，不写入关羽身份，不开关帝顶栏。",
+  "chipTitle": "义的五截",
+  "chips": [
+    { "chapter": 1, "label": "桃园", "note": "誓同生死" },
+    { "chapter": 25, "label": "约三事", "note": "降汉不降曹" },
+    { "chapter": 50, "label": "华容", "note": "义释" },
+    { "chapter": 76, "label": "麦城", "note": "败走遇害" },
+    { "chapter": 81, "label": "伐吴", "note": "急兄仇雪弟恨" }
+  ],
+  "phases": [
+    {
+      "id": "jieyi",
+      "title": "结义",
+      "mood": "盟约",
+      "range": [1, 27],
+      "summary": "桃园祭告把异姓写成生死。土山约三事是「降汉不降曹」，不是无条件降曹。挂印、五关把盟约走完。仪式与过关是演义。"
+    },
+    {
+      "id": "xunyi",
+      "title": "义绝",
+      "mood": "成全",
+      "range": [50, 66],
+      "summary": "华容以私恩废军令，毛评义绝在这里完成。单刀赴会把义写成江上场面。同回伏皇后死节是汉廷之忠，和桃园义并置，不是同一条绳。"
+    },
+    {
+      "id": "xunnan",
+      "title": "殉裂",
+      "mood": "代价",
+      "range": [76, 91],
+      "summary": "麦城把义写成殉。玉泉显圣是小说内神化，不写入身份。张飞遇害后，回目变成「急兄仇」「雪弟恨」——义收成私仇，夷陵烧掉孙刘。托孤、出师表把忠交给下一代。"
+    },
+    {
+      "id": "jiazhong",
+      "title": "假忠",
+      "mood": "崩塌",
+      "range": [107, 119],
+      "summary": "高平陵以后「忠」可以是口号。南阙成济奉命弑君，王经母子死节。受禅「依样画葫芦」。后三国的道德崩塌和司马氏链叠读，不重写夺权过程。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "taoyuan",
+      "phase": "jieyi",
+      "chapter": 1,
+      "title": "桃园结义",
+      "event": "sgy-e-taoyuan",
+      "impact": "回目「宴桃园豪杰三结义」。誓「上报国家，下安黎庶。不求同年同月同日生，只愿同年同月同日死。」陈寿只写恩若兄弟，祭告天地是演义。全书义的起点，不是史传仪式。",
+      "people": ["刘备", "关羽", "张飞"],
+      "places": ["涿郡"],
+      "source": "chapters/三国演义/001.md"
+    },
+    {
+      "id": "yueshi",
+      "phase": "jieyi",
+      "chapter": 25,
+      "title": "土山约三事",
+      "impact": "回目「屯土山关公约三事」。不是无条件降曹：降汉不降曹；养赡二嫂；知备去向即辞。操曰「吾为汉相，汉即吾也。」白马刺颜良，正文「刺于马下」，不把温酒斩华雄并进本回。不新建土山地点。",
+      "people": ["关羽", "曹操", "刘备"],
+      "places": ["下邳"],
+      "source": "chapters/三国演义/025.md"
+    },
+    {
+      "id": "guayin",
+      "phase": "jieyi",
+      "chapter": 26,
+      "title": "挂印封金",
+      "event": "sgy-e-wuguan",
+      "zhi": "sgy-z-hanshou",
+      "artifact": "汉寿亭侯印",
+      "impact": "回目「关云长挂印封金」。封侯有史核；挂印封金是演义。嘉靖回目作「封金挂印」，不倒灌。操縻以印绶，计败在桃园之盟。",
+      "people": ["关羽", "曹操"],
+      "places": ["许昌"],
+      "source": "chapters/三国演义/026.md"
+    },
+    {
+      "id": "wuguan",
+      "phase": "jieyi",
+      "chapter": 27,
+      "title": "五关斩将",
+      "event": "sgy-e-wuguan",
+      "impact": "回目「美髯公千里走单骑　汉寿侯五关斩六将」。过关路线是关目串城，不是汉代驿路实测。见地理讹误。义在路上被写成刀法。",
+      "people": ["关羽"],
+      "places": ["许昌"],
+      "source": "chapters/三国演义/027.md"
+    },
+    {
+      "id": "huarong",
+      "phase": "xunyi",
+      "chapter": 50,
+      "title": "华容义释",
+      "event": "sgy-e-huarong",
+      "zhi": "sgy-z-huarong",
+      "impact": "回目「关云长义释曹操」。程昱曰「信义素著」。云长义重如山，放操。军令状当斩，玄德劝免。智计标混：军令为败，义绝为成。赤壁败退有史，放曹无信史。",
+      "people": ["关羽", "曹操", "诸葛亮", "刘备"],
+      "places": ["华容道"],
+      "source": "chapters/三国演义/050.md"
+    },
+    {
+      "id": "dandao",
+      "phase": "xunyi",
+      "chapter": 66,
+      "title": "单刀赴会",
+      "zhi": "sgy-z-dandao",
+      "impact": "回目「关云长单刀赴会　伏皇后为国捐生」。江上会晤有史与戏曲层；单刀场面是演义。同回伏后死节是汉廷之忠，和桃园义并置，不并成一条。",
+      "people": ["关羽", "孙权"],
+      "places": ["江陵"],
+      "source": "chapters/三国演义/066.md"
+    },
+    {
+      "id": "maicheng",
+      "phase": "xunnan",
+      "chapter": 76,
+      "title": "败走麦城",
+      "event": "sgy-e-maicheng",
+      "impact": "回目「关云长败走麦城」。吕蒙袭荆，退麦城。东线见荆州纵切。义在这里收成殉，还不是神。",
+      "people": ["关羽"],
+      "places": ["麦城", "江陵"],
+      "source": "chapters/三国演义/076.md"
+    },
+    {
+      "id": "yuquan",
+      "phase": "xunnan",
+      "chapter": 77,
+      "title": "玉泉显圣",
+      "impact": "回目「玉泉山关公显圣　洛阳城曹操感神」。乡人建庙、庙貌盈天下，是小说内神化。嘉靖加封谱（崇宁真君等）毛本删，不倒灌。武庙关帝是小说外接受，不写入关羽身份，不开 quanshi。分层见关羽崇拜。",
+      "people": ["关羽", "曹操"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/077.md"
+    },
+    {
+      "id": "faxu",
+      "phase": "xunnan",
+      "chapter": 81,
+      "title": "急兄仇 · 雪弟恨",
+      "impact": "回目「急兄仇张飞遇害　雪弟恨先主兴兵」。张飞因急兄仇遇害，备兴兵伐吴。桃园「同年同月同日死」收成私仇出兵。赵云、孔明谏，不从。义从此压过隆中联吴。",
+      "people": ["刘备", "张飞", "诸葛亮"],
+      "places": ["成都"],
+      "source": "chapters/三国演义/081.md"
+    },
+    {
+      "id": "yiling",
+      "phase": "xunnan",
+      "chapter": 84,
+      "title": "夷陵火攻",
+      "event": "sgy-e-yiling",
+      "zhi": "sgy-z-lianying",
+      "impact": "陆逊营烧七百里。为关张报仇把孙刘烧掉，东线北伐再无基地。义的代价写在连营上。荆州纵切尾声从此接上。",
+      "people": ["刘备", "陆逊", "诸葛亮"],
+      "places": ["夷陵", "白帝城"],
+      "source": "chapters/三国演义/084.md"
+    },
+    {
+      "id": "tuogu",
+      "phase": "xunnan",
+      "chapter": 85,
+      "title": "白帝托孤",
+      "artifact": "先主遗诏",
+      "impact": "遗诏「勿以恶小而为之，勿以善小而不为。」托孤把桃园之忠交给孔明与后主。英雄结义换成君臣叮咛。",
+      "people": ["刘备", "诸葛亮", "刘禅"],
+      "places": ["白帝城"],
+      "source": "chapters/三国演义/085.md"
+    },
+    {
+      "id": "chushi",
+      "phase": "xunnan",
+      "chapter": 91,
+      "title": "出师表",
+      "artifact": "出师表",
+      "impact": "「亲贤臣，远小人」。托孤之忠写成表文。史有此文；小说置于南征归来之后，关目顺序是演义编排。",
+      "people": ["诸葛亮", "刘禅"],
+      "places": ["成都"],
+      "source": "chapters/三国演义/091.md"
+    },
+    {
+      "id": "gaoping",
+      "phase": "jiazhong",
+      "chapter": 107,
+      "title": "政归司马氏",
+      "zhi": "sgy-z-zhabing",
+      "impact": "回目「魏主政归司马氏」。爽以顾命自居，懿以清君侧起兵。忠可以两边说。过程见司马氏链，本页只标义的反面开始占上风。",
+      "people": ["司马懿", "曹爽"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/107.md"
+    },
+    {
+      "id": "nanque",
+      "phase": "jiazhong",
+      "chapter": 114,
+      "title": "南阙 · 王经",
+      "impact": "髦曰「是可忍也，孰不可忍也」。成济奉昭令刺天子。王经母子含笑受刑，满城垂泪。一边是假忠的戟，一边是死节。不新建王经、成济人物页。",
+      "people": ["司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/114.md"
+    },
+    {
+      "id": "hululu",
+      "phase": "jiazhong",
+      "chapter": 119,
+      "title": "依样画葫芦",
+      "event": "sgy-e-guiyi",
+      "impact": "炎法曹丕故事受禅。司马孚哭「臣身为魏臣，终不背魏也。」桃园誓的「上报国家」收到受禅台上，只剩葫芦样。后三国道德崩塌与司马氏链叠读。",
+      "people": ["司马炎", "司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/119.md"
+    }
+  ]
+}

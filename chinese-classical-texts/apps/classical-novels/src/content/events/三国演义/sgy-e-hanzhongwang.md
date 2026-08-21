@@ -34,3 +34,5 @@ source: chapters/三国演义/073.md
 ## 相关链接
 
 地理战役：`/sanguo/campaign?event=sgy-e-hanzhongwang`
+
+汉中纵切：[/sanguo/hanzhong](/sanguo/hanzhong)

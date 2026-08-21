@@ -24,6 +24,10 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[孙雪娥]]（散尽·冷） — 「雪娥」之雪，易消易污；由妾沦为厨下、终被卖入娼门自缢，最卑微之结局。
+- 跨书 · 推论 · 互文 → [hl-p-27](/honglou/imagery/hl-p-27) — 雪易消 ↔ 五美命薄
+- 跨书 · 推论 · 互文 → [hl-s-bing](/honglou/imagery/hl-s-bing) — 雪消命薄 ↔ 宝钗冷香
+- 跨书 · 推论 · 互文 → [xyj-dan-jindan](/xiyouji/imagery/xyj-dan-jindan) — 雪娥易消 ↔ 金丹火候
+- 跨书 · 推论 · 互文 → [hl-f-01](/honglou/imagery/hl-f-01) — 雪娥易消 ↔ 芙蓉花签清冷
 
 ## 评析
 

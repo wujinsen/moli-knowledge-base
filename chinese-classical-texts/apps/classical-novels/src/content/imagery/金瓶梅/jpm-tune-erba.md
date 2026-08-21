@@ -56,6 +56,7 @@ source: chapters/金瓶梅/词话本/001.md
 - 跨书 · 推论 · 互文 → [hl-p-01](/honglou/imagery/hl-p-01) — 暗里骨髓枯 ↔ 红颜老死葬花
 - 跨书 · 推论 · 互文 → [hl-s-luohua](/honglou/imagery/hl-s-luohua) — 色谶红颜 ↔ 落花柳絮飘零
 - 跨书 · 推论 · 互文 → [hl-j-01](/honglou/imagery/hl-j-01) — 暗里骨髓枯 ↔ 黛玉判词咏絮才
+- 跨书 · 推论 · 互文 → [hl-f-07](/honglou/imagery/hl-f-07) — 色谶 ↔ 荼蘼花事了
 
 ## 评析
 

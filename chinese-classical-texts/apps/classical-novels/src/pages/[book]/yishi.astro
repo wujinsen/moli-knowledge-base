@@ -1,0 +1,107 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import { yishiByJuan, yishiCatalog, yishiReadHref, YISHI_JUANS } from '../../lib/yishiIndex';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.slug === 'liaozhai')
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cat = yishiCatalog();
+---
+
+<Base title="聊斋志异 · 异史氏曰" bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">曰</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">异史氏曰</h1>
+        <p class="mt-2 text-sm text-muted">
+          {cat.count} 条 · {cat.edition} · 496 篇中 {cat.without_count} 篇无曰（不补撰）
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      「异史氏曰」是蒲松龄篇末议论，不是陈寿「评曰」，也不是毛评。点条即入该篇。
+    </p>
+    <div class="mt-4 flex flex-wrap gap-2">
+      {
+        YISHI_JUANS.map((j) => (
+          <a href={`#juan-${j}`} class="chip" style="color: var(--primary)">
+            卷{j} · {yishiByJuan(j).length}
+          </a>
+        ))
+      }
+      <a href={`/${meta.slug}/topics/科举讽喻`} class="chip" style="color: var(--accent)">科举讽喻</a>
+      <a href={`/${meta.slug}/topics/人狐婚`} class="chip" style="color: var(--accent)">人狐婚</a>
+      <a href={`/${meta.slug}/topics/志怪谱系`} class="chip" style="color: var(--accent)">志怪谱系</a>
+      <a href={`/${meta.slug}/kaozheng`} class="chip" style="color: var(--primary)">考证台</a>
+    </div>
+    <label class="mt-5 block text-sm text-muted">
+      检索篇题或议论
+      <input
+        id="yishi-q"
+        type="search"
+        class="mt-1 w-full max-w-md rounded-lg px-3 py-2 text-sm"
+        style="border: 1px solid var(--line); background: var(--base); color: var(--ink)"
+        placeholder="婴宁 / 魂从知己"
+        autocomplete="off"
+      />
+    </label>
+  </section>
+
+  {
+    YISHI_JUANS.map((juan) => {
+      const rows = yishiByJuan(juan);
+      return (
+        <section class="mb-10" id={`juan-${juan}`}>
+          <h2 class="section-title mb-3 text-lg">
+            卷{juan} · {rows.length} 条
+          </h2>
+          <ul class="space-y-2">
+            {rows.map((row) => (
+              <li
+                class="surface rounded-xl px-4 py-3 yishi-row"
+                style="border: 1px solid var(--line)"
+                data-yishi={`${row.title} ${row.text}`}
+              >
+                <a href={yishiReadHref(row.n)} class="font-bold hover:underline" style="color: var(--primary)">
+                  第{row.n}篇 · {row.title}
+                </a>
+                <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink)">
+                  异史氏曰：{row.text}
+                </p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      );
+    })
+  }
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    {cat.source} · {cat.note}
+    {cat.multi_count > 0 && <span class="ml-2 text-muted">一篇多曰 {cat.multi_count} 篇，正文顺接。 </span>}
+  </div>
+</Base>
+
+<script>
+  const input = document.getElementById('yishi-q') as HTMLInputElement | null;
+  const rows = () => document.querySelectorAll<HTMLElement>('.yishi-row');
+  input?.addEventListener('input', () => {
+    const q = (input.value || '').trim().toLowerCase();
+    rows().forEach((el) => {
+      const hay = (el.dataset.yishi || '').toLowerCase();
+      el.hidden = Boolean(q) && !hay.includes(q);
+    });
+  });
+</script>

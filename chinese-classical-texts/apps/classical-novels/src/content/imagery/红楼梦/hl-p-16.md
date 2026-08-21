@@ -49,6 +49,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[妙玉]] — 可怜金玉质，终陷泥淖中
 - 第5回 · 互文 → [[hl-j-06]]
 - 跨书 · 推论 · 互文 → [xyj-place-xiaoleiyin](/xiyouji/imagery/xyj-place-xiaoleiyin) — 过洁终污 ↔ 小雷音假佛
+- 跨书 · 推论 · 互文 → [xyj-verse-xinjing](/xiyouji/imagery/xyj-verse-xinjing) — 世外仙姝过洁 ↔ 心经修心
+- 跨书 · 推论 · 互文 → [jpm-obj-guanmian](/jinpingmei/imagery/jpm-obj-guanmian) — 虚名利 ↔ 贯朽粟红
 
 ## 评析
 

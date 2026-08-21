@@ -25,6 +25,8 @@ source: chapters/西游记/053.md
 
 - 第53回 · 推论 · 隐喻 → [[猪八戒]] — 西梁女国子母河，男子饮水成胎；阴阳颠倒之地，喻元阳为情欲所乱。
 - 跨书 · 推论 · 互文 → [hl-j-05](/honglou/imagery/hl-j-05) — 阴阳错乱 ↔ 湘江水逝楚云飞
+- 跨书 · 推论 · 互文 → [hl-f-08](/honglou/imagery/hl-f-08) — 情关损元阳 ↔ 并蒂连理签
+- 跨书 · 推论 · 互文 → [jpm-obj-honghua](/jinpingmei/imagery/jpm-obj-honghua) — 子母河错乱 ↔ 红丸催命
 
 ## 评析
 

@@ -1,0 +1,217 @@
+{
+  "book": "三国演义",
+  "slug": "sanguo",
+  "title": "司马氏链",
+  "quote": "假投降巧计成虚话　再受禅依样画葫芦",
+  "quote_chapter": 119,
+  "note": "盯懿、师、昭、炎四世，不盯刘备曹操当主角。司马徽是另一人。陈寿无懿专传，不另造志传页。高平陵不新建地点。废芳是师，弑髦是昭，受禅是炎。",
+  "chipTitle": "四世",
+  "chips": [
+    { "chapter": 39, "label": "懿", "note": "文学掾" },
+    { "chapter": 107, "label": "懿", "note": "政归司马氏" },
+    { "chapter": 109, "label": "师", "note": "废曹芳" },
+    { "chapter": 114, "label": "昭", "note": "南阙弑髦" },
+    { "chapter": 119, "label": "炎", "note": "依样画葫芦" }
+  ],
+  "phases": [
+    {
+      "id": "qianfu",
+      "title": "潜伏",
+      "mood": "隐忍",
+      "range": [39, 86],
+      "summary": "第39回文学掾入局，不是第91回才出场。操世已献计：得陇望蜀、止迁都、三马同槽伏笔。丕世五路伐蜀。世家从掾属摸到中枢。"
+    },
+    {
+      "id": "kangheng",
+      "title": "抗衡",
+      "mood": "对峙",
+      "range": [91, 104],
+      "summary": "曹睿削职，孟达、街亭、空城、上方谷到五丈原。小说把拒蜀写成仲达与孔明对坐。空城、上方谷是演义；街亭、亮卒有史核。"
+    },
+    {
+      "id": "bingzheng",
+      "title": "秉政",
+      "mood": "夺权",
+      "range": [106, 108],
+      "summary": "诈病赚曹爽，高平陵夷族。第107回回目「魏主政归司马氏」。嘉平三年嘱二子而亡。兵权从此在司马门。"
+    },
+    {
+      "id": "daiwei",
+      "title": "代魏",
+      "mood": "收割",
+      "range": [109, 120],
+      "summary": "师废芳、目瘤而死；昭平诸葛诞、南阙弑髦，自比文王。炎受禅，回目「依样画葫芦」。第120回降孙皓，英雄时代被收割。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "wenxue",
+      "phase": "qianfu",
+      "chapter": 39,
+      "title": "文学掾",
+      "impact": "曹操罢三公，自以丞相兼之，「司马懿为文学掾」。字仲达，河内温人。人物页旧作第91回出场，与毛评不符。此后多年是掾属，不是第1回就有的隐线。",
+      "people": ["司马懿", "曹操"],
+      "places": ["许昌"],
+      "source": "chapters/三国演义/039.md"
+    },
+    {
+      "id": "delong",
+      "phase": "qianfu",
+      "chapter": 67,
+      "title": "既得陇，复望蜀",
+      "impact": "操已得汉中，主簿司马懿劝乘势取蜀。操曰「人苦不知足，既得陇，复望蜀耶？」同回后半逍遥津不并入。西线见汉中纵切。",
+      "people": ["司马懿", "曹操"],
+      "places": ["汉中"],
+      "source": "chapters/三国演义/067.md"
+    },
+    {
+      "id": "qian",
+      "phase": "qianfu",
+      "chapter": 75,
+      "title": "止迁都",
+      "impact": "关羽威震华夏，操欲迁都以避。懿谏不可，教约孙权蹑云长之后。迁都之议在第75回，与白衣渡江同回。东线见荆州纵切。",
+      "people": ["司马懿", "曹操", "关羽"],
+      "places": ["许昌", "江陵"],
+      "source": "chapters/三国演义/075.md"
+    },
+    {
+      "id": "sanma",
+      "phase": "qianfu",
+      "chapter": 78,
+      "title": "三马同槽",
+      "impact": "操病，梦三马同槽。贾诩以禄马解之。后人诗「不知已植晋根基……岂识朝中司马师？」是评点点题，不是司马师本回行事。懿在榻前受嘱，与曹洪、贾诩同列。",
+      "people": ["司马懿", "曹操"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/078.md"
+    },
+    {
+      "id": "wulu",
+      "phase": "qianfu",
+      "chapter": 85,
+      "title": "五路伐蜀",
+      "zhi": "sgy-z-wulu",
+      "impact": "先主崩，懿献五路：轲比能、孟获、孙权、孟达、曹真。职官遣将，不是阵上奇谋。孔明安居平五路。第86回操死后懿留守许昌，决国政。",
+      "people": ["司马懿", "曹丕", "诸葛亮"],
+      "places": ["洛阳", "成都"],
+      "source": "chapters/三国演义/085.md"
+    },
+    {
+      "id": "xuezhi",
+      "phase": "kangheng",
+      "chapter": 91,
+      "title": "反间削职",
+      "artifact": "出师表",
+      "impact": "丕托孤，懿督雍凉。孔明、马谡布流言。华歆述太祖「鹰视狼顾，不可付以兵权」——是第91回追述，不是第39回原文。曹睿削职回乡，出师表同回。",
+      "people": ["司马懿", "曹睿", "诸葛亮"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/091.md"
+    },
+    {
+      "id": "kongcheng",
+      "phase": "kangheng",
+      "chapter": 95,
+      "title": "空城不敢入",
+      "event": "sgy-e-jieting",
+      "zhi": "sgy-z-kongcheng",
+      "impact": "第94回二子登场：师、昭随父擒孟达。第95回街亭后兵临西城，孔明抚琴，懿疑伏而退。昭劝「孔明无军」，懿不从。正文无「空城计」三字。回目「武侯弹琴退仲达」。",
+      "people": ["司马懿", "司马昭", "诸葛亮"],
+      "places": ["街亭"],
+      "source": "chapters/三国演义/095.md"
+    },
+    {
+      "id": "shangfang",
+      "phase": "kangheng",
+      "chapter": 103,
+      "title": "上方谷 · 五丈原",
+      "event": "sgy-e-wuzhang",
+      "zhi": "sgy-z-shangfang",
+      "impact": "回目「上方谷司马受困　五丈原诸葛禳星」。魏延诱入谷，地雷干柴，骤雨得脱。师在左、昭在右。此后坚守。亮卒见木像丧胆在第104回，并入本关目。上方谷是演义。",
+      "people": ["司马懿", "司马师", "司马昭", "诸葛亮"],
+      "places": ["五丈原"],
+      "source": "chapters/三国演义/103.md"
+    },
+    {
+      "id": "gaoping",
+      "phase": "bingzheng",
+      "chapter": 107,
+      "title": "高平陵",
+      "zhi": "sgy-z-zhabing",
+      "impact": "第106回诈病，李胜来探。第107回回目「魏主政归司马氏」。爽谒高平陵，懿闭城夺兵权，斩爽夷族。高平陵有史核；诈病问答是演义。不新建高平陵地点页，地图用洛阳。",
+      "people": ["司马懿", "曹爽", "司马师", "司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/107.md"
+    },
+    {
+      "id": "yizhu",
+      "phase": "bingzheng",
+      "chapter": 108,
+      "title": "嘱二子",
+      "impact": "嘉平三年秋八月，懿病，谓师、昭：「吾死之后，汝二人善理国政。慎之！慎之！」言讫而亡。芳封师为大将军，昭为骠骑上将军。兵权交割在这一晚。",
+      "people": ["司马懿", "司马师", "司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/108.md"
+    },
+    {
+      "id": "feifang",
+      "phase": "daiwei",
+      "chapter": 109,
+      "title": "废曹芳",
+      "impact": "回目「废曹芳魏家果报」。师搜出血诏，按伊霍之法，废芳为齐王，立高贵乡公曹髦。后人诗「司马今朝依此例」。废立是师，不是昭。",
+      "people": ["司马师"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/109.md"
+    },
+    {
+      "id": "shisi",
+      "phase": "daiwei",
+      "chapter": 110,
+      "title": "目瘤迸出",
+      "impact": "淮南文鸯单骑。师目瘤新割，乐嘉惊，眼珠迸出，遗印绶于昭，大叫而死。死在第110回，不与第109回废芳并成同一天。",
+      "people": ["司马师", "司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/110.md"
+    },
+    {
+      "id": "zhugedan",
+      "phase": "daiwei",
+      "chapter": 111,
+      "title": "诸葛诞讨昭",
+      "impact": "回目「诸葛诞义讨司马昭」。寿春起兵，是淮南抗司马的关目。不把「淮南三叛」当回目原文；只收本回具名。不新建诸葛诞人物页。",
+      "people": ["司马昭", "姜维"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/111.md"
+    },
+    {
+      "id": "shimao",
+      "phase": "daiwei",
+      "chapter": 114,
+      "title": "南阙弑髦",
+      "impact": "毛评回目「曹髦驱车死南阙」。贾充呼成济刺髦。昭佯惊撞辇而哭，剐成济三族，立曹璜，改名曹奂。自谓「文王事殷」「魏武不肯受禅」。弑君是昭，不把第109回废芳写成昭所为。",
+      "people": ["司马昭"],
+      "places": ["洛阳"],
+      "source": "chapters/三国演义/114.md"
+    },
+    {
+      "id": "shouchan",
+      "phase": "daiwei",
+      "chapter": 119,
+      "title": "依样画葫芦",
+      "event": "sgy-e-guiyi",
+      "impact": "昭封晋王，谥懿宣王、师景王，立炎为世子，中风而卒。炎法曹丕故事筑受禅坛。回目「再受禅依样画葫芦」。炎曰「吾与汉家报仇」——是收割台词，不是史学判断。司马孚哭「终不背魏」。",
+      "people": ["司马昭", "司马炎", "刘禅"],
+      "places": ["洛阳", "成都"],
+      "source": "chapters/三国演义/119.md"
+    },
+    {
+      "id": "guiyi",
+      "phase": "daiwei",
+      "chapter": 120,
+      "title": "三分归一统",
+      "event": "sgy-e-guiyi",
+      "impact": "回目「降孙皓三分归一统」。羊祜荐杜预，王濬平吴。英雄时代被司马门收割。平吴是炎朝，不是懿亲征。",
+      "people": ["司马炎"],
+      "places": ["洛阳", "建业"],
+      "source": "chapters/三国演义/120.md"
+    }
+  ]
+}

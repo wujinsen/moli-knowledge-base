@@ -59,7 +59,7 @@ const financialData = financialBySlug[meta.slug];
     </div>
     {isShuihu ? (
       <p class="mt-5 max-w-2xl text-sm leading-relaxed" style="color: var(--ink)">
-        林冲是官逼典范，晁盖是聚义，杨志是失陷，卢俊义是计赚——不要写成同一模板。
+        林冲是官逼典范，晁盖是聚义，杨志是失陷，卢俊义 / 秦明 / 朱仝是计赚——不要写成同一模板。
         URL <code class="rounded px-1" style="background: color-mix(in srgb, var(--primary) 8%, transparent)">?focus=林冲</code>
         可定位。宋江 / 林冲 / 武松 / 李逵 / 卢俊义另有
         <a href={`/${meta.slug}/lifeline/宋江`} class="hover:underline" style="color: var(--accent)">命运曲线</a>
@@ -130,6 +130,8 @@ const financialData = financialBySlug[meta.slug];
         <a href={`/${meta.slug}/saga`} class="hover:underline" style="color: var(--accent)">大事记</a>
         {' · '}
         <a href={`/${meta.slug}/topics/逼上梁山链`} class="hover:underline" style="color: var(--accent)">专题</a>
+        {' · '}
+        <a href={`/${meta.slug}/jiu`} class="hover:underline" style="color: var(--accent)">酒纵切</a>
         {' · '}
         <a href="/jinpingmei/c/武松" class="hover:underline" style="color: var(--accent)">金瓶武松（分书）</a>
       </>

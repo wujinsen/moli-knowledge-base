@@ -22,6 +22,7 @@ export interface ShuihuAscentPath {
   arrive_note: string;
   summary: string;
   lifeline: boolean;
+  opponents?: string[];
   nodes: ShuihuPathNode[];
 }
 

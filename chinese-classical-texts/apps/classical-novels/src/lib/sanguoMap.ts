@@ -86,6 +86,7 @@ export const FACTION_COLORS: Record<string, string> = {
   南蛮: '#14b8a6',
   公孙: '#38bdf8',
   司马: '#7c3aed',
+  西晋: '#7c3aed',
   群雄: '#cbd5e1',
 };
 
@@ -102,7 +103,7 @@ export const FACTION_FILTER_GROUPS: { id: string; match: string[] }[] = [
   { id: '孙权/东吴', match: ['孙权', '东吴'] },
   { id: '南蛮', match: ['南蛮'] },
   { id: '公孙', match: ['公孙'] },
-  { id: '司马', match: ['司马'] },
+  { id: '司马', match: ['司马', '西晋'] },
   { id: '群雄', match: ['群雄'] },
 ];
 

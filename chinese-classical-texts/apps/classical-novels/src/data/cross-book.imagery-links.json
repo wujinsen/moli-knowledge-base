@@ -1052,6 +1052,2806 @@
       "predicate": "互文",
       "inference": true,
       "note": "纵欲暴亡 ↔ 侯门艳质同蒲柳"
+    },
+    {
+      "source": "hl-p-04",
+      "target": "jpm-name-yingbojue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "饕餮帮闲 ↔ 应白嚼"
+    },
+    {
+      "source": "jpm-name-yingbojue",
+      "target": "hl-p-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "白吃白喝 ↔ 螃蟹讽权贵"
+    },
+    {
+      "source": "hl-p-14",
+      "target": "xyj-place-huangfengling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "柳絮飘泊 ↔ 三昧神风昏蔽"
+    },
+    {
+      "source": "xyj-place-huangfengling",
+      "target": "hl-p-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "邪风伤眼 ↔ 命薄逐水"
+    },
+    {
+      "source": "hl-j-12",
+      "target": "xyj-place-bopo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "情海宿孽 ↔ 波月洞情移坠魔"
+    },
+    {
+      "source": "xyj-place-bopo",
+      "target": "hl-j-12",
+      "predicate": "互文",
+      "inference": true,
+      "note": "奎木狼思凡 ↔ 宁府情孽开端"
+    },
+    {
+      "source": "hl-j-13",
+      "target": "jpm-obj-xie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "风流灵巧 ↔ 三寸绣鞋私情"
+    },
+    {
+      "source": "jpm-obj-xie",
+      "target": "hl-j-13",
+      "predicate": "互文",
+      "inference": true,
+      "note": "情挑信物 ↔ 心比天高身为下贱"
+    },
+    {
+      "source": "hl-j-09",
+      "target": "xyj-place-shituoling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "末世凡鸟 ↔ 狮驼岭最险魔考"
+    },
+    {
+      "source": "xyj-place-shituoling",
+      "target": "hl-j-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "三魔绝境 ↔ 一从二令三人木"
+    },
+    {
+      "source": "hl-j-14",
+      "target": "jpm-name-ruyi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "永团圆难返 ↔ 如意名实反讽"
+    },
+    {
+      "source": "jpm-name-ruyi",
+      "target": "hl-j-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "承宠上位 ↔ 香魂返故乡"
+    },
+    {
+      "source": "jpm-name-chunmei",
+      "target": "hl-s-meihua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "书名梅 ↔ 稻香村清寒"
+    },
+    {
+      "source": "hl-s-meihua",
+      "target": "jpm-name-chunmei",
+      "predicate": "互文",
+      "inference": true,
+      "note": "寡居梅花 ↔ 春梅幸存上位"
+    },
+    {
+      "source": "jpm-name-wuyueniang",
+      "target": "hl-j-11",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无月暗室 ↔ 李纨寡居判词"
+    },
+    {
+      "source": "hl-j-11",
+      "target": "jpm-name-wuyueniang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "课子守寡 ↔ 正室暗弱"
+    },
+    {
+      "source": "xyj-dan-baguelu",
+      "target": "jpm-obj-qi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "八卦炉火 ↔ 气焰雷火"
+    },
+    {
+      "source": "jpm-obj-qi",
+      "target": "xyj-dan-baguelu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "斗气通神 ↔ 烈火淬炼"
+    },
+    {
+      "source": "hl-j-04",
+      "target": "xyj-place-liangjie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "千里东风一梦遥 ↔ 两界山凡圣关"
+    },
+    {
+      "source": "xyj-place-liangjie",
+      "target": "hl-j-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "收心两界 ↔ 远嫁海疆分离"
+    },
+    {
+      "source": "hl-j-07",
+      "target": "jpm-name-songhuilian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "中山狼/一载黄粱 ↔ 惠莲命贱自缢"
+    },
+    {
+      "source": "jpm-name-songhuilian",
+      "target": "hl-j-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "被玩弄而亡 ↔ 金闺花柳质"
+    },
+    {
+      "source": "hl-j-10",
+      "target": "jpm-name-pinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "势败瓶碎 ↔ 巧傍贵人"
+    },
+    {
+      "source": "jpm-name-pinger",
+      "target": "hl-j-10",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶满则倾 ↔ 家亡莫论亲疏"
+    },
+    {
+      "source": "hl-f-01",
+      "target": "xyj-place-xieyue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "莫怨东风 ↔ 斜月三星心"
+    },
+    {
+      "source": "xyj-place-xieyue",
+      "target": "hl-f-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "修心起点 ↔ 芙蓉花签"
+    },
+    {
+      "source": "hl-f-02",
+      "target": "jpm-name-mengyulou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无情也动人 ↔ 玉楼虚设"
+    },
+    {
+      "source": "jpm-name-mengyulou",
+      "target": "hl-f-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "玉楼终空 ↔ 牡丹富贵"
+    },
+    {
+      "source": "xyj-dan-kanli",
+      "target": "hl-s-jin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "水火既济 ↔ 金玉良缘"
+    },
+    {
+      "source": "hl-s-jin",
+      "target": "xyj-dan-kanli",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金锁 ↔ 坎离抽填"
+    },
+    {
+      "source": "xyj-place-pingding",
+      "target": "jpm-obj-cai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金银财执 ↔ 财夺命绳索"
+    },
+    {
+      "source": "jpm-obj-cai",
+      "target": "xyj-place-pingding",
+      "predicate": "互文",
+      "inference": true,
+      "note": "堆金积玉 ↔ 金角银角"
+    },
+    {
+      "source": "xyj-place-jisaiguo",
+      "target": "hl-p-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "扫塔辨冤 ↔ 芙蓉女儿诔"
+    },
+    {
+      "source": "hl-p-05",
+      "target": "xyj-place-jisaiguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "奠祭涤心 ↔ 扫塔还光明"
+    },
+    {
+      "source": "xyj-poem-c58",
+      "target": "hl-p-21",
+      "predicate": "互文",
+      "inference": true,
+      "note": "婴儿圣胎 ↔ 永团圆难返"
+    },
+    {
+      "source": "hl-p-21",
+      "target": "xyj-poem-c58",
+      "predicate": "互文",
+      "inference": true,
+      "note": "学诗咏月 ↔ 无心结圣胎"
+    },
+    {
+      "source": "xyj-dan-longhu",
+      "target": "hl-p-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "降龙伏虎 ↔ 姽婳挽战"
+    },
+    {
+      "source": "hl-p-06",
+      "target": "xyj-dan-longhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "闺阁英风 ↔ 龙虎交并"
+    },
+    {
+      "source": "jpm-name-huazixu",
+      "target": "hl-p-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "子虚乌有 ↔ 镜中花/枉凝眉"
+    },
+    {
+      "source": "hl-p-03",
+      "target": "jpm-name-huazixu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "镜花水月 ↔ 繁华一场空"
+    },
+    {
+      "source": "hl-j-08",
+      "target": "xyj-poem-wuzizhenjing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "青灯古佛 ↔ 无字真经"
+    },
+    {
+      "source": "xyj-poem-wuzizhenjing",
+      "target": "hl-j-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色空不二 ↔ 惜春出家"
+    },
+    {
+      "source": "hl-f-04",
+      "target": "xyj-place-liangjie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "红杏倚云 ↔ 两界分离关"
+    },
+    {
+      "source": "xyj-place-liangjie",
+      "target": "hl-f-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "凡圣两界 ↔ 探春远嫁签"
+    },
+    {
+      "source": "hl-f-07",
+      "target": "jpm-tune-erba",
+      "predicate": "互文",
+      "inference": true,
+      "note": "荼蘼花事了 ↔ 色谶骨髓枯"
+    },
+    {
+      "source": "jpm-tune-erba",
+      "target": "hl-f-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "暗里销骨 ↔ 开到荼蘼"
+    },
+    {
+      "source": "hl-f-08",
+      "target": "jpm-name-guangeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "并蒂连理 ↔ 官哥夭折"
+    },
+    {
+      "source": "jpm-name-guangeer",
+      "target": "hl-f-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "求官之望 ↔ 连理难成"
+    },
+    {
+      "source": "hl-p-23",
+      "target": "xyj-place-jingjieling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "诗魔秋心 ↔ 木仙谈诗之障"
+    },
+    {
+      "source": "xyj-place-jingjieling",
+      "target": "hl-p-23",
+      "predicate": "互文",
+      "inference": true,
+      "note": "风雅绊脚 ↔ 咏菊诉秋心"
+    },
+    {
+      "source": "hl-p-27",
+      "target": "jpm-name-sunxuee",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五美命薄 ↔ 雪易消"
+    },
+    {
+      "source": "jpm-name-sunxuee",
+      "target": "hl-p-27",
+      "predicate": "互文",
+      "inference": true,
+      "note": "委地成泥 ↔ 红颜翻案"
+    },
+    {
+      "source": "xyj-dan-qianhong",
+      "target": "hl-myth-jiangzhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "铅汞姹女 ↔ 绛珠还泪"
+    },
+    {
+      "source": "hl-myth-jiangzhu",
+      "target": "xyj-dan-qianhong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "甘露还泪 ↔ 铅汞抽添"
+    },
+    {
+      "source": "xyj-poem-c59",
+      "target": "hl-p-34",
+      "predicate": "互文",
+      "inference": true,
+      "note": "剪断二心 ↔ 香菱诗魔"
+    },
+    {
+      "source": "hl-p-34",
+      "target": "xyj-poem-c59",
+      "predicate": "互文",
+      "inference": true,
+      "note": "诗魔入迷 ↔ 千思万虑成妄"
+    },
+    {
+      "source": "jpm-name-buzhidao",
+      "target": "hl-p-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "不知道 ↔ 好了歌色空"
+    },
+    {
+      "source": "hl-p-02",
+      "target": "jpm-name-buzhidao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "盛衰归空 ↔ 结拜速朽"
+    },
+    {
+      "source": "jpm-name-changzhijie",
+      "target": "hl-p-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "常时借 ↔ 螃蟹讽权贵"
+    },
+    {
+      "source": "hl-p-04",
+      "target": "jpm-name-changzhijie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "为钱亡 ↔ 穷帮闲借贷"
+    },
+    {
+      "source": "hl-f-05",
+      "target": "jpm-name-wangliuer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "湘云醉海棠 ↔ 溜儿逢迎"
+    },
+    {
+      "source": "jpm-name-wangliuer",
+      "target": "hl-f-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "以色事人 ↔ 香梦沉酣"
+    },
+    {
+      "source": "hl-f-06",
+      "target": "jpm-name-lijiaoer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "桃花武陵 ↔ 勾栏娇出"
+    },
+    {
+      "source": "jpm-name-lijiaoer",
+      "target": "hl-f-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "来处即归 ↔ 桃红又是一年春"
+    },
+    {
+      "source": "hl-p-22",
+      "target": "jpm-name-xiexida",
+      "predicate": "互文",
+      "inference": true,
+      "note": "海棠诗社 ↔ 些须大帮闲"
+    },
+    {
+      "source": "jpm-name-xiexida",
+      "target": "hl-p-22",
+      "predicate": "互文",
+      "inference": true,
+      "note": "虚张声势 ↔ 白海棠咏"
+    },
+    {
+      "source": "hl-p-31",
+      "target": "jpm-name-chenjingji",
+      "predicate": "互文",
+      "inference": true,
+      "note": "怀古名利 ↔ 经济反讽败家"
+    },
+    {
+      "source": "jpm-name-chenjingji",
+      "target": "hl-p-31",
+      "predicate": "互文",
+      "inference": true,
+      "note": "内部溃烂 ↔ 青冢马嵬怀古"
+    },
+    {
+      "source": "jpm-name-handaoguo",
+      "target": "hl-p-19",
+      "predicate": "互文",
+      "inference": true,
+      "note": "汉盗纵妻 ↔ 中山狼无情"
+    },
+    {
+      "source": "hl-p-19",
+      "target": "jpm-name-handaoguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "一载荡悠悠 ↔ 憨道国"
+    },
+    {
+      "source": "jpm-name-xiaogeer",
+      "target": "hl-j-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "孝哥出家 ↔ 惜春青灯"
+    },
+    {
+      "source": "hl-j-08",
+      "target": "jpm-name-xiaogeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "勘破三春 ↔ 业债偿出家"
+    },
+    {
+      "source": "jpm-name-wudianen",
+      "target": "hl-j-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无点恩 ↔ 末世凡鸟"
+    },
+    {
+      "source": "hl-j-09",
+      "target": "jpm-name-wudianen",
+      "predicate": "互文",
+      "inference": true,
+      "note": "哭向金陵 ↔ 恩将仇报"
+    },
+    {
+      "source": "hl-p-29",
+      "target": "xyj-place-wuzhuangguan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "栊翠庵乞梅 ↔ 五庄观根本"
+    },
+    {
+      "source": "xyj-place-wuzhuangguan",
+      "target": "hl-p-29",
+      "predicate": "互文",
+      "inference": true,
+      "note": "地仙道场 ↔ 佛院苔乞梅"
+    },
+    {
+      "source": "hl-p-32",
+      "target": "xyj-dan-xinyuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "猴儿灯谜 ↔ 心猿"
+    },
+    {
+      "source": "xyj-dan-xinyuan",
+      "target": "hl-p-32",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心猿游戏 ↔ 湘云点绛唇"
+    },
+    {
+      "source": "hl-p-33",
+      "target": "jpm-obj-deng",
+      "predicate": "互文",
+      "inference": true,
+      "note": "上元灯谜 ↔ 灯市极盛"
+    },
+    {
+      "source": "jpm-obj-deng",
+      "target": "hl-p-33",
+      "predicate": "互文",
+      "inference": true,
+      "note": "放灯元宵 ↔ 炮竹化灰谶"
+    },
+    {
+      "source": "hl-f-03",
+      "target": "jpm-name-chunmei",
+      "predicate": "互文",
+      "inference": true,
+      "note": "梅花签竹篱茅舍 ↔ 春梅书名梅"
+    },
+    {
+      "source": "jpm-name-chunmei",
+      "target": "hl-f-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "暴起之梅 ↔ 自甘心守寡"
+    },
+    {
+      "source": "hl-p-28",
+      "target": "xyj-dan-jindan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "误吞丹药移真骨 ↔ 金丹"
+    },
+    {
+      "source": "xyj-dan-jindan",
+      "target": "hl-p-28",
+      "predicate": "互文",
+      "inference": true,
+      "note": "内丹之果 ↔ 红梅换骨"
+    },
+    {
+      "source": "hl-p-30",
+      "target": "jpm-obj-honghua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "桃花泪尽春归 ↔ 红花血崩"
+    },
+    {
+      "source": "jpm-obj-honghua",
+      "target": "hl-p-30",
+      "predicate": "互文",
+      "inference": true,
+      "note": "欲海亏空 ↔ 花飞人倦"
+    },
+    {
+      "source": "hl-p-26",
+      "target": "xyj-place-huoyanshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芦雪夜争联 ↔ 火焰山业火"
+    },
+    {
+      "source": "xyj-place-huoyanshan",
+      "target": "hl-p-26",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无明火 ↔ 雪夜联句"
+    },
+    {
+      "source": "hl-s-bing",
+      "target": "jpm-name-sunxuee",
+      "predicate": "互文",
+      "inference": true,
+      "note": "冷香晶莹 ↔ 雪娥易消"
+    },
+    {
+      "source": "jpm-name-sunxuee",
+      "target": "hl-s-bing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "雪消命薄 ↔ 宝钗冷香"
+    },
+    {
+      "source": "hl-p-21",
+      "target": "jpm-name-ruyi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "学诗永团圆 ↔ 如意实不如意"
+    },
+    {
+      "source": "jpm-name-ruyi",
+      "target": "hl-p-21",
+      "predicate": "互文",
+      "inference": true,
+      "note": "承宠漂零 ↔ 香菱学诗"
+    },
+    {
+      "source": "hl-p-24",
+      "target": "jpm-tune-shanpoyang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "冷月葬花魂 ↔ 山坡羊幽怨"
+    },
+    {
+      "source": "jpm-tune-shanpoyang",
+      "target": "hl-p-24",
+      "predicate": "互文",
+      "inference": true,
+      "note": "曲词幽冷 ↔ 凹晶联句"
+    },
+    {
+      "source": "hl-p-17",
+      "target": "xyj-place-pingding",
+      "predicate": "互文",
+      "inference": true,
+      "note": "晚韶华镜里功名 ↔ 金银名相"
+    },
+    {
+      "source": "xyj-place-pingding",
+      "target": "hl-p-17",
+      "predicate": "互文",
+      "inference": true,
+      "note": "财货羁绊 ↔ 虚名晚景"
+    },
+    {
+      "source": "hl-p-20",
+      "target": "jpm-tune-baojuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "虚花悟出家 ↔ 宝卷因果"
+    },
+    {
+      "source": "jpm-tune-baojuan",
+      "target": "hl-p-20",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色空散尽 ↔ 惜春勘破"
+    },
+    {
+      "source": "hl-p-09",
+      "target": "xyj-dan-jingubang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "聪明累机关 ↔ 金箍棒收放"
+    },
+    {
+      "source": "xyj-dan-jingubang",
+      "target": "hl-p-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心力收放 ↔ 算尽太聪明"
+    },
+    {
+      "source": "hl-j-01",
+      "target": "xyj-dan-chanv",
+      "predicate": "互文",
+      "inference": true,
+      "note": "黛玉判咏絮 ↔ 姹女真汞"
+    },
+    {
+      "source": "xyj-dan-chanv",
+      "target": "hl-j-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "盘丝消耗 ↔ 玉带林中挂"
+    },
+    {
+      "source": "hl-p-08",
+      "target": "xyj-dan-kanli",
+      "predicate": "互文",
+      "inference": true,
+      "note": "终身误金玉 ↔ 坎离既济"
+    },
+    {
+      "source": "xyj-dan-kanli",
+      "target": "hl-p-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "水火相济 ↔ 金玉木石"
+    },
+    {
+      "source": "hl-j-02",
+      "target": "xyj-dan-jingu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金簪雪里埋 ↔ 紧箍定心"
+    },
+    {
+      "source": "xyj-dan-jingu",
+      "target": "hl-j-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "戒律收心 ↔ 金锁束缚"
+    },
+    {
+      "source": "hl-s-luohua",
+      "target": "xyj-place-pansidong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "落花飘零 ↔ 盘丝色陷"
+    },
+    {
+      "source": "xyj-place-pansidong",
+      "target": "hl-s-luohua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "丝缠元阳 ↔ 青春消亡"
+    },
+    {
+      "source": "hl-s-furong",
+      "target": "xyj-place-jisaiguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芙蓉诔枢纽 ↔ 扫塔辨冤"
+    },
+    {
+      "source": "xyj-place-jisaiguo",
+      "target": "hl-s-furong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "祭塔雪冤 ↔ 芙蓉花神"
+    },
+    {
+      "source": "hl-p-23",
+      "target": "jpm-tune-pipa",
+      "predicate": "互文",
+      "inference": true,
+      "note": "咏菊秋心 ↔ 琵琶幽怨"
+    },
+    {
+      "source": "jpm-tune-pipa",
+      "target": "hl-p-23",
+      "predicate": "互文",
+      "inference": true,
+      "note": "筵席画外音 ↔ 菊花夺魁"
+    },
+    {
+      "source": "hl-p-10",
+      "target": "xyj-place-liusha",
+      "predicate": "互文",
+      "inference": true,
+      "note": "秋窗风雨 ↔ 流沙弱水"
+    },
+    {
+      "source": "xyj-place-liusha",
+      "target": "hl-p-10",
+      "predicate": "互文",
+      "inference": true,
+      "note": "鹅毛不浮 ↔ 潇湘秋夜"
+    },
+    {
+      "source": "hl-p-16",
+      "target": "xyj-verse-xinjing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "世外仙姝过洁 ↔ 心经修心"
+    },
+    {
+      "source": "xyj-verse-xinjing",
+      "target": "hl-p-16",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色空证道 ↔ 妙玉孤高终败"
+    },
+    {
+      "source": "hl-j-03",
+      "target": "xyj-place-lingshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "宫闱虎兕 ↔ 灵山证果"
+    },
+    {
+      "source": "xyj-place-lingshan",
+      "target": "hl-j-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "大雷音终点 ↔ 盛宠忽逝"
+    },
+    {
+      "source": "hl-f-07",
+      "target": "jpm-obj-se",
+      "predicate": "互文",
+      "inference": true,
+      "note": "荼蘼花事了 ↔ 色刮骨刀"
+    },
+    {
+      "source": "jpm-obj-se",
+      "target": "hl-f-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "四贪之色 ↔ 韶华胜极"
+    },
+    {
+      "source": "hl-p-01",
+      "target": "xyj-dan-renshenguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "葬花泪尽 ↔ 草还丹"
+    },
+    {
+      "source": "xyj-dan-renshenguo",
+      "target": "hl-p-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "还丹灵根 ↔ 质本洁来还洁去"
+    },
+    {
+      "source": "hl-j-13",
+      "target": "xyj-dan-yinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "晴雯夭逝 ↔ 圣婴火性"
+    },
+    {
+      "source": "xyj-dan-yinger",
+      "target": "hl-j-13",
+      "predicate": "互文",
+      "inference": true,
+      "note": "婴儿真火 ↔ 风流灵巧招怨"
+    },
+    {
+      "source": "hl-j-06",
+      "target": "xyj-place-lingtai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "妙玉孤高 ↔ 灵台修心"
+    },
+    {
+      "source": "xyj-place-lingtai",
+      "target": "hl-j-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "方寸山起点 ↔ 过洁终污"
+    },
+    {
+      "source": "hl-p-11",
+      "target": "xyj-poem-c100",
+      "predicate": "互文",
+      "inference": true,
+      "note": "恨无常盛宠 ↔ 五圣收束"
+    },
+    {
+      "source": "xyj-poem-c100",
+      "target": "hl-p-11",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五行色空 ↔ 恩宠无常"
+    },
+    {
+      "source": "hl-p-15",
+      "target": "jpm-obj-jiu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "乐中悲好梦 ↔ 酒筵暗蚀"
+    },
+    {
+      "source": "jpm-obj-jiu",
+      "target": "hl-p-15",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无日不宴 ↔ 湘云漂泊"
+    },
+    {
+      "source": "hl-j-12",
+      "target": "jpm-obj-guancai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "可卿情孽丧仪 ↔ 棺木盛衰"
+    },
+    {
+      "source": "jpm-obj-guancai",
+      "target": "hl-j-12",
+      "predicate": "互文",
+      "inference": true,
+      "note": "极奢冥器 ↔ 情海宿孽"
+    },
+    {
+      "source": "hl-p-13",
+      "target": "xyj-dan-huangpo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "留余庆得救 ↔ 黄婆调和"
+    },
+    {
+      "source": "xyj-dan-huangpo",
+      "target": "hl-p-13",
+      "predicate": "互文",
+      "inference": true,
+      "note": "脾土调和 ↔ 阴功济困"
+    },
+    {
+      "source": "hl-j-04",
+      "target": "jpm-name-pinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "探春远嫁分骨 ↔ 瓶碎聚散"
+    },
+    {
+      "source": "jpm-name-pinger",
+      "target": "hl-j-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶满则倾 ↔ 千里东风"
+    },
+    {
+      "source": "hl-f-08",
+      "target": "xyj-place-zimuhe",
+      "predicate": "互文",
+      "inference": true,
+      "note": "并蒂夭折 ↔ 子母河阴阳错乱"
+    },
+    {
+      "source": "xyj-place-zimuhe",
+      "target": "hl-f-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "情关损元阳 ↔ 连理签"
+    },
+    {
+      "source": "hl-p-14",
+      "target": "xyj-dan-yima",
+      "predicate": "互文",
+      "inference": true,
+      "note": "柳絮飘泊 ↔ 意马难驭"
+    },
+    {
+      "source": "xyj-dan-yima",
+      "target": "hl-p-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "白龙马意念 ↔ 咏絮命运"
+    },
+    {
+      "source": "hl-j-07",
+      "target": "xyj-place-wudidong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "迎春中山狼 ↔ 无底洞色陷"
+    },
+    {
+      "source": "xyj-place-wudidong",
+      "target": "hl-j-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "欲壑无底 ↔ 误嫁中山狼"
+    },
+    {
+      "source": "hl-j-05",
+      "target": "jpm-tune-yuanxiao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "湘云乐中悲 ↔ 元宵乐极"
+    },
+    {
+      "source": "jpm-tune-yuanxiao",
+      "target": "hl-j-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "极盛灯宵 ↔ 好梦易醒"
+    },
+    {
+      "source": "hl-j-10",
+      "target": "jpm-obj-xueshizi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "巧姐势败幼弱 ↔ 雪狮子扑婴"
+    },
+    {
+      "source": "jpm-obj-xueshizi",
+      "target": "hl-j-10",
+      "predicate": "互文",
+      "inference": true,
+      "note": "官哥惊死 ↔ 势败休云贵"
+    },
+    {
+      "source": "hl-j-14",
+      "target": "xyj-place-huangfengling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "香菱飘泊 ↔ 黄风岭神风"
+    },
+    {
+      "source": "xyj-place-huangfengling",
+      "target": "hl-j-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "神风昏蔽 ↔ 副册根并荷花"
+    },
+    {
+      "source": "hl-p-12",
+      "target": "xyj-dan-erxin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "分骨肉 ↔ 二心搅乱"
+    },
+    {
+      "source": "xyj-dan-erxin",
+      "target": "hl-p-12",
+      "predicate": "互文",
+      "inference": true,
+      "note": "真假二心 ↔ 探春远嫁"
+    },
+    {
+      "source": "hl-p-18",
+      "target": "xyj-place-bopo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "好事终宿孽 ↔ 波月洞情移"
+    },
+    {
+      "source": "xyj-place-bopo",
+      "target": "hl-p-18",
+      "predicate": "互文",
+      "inference": true,
+      "note": "情移坠魔 ↔ 情海情天"
+    },
+    {
+      "source": "hl-p-32",
+      "target": "xyj-poem-c59",
+      "predicate": "互文",
+      "inference": true,
+      "note": "猴儿灯谜 ↔ 二心诗"
+    },
+    {
+      "source": "xyj-poem-c59",
+      "target": "hl-p-32",
+      "predicate": "互文",
+      "inference": true,
+      "note": "剪断二心 ↔ 红尘游戏猴谜"
+    },
+    {
+      "source": "hl-p-31",
+      "target": "xyj-poem-kaipian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "怀古盛衰 ↔ 混沌开篇"
+    },
+    {
+      "source": "xyj-poem-kaipian",
+      "target": "hl-p-31",
+      "predicate": "互文",
+      "inference": true,
+      "note": "未分天地 ↔ 十首怀古"
+    },
+    {
+      "source": "hl-f-01",
+      "target": "jpm-tune-jiwen",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芙蓉签莫怨东风 ↔ 祭文挽歌"
+    },
+    {
+      "source": "jpm-tune-jiwen",
+      "target": "hl-f-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶儿祭文 ↔ 芙蓉花签"
+    },
+    {
+      "source": "hl-j-11",
+      "target": "jpm-obj-yinzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "李纨晚景虚名 ↔ 白银聚散"
+    },
+    {
+      "source": "jpm-obj-yinzi",
+      "target": "hl-j-11",
+      "predicate": "互文",
+      "inference": true,
+      "note": "银散家败 ↔ 课子守寡"
+    },
+    {
+      "source": "hl-f-02",
+      "target": "jpm-obj-putaojia",
+      "predicate": "互文",
+      "inference": true,
+      "note": "牡丹艳冠群芳 ↔ 葡萄架纵欲"
+    },
+    {
+      "source": "jpm-obj-putaojia",
+      "target": "hl-f-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "极盛色场 ↔ 宝钗牡丹签"
+    },
+    {
+      "source": "hl-f-03",
+      "target": "xyj-dan-jinzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "竹篱茅舍自甘心 ↔ 金字压帖定心"
+    },
+    {
+      "source": "xyj-dan-jinzi",
+      "target": "hl-f-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "压帖收心 ↔ 梅花签守寡"
+    },
+    {
+      "source": "hl-f-04",
+      "target": "jpm-obj-piao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "杏花远嫁 ↔ 遗物流转"
+    },
+    {
+      "source": "jpm-obj-piao",
+      "target": "hl-f-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "人亡物在 ↔ 日边红杏"
+    },
+    {
+      "source": "hl-f-05",
+      "target": "xyj-dan-liuzei",
+      "predicate": "互文",
+      "inference": true,
+      "note": "湘云醉海棠 ↔ 六贼迷乱"
+    },
+    {
+      "source": "xyj-dan-liuzei",
+      "target": "hl-f-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "六根之贼 ↔ 香梦沉酣"
+    },
+    {
+      "source": "hl-f-06",
+      "target": "jpm-obj-husengyao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "桃花勾栏 ↔ 胡僧药纵欲"
+    },
+    {
+      "source": "jpm-obj-husengyao",
+      "target": "hl-f-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "催命春药 ↔ 桃红又是一年春"
+    },
+    {
+      "source": "hl-p-22",
+      "target": "xyj-dan-mumu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "白海棠秋姿 ↔ 木母生情"
+    },
+    {
+      "source": "xyj-dan-mumu",
+      "target": "hl-p-22",
+      "predicate": "互文",
+      "inference": true,
+      "note": "木性易欲 ↔ 海棠诗社"
+    },
+    {
+      "source": "hl-p-27",
+      "target": "xyj-dan-qianhong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五美命薄 ↔ 铅汞姹女"
+    },
+    {
+      "source": "xyj-dan-qianhong",
+      "target": "hl-p-27",
+      "predicate": "互文",
+      "inference": true,
+      "note": "真汞消耗 ↔ 命薄如雪"
+    },
+    {
+      "source": "hl-p-28",
+      "target": "xyj-dan-longhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "红梅换骨丹药 ↔ 龙虎丹"
+    },
+    {
+      "source": "xyj-dan-longhu",
+      "target": "hl-p-28",
+      "predicate": "互文",
+      "inference": true,
+      "note": "降龙伏虎 ↔ 咏红梅移真骨"
+    },
+    {
+      "source": "hl-p-29",
+      "target": "xyj-verse-huiqian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "乞梅入世离尘 ↔ 灵根育孕"
+    },
+    {
+      "source": "xyj-verse-huiqian",
+      "target": "hl-p-29",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灵根 ↔ 佛院苔乞梅"
+    },
+    {
+      "source": "hl-p-33",
+      "target": "xyj-dan-baguelu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "炮竹化灰谶 ↔ 八卦炉火"
+    },
+    {
+      "source": "xyj-dan-baguelu",
+      "target": "hl-p-33",
+      "predicate": "互文",
+      "inference": true,
+      "note": "炼魔炉火 ↔ 上元灯谜一响而散"
+    },
+    {
+      "source": "hl-p-30",
+      "target": "xyj-place-xieyue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "桃花伤悼泪尽 ↔ 斜月三星心"
+    },
+    {
+      "source": "xyj-place-xieyue",
+      "target": "hl-p-30",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心字情关 ↔ 桃花社古风"
+    },
+    {
+      "source": "hl-s-zhu",
+      "target": "xyj-place-xiaoleiyin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "潇湘竹孤高 ↔ 小雷音假佛"
+    },
+    {
+      "source": "xyj-place-xiaoleiyin",
+      "target": "hl-s-zhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "认假为真 ↔ 湘妃竹泪"
+    },
+    {
+      "source": "jpm-name-guangeer",
+      "target": "xyj-place-bikou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "官哥夭折 ↔ 比丘国戕婴"
+    },
+    {
+      "source": "xyj-place-bikou",
+      "target": "jpm-name-guangeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "小儿心肝药引 ↔ 求官之望成空"
+    },
+    {
+      "source": "jpm-tune-jiusecaiqi",
+      "target": "xyj-dan-wuxing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "酒色财气四贪 ↔ 五行归位"
+    },
+    {
+      "source": "xyj-dan-wuxing",
+      "target": "jpm-tune-jiusecaiqi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五行攒簇 ↔ 四贪词开篇"
+    },
+    {
+      "source": "jpm-name-xiaogeer",
+      "target": "xyj-poem-c58",
+      "predicate": "互文",
+      "inference": true,
+      "note": "孝哥出家偿业 ↔ 婴儿结圣胎"
+    },
+    {
+      "source": "xyj-poem-c58",
+      "target": "jpm-name-xiaogeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "圣胎 ↔ 业债以出家了结"
+    },
+    {
+      "source": "jpm-name-ximenqing",
+      "target": "xyj-place-shituoling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "西门反讽之庆 ↔ 狮驼岭最险魔考"
+    },
+    {
+      "source": "xyj-place-shituoling",
+      "target": "jpm-name-ximenqing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "三魔并峙 ↔ 纵欲暴亡"
+    },
+    {
+      "source": "jpm-name-huazixu",
+      "target": "xyj-poem-c14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "子虚乌有 ↔ 佛即心兮"
+    },
+    {
+      "source": "xyj-poem-c14",
+      "target": "jpm-name-huazixu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心即佛 ↔ 镜花子虚"
+    },
+    {
+      "source": "jpm-name-chenjingji",
+      "target": "hl-p-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "经济反讽败家 ↔ 飞鸟各投林"
+    },
+    {
+      "source": "hl-p-07",
+      "target": "jpm-name-chenjingji",
+      "predicate": "互文",
+      "inference": true,
+      "note": "白茫茫真干净 ↔ 内部溃烂"
+    },
+    {
+      "source": "jpm-name-wudianen",
+      "target": "hl-p-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无点恩反噬 ↔ 聪明累机关"
+    },
+    {
+      "source": "hl-p-09",
+      "target": "jpm-name-wudianen",
+      "predicate": "互文",
+      "inference": true,
+      "note": "算尽太聪明 ↔ 恩将仇报"
+    },
+    {
+      "source": "jpm-obj-zanzi",
+      "target": "hl-s-bing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "簪钗流转 ↔ 冷香晶莹"
+    },
+    {
+      "source": "hl-s-bing",
+      "target": "jpm-obj-zanzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "宝钗冷香 ↔ 金簪易主"
+    },
+    {
+      "source": "jpm-name-buzhidao",
+      "target": "xyj-poem-wuzizhenjing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "不知道转瞬成空 ↔ 无字真经"
+    },
+    {
+      "source": "xyj-poem-wuzizhenjing",
+      "target": "jpm-name-buzhidao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色空不二 ↔ 卜志道早亡"
+    },
+    {
+      "source": "jpm-name-changzhijie",
+      "target": "hl-p-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "常时借穷帮闲 ↔ 聪明累机关"
+    },
+    {
+      "source": "hl-p-09",
+      "target": "jpm-name-changzhijie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "算尽太聪明 ↔ 依附借贷"
+    },
+    {
+      "source": "jpm-name-handaoguo",
+      "target": "xyj-place-wudidong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "汉盗纵妻 ↔ 无底洞色陷"
+    },
+    {
+      "source": "xyj-place-wudidong",
+      "target": "jpm-name-handaoguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "欲壑无底 ↔ 憨道国牟利"
+    },
+    {
+      "source": "jpm-name-lijiaoer",
+      "target": "hl-p-30",
+      "predicate": "互文",
+      "inference": true,
+      "note": "勾栏娇出 ↔ 桃花行泪尽"
+    },
+    {
+      "source": "hl-p-30",
+      "target": "jpm-name-lijiaoer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "花飞人倦 ↔ 来处即归院"
+    },
+    {
+      "source": "jpm-name-mengyulou",
+      "target": "hl-p-17",
+      "predicate": "互文",
+      "inference": true,
+      "note": "玉楼虚设善终 ↔ 晚韶华虚名"
+    },
+    {
+      "source": "hl-p-17",
+      "target": "jpm-name-mengyulou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "镜里功名 ↔ 富贵如楼易主"
+    },
+    {
+      "source": "jpm-name-songhuilian",
+      "target": "hl-j-13",
+      "predicate": "互文",
+      "inference": true,
+      "note": "惠莲自缢 ↔ 晴雯夭逝"
+    },
+    {
+      "source": "hl-j-13",
+      "target": "jpm-name-songhuilian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "风流灵巧招怨 ↔ 命贱可怜"
+    },
+    {
+      "source": "jpm-name-wangliuer",
+      "target": "xyj-place-pansidong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "溜儿逢迎 ↔ 盘丝色陷"
+    },
+    {
+      "source": "xyj-place-pansidong",
+      "target": "jpm-name-wangliuer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "丝缠元阳 ↔ 以色事人"
+    },
+    {
+      "source": "jpm-name-wuyueniang",
+      "target": "xyj-place-lingtai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无月暗室 ↔ 灵台修心"
+    },
+    {
+      "source": "xyj-place-lingtai",
+      "target": "jpm-name-wuyueniang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "方寸山起点 ↔ 正室暗弱守不住家"
+    },
+    {
+      "source": "jpm-obj-guanmian",
+      "target": "xyj-poem-c100",
+      "predicate": "互文",
+      "inference": true,
+      "note": "冠冕皮囊粪土 ↔ 五圣收束"
+    },
+    {
+      "source": "xyj-poem-c100",
+      "target": "jpm-obj-guanmian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五行色空 ↔ 骷髅败絮"
+    },
+    {
+      "source": "jpm-obj-hanjin",
+      "target": "hl-p-18",
+      "predicate": "互文",
+      "inference": true,
+      "note": "汗巾私情信物 ↔ 好事终宿孽"
+    },
+    {
+      "source": "hl-p-18",
+      "target": "jpm-obj-hanjin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "情海情天 ↔ 逾墙信物"
+    },
+    {
+      "source": "jpm-name-xiexida",
+      "target": "xyj-dan-erxin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "些须大虚张 ↔ 二心搅乱"
+    },
+    {
+      "source": "xyj-dan-erxin",
+      "target": "jpm-name-xiexida",
+      "predicate": "互文",
+      "inference": true,
+      "note": "真假二心 ↔ 帮闲虚有其表"
+    },
+    {
+      "source": "jpm-name-yingbojue",
+      "target": "xyj-dan-liuzei",
+      "predicate": "互文",
+      "inference": true,
+      "note": "应白嚼白吃 ↔ 六贼六根"
+    },
+    {
+      "source": "xyj-dan-liuzei",
+      "target": "jpm-name-yingbojue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "斩六贼 ↔ 头号帮闲人走茶凉"
+    },
+    {
+      "source": "jpm-obj-pinger-cai",
+      "target": "xyj-place-pingding",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶儿携财入府 ↔ 平顶山金银名相"
+    },
+    {
+      "source": "xyj-place-pingding",
+      "target": "jpm-obj-pinger-cai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "财货羁绊 ↔ 暴涨注入"
+    },
+    {
+      "source": "jpm-tune-jisheng",
+      "target": "hl-j-10",
+      "predicate": "互文",
+      "inference": true,
+      "note": "寄生草攀附 ↔ 巧姐势败依附"
+    },
+    {
+      "source": "hl-j-10",
+      "target": "jpm-tune-jisheng",
+      "predicate": "互文",
+      "inference": true,
+      "note": "势败休云贵 ↔ 依附随主荣枯"
+    },
+    {
+      "source": "xyj-dan-chanv",
+      "target": "jpm-obj-se",
+      "predicate": "互文",
+      "inference": true,
+      "note": "姹女真汞 ↔ 四贪之色"
+    },
+    {
+      "source": "jpm-obj-se",
+      "target": "xyj-dan-chanv",
+      "predicate": "互文",
+      "inference": true,
+      "note": "刮骨钢刀 ↔ 盘丝消耗元阳"
+    },
+    {
+      "source": "xyj-place-lingshan",
+      "target": "jpm-tune-baojuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灵山证果 ↔ 宝卷因果"
+    },
+    {
+      "source": "jpm-tune-baojuan",
+      "target": "xyj-place-lingshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色空散尽 ↔ 大雷音终点"
+    },
+    {
+      "source": "jpm-obj-cai",
+      "target": "hl-env-daguanyuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "财夺命绳索 ↔ 大观园极盛容器"
+    },
+    {
+      "source": "hl-env-daguanyuan",
+      "target": "jpm-obj-cai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "青春乌托邦 ↔ 堆金积玉终瓦砾"
+    },
+    {
+      "source": "xyj-place-huoyanshan",
+      "target": "hl-s-bing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "火焰山业火 ↔ 冷香晶莹"
+    },
+    {
+      "source": "hl-s-bing",
+      "target": "xyj-place-huoyanshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "宝钗冷香 ↔ 无明业火"
+    },
+    {
+      "source": "xyj-dan-jingu",
+      "target": "jpm-obj-husengyao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "紧箍定心 ↔ 胡僧药纵欲"
+    },
+    {
+      "source": "jpm-obj-husengyao",
+      "target": "xyj-dan-jingu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "催命春药 ↔ 戒律收心"
+    },
+    {
+      "source": "xyj-place-liangjie",
+      "target": "jpm-name-mengyulou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "两界分离关 ↔ 孟玉楼改嫁善终"
+    },
+    {
+      "source": "jpm-name-mengyulou",
+      "target": "xyj-place-liangjie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "富贵易主 ↔ 凡圣过关"
+    },
+    {
+      "source": "jpm-name-buzhidao",
+      "target": "xyj-dan-yima",
+      "predicate": "互文",
+      "inference": true,
+      "note": "不知「道」 ↔ 意马不拴"
+    },
+    {
+      "source": "xyj-dan-yima",
+      "target": "jpm-name-buzhidao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "意马不拴 ↔ 不知「道」"
+    },
+    {
+      "source": "jpm-name-changzhijie",
+      "target": "xyj-dan-kanli",
+      "predicate": "互文",
+      "inference": true,
+      "note": "穷帮闲无时节 ↔ 坎离交媾有时"
+    },
+    {
+      "source": "xyj-dan-kanli",
+      "target": "jpm-name-changzhijie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "坎离交媾有时 ↔ 穷帮闲无时节"
+    },
+    {
+      "source": "jpm-name-chenjingji",
+      "target": "xyj-dan-xinyuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "经济无心 ↔ 心猿不定"
+    },
+    {
+      "source": "xyj-dan-xinyuan",
+      "target": "jpm-name-chenjingji",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心猿不定 ↔ 经济无心"
+    },
+    {
+      "source": "jpm-name-chunmei",
+      "target": "xyj-dan-qianhong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "春尽梅残 ↔ 铅汞交媾"
+    },
+    {
+      "source": "xyj-dan-qianhong",
+      "target": "jpm-name-chunmei",
+      "predicate": "互文",
+      "inference": true,
+      "note": "铅汞交媾 ↔ 春尽梅残"
+    },
+    {
+      "source": "jpm-name-guangeer",
+      "target": "xyj-dan-renshenguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "官哥夭折 ↔ 人参果长生"
+    },
+    {
+      "source": "xyj-dan-renshenguo",
+      "target": "jpm-name-guangeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "人参果长生 ↔ 官哥夭折"
+    },
+    {
+      "source": "jpm-name-handaoguo",
+      "target": "xyj-dan-jinzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "韩「道」国无道 ↔ 金公"
+    },
+    {
+      "source": "xyj-dan-jinzi",
+      "target": "jpm-name-handaoguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金公 ↔ 韩「道」国无道"
+    },
+    {
+      "source": "jpm-name-huazixu",
+      "target": "xyj-place-huangfengling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "虚花一场 ↔ 黄风迷目"
+    },
+    {
+      "source": "xyj-place-huangfengling",
+      "target": "jpm-name-huazixu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "黄风迷目 ↔ 虚花一场"
+    },
+    {
+      "source": "jpm-name-jinlian",
+      "target": "xyj-dan-huangpo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色中金莲 ↔ 黄婆媒合"
+    },
+    {
+      "source": "xyj-dan-huangpo",
+      "target": "jpm-name-jinlian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "黄婆媒合 ↔ 色中金莲"
+    },
+    {
+      "source": "jpm-name-lijiaoer",
+      "target": "xyj-dan-mumu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "院籍李娇 ↔ 木母"
+    },
+    {
+      "source": "xyj-dan-mumu",
+      "target": "jpm-name-lijiaoer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "木母 ↔ 院籍李娇"
+    },
+    {
+      "source": "jpm-name-pinger",
+      "target": "xyj-dan-yinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶中儿夭 ↔ 婴儿未结"
+    },
+    {
+      "source": "xyj-dan-yinger",
+      "target": "jpm-name-pinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "婴儿未结 ↔ 瓶中儿夭"
+    },
+    {
+      "source": "jpm-name-ruyi",
+      "target": "xyj-place-jingjieling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "如意名实相违 ↔ 荆棘岭空谈"
+    },
+    {
+      "source": "xyj-place-jingjieling",
+      "target": "jpm-name-ruyi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "荆棘岭空谈 ↔ 如意名实相违"
+    },
+    {
+      "source": "jpm-name-songhuilian",
+      "target": "xyj-place-xieyue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "惠莲心死 ↔ 斜月心字"
+    },
+    {
+      "source": "xyj-place-xieyue",
+      "target": "jpm-name-songhuilian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "斜月心字 ↔ 惠莲心死"
+    },
+    {
+      "source": "jpm-name-sunxuee",
+      "target": "xyj-dan-jindan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "雪娥易消 ↔ 金丹火候"
+    },
+    {
+      "source": "xyj-dan-jindan",
+      "target": "jpm-name-sunxuee",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金丹火候 ↔ 雪娥易消"
+    },
+    {
+      "source": "jpm-obj-hanjin",
+      "target": "xyj-place-bopo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "汗巾私情 ↔ 波月情移"
+    },
+    {
+      "source": "xyj-place-bopo",
+      "target": "jpm-obj-hanjin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "波月情移 ↔ 汗巾私情"
+    },
+    {
+      "source": "jpm-obj-honghua",
+      "target": "xyj-place-zimuhe",
+      "predicate": "互文",
+      "inference": true,
+      "note": "红丸催命 ↔ 子母河错乱"
+    },
+    {
+      "source": "xyj-place-zimuhe",
+      "target": "jpm-obj-honghua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "子母河错乱 ↔ 红丸催命"
+    },
+    {
+      "source": "jpm-obj-guancai",
+      "target": "xyj-place-xiaoleiyin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "棺木丧仪 ↔ 小雷音假佛"
+    },
+    {
+      "source": "xyj-place-xiaoleiyin",
+      "target": "jpm-obj-guancai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "小雷音假佛 ↔ 棺木丧仪"
+    },
+    {
+      "source": "hl-p-16",
+      "target": "jpm-obj-guanmian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "虚名利 ↔ 贯朽粟红"
+    },
+    {
+      "source": "jpm-obj-guanmian",
+      "target": "hl-p-16",
+      "predicate": "互文",
+      "inference": true,
+      "note": "贯朽粟红 ↔ 虚名利"
+    },
+    {
+      "source": "hl-s-zhu",
+      "target": "jpm-tune-pipa",
+      "predicate": "互文",
+      "inference": true,
+      "note": "湘妃竹泪 ↔ 盲女琵琶"
+    },
+    {
+      "source": "jpm-tune-pipa",
+      "target": "hl-s-zhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "盲女琵琶 ↔ 湘妃竹泪"
+    },
+    {
+      "source": "hl-p-06",
+      "target": "jpm-obj-jingzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "姽婳幻战 ↔ 镜花水月"
+    },
+    {
+      "source": "jpm-obj-jingzi",
+      "target": "hl-p-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "镜花水月 ↔ 姽婳幻战"
+    },
+    {
+      "source": "hl-f-02",
+      "target": "xyj-place-wuzhuangguan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "牡丹极艳 ↔ 五庄观长生园"
+    },
+    {
+      "source": "xyj-place-wuzhuangguan",
+      "target": "hl-f-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五庄观长生园 ↔ 牡丹极艳"
+    },
+    {
+      "source": "jpm-name-wudianen",
+      "target": "xyj-dan-jingubang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "无点恩无情 ↔ 金箍棒定心"
+    },
+    {
+      "source": "xyj-dan-jingubang",
+      "target": "jpm-name-wudianen",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金箍棒定心 ↔ 无点恩无情"
+    },
+    {
+      "source": "jpm-obj-deng",
+      "target": "xyj-place-jisaiguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "元宵灯极盛 ↔ 祭赛国扫塔"
+    },
+    {
+      "source": "xyj-place-jisaiguo",
+      "target": "jpm-obj-deng",
+      "predicate": "互文",
+      "inference": true,
+      "note": "祭赛国扫塔 ↔ 元宵灯极盛"
+    },
+    {
+      "source": "jpm-obj-hongpao",
+      "target": "xyj-dan-longhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "僭服蟒袍 ↔ 降龙伏虎"
+    },
+    {
+      "source": "xyj-dan-longhu",
+      "target": "jpm-obj-hongpao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "降龙伏虎 ↔ 僭服蟒袍"
+    },
+    {
+      "source": "jpm-obj-piao",
+      "target": "xyj-place-liusha",
+      "predicate": "互文",
+      "inference": true,
+      "note": "皮袄遗物争夺 ↔ 流沙收土"
+    },
+    {
+      "source": "xyj-place-liusha",
+      "target": "jpm-obj-piao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "流沙收土 ↔ 皮袄遗物争夺"
+    },
+    {
+      "source": "jpm-obj-yinzi",
+      "target": "xyj-poem-kaipian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "银子聚散 ↔ 混沌未分"
+    },
+    {
+      "source": "xyj-poem-kaipian",
+      "target": "jpm-obj-yinzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "混沌未分 ↔ 银子聚散"
+    },
+    {
+      "source": "jpm-obj-zanzi",
+      "target": "xyj-verse-huiqian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "簪钗流转 ↔ 灵根心性"
+    },
+    {
+      "source": "xyj-verse-huiqian",
+      "target": "jpm-obj-zanzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灵根心性 ↔ 簪钗流转"
+    },
+    {
+      "source": "jpm-tune-jiwen",
+      "target": "xyj-poem-c59",
+      "predicate": "互文",
+      "inference": true,
+      "note": "祭文情假 ↔ 剪断二心"
+    },
+    {
+      "source": "xyj-poem-c59",
+      "target": "jpm-tune-jiwen",
+      "predicate": "互文",
+      "inference": true,
+      "note": "剪断二心 ↔ 祭文情假"
+    },
+    {
+      "source": "hl-p-14",
+      "target": "jpm-obj-putaojia",
+      "predicate": "互文",
+      "inference": true,
+      "note": "柳絮飘泊 ↔ 葡萄架纵欲"
+    },
+    {
+      "source": "jpm-obj-putaojia",
+      "target": "hl-p-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "葡萄架纵欲 ↔ 柳絮飘泊"
+    },
+    {
+      "source": "hl-p-26",
+      "target": "jpm-tune-yuanxiao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芦雪寒联 ↔ 元宵乐极哀生"
+    },
+    {
+      "source": "jpm-tune-yuanxiao",
+      "target": "hl-p-26",
+      "predicate": "互文",
+      "inference": true,
+      "note": "元宵乐极哀生 ↔ 芦雪寒联"
+    },
+    {
+      "source": "hl-p-28",
+      "target": "jpm-tune-jisheng",
+      "predicate": "互文",
+      "inference": true,
+      "note": "咏红梅换骨 ↔ 寄生草依附"
+    },
+    {
+      "source": "jpm-tune-jisheng",
+      "target": "hl-p-28",
+      "predicate": "互文",
+      "inference": true,
+      "note": "寄生草依附 ↔ 咏红梅换骨"
+    },
+    {
+      "source": "jpm-tune-shanpoyang",
+      "target": "xyj-dan-baguelu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "山坡羊幽怨 ↔ 八卦炉火炼"
+    },
+    {
+      "source": "xyj-dan-baguelu",
+      "target": "jpm-tune-shanpoyang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "八卦炉火炼 ↔ 山坡羊幽怨"
+    },
+    {
+      "source": "xyj-place-bikou",
+      "target": "hl-f-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "比丘国戕婴 ↔ 荼蘼花事了"
+    },
+    {
+      "source": "hl-f-07",
+      "target": "xyj-place-bikou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "荼蘼花事了 ↔ 比丘国戕婴"
+    },
+    {
+      "source": "hl-j-11",
+      "target": "xyj-dan-wuxing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "李纨土德守节 ↔ 五行配属"
+    },
+    {
+      "source": "xyj-dan-wuxing",
+      "target": "hl-j-11",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五行配属 ↔ 李纨土德守节"
+    },
+    {
+      "source": "hl-p-29",
+      "target": "jpm-name-wuyueniang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "乞梅离尘 ↔ 月娘守节"
+    },
+    {
+      "source": "jpm-name-wuyueniang",
+      "target": "hl-p-29",
+      "predicate": "互文",
+      "inference": true,
+      "note": "月娘守节 ↔ 乞梅离尘"
+    },
+    {
+      "source": "hl-p-32",
+      "target": "jpm-name-xiexida",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灯谜游戏 ↔ 些须大虚张"
+    },
+    {
+      "source": "jpm-name-xiexida",
+      "target": "hl-p-32",
+      "predicate": "互文",
+      "inference": true,
+      "note": "些须大虚张 ↔ 灯谜游戏"
+    },
+    {
+      "source": "hl-p-34",
+      "target": "jpm-name-yingbojue",
+      "predicate": "互文",
+      "inference": true,
+      "note": "香菱学诗入魔 ↔ 应白嚼口舌"
+    },
+    {
+      "source": "jpm-name-yingbojue",
+      "target": "hl-p-34",
+      "predicate": "互文",
+      "inference": true,
+      "note": "应白嚼口舌 ↔ 香菱学诗入魔"
+    },
+    {
+      "source": "hl-s-shuini",
+      "target": "jpm-obj-jiu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "水与泥清浊 ↔ 酒为四气之首"
+    },
+    {
+      "source": "jpm-obj-jiu",
+      "target": "hl-s-shuini",
+      "predicate": "互文",
+      "inference": true,
+      "note": "酒为四气之首 ↔ 水与泥清浊"
+    },
+    {
+      "source": "hl-p-03",
+      "target": "xyj-place-shituoling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "枉凝眉虚妄 ↔ 狮驼岭最险"
+    },
+    {
+      "source": "xyj-place-shituoling",
+      "target": "hl-p-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "狮驼岭最险 ↔ 枉凝眉虚妄"
+    },
+    {
+      "source": "hl-p-04",
+      "target": "xyj-place-xiliang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "螃蟹讽喻 ↔ 西梁女国情关"
+    },
+    {
+      "source": "xyj-place-xiliang",
+      "target": "hl-p-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "西梁女国情关 ↔ 螃蟹讽喻"
+    },
+    {
+      "source": "hl-p-19",
+      "target": "xyj-poem-c14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "喜冤家反噬 ↔ 心猿归正"
+    },
+    {
+      "source": "xyj-poem-c14",
+      "target": "hl-p-19",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心猿归正 ↔ 喜冤家反噬"
+    },
+    {
+      "source": "hl-s-meihua",
+      "target": "xyj-poem-c58",
+      "predicate": "互文",
+      "inference": true,
+      "note": "梅花清寒 ↔ 二心搅乱"
+    },
+    {
+      "source": "xyj-poem-c58",
+      "target": "hl-s-meihua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "二心搅乱 ↔ 梅花清寒"
+    },
+    {
+      "source": "hl-f-06",
+      "target": "xyj-place-tongtianhe",
+      "predicate": "互文",
+      "inference": true,
+      "note": "桃花花签 ↔ 通天河流水"
+    },
+    {
+      "source": "xyj-place-tongtianhe",
+      "target": "hl-f-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "通天河流水 ↔ 桃花花签"
+    },
+    {
+      "source": "jpm-name-wangliuer",
+      "target": "hl-p-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "王六儿纵欲 ↔ 终身误"
+    },
+    {
+      "source": "hl-p-08",
+      "target": "jpm-name-wangliuer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "终身误 ↔ 王六儿纵欲"
+    },
+    {
+      "source": "jpm-name-xiaogeer",
+      "target": "hl-p-20",
+      "predicate": "互文",
+      "inference": true,
+      "note": "孝哥出家偿业 ↔ 虚花悟出家"
+    },
+    {
+      "source": "hl-p-20",
+      "target": "jpm-name-xiaogeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "虚花悟出家 ↔ 孝哥出家偿业"
+    },
+    {
+      "source": "jpm-name-ximenqing",
+      "target": "hl-p-11",
+      "predicate": "互文",
+      "inference": true,
+      "note": "反讽之庆 ↔ 恨无常"
+    },
+    {
+      "source": "hl-p-11",
+      "target": "jpm-name-ximenqing",
+      "predicate": "互文",
+      "inference": true,
+      "note": "恨无常 ↔ 反讽之庆"
+    },
+    {
+      "source": "jpm-obj-pinger-cai",
+      "target": "hl-j-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶儿之财暴涨 ↔ 元春宫闱盛宠"
+    },
+    {
+      "source": "hl-j-03",
+      "target": "jpm-obj-pinger-cai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "元春宫闱盛宠 ↔ 瓶儿之财暴涨"
+    },
+    {
+      "source": "jpm-obj-xie",
+      "target": "hl-s-luohua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "三寸金莲鞋 ↔ 落花柳絮"
+    },
+    {
+      "source": "hl-s-luohua",
+      "target": "jpm-obj-xie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "落花柳絮 ↔ 三寸金莲鞋"
+    },
+    {
+      "source": "jpm-obj-xueshizi",
+      "target": "hl-p-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "雪狮子扑婴 ↔ 葬花夭折"
+    },
+    {
+      "source": "hl-p-01",
+      "target": "jpm-obj-xueshizi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "葬花夭折 ↔ 雪狮子扑婴"
+    },
+    {
+      "source": "jpm-tune-jiusecaiqi",
+      "target": "hl-p-27",
+      "predicate": "互文",
+      "inference": true,
+      "note": "酒色财气 ↔ 五美吟命薄"
+    },
+    {
+      "source": "hl-p-27",
+      "target": "jpm-tune-jiusecaiqi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "五美吟命薄 ↔ 酒色财气"
+    },
+    {
+      "source": "hl-j-08",
+      "target": "xyj-place-lingtai",
+      "predicate": "互文",
+      "inference": true,
+      "note": "惜春出家 ↔ 灵台修心"
+    },
+    {
+      "source": "xyj-place-lingtai",
+      "target": "hl-j-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灵台修心 ↔ 惜春出家"
+    },
+    {
+      "source": "hl-f-01",
+      "target": "jpm-name-sunxuee",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芙蓉花签清冷 ↔ 雪娥易消"
+    },
+    {
+      "source": "jpm-name-sunxuee",
+      "target": "hl-f-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "雪娥易消 ↔ 芙蓉花签清冷"
+    },
+    {
+      "source": "hl-f-03",
+      "target": "xyj-dan-jindan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "梅花签自甘心 ↔ 金丹换骨"
+    },
+    {
+      "source": "xyj-dan-jindan",
+      "target": "hl-f-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金丹换骨 ↔ 梅花签自甘心"
+    },
+    {
+      "source": "hl-f-04",
+      "target": "jpm-name-lijiaoer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "杏花远嫁 ↔ 李娇儿归院"
+    },
+    {
+      "source": "jpm-name-lijiaoer",
+      "target": "hl-f-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "李娇儿归院 ↔ 杏花远嫁"
+    },
+    {
+      "source": "hl-f-05",
+      "target": "xyj-place-bopo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "海棠醉卧 ↔ 波月情移"
+    },
+    {
+      "source": "xyj-place-bopo",
+      "target": "hl-f-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "波月情移 ↔ 海棠醉卧"
+    },
+    {
+      "source": "hl-f-08",
+      "target": "jpm-name-pinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "并蒂难成 ↔ 瓶儿母子"
+    },
+    {
+      "source": "jpm-name-pinger",
+      "target": "hl-f-08",
+      "predicate": "互文",
+      "inference": true,
+      "note": "瓶儿母子 ↔ 并蒂难成"
+    },
+    {
+      "source": "hl-j-01",
+      "target": "xyj-dan-qianhong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "黛玉判词 ↔ 铅汞姹女"
+    },
+    {
+      "source": "xyj-dan-qianhong",
+      "target": "hl-j-01",
+      "predicate": "互文",
+      "inference": true,
+      "note": "铅汞姹女 ↔ 黛玉判词"
+    },
+    {
+      "source": "hl-j-02",
+      "target": "jpm-name-wuyueniang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "宝钗冷香守礼 ↔ 月娘正室"
+    },
+    {
+      "source": "jpm-name-wuyueniang",
+      "target": "hl-j-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "月娘正室 ↔ 宝钗冷香守礼"
+    },
+    {
+      "source": "hl-j-04",
+      "target": "xyj-dan-yima",
+      "predicate": "互文",
+      "inference": true,
+      "note": "探春远嫁飘泊 ↔ 意马难驭"
+    },
+    {
+      "source": "xyj-dan-yima",
+      "target": "hl-j-04",
+      "predicate": "互文",
+      "inference": true,
+      "note": "意马难驭 ↔ 探春远嫁飘泊"
+    },
+    {
+      "source": "hl-j-06",
+      "target": "jpm-name-xiaogeer",
+      "predicate": "互文",
+      "inference": true,
+      "note": "妙玉过洁出家 ↔ 孝哥出家偿业"
+    },
+    {
+      "source": "jpm-name-xiaogeer",
+      "target": "hl-j-06",
+      "predicate": "互文",
+      "inference": true,
+      "note": "孝哥出家偿业 ↔ 妙玉过洁出家"
+    },
+    {
+      "source": "hl-j-09",
+      "target": "xyj-dan-xinyuan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "熙凤凡鸟机关 ↔ 心猿不定"
+    },
+    {
+      "source": "xyj-dan-xinyuan",
+      "target": "hl-j-09",
+      "predicate": "互文",
+      "inference": true,
+      "note": "心猿不定 ↔ 熙凤凡鸟机关"
+    },
+    {
+      "source": "hl-j-05",
+      "target": "xyj-dan-longhu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "湘云英豪 ↔ 降龙伏虎"
+    },
+    {
+      "source": "xyj-dan-longhu",
+      "target": "hl-j-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "降龙伏虎 ↔ 湘云英豪"
+    },
+    {
+      "source": "hl-j-07",
+      "target": "jpm-obj-xie",
+      "predicate": "互文",
+      "inference": true,
+      "note": "迎春误嫁 ↔ 金莲绣鞋"
+    },
+    {
+      "source": "jpm-obj-xie",
+      "target": "hl-j-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金莲绣鞋 ↔ 迎春误嫁"
+    },
+    {
+      "source": "hl-j-12",
+      "target": "jpm-name-jinlian",
+      "predicate": "互文",
+      "inference": true,
+      "note": "可卿情孽 ↔ 金莲杀伐"
+    },
+    {
+      "source": "jpm-name-jinlian",
+      "target": "hl-j-12",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金莲杀伐 ↔ 可卿情孽"
+    },
+    {
+      "source": "hl-j-14",
+      "target": "xyj-dan-yinger",
+      "predicate": "互文",
+      "inference": true,
+      "note": "香菱根蒂 ↔ 婴儿火性"
+    },
+    {
+      "source": "xyj-dan-yinger",
+      "target": "hl-j-14",
+      "predicate": "互文",
+      "inference": true,
+      "note": "婴儿火性 ↔ 香菱根蒂"
+    },
+    {
+      "source": "hl-p-05",
+      "target": "xyj-dan-renshenguo",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芙蓉诔悼亡 ↔ 草还丹"
+    },
+    {
+      "source": "xyj-dan-renshenguo",
+      "target": "hl-p-05",
+      "predicate": "互文",
+      "inference": true,
+      "note": "草还丹 ↔ 芙蓉诔悼亡"
+    },
+    {
+      "source": "hl-p-10",
+      "target": "jpm-tune-shanpoyang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "秋窗风雨 ↔ 山坡羊幽怨"
+    },
+    {
+      "source": "jpm-tune-shanpoyang",
+      "target": "hl-p-10",
+      "predicate": "互文",
+      "inference": true,
+      "note": "山坡羊幽怨 ↔ 秋窗风雨"
+    },
+    {
+      "source": "hl-p-12",
+      "target": "jpm-name-mengyulou",
+      "predicate": "互文",
+      "inference": true,
+      "note": "分骨肉远嫁 ↔ 玉楼易主"
+    },
+    {
+      "source": "jpm-name-mengyulou",
+      "target": "hl-p-12",
+      "predicate": "互文",
+      "inference": true,
+      "note": "玉楼易主 ↔ 分骨肉远嫁"
+    },
+    {
+      "source": "hl-p-13",
+      "target": "xyj-place-lingshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "留余庆积德 ↔ 灵山证果"
+    },
+    {
+      "source": "xyj-place-lingshan",
+      "target": "hl-p-13",
+      "predicate": "互文",
+      "inference": true,
+      "note": "灵山证果 ↔ 留余庆积德"
+    },
+    {
+      "source": "hl-p-15",
+      "target": "jpm-tune-yuanxiao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "乐中悲好梦 ↔ 元宵乐极哀生"
+    },
+    {
+      "source": "jpm-tune-yuanxiao",
+      "target": "hl-p-15",
+      "predicate": "互文",
+      "inference": true,
+      "note": "元宵乐极哀生 ↔ 乐中悲好梦"
+    },
+    {
+      "source": "hl-p-21",
+      "target": "xyj-place-huangfengling",
+      "predicate": "互文",
+      "inference": true,
+      "note": "香菱咏月飘泊 ↔ 黄风迷目"
+    },
+    {
+      "source": "xyj-place-huangfengling",
+      "target": "hl-p-21",
+      "predicate": "互文",
+      "inference": true,
+      "note": "黄风迷目 ↔ 香菱咏月飘泊"
+    },
+    {
+      "source": "hl-p-22",
+      "target": "jpm-obj-se",
+      "predicate": "互文",
+      "inference": true,
+      "note": "白海棠诗社 ↔ 色刮骨刀"
+    },
+    {
+      "source": "jpm-obj-se",
+      "target": "hl-p-22",
+      "predicate": "互文",
+      "inference": true,
+      "note": "色刮骨刀 ↔ 白海棠诗社"
+    },
+    {
+      "source": "hl-p-23",
+      "target": "jpm-name-wuyueniang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "咏菊清淡 ↔ 月娘寡居"
+    },
+    {
+      "source": "jpm-name-wuyueniang",
+      "target": "hl-p-23",
+      "predicate": "互文",
+      "inference": true,
+      "note": "月娘寡居 ↔ 咏菊清淡"
+    },
+    {
+      "source": "hl-p-24",
+      "target": "xyj-place-liusha",
+      "predicate": "互文",
+      "inference": true,
+      "note": "寒塘鹤影 ↔ 流沙弱水"
+    },
+    {
+      "source": "xyj-place-liusha",
+      "target": "hl-p-24",
+      "predicate": "互文",
+      "inference": true,
+      "note": "流沙弱水 ↔ 寒塘鹤影"
+    },
+    {
+      "source": "hl-p-31",
+      "target": "jpm-tune-haohua",
+      "predicate": "互文",
+      "inference": true,
+      "note": "怀古盛衰 ↔ 豪华终灰"
+    },
+    {
+      "source": "jpm-tune-haohua",
+      "target": "hl-p-31",
+      "predicate": "互文",
+      "inference": true,
+      "note": "豪华终灰 ↔ 怀古盛衰"
+    },
+    {
+      "source": "hl-p-33",
+      "target": "xyj-dan-jingubang",
+      "predicate": "互文",
+      "inference": true,
+      "note": "炮竹化灰 ↔ 金箍棒收放"
+    },
+    {
+      "source": "xyj-dan-jingubang",
+      "target": "hl-p-33",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金箍棒收放 ↔ 炮竹化灰"
+    },
+    {
+      "source": "hl-s-furong",
+      "target": "xyj-dan-chanv",
+      "predicate": "互文",
+      "inference": true,
+      "note": "芙蓉花神 ↔ 姹女"
+    },
+    {
+      "source": "xyj-dan-chanv",
+      "target": "hl-s-furong",
+      "predicate": "互文",
+      "inference": true,
+      "note": "姹女 ↔ 芙蓉花神"
+    },
+    {
+      "source": "hl-s-jin",
+      "target": "xyj-dan-jinzi",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金玉之金 ↔ 金公压帖"
+    },
+    {
+      "source": "xyj-dan-jinzi",
+      "target": "hl-s-jin",
+      "predicate": "互文",
+      "inference": true,
+      "note": "金公压帖 ↔ 金玉之金"
+    },
+    {
+      "source": "hl-f-07",
+      "target": "xyj-place-huoyanshan",
+      "predicate": "互文",
+      "inference": true,
+      "note": "荼蘼花事了 ↔ 火焰山业火"
+    },
+    {
+      "source": "xyj-place-huoyanshan",
+      "target": "hl-f-07",
+      "predicate": "互文",
+      "inference": true,
+      "note": "火焰山业火 ↔ 荼蘼花事了"
+    },
+    {
+      "source": "hl-j-03",
+      "target": "xyj-dan-jingu",
+      "predicate": "互文",
+      "inference": true,
+      "note": "元春盛宠束缚 ↔ 紧箍定心"
+    },
+    {
+      "source": "xyj-dan-jingu",
+      "target": "hl-j-03",
+      "predicate": "互文",
+      "inference": true,
+      "note": "紧箍定心 ↔ 元春盛宠束缚"
+    },
+    {
+      "source": "hl-f-02",
+      "target": "jpm-obj-hongpao",
+      "predicate": "互文",
+      "inference": true,
+      "note": "牡丹极艳 ↔ 蟒袍僭服"
+    },
+    {
+      "source": "jpm-obj-hongpao",
+      "target": "hl-f-02",
+      "predicate": "互文",
+      "inference": true,
+      "note": "蟒袍僭服 ↔ 牡丹极艳"
     }
   ]
 }

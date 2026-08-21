@@ -44,6 +44,7 @@ source: chapters/红楼梦/074.md
 - 跨书 · 推论 · 互文 → [jpm-tune-yuanxiao](/jinpingmei/imagery/jpm-tune-yuanxiao) — 园毁先兆 ↔ 灯谢人散
 - 跨书 · 推论 · 互文 → [jpm-obj-putaojia](/jinpingmei/imagery/jpm-obj-putaojia) — 园毁 ↔ 葡萄架倾覆
 - 跨书 · 推论 · 互文 → [xyj-dan-huangpo](/xiyouji/imagery/xyj-dan-huangpo) — 诸芳庇护 ↔ 黄婆调和
+- 跨书 · 推论 · 互文 → [jpm-obj-cai](/jinpingmei/imagery/jpm-obj-cai) — 青春乌托邦 ↔ 堆金积玉终瓦砾
 
 ## 评析
 

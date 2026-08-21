@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[谢希大]]（聚敛·热） — 「谢希大」谐「些须大」——本事些须、虚有其表的帮闲。
+- 跨书 · 推论 · 互文 → [hl-p-22](/honglou/imagery/hl-p-22) — 虚张声势 ↔ 白海棠咏
+- 跨书 · 推论 · 互文 → [xyj-dan-erxin](/xiyouji/imagery/xyj-dan-erxin) — 些须大虚张 ↔ 二心搅乱
+- 跨书 · 推论 · 互文 → [hl-p-32](/honglou/imagery/hl-p-32) — 些须大虚张 ↔ 灯谜游戏
 
 ## 评析
 

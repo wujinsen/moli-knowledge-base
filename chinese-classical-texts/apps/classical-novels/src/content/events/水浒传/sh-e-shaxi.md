@@ -11,6 +11,7 @@ locations:
 - 郓城县
 characters:
 - 宋江
+- 阎婆惜
 prev: sh-e-shengchen
 next: sh-e-dahu
 tags:
@@ -24,7 +25,7 @@ source: chapters/水浒传/021.md
 
 ## 论据（带出处）
 
-第21回。人物：[[宋江]]。
+第21回。人物：[[宋江]] · [[阎婆惜]]。女性：[/shuihu/nv](/shuihu/nv)。
 
 ## 相关链接
 

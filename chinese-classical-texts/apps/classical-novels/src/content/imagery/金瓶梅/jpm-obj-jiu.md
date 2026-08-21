@@ -26,6 +26,8 @@ summary: "无日不宴、无宴不酒，是「酒色财气」之首；繁华酒�
 
 - 第1回 · 推论 · 象征 → [[西门庆]]（聚敛·热） — 宴饮纵酒贯穿全书,是「酒色财气」之「酒」;觥筹交错处即家业蚀空时。
 - 跨书 · 推论 · 互文 → [xyj-dan-liuzei](/xiyouji/imagery/xyj-dan-liuzei) — 纵酒宴饮 ↔ 斩六贼六根
+- 跨书 · 推论 · 互文 → [hl-p-15](/honglou/imagery/hl-p-15) — 无日不宴 ↔ 乐中悲好梦
+- 跨书 · 推论 · 互文 → [hl-s-shuini](/honglou/imagery/hl-s-shuini) — 酒为四气之首 ↔ 水与泥清浊
 
 ## 评析
 

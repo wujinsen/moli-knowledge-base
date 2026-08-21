@@ -1,0 +1,63 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import JingzhouCut from '../../components/JingzhouCut.tsx';
+import { getZhongyiCut } from '../../lib/zhongyiCut';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('zhongyi'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getZhongyiCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 忠义关目链`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">义</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">忠义关目链</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 结义 / 义绝 / 殉裂 / 假忠` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      从桃园誓跟踪到伐吴私仇，再叠司马门假忠。「降曹」是土山约三事。玉泉显圣不写入关羽身份。
+      总览见 <a href={`/${meta.slug}/topics/忠义关目链`} class="hover:underline" style="color: var(--accent)">忠义关目链</a>
+      ·
+      <a href={`/${meta.slug}/jingzhou`} class="hover:underline" style="color: var(--accent)">荆州纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <JingzhouCut index={cut} idPrefix="zy" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 三国演义.zhongyi.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本第1、25、50、76、81、119回为主 ·
+    <a href={`/${meta.slug}/e/sgy-e-taoyuan`} class="hover:underline" style="color: var(--accent)">桃园</a>
+    ·
+    <a href={`/${meta.slug}/e/sgy-z-huarong`} class="hover:underline" style="color: var(--accent)">华容义释</a>
+    ·
+    <a href={`/${meta.slug}/topics/关羽崇拜`} class="hover:underline" style="color: var(--accent)">关羽崇拜</a>
+  </div>
+</Base>

@@ -42,10 +42,11 @@ const show =
 if (!show) return null;
 
 const itemNameById = new Map(itemRefs.map((r) => [r.id, r.name]));
+const relatedTitle = slug === 'liaozhai' ? '本篇关联' : slug === 'shanhai' ? '本经关联' : '本回关联';
 ---
 
 <aside class="reader-chapter-links reader-chapter-links--footer mt-8 rounded-lg p-4" data-pagefind-ignore>
-  <p class="reader-chapter-links-title mb-3 font-medium">本回关联</p>
+  <p class="reader-chapter-links-title mb-3 font-medium">{relatedTitle}</p>
   <div class="reader-chapter-links-groups">
     {
       hasPlaces && locations.length > 0 && (

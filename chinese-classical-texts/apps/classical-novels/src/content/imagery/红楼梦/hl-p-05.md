@@ -81,6 +81,8 @@ source: chapters/红楼梦/078.md
 - 第78回 · 推论 · 互文 → [[hl-j-13]] — 判词谶语在祭文中兑现
 - 第78回 · 推论 · 隐喻 → [[林黛玉]] — 改字论诗，与诔文主宾互文
 - 跨书 · 推论 · 互文 → [jpm-tune-jiwen](/jinpingmei/imagery/jpm-tune-jiwen) — 诔文 ↔ 祭李瓶儿挽歌
+- 跨书 · 推论 · 互文 → [xyj-place-jisaiguo](/xiyouji/imagery/xyj-place-jisaiguo) — 奠祭涤心 ↔ 扫塔辨冤
+- 跨书 · 推论 · 互文 → [xyj-dan-renshenguo](/xiyouji/imagery/xyj-dan-renshenguo) — 芙蓉诔悼亡 ↔ 草还丹
 
 ## 评析
 

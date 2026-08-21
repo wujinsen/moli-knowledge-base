@@ -38,6 +38,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[贾元春]] — 宫闱、虎兕相逢预示元春薨逝与家族盛极而衰。
 - 第5回 · 推论 · 预示 → [[贾元春]] — 判词谶语
 - 跨书 · 推论 · 互文 → [jpm-obj-hongpao](/jinpingmei/imagery/jpm-obj-hongpao) — 宫闱盛宠 ↔ 僭服蟒袍
+- 跨书 · 推论 · 互文 → [xyj-place-lingshan](/xiyouji/imagery/xyj-place-lingshan) — 宫闱虎兕 ↔ 灵山证果
+- 跨书 · 推论 · 互文 → [jpm-obj-pinger-cai](/jinpingmei/imagery/jpm-obj-pinger-cai) — 元春宫闱盛宠 ↔ 瓶儿之财暴涨
+- 跨书 · 推论 · 互文 → [xyj-dan-jingu](/xiyouji/imagery/xyj-dan-jingu) — 元春盛宠束缚 ↔ 紧箍定心
 
 ## 评析
 

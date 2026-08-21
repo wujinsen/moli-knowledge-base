@@ -1,0 +1,130 @@
+{
+  "book": "水浒传",
+  "slug": "shuihu",
+  "title": "酒纵切",
+  "quote": "浪言三碗不过冈",
+  "quote_chapter": 23,
+  "note": "饮酒是身份与场面，不是菜谱。不采原文没有的「蓝尾酒」。不要做成红楼宴席或金瓶物价。地点酒肆已在图鉴。",
+  "chipTitle": "酒关节点",
+  "chips": [
+    { "chapter": 4, "label": "五台山", "note": "醉闹寺院" },
+    { "chapter": 10, "label": "草料场", "note": "买酒无门" },
+    { "chapter": 23, "label": "景阳冈", "note": "三碗不过冈" },
+    { "chapter": 39, "label": "浔阳楼", "note": "酒后题反诗" },
+    { "chapter": 71, "label": "菊花之会", "note": "肉山酒海" },
+    { "chapter": 82, "label": "招安", "note": "黄封御酒" }
+  ],
+  "phases": [
+    {
+      "id": "shijing",
+      "title": "市井",
+      "mood": "散酒",
+      "range": [3, 29],
+      "summary": "提辖醉打、冈上过岗、十字坡蒙汗、快活林夺店。酒是本事与地盘，不是菜单。"
+    },
+    {
+      "id": "yujie",
+      "title": "郁结",
+      "mood": "酒后",
+      "range": [10, 39],
+      "summary": "草料场大雪没买酒处；浔阳楼独自上楼，醉后题词被黄文炳指为反诗。酒把隐忍写成把柄。"
+    },
+    {
+      "id": "zhixu",
+      "title": "秩序",
+      "mood": "筵宴",
+      "range": [71, 82],
+      "summary": "菊花之会是寨主排座次后的自家酒；招安是天子黄封御酒。同一坛酒，从聚义转到朝仪。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "wutai",
+      "phase": "shijing",
+      "chapter": 4,
+      "title": "五台山醉闹",
+      "impact": "赵员外荐鲁达到五台山文殊院出家。回目即「鲁智深大闹五台山」：噇得烂醉上山，门子拦「如何噇得烂醉了上山来」。酒戒写在库局晓示上，挡不住提辖脾气。",
+      "people": ["鲁智深"],
+      "places": ["五台山"],
+      "source": "chapters/水浒传/004.md"
+    },
+    {
+      "id": "caoliao",
+      "phase": "yujie",
+      "chapter": 10,
+      "title": "草料场买酒",
+      "impact": "大雪下得正紧，林冲和差拨「在路上又没买酒吃处」，才到草料场。酒在这里不是豪兴，是流配人找一点热。后文山神庙杀陆谦，酒葫芦还在花枪上。",
+      "people": ["林冲"],
+      "places": ["沧州", "山神庙"],
+      "source": "chapters/水浒传/010.md",
+      "event": "sh-e-linchong"
+    },
+    {
+      "id": "sangang",
+      "phase": "shijing",
+      "chapter": 23,
+      "title": "三碗不过冈",
+      "impact": "景阳冈酒家有「三碗不过冈」。武松偏喝过岗，醉后打虎。回前诗「浪言三碗不过冈」。酒是市井规矩，也是好汉要破的规矩。不是菜谱。",
+      "people": ["武松"],
+      "places": ["景阳冈", "阳谷县"],
+      "source": "chapters/水浒传/023.md",
+      "event": "sh-e-dahu",
+      "dish": "三碗不过冈"
+    },
+    {
+      "id": "shizipo",
+      "phase": "shijing",
+      "chapter": 27,
+      "title": "十字坡蒙汗",
+      "impact": "张青自述：入眼客商「便把些蒙汗药与他吃了」。孙二娘开的是人肉店，酒是迷药的载体。武松识破，十字坡结识，不是宴席。",
+      "people": ["武松", "孙二娘", "张青"],
+      "places": ["十字坡", "孟州"],
+      "source": "chapters/水浒传/027.md"
+    },
+    {
+      "id": "kuaihuolin",
+      "phase": "shijing",
+      "chapter": 29,
+      "title": "快活林夺店",
+      "impact": "施恩说孟州东门外快活林，客商买卖、赌坊兑坊，自己开酒肉店。武松醉打蒋门神，夺回的是地盘，不是酒账。金瓶蒋门神页不共用。",
+      "people": ["武松", "施恩", "蒋门神"],
+      "places": ["快活林", "孟州"],
+      "source": "chapters/水浒传/029.md"
+    },
+    {
+      "id": "xunyang",
+      "phase": "yujie",
+      "chapter": 39,
+      "title": "浔阳楼题反诗",
+      "impact": "牌额苏东坡大书「浔阳楼」。宋江独自上楼看玩，酒后题《西江月》并诗。黄文炳指「这个不是反诗」。百二十回此处无「蓝尾酒」。酒把及时雨写成江州死囚。",
+      "people": ["宋江", "戴宗"],
+      "places": ["浔阳楼", "江州"],
+      "source": "chapters/水浒传/039.md",
+      "event": "sh-e-fachi"
+    },
+    {
+      "id": "juhua",
+      "phase": "zhixu",
+      "chapter": 71,
+      "title": "菊花之会",
+      "impact": "重阳近，宋江叫宋清安排大筵席，「唤做菊花之会」。忠义堂遍插菊花，肉山酒海，先给散马步水三军。这是排座次后的自家秩序，不是朝廷宴。",
+      "people": ["宋江", "宋清"],
+      "places": ["梁山泊"],
+      "source": "chapters/水浒传/071.md",
+      "event": "sh-e-zuoci",
+      "dish": "菊花之会"
+    },
+    {
+      "id": "yujiu",
+      "phase": "zhixu",
+      "chapter": 82,
+      "title": "黄封御酒",
+      "impact": "天子取金牌银牌锦匹，「黄封御酒一百八瓶」，尽付宿太尉招安。一百单八人各一瓶，酒从寨里菊花会改成朝仪。金批七十回无此后半。",
+      "people": ["宋江"],
+      "places": ["汴京"],
+      "source": "chapters/水浒传/082.md",
+      "event": "sh-e-zhaian",
+      "dish": "黄封御酒"
+    }
+  ]
+}

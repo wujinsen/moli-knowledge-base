@@ -66,6 +66,9 @@ source: chapters/金瓶梅/词话本/001.md
 - 第8回 · 推论 · 流转 → [jpm-obj-xie](/jinpingmei/imagery/jpm-obj-xie)（欲起·热） — 三寸金莲信物，色媒之具
 - 跨书 · 推论 · 互文 → [hl-s-fengyue](/honglou/imagery/hl-s-fengyue) — 色空对照：宝鉴与四贪色
 - 跨书 · 推论 · 互文 → [xyj-place-wudidong](/xiyouji/imagery/xyj-place-wudidong) — 色贪 ↔ 无底洞色陷
+- 跨书 · 推论 · 互文 → [hl-f-07](/honglou/imagery/hl-f-07) — 四贪之色 ↔ 荼蘼花事了
+- 跨书 · 推论 · 互文 → [xyj-dan-chanv](/xiyouji/imagery/xyj-dan-chanv) — 刮骨钢刀 ↔ 盘丝消耗元阳
+- 跨书 · 推论 · 互文 → [hl-p-22](/honglou/imagery/hl-p-22) — 色刮骨刀 ↔ 白海棠诗社
 
 ## 评析
 

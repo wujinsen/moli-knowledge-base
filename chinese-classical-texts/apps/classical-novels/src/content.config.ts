@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { localeTextSchema } from './lib/i18n/schema';
 
-export const BOOKS = ['红楼梦', '金瓶梅', '西游记', '三国演义', '三国志', '水浒传'] as const;
+export const BOOKS = ['红楼梦', '金瓶梅', '西游记', '三国演义', '三国志', '水浒传', '聊斋志异', '封神演义', '山海经'] as const;
 
 export const RELATION_TYPES = [
   // 亲属
@@ -115,7 +115,7 @@ const books = defineCollection({
     author: z.string(),
     chapter_count: z.number(),
     features: z.array(
-      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga', 'campaign', 'stratagem', 'xing'])
+      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga', 'campaign', 'stratagem', 'xing', 'jingzhou', 'liangcao', 'hanzhong', 'sima', 'zhongyi', 'jiu', 'qian', 'nvxing', 'pindi', 'bang', 'zhen'])
     ),
     summary: z.string().optional(),
     summary_i18n: localeTextSchema,

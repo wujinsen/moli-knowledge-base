@@ -32,7 +32,11 @@ SLUG_BY_BOOK = {
     "金瓶梅": "jinpingmei",
     "西游记": "xiyouji",
     "三国演义": "sanguo",
+    "三国志": "sanguozhi",
     "水浒传": "shuihu",
+    "聊斋志异": "liaozhai",
+    "封神演义": "fengshen",
+    "山海经": "shanhai",
 }
 
 ITEM_DIRS: dict[str, Path] = {

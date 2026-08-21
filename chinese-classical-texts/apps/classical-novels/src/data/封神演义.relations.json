@@ -1,0 +1,3151 @@
+{
+  "book": "封神演义",
+  "nodes": [
+    {
+      "id": "丁策",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "乔坤",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "云霄",
+      "type": "character",
+      "faction": "截教",
+      "weight": 68
+    },
+    {
+      "id": "任来聘",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "伯邑考",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余兆",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余先",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余光",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余化",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余化龙",
+      "type": "character",
+      "faction": "商",
+      "weight": 50
+    },
+    {
+      "id": "余和",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余庆",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "余达",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "侯太乙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "元始天尊",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 85
+    },
+    {
+      "id": "公孙铎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "关斌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "典通",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "刘洪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "刘环",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "刘甫",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "刘衡",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "刘达",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "匡玉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "华高",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "卓公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "单百招",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "卜同",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "卞吉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "卞金龙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "叶中",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "叶景昌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吉立",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吕岳",
+      "type": "character",
+      "faction": "截教",
+      "weight": 64
+    },
+    {
+      "id": "吕能",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吕自成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吴四玉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吴坤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吴旭",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吴谦",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "吴龙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "周信",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "周宝",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "周度",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "周登",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "周纪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "呼百颜",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "哪吒",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 90
+    },
+    {
+      "id": "唐",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "商容",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "土行孙",
+      "type": "character",
+      "faction": "周",
+      "weight": 62
+    },
+    {
+      "id": "夏招",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "夏祥",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "太乙真人",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 65
+    },
+    {
+      "id": "太鸾",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "女娲",
+      "type": "character",
+      "faction": "未知",
+      "weight": 80
+    },
+    {
+      "id": "妲己",
+      "type": "character",
+      "faction": "商",
+      "weight": 90
+    },
+    {
+      "id": "姚公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚公伯",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚公孝",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚宾",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "姚少司",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚庶良",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚炜",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姚金秀",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姜子牙",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 100
+    },
+    {
+      "id": "姜忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姜桓楚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姜氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬发",
+      "type": "character",
+      "faction": "周",
+      "weight": 90
+    },
+    {
+      "id": "姬叔义",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔乾",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔吉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔坤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔明",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬叔礼",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "姬昌",
+      "type": "character",
+      "faction": "周",
+      "weight": 85
+    },
+    {
+      "id": "孔天兆",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孔成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孔道灵",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙七",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙乙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙合",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙子羽",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙宝",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙焰红",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙祥",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "孙良",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "季康",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "宁三益",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "宋庚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "宋禄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "尤浑",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "崇侯虎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "崇应彪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "崇黑虎",
+      "type": "character",
+      "faction": "周",
+      "weight": 65
+    },
+    {
+      "id": "崔英",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "常昊",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "广成子",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 70
+    },
+    {
+      "id": "庞弘",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张凤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张奇",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张奎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张山",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张智雄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张桂芳",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张焕",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "张绍",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "张节",
+      "type": "character",
+      "faction": "商",
+      "weight": 50
+    },
+    {
+      "id": "张雄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "彩云仙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "彭九元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "彭祖寿",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "彭遵",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "彻地夫人",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐吉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐坤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐山",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐正道",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "徐芳",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "恶来",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "惧留孙",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 62
+    },
+    {
+      "id": "戚成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "戴礼",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "撒勇",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "撒坚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "撒强",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "敖内",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "方义真",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "方保",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "方吉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "方弼",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "方相",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "方贵",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "施桧",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "晁田",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "晃雷",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "曹宝",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "木吒",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 60
+    },
+    {
+      "id": "朱义",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "朱升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "朱天麟",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "朱子真",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "朱晤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李三益",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李丙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李信",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李兴霸",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "李奇",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李平",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李新",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李昌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李泓",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李洪仁",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李济",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李燧",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李禁",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李良",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李豹",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李跃",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李道",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李锦",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李雄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "李靖",
+      "type": "character",
+      "faction": "周",
+      "weight": 70
+    },
+    {
+      "id": "杜元铣",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "杨任",
+      "type": "character",
+      "faction": "周",
+      "weight": 62
+    },
+    {
+      "id": "杨信",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "杨戬",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 80
+    },
+    {
+      "id": "杨文辉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "杨显",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "杨森",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "杨氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "杨真",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "林善",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "柏显忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "柏林",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "柏鉴",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "桂天禄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "桑成道",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "梅伯",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "梅德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "梅武",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "樊焕",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "欧阳淳",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "武荣",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "武衍公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "段清",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "殷成秀",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "殷洪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "殷破败",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "殷郊",
+      "type": "character",
+      "faction": "商",
+      "weight": 70
+    },
+    {
+      "id": "比干",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "毕德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "毕环",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "汪祥",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "沈庚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "洪锦",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "温良",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "火灵圣母",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "焦龙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "燃灯道人",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 75
+    },
+    {
+      "id": "王佐",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王储",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王奕",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "王封",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王平",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王虎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王蛟",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王豹",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "王魔",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "王龙茂",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "琼霄",
+      "type": "character",
+      "faction": "截教",
+      "weight": 58
+    },
+    {
+      "id": "申公豹",
+      "type": "character",
+      "faction": "截教",
+      "weight": 75
+    },
+    {
+      "id": "申礼",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "白礼",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "百有患",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "石矶娘娘",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "碧霄",
+      "type": "character",
+      "faction": "截教",
+      "weight": 58
+    },
+    {
+      "id": "祖林",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "秦完",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "秦祥",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "窦荣",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "童贞",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "纣王",
+      "type": "character",
+      "faction": "商",
+      "weight": 95
+    },
+    {
+      "id": "纪昌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "罗宣",
+      "type": "character",
+      "faction": "截教",
+      "weight": 58
+    },
+    {
+      "id": "老子",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 80
+    },
+    {
+      "id": "考鬲",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "耿颜",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "胡云鹏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "胡升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "胡道元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "胡雷",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "胶鬲",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "芦昌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "苏元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "苏全忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "苏护",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "苟章",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "范斌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "菡芝仙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "萧升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "萧电",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "萧臻",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "葛方",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "董全",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "董忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "蒋雄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "蓝虎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "蔡公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "薛定",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "薛恶虎",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "袁洪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "袁角",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "袁鼎相",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "詹秀",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "费仲",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "贾成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "贾氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "赵丙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "赵公明",
+      "type": "character",
+      "faction": "截教",
+      "weight": 70
+    },
+    {
+      "id": "赵升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "赵启",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "赵江",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "赵白高",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "车坤",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "辛环",
+      "type": "character",
+      "faction": "商",
+      "weight": 50
+    },
+    {
+      "id": "通天教主",
+      "type": "character",
+      "faction": "截教",
+      "weight": 80
+    },
+    {
+      "id": "邓九公",
+      "type": "character",
+      "faction": "周",
+      "weight": 52
+    },
+    {
+      "id": "邓华",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "邓婵玉",
+      "type": "character",
+      "faction": "周",
+      "weight": 55
+    },
+    {
+      "id": "邓忠",
+      "type": "character",
+      "faction": "商",
+      "weight": 50
+    },
+    {
+      "id": "邓玉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "邓秀",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "邢三鸾",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "邬文化",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "邱引",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "郑伦",
+      "type": "character",
+      "faction": "商",
+      "weight": 58
+    },
+    {
+      "id": "郑元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "郑桩",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "郭宸",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "郭已",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "鄂崇禹",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "鄂顺",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金光圣母",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "金南道",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金吒",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 60
+    },
+    {
+      "id": "金大升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金灵圣母",
+      "type": "character",
+      "faction": "截教",
+      "weight": 70
+    },
+    {
+      "id": "金素",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金绳阳",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "金葵",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "钱保",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "门道正",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "闻仲",
+      "type": "character",
+      "faction": "商",
+      "weight": 80
+    },
+    {
+      "id": "闻杰",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "闻聘",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "陆压",
+      "type": "character",
+      "faction": "未知",
+      "weight": 65
+    },
+    {
+      "id": "陈三益",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈九公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈坎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈奇",
+      "type": "character",
+      "faction": "商",
+      "weight": 56
+    },
+    {
+      "id": "陈季贞",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈庚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈桐",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈梦庚",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈梧",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陈继真",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "除盖",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "陶荣",
+      "type": "character",
+      "faction": "商",
+      "weight": 50
+    },
+    {
+      "id": "雷开",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "雷震子",
+      "type": "character",
+      "faction": "周",
+      "weight": 70
+    },
+    {
+      "id": "雷鹍",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "雷鹏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "霍之元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "韦护",
+      "type": "character",
+      "faction": "阐教",
+      "weight": 60
+    },
+    {
+      "id": "韩升",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "韩变",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "韩毒龙",
+      "type": "character",
+      "faction": "截教",
+      "weight": 52
+    },
+    {
+      "id": "韩荣",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "韩鹏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "须成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "顾宗",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "风林",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "飞廉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "马忠",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "马成龙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "马方",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "马氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高丙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高友乾",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "高可",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高氏兰英",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高系平",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高继能",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高衍",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高贵",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "高震",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "魏贲",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "魔礼寿",
+      "type": "character",
+      "faction": "商",
+      "weight": 56
+    },
+    {
+      "id": "魔礼海",
+      "type": "character",
+      "faction": "商",
+      "weight": 56
+    },
+    {
+      "id": "魔礼红",
+      "type": "character",
+      "faction": "商",
+      "weight": 56
+    },
+    {
+      "id": "魔礼青",
+      "type": "character",
+      "faction": "商",
+      "weight": 56
+    },
+    {
+      "id": "鲁仁杰",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "鲁修德",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "鲁芝",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "鲁雄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 45
+    },
+    {
+      "id": "鲍龙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄丙庆",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄乌",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄仓",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄元济",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄天化",
+      "type": "character",
+      "faction": "周",
+      "weight": 65
+    },
+    {
+      "id": "黄天祥",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄天禄",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄承乙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄明",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄景元",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄氏",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄真",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄飞彪",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黄飞虎",
+      "type": "character",
+      "faction": "周",
+      "weight": 70
+    },
+    {
+      "id": "黄飞豹",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "黎仙",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "齐公",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龙吉公主",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龙安吉",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龙成",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龙环",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龙须虎",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龚倩",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    },
+    {
+      "id": "龚清",
+      "type": "character",
+      "faction": "封神榜",
+      "weight": 32
+    }
+  ],
+  "edges": [
+    {
+      "source": "云霄",
+      "target": "赵公明",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "云霄",
+      "target": "琼霄",
+      "type": "姐妹",
+      "contradiction": false
+    },
+    {
+      "source": "云霄",
+      "target": "碧霄",
+      "type": "姐妹",
+      "contradiction": false
+    },
+    {
+      "source": "余化龙",
+      "target": "余达",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "余化龙",
+      "target": "余兆",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "余化龙",
+      "target": "余光",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "余化龙",
+      "target": "余先",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "余化龙",
+      "target": "余德",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "姜子牙",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "申公豹",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "通天教主",
+      "type": "师兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "太乙真人",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "老子",
+      "type": "师兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "广成子",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "元始天尊",
+      "target": "惧留孙",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "吕岳",
+      "target": "郑伦",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "吕岳",
+      "target": "杨任",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "吕岳",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "哪吒",
+      "target": "李靖",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "哪吒",
+      "target": "太乙真人",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "哪吒",
+      "target": "金吒",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "哪吒",
+      "target": "木吒",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "土行孙",
+      "target": "惧留孙",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "土行孙",
+      "target": "邓婵玉",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "土行孙",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "太乙真人",
+      "target": "哪吒",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "太乙真人",
+      "target": "元始天尊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "女娲",
+      "target": "纣王",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "妲己",
+      "target": "纣王",
+      "type": "情人",
+      "contradiction": false
+    },
+    {
+      "source": "姚宾",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "姚宾",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "元始天尊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "申公豹",
+      "type": "师兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "姬发",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "姬昌",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "燃灯道人",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "姜子牙",
+      "target": "陆压",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "姬发",
+      "target": "姬昌",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "姬发",
+      "target": "姜子牙",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姬发",
+      "target": "黄飞虎",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姬昌",
+      "target": "姬发",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "姬昌",
+      "target": "姜子牙",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姬昌",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姬昌",
+      "target": "雷震子",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "孙良",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "孙良",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "孙良",
+      "target": "太乙真人",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "崇黑虎",
+      "target": "黄飞虎",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "崇黑虎",
+      "target": "姬发",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "广成子",
+      "target": "元始天尊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "广成子",
+      "target": "殷郊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "张绍",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张绍",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "张节",
+      "target": "闻仲",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "张节",
+      "target": "邓忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张节",
+      "target": "辛环",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张节",
+      "target": "陶荣",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "惧留孙",
+      "target": "元始天尊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "惧留孙",
+      "target": "土行孙",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "木吒",
+      "target": "李靖",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "木吒",
+      "target": "金吒",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "李靖",
+      "target": "哪吒",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "李靖",
+      "target": "金吒",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "李靖",
+      "target": "木吒",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "杨任",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "杨任",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "杨戬",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "杨戬",
+      "target": "哪吒",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "殷郊",
+      "target": "纣王",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "殷郊",
+      "target": "广成子",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "王奕",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "王奕",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "琼霄",
+      "target": "碧霄",
+      "type": "姐妹",
+      "contradiction": false
+    },
+    {
+      "source": "琼霄",
+      "target": "赵公明",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "申公豹",
+      "target": "元始天尊",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "白礼",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "白礼",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "白礼",
+      "target": "陆压",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "碧霄",
+      "target": "赵公明",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "秦完",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "秦完",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "纣王",
+      "target": "闻仲",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "纣王",
+      "target": "姬昌",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "纣王",
+      "target": "黄飞虎",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "纣王",
+      "target": "殷郊",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "罗宣",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "老子",
+      "target": "通天教主",
+      "type": "师兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "董全",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "董全",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "袁角",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "袁角",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "赵公明",
+      "target": "闻仲",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "赵公明",
+      "target": "陆压",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "赵江",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "赵江",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "赵江",
+      "target": "惧留孙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "辛环",
+      "target": "闻仲",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "辛环",
+      "target": "邓忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "辛环",
+      "target": "陶荣",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "邓九公",
+      "target": "邓婵玉",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "邓婵玉",
+      "target": "邓九公",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "邓忠",
+      "target": "闻仲",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "邓忠",
+      "target": "陶荣",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "郑伦",
+      "target": "吕岳",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "郑伦",
+      "target": "陈奇",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "郑伦",
+      "target": "苏护",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "金光圣母",
+      "target": "闻仲",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "金光圣母",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "金光圣母",
+      "target": "广成子",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "金吒",
+      "target": "李靖",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "金灵圣母",
+      "target": "闻仲",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "金灵圣母",
+      "target": "燃灯道人",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "金灵圣母",
+      "target": "通天教主",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "闻仲",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "闻仲",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "闻仲",
+      "target": "金灵圣母",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "陶荣",
+      "target": "闻仲",
+      "type": "主仆",
+      "contradiction": false
+    },
+    {
+      "source": "雷震子",
+      "target": "姬昌",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "雷震子",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "韦护",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼寿",
+      "target": "魔礼青",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼寿",
+      "target": "魔礼红",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼寿",
+      "target": "魔礼海",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼寿",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼寿",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼海",
+      "target": "魔礼青",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼海",
+      "target": "魔礼红",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼海",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼海",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼红",
+      "target": "魔礼青",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼红",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼红",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼青",
+      "target": "纣王",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魔礼青",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "黄天化",
+      "target": "黄飞虎",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "黄天化",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄飞虎",
+      "target": "纣王",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "黄飞虎",
+      "target": "姬发",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "黄飞虎",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄飞虎",
+      "target": "黄天化",
+      "type": "父子",
+      "contradiction": false
+    }
+  ]
+}

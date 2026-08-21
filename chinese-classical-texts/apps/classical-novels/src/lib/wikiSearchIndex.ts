@@ -13,11 +13,14 @@ import { kindLabel, type ItemKind } from './itemsKind';
 import { zhuanHref, zhuanLabel, type ZhuanEntry } from './sanguozhi';
 import { peiHref } from './peiIndex';
 import { pingHref } from './pingIndex';
+import { yishiHref, yishiReadHref } from './yishiIndex';
 import sanguozhi from '../data/sanguozhi.json';
 import peiCatalog from '../data/sanguozhi.pei.json';
 import pingCatalogJson from '../data/sanguozhi.ping.json';
+import yishiCatalogJson from '../data/liaozhai.yishi.json';
 import sagaCatalogJson from '../data/sanguozhi.saga.json';
 import { sagaEventHref, sagaHref } from './zhuanSaga';
+import { ordinalLabel, readerUnitFor } from './readerUnit';
 import type { SearchDoc } from './wikiSearch';
 
 type CharRow = {
@@ -156,8 +159,8 @@ export function buildSearchCatalog(): SearchDoc[] {
     for (const ch of rows) {
       docs.push({
         href: readChapterPath(slug, book, ch.number, ed),
-        title: `第${ch.number}回 ${ch.title}`,
-        kind: '回目',
+        title: `${ordinalLabel(ch.number, readerUnitFor(book))} ${ch.title}`,
+        kind: readerUnitFor(book) === '篇' ? '篇目' : readerUnitFor(book) === '经' ? '经目' : '回目',
         book,
         slug,
         summary: '',
@@ -230,6 +233,31 @@ export function buildSearchCatalog(): SearchDoc[] {
     });
   }
 
+  const yishi = yishiCatalogJson as {
+    yishi: { n: number; juan: number; title: string; excerpt: string }[];
+    note?: string;
+  };
+  docs.push({
+    href: yishiHref(),
+    title: '异史氏曰索引',
+    kind: '异史氏曰',
+    book: '聊斋志异',
+    slug: 'liaozhai',
+    summary: '蒲松龄篇末议论，按十二卷列。不是陈寿评曰。',
+    extra: extra('异史氏曰', yishi.note, '篇末'),
+  });
+  for (const y of yishi.yishi ?? []) {
+    docs.push({
+      href: yishiReadHref(y.n),
+      title: `异史氏曰 · ${y.title}`,
+      kind: '异史氏曰',
+      book: '聊斋志异',
+      slug: 'liaozhai',
+      summary: y.excerpt,
+      extra: extra(`卷${y.juan}`, '第' + String(y.n) + '篇', '异史氏曰'),
+    });
+  }
+
   const saga = sagaCatalogJson as {
     events: { id: string; title: string; summary: string; when?: string; caution?: string; phase?: string }[];
     note?: string;
@@ -254,6 +282,196 @@ export function buildSearchCatalog(): SearchDoc[] {
       extra: extra(e.id, e.when, e.phase, e.caution, '大事记'),
     });
   }
+
+  docs.push({
+    href: '/sanguo/jingzhou',
+    title: '荆州纵切',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '沿江陵易手：孕育、鼎立、逆转、尾声。小说荆州多等于江陵城。',
+    extra: '借荆州 失荆州 隆中对 白衣渡江 夷陵 江陵',
+  });
+
+  docs.push({
+    href: '/shuihu/jiu',
+    title: '酒纵切',
+    kind: '主题',
+    book: '水浒传',
+    slug: 'shuihu',
+    summary: '市井散酒、草料场、浔阳楼、菊花会与招安御酒。不采蓝尾酒。',
+    extra: '三碗不过冈 浔阳楼 菊花之会 五台山 快活林 黄封御酒 透瓶香',
+  });
+
+  docs.push({
+    href: '/shuihu/qian',
+    title: '金钱纵切',
+    kind: '主题',
+    book: '水浒传',
+    slug: 'shuihu',
+    summary: '打点、疏财、军粮。挂刑律，不建金瓶白银 SNA。',
+    extra: '柴进 仗义疏财 生辰纲 杀威棒 及时雨 大名府',
+  });
+
+  docs.push({
+    href: '/shuihu/nv',
+    title: '女性纵切',
+    kind: '主题',
+    book: '水浒传',
+    slug: 'shuihu',
+    summary: '祸水线、女将、李师师。分书不把金瓶人物页当水浒页。',
+    extra: '阎婆惜 潘金莲 潘巧云 扈三娘 李师师 林娘子',
+  });
+
+  docs.push({
+    href: '/shuihu/pindi',
+    title: '金批品第',
+    kind: '主题',
+    book: '水浒传',
+    slug: 'shuihu',
+    summary: '读法点名三十二人等第与六人粗鲁对照。评点图层，不写入身份。',
+    extra: '武松上上 宋江下下 李逵 鲁达 时迁 粗鲁 粗卤',
+  });
+
+  docs.push({
+    href: '/fengshen/lieguo',
+    title: '列国',
+    kind: '主题',
+    book: '封神演义',
+    slug: 'fengshen',
+    summary: '第100回分封列国。小说层，不是商周封建信史。正文自称七十二国，具名不凑。飞廉恶来是续封，不是列国。',
+    extra: '鲁 齐 燕 宋 微子 箕子 周公 营邱 镐京 七十二',
+  });
+
+  docs.push({
+    href: '/fengshen/bang',
+    title: '封神榜',
+    kind: '主题',
+    book: '封神演义',
+    slug: 'fengshen',
+    summary: '第99回神位表。小说层，不是商周祀典。第100回飞廉恶来是续封，不是列国。',
+    extra: '姜子牙 闻仲 黄飞虎 申公豹 赵公明 三霄 365',
+  });
+
+  docs.push({
+    href: '/fengshen/zhen',
+    title: '阵谱',
+    kind: '主题',
+    book: '封神演义',
+    slug: 'fengshen',
+    summary: '十绝、诛仙、万仙。烈阵从底本。戮仙底本或作戳仙。',
+    extra: '秦完 赵江 金光圣母 红沙 陆压 武王 多宝 金灵圣母 诛仙 万仙',
+  });
+
+  docs.push({
+    href: '/fengshen/items',
+    title: '法宝谱系',
+    kind: '主题',
+    book: '封神演义',
+    slug: 'fengshen',
+    summary: '十绝破阵具名宝、哪吒莲花四宝、诛仙四剑。与西游风火轮、乾坤袋分书。',
+    extra: '打神鞭 乾坤圈 定海珠 金蛟剪 太极图 九龙神火罩 诛仙剑 七宝妙树 乾坤袋',
+  });
+
+  docs.push({
+    href: '/sanguo/hanzhong',
+    title: '汉中纵切',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '入局、争汉、称王、失守。南郑一带，不是斜谷骆谷阴平走廊。失守在第116回。',
+    extra: '定军山 汉中王 鸡肋 张鲁 钟会 沔阳 出秦川',
+  });
+
+  docs.push({
+    href: '/sanguo/sima',
+    title: '司马氏链',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '懿师昭炎：潜伏、抗衡、秉政、代魏。文学掾在第39回。',
+    extra: '高平陵 废曹芳 南阙 受禅 司马懿 司马炎 三马同槽',
+  });
+
+  docs.push({
+    href: '/sanguo/topics/英雄时代与门阀收割',
+    title: '英雄时代与门阀收割',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '前半英雄角逐、后半司马门收割。装病出山与九品机制不倒灌毛评。',
+    extra: '司马懿 九品中正 高平陵 陈群 蒋济 鹰视狼顾 文学掾',
+  });
+
+  docs.push({
+    href: '/sanguo/liang',
+    title: '粮草纵切',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '断粮、转运、体量。乌巢烧粮、街亭粮道、木牛屯田。赤壁不是劫粮。',
+    extra: '乌巢 街亭 木牛流马 屯田 益州罢敝 沓中 粮尽 六出祁山',
+  });
+
+  docs.push({
+    href: '/sanguo/topics/战略天花板',
+    title: '战略天花板',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '六出是回数。底层是益州罢敝加山路半径。后设户口不倒灌。',
+    extra: '北伐 秦岭 斜谷 木牛 出师表 益州罢敝 坚壁',
+  });
+
+  docs.push({
+    href: '/sanguo/zhongyi',
+    title: '忠义关目链',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '桃园、约三事、华容、麦城、伐吴。义收成私仇，再叠司马门假忠。关帝不写入身份。',
+    extra: '桃园结义 华容义释 败走麦城 急兄仇 玉泉 出师表',
+  });
+
+  docs.push({
+    href: '/sanguo/zhi',
+    title: '智计谱',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '三十七计。种子、职官外交、将佐。不套三十六计空名。',
+    extra: '空城 苦肉 连环 逸待劳 百骑 席间 斩孙綝 计取桂阳',
+  });
+
+  docs.push({
+    href: '/sanguo/campaign?geo=shi',
+    title: '史地层',
+    kind: '主题',
+    book: '三国演义',
+    slug: 'sanguo',
+    summary: '战役地图可切史地。只叠已有城点，不新建阴平江油 GIS。',
+    extra: '宋杰 合肥 濡须 汉中 夷陵 兵争要地',
+  });
+
+  docs.push({
+    href: '/shanhai/bestiary',
+    title: '神兽图鉴',
+    kind: '主题',
+    book: '山海经',
+    slug: 'shanhai',
+    summary: '兽、鸟、神、人。不是西游妖怪。',
+    extra: '狌狌 精卫 西王母 形天 夸父 烛龙 九尾狐 帝江',
+  });
+
+  docs.push({
+    href: '/shanhai/places',
+    title: '名山图鉴',
+    kind: '主题',
+    book: '山海经',
+    slug: 'shanhai',
+    summary: '昆仑、不周、玉山。经文地理，不是今地 GIS。',
+    extra: '招摇山 发鸠山 钟山 三危山 会稽山',
+  });
 
   return docs;
 }

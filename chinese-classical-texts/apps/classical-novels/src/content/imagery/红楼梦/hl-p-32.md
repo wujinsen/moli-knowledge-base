@@ -104,6 +104,9 @@ source: chapters/红楼梦/050.md
 - 第50回 · 推论 · 隐喻 → [[史湘云]] — 后事终难继，谶语口吻
 - 第50回 · 推论 · 互文 → [hl-p-26](/honglou/imagery/hl-p-26) — 芦雪联句后贾母倡灯谜
 - 第51回 · 推论 · 互文 → [hl-p-31](/honglou/imagery/hl-p-31) — 引向宝琴怀古猜物
+- 跨书 · 推论 · 互文 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 猴儿灯谜 ↔ 心猿
+- 跨书 · 推论 · 互文 → [xyj-poem-c59](/xiyouji/imagery/xyj-poem-c59) — 猴儿灯谜 ↔ 二心诗
+- 跨书 · 推论 · 互文 → [jpm-name-xiexida](/jinpingmei/imagery/jpm-name-xiexida) — 灯谜游戏 ↔ 些须大虚张
 
 ## 评析
 

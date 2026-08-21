@@ -14,6 +14,9 @@ export const EDITION_SHORT: Record<string, string> = {
   嘉靖壬午本: '嘉靖本',
   百二十回全传: '百二十回',
   金圣叹七十回: '金批',
+  十二卷本: '十二卷',
+  百回本: '百回',
+  四库郭璞注本: '郭注',
 };
 
 /** 版本名 → URL 段 */
@@ -29,6 +32,9 @@ export const EDITION_SLUG: Record<string, string> = {
   嘉靖壬午本: 'jiajing',
   百二十回全传: 'quan120',
   金圣叹七十回: 'jinpi',
+  十二卷本: 'juan12',
+  百回本: 'baihui',
+  四库郭璞注本: 'guozhu',
 };
 
 export const SLUG_TO_EDITION: Record<string, string> = Object.fromEntries(
@@ -45,6 +51,9 @@ export function readerEditions(book: string): string[] {
   if (book === '西游记') return ['世德堂本', '通本'];
   if (book === '三国演义') return ['毛评本', '嘉靖壬午本'];
   if (book === '水浒传') return ['百二十回全传', '金圣叹七十回'];
+  if (book === '聊斋志异') return ['十二卷本'];
+  if (book === '封神演义') return ['百回本'];
+  if (book === '山海经') return ['四库郭璞注本'];
   return [DEFAULT_EDITION];
 }
 

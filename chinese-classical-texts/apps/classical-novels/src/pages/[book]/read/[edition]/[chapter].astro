@@ -10,6 +10,7 @@ import EditionTabs from '../../../../components/EditionTabs.astro';
 import { relatedItemsForChapter, relatedTransactionsForChapter } from '../../../../lib/crosslinks';
 import { relatedImageryForChapter } from '../../../../lib/shiIndex';
 import { listReaderChapters, shouldShowChapterSummary } from '../../../../lib/readerChapters';
+import { calendarNotesForChapter } from '../../../../lib/calendarNotes';
 import {
   DEFAULT_EDITION,
   editionFromSlug,
@@ -92,6 +93,8 @@ const tocChapters = await listReaderChapters(book, slug, {
   edition: editionName,
   bookTotal: total,
 });
+const calendarNotes =
+  slug === 'sanguo' && editionName === '毛评本' ? calendarNotesForChapter(slug, n) : [];
 ---
 
 <Base
@@ -208,6 +211,21 @@ const tocChapters = await listReaderChapters(book, slug, {
           <p class="reader-zhipi-hint text-sm" data-pagefind-ignore>
             金批夹批以<span class="zhipi zhipi-inline">批</span>标出。本页按全传回次编号：楔子＝第1回，金批第 N 回＝第 N+1 回。序与《读第五才子书法》不进 chapters。
           </p>
+        )}
+        {calendarNotes.length > 0 && (
+          <aside class="reader-zhipi-hint mb-4 text-sm" data-pagefind-ignore>
+            <p class="text-muted">
+              历法脚注（不改正文）·
+              <a href={`/${slug}/topics/历法`} class="hover:underline" style="color: var(--accent)">历法</a>
+            </p>
+            {calendarNotes.map((c) => (
+              <p class="mt-1 leading-relaxed">
+                <span class="chip chip-mini">{c.kind}</span>
+                <span class="ml-1">{c.novel}</span>
+                <span class="text-muted"> · {c.note}</span>
+              </p>
+            ))}
+          </aside>
         )}
         <Content />
       </div>

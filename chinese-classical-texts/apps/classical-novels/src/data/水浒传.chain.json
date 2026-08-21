@@ -1,7 +1,7 @@
 {
   "book": "水浒传",
-  "generated": "2026-08-20",
-  "note": "十条高光上山路径。不是108条，不是金瓶白银链，不是八十一难。晁盖是聚义，卢俊义是计赚。",
+  "generated": "2026-08-22",
+  "note": "十二条高光上山路径。不是108条，不是金瓶白银链，不是八十一难。晁盖是聚义；卢俊义、秦明、朱仝是计赚。",
   "kinds": [
     "官逼",
     "失陷",
@@ -21,6 +21,7 @@
       "arrive_note": "雪夜上梁山；王伦不容，后火并。",
       "summary": "高俅陷害，误入白虎堂，风雪山神庙。逼上梁山的典范，不是「主动落草」。",
       "lifeline": true,
+      "opponents": ["高俅", "高衙内", "陆谦", "王伦"],
       "nodes": [
         {
           "chapter": 7,
@@ -59,8 +60,9 @@
       "star": "天孤星",
       "arrive_chapter": 58,
       "arrive_note": "先占二龙山，三山聚义归水泊。",
-      "summary": "拳打镇关西后出家，野猪林救林冲；不是一出渭州就上梁山。",
-      "lifeline": false,
+      "summary": "拳打镇关西后出家，野猪林救林冲。官逼先占二龙，不是一步上梁山。",
+      "lifeline": true,
+      "opponents": ["郑屠"],
       "nodes": [
         {
           "chapter": 3,
@@ -100,7 +102,7 @@
       "arrive_chapter": 58,
       "arrive_note": "生辰纲失陷后占二龙山，后归水泊。",
       "summary": "花石纲失陷、卖刀、生辰纲再失。是「失陷」不是林冲式官逼。",
-      "lifeline": false,
+      "lifeline": true,
       "nodes": [
         {
           "chapter": 12,
@@ -135,7 +137,7 @@
       "arrive_chapter": 20,
       "arrive_note": "生辰纲事发上梁山；不入石碣座次。",
       "summary": "七星聚义取生辰纲，是主动落草的寨主线，不要写成官逼模板。",
-      "lifeline": false,
+      "lifeline": true,
       "nodes": [
         {
           "chapter": 14,
@@ -283,8 +285,8 @@
       "star": "天英星",
       "arrive_chapter": 35,
       "arrive_note": "清风寨救宋江，同反上山。",
-      "summary": "清风寨武知寨，为义兄宋江反出官军，属义从。",
-      "lifeline": false,
+      "lifeline": true,
+      "opponents": ["刘高"],
       "nodes": [
         {
           "chapter": 33,
@@ -304,6 +306,35 @@
       ]
     },
     {
+      "id": "sh-path-qinming",
+      "character": "秦明",
+      "nickname": "霹雳火",
+      "kind": "计赚",
+      "seat": 7,
+      "star": "天猛星",
+      "arrive_chapter": 35,
+      "arrive_note": "清风山绝归路后入伙，同投梁山。",
+      "summary": "不是自愿反：宋江使人扮其打青州，家小被杀才入伙。与花荣同山，类型不同。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 34,
+          "title": "活捉清风山",
+          "note": "征清风山，被擒。不肯落草。"
+        },
+        {
+          "chapter": 34,
+          "title": "夜走瓦砾场",
+          "note": "醉后被借衣甲打青州，绝归路。"
+        },
+        {
+          "chapter": 35,
+          "title": "入伙同投梁山",
+          "note": "宋江请罪主婚，黄信随行。"
+        }
+      ]
+    },
+    {
       "id": "sh-path-lujunyi",
       "character": "卢俊义",
       "nickname": "玉麒麟",
@@ -312,8 +343,8 @@
       "star": "天罡星",
       "arrive_chapter": 67,
       "arrive_note": "吴用题诗赚上山，坐第二。",
-      "summary": "不是官逼：军师计赚大名员外。金批噩梦是评点结局，不改正文。",
       "lifeline": true,
+      "opponents": ["李固"],
       "nodes": [
         {
           "chapter": 61,
@@ -339,6 +370,45 @@
       ]
     },
     {
+      "id": "sh-path-zhutong",
+      "character": "朱仝",
+      "nickname": "美髯公",
+      "kind": "计赚",
+      "seat": 12,
+      "star": "天满星",
+      "arrive_chapter": 52,
+      "arrive_note": "沧州小衙内被杀后随吴用、雷横入伙。",
+      "summary": "先义释晁盖、宋江、雷横，不肯落草；吴用定计，李逵劈杀沧州四岁小衙内，绝归路。不是官逼模板。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 18,
+          "title": "义释晁盖",
+          "note": "赚雷横打前门，后门放走。"
+        },
+        {
+          "chapter": 22,
+          "title": "义释宋江",
+          "note": "宋家庄地窨子放走。"
+        },
+        {
+          "chapter": 51,
+          "title": "放雷横配沧州",
+          "note": "开枷放雷横，自替吃官司，刺配沧州。"
+        },
+        {
+          "chapter": 51,
+          "title": "误失小衙内",
+          "note": "请上山不从；李逵劈杀知府亲子。"
+        },
+        {
+          "chapter": 52,
+          "title": "入梁山",
+          "note": "不肯与李逵同往；柴进留下李逵。"
+        }
+      ]
+    },
+    {
       "id": "sh-path-shijin",
       "character": "史进",
       "nickname": "九纹龙",
@@ -348,7 +418,7 @@
       "arrive_chapter": 59,
       "arrive_note": "少华山在先，后随鲁智深打华州归水泊。",
       "summary": "史家村烧庄上少华山，不是开篇就入梁山。",
-      "lifeline": false,
+      "lifeline": true,
       "nodes": [
         {
           "chapter": 2,

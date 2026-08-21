@@ -18,11 +18,15 @@ import {
   type CampaignEventKind,
   type CampaignMapData,
 } from '../lib/sanguoMap';
+import { songjieByPlace, type SongjieIndex, type SongjieSite } from '../lib/songjieLayer';
 
 interface Props {
   data: CampaignMapData;
   bookSlug: string;
+  songjie?: SongjieIndex | null;
 }
+
+type GeoMode = 'novel' | 'shi';
 
 type LayerKey = 'walls' | 'rivers' | 'events' | 'labels';
 
@@ -60,7 +64,7 @@ function setQueryParam(key: string, value: string | null) {
   window.history.replaceState({}, '', url.toString());
 }
 
-export default function CampaignMap({ data, bookSlug }: Props) {
+export default function CampaignMap({ data, bookSlug, songjie = null }: Props) {
   const mapEl = useRef<HTMLDivElement>(null);
   const mapRef = useRef<L.Map | null>(null);
   const overlayRef = useRef<L.LayerGroup | null>(null);
@@ -91,17 +95,25 @@ export default function CampaignMap({ data, bookSlug }: Props) {
   const [selectedEvent, setSelectedEvent] = useState<string | null>(null);
   const [playing, setPlaying] = useState(false);
   const [query, setQuery] = useState('');
+  const [geoMode, setGeoMode] = useState<GeoMode>(() => {
+    if (typeof window === 'undefined') return 'novel';
+    return new URL(window.location.href).searchParams.get('geo') === 'shi' ? 'shi' : 'novel';
+  });
+  const songjieMap = useMemo(() => (songjie ? songjieByPlace(songjie) : new Map<string, SongjieSite>()), [songjie]);
+  const selectedSongjie = selectedCity ? songjieMap.get(selectedCity) ?? null : null;
 
   const visibleCities = useMemo(() => {
+    if (geoMode === 'shi') return data.cities;
     return data.cities.filter((c) => {
       const appear = firstChapter(c.chapters);
       if (appear > chapter) return false;
       const now = factionAt(c, chapter);
       return matchesFactionFilter(now, faction);
     });
-  }, [data.cities, faction, chapter]);
+  }, [data.cities, faction, chapter, geoMode]);
 
   const visibleEvents = useMemo(() => {
+    if (geoMode === 'shi') return [];
     return data.events.filter((e) => {
       const ch = firstChapter(e.chapters);
       if (ch > chapter) return false;
@@ -114,7 +126,7 @@ export default function CampaignMap({ data, bookSlug }: Props) {
       }
       return true;
     });
-  }, [data.events, chapter, faction, cityById]);
+  }, [data.events, chapter, faction, cityById, geoMode]);
 
   const flips = useMemo(
     () =>
@@ -277,6 +289,10 @@ export default function CampaignMap({ data, bookSlug }: Props) {
   }, [chapter]);
 
   useEffect(() => {
+    setQueryParam('geo', geoMode === 'shi' ? 'shi' : null);
+  }, [geoMode]);
+
+  useEffect(() => {
     if (!mapEl.current) return;
     const map = L.map(mapEl.current, {
       zoomControl: true,
@@ -331,37 +347,47 @@ export default function CampaignMap({ data, bookSlug }: Props) {
     }
 
     for (const city of visibleCities) {
+      const site = songjieMap.get(city.id);
+      const shiHit = geoMode === 'shi' && Boolean(site);
       const nowFaction = factionAt(city, chapter);
-      const color = factionColor(nowFaction);
-      const flipped = Boolean(flippedThisChapter(city, chapter));
-      if (layers.walls && city.wallKm > 0 && city.category !== '战场' && city.category !== '山岭') {
+      const color = shiHit ? '#5eead4' : geoMode === 'shi' ? '#64748b' : factionColor(nowFaction);
+      const flipped = geoMode === 'novel' && Boolean(flippedThisChapter(city, chapter));
+      const showWalls = layers.walls && city.wallKm > 0 && city.category !== '战场' && city.category !== '山岭';
+      if (showWalls && (geoMode === 'novel' || shiHit)) {
         L.polygon(cityWallRing(city), {
-          color: flipped ? '#fde68a' : '#3f2a12',
-          weight: city.category === '都城' ? 2.2 : 1.4,
+          color: shiHit ? '#5eead4' : flipped ? '#fde68a' : '#3f2a12',
+          weight: shiHit ? 1.6 : city.category === '都城' ? 2.2 : 1.4,
           fillColor: color,
-          fillOpacity: flipped ? 0.38 : 0.22,
-          opacity: 0.9,
+          fillOpacity: shiHit ? 0.16 : flipped ? 0.38 : 0.22,
+          opacity: geoMode === 'shi' && !shiHit ? 0.25 : 0.9,
+          dashArray: shiHit ? '5 4' : undefined,
         })
           .on('click', () => selectCity(city.id))
           .addTo(overlay);
       }
       const marker = L.circleMarker([city.geo.lat, city.geo.lng], {
-        radius: (city.category === '都城' ? 7 : city.category === '关隘' ? 5 : 5.5) + (flipped ? 2 : 0),
-        color: selectedCity === city.id ? '#f8fafc' : flipped ? '#fde68a' : '#1c1917',
-        weight: selectedCity === city.id || flipped ? 2 : 1,
+        radius:
+          (shiHit ? 8 : city.category === '都城' ? 7 : city.category === '关隘' ? 5 : 5.5) + (flipped ? 2 : 0),
+        color: selectedCity === city.id ? '#f8fafc' : shiHit ? '#99f6e4' : flipped ? '#fde68a' : '#1c1917',
+        weight: selectedCity === city.id || flipped || shiHit ? 2 : 1,
         fillColor: color,
-        fillOpacity: 0.95,
+        fillOpacity: geoMode === 'shi' && !shiHit ? 0.35 : 0.95,
       }).addTo(overlay);
       marker.on('click', () => selectCity(city.id));
-      if (layers.labels) {
-        marker.bindTooltip(`${city.name} · ${nowFaction}`, {
-          permanent: city.category === '都城' || city.category === '关隘' || city.category === '郡城' || selectedCity === city.id,
+      const label = geoMode === 'shi'
+        ? site
+          ? `${city.name} · ${site.belt}`
+          : city.name
+        : `${city.name} · ${nowFaction}`;
+      if (layers.labels && (shiHit || city.category === '都城' || city.category === '关隘' || city.category === '郡城' || selectedCity === city.id)) {
+        marker.bindTooltip(label, {
+          permanent: true,
           direction: 'right',
           offset: [8, 0],
           className: 'campaign-label',
         });
       } else {
-        marker.bindTooltip(`${city.name} · ${nowFaction}`, { direction: 'top' });
+        marker.bindTooltip(label, { direction: 'top' });
       }
     }
 
@@ -394,7 +420,7 @@ export default function CampaignMap({ data, bookSlug }: Props) {
       const b = L.latLngBounds(data.cities.map((c) => [c.geo.lat, c.geo.lng]));
       map.fitBounds(b, { padding: [40, 40], maxZoom: 6 });
     }
-  }, [visibleCities, visibleEvents, layers, selectedCity, selectedEvent, cityById, selectCity, selectEvent, chapter, data.cities]);
+  }, [visibleCities, visibleEvents, layers, selectedCity, selectedEvent, cityById, selectCity, selectEvent, chapter, data.cities, geoMode, songjieMap]);
 
   useEffect(() => {
     if (!playing) return;
@@ -487,15 +513,31 @@ export default function CampaignMap({ data, bookSlug }: Props) {
             {selectedCityNode && (
               <div>
                 <p className="text-[11px] tracking-widest text-slate-400">
-                  {selectedCityNode.category} · 第{chapter}回 {factionAt(selectedCityNode, chapter)}
+                  {geoMode === 'shi' && selectedSongjie
+                    ? `史地 · ${selectedSongjie.belt}`
+                    : `${selectedCityNode.category} · 第${chapter}回 ${factionAt(selectedCityNode, chapter)}`}
                 </p>
                 <h2 className="mt-1 font-serif text-lg text-slate-50">{selectedCityNode.name}</h2>
-                {selectedCityNode.wallKm > 0 && (
+                {selectedCityNode.wallKm > 0 && geoMode === 'novel' && (
                   <p className="mt-1 text-xs text-slate-500">
                     示意城垣约 {selectedCityNode.wallKm} km 见方（比附尺度，非实测）
                   </p>
                 )}
-                <p className="mt-2 text-sm leading-relaxed text-slate-300">{selectedCityNode.summary}</p>
+                {selectedSongjie && geoMode === 'shi' ? (
+                  <div className="mt-2 space-y-2 text-sm leading-relaxed text-slate-300">
+                    <p>{selectedSongjie.why}</p>
+                    <p className="text-xs text-slate-400">
+                      <span className="text-slate-500">小说 </span>
+                      {selectedSongjie.novel}
+                    </p>
+                    <p className="text-xs text-teal-200/80">
+                      <span className="text-slate-500">史地 </span>
+                      {selectedSongjie.history}
+                    </p>
+                  </div>
+                ) : (
+                  <p className="mt-2 text-sm leading-relaxed text-slate-300">{selectedCityNode.summary}</p>
+                )}
                 {(selectedCityNode.geoLayers || (selectedCityNode.geoErrors?.length ?? 0) > 0) && (
                   <div className="mt-3 space-y-2 border-t border-white/10 pt-3 text-xs">
                     {selectedCityNode.geoErrors && selectedCityNode.geoErrors.length > 0 && (
@@ -585,6 +627,32 @@ export default function CampaignMap({ data, bookSlug }: Props) {
 
       <div className="graph-bottom-dock z-[650] flex-shrink-0 border-t border-white/10 bg-slate-950/90 px-3 py-2 text-xs text-slate-300 backdrop-blur-md">
         <div className="mb-2 flex flex-wrap items-center gap-2">
+          {songjie && (
+            <div className="flex rounded-md border border-white/15 p-0.5">
+              {(['novel', 'shi'] as GeoMode[]).map((mode) => (
+                <button
+                  key={mode}
+                  type="button"
+                  onClick={() => {
+                    setGeoMode(mode);
+                    if (mode === 'shi') {
+                      setPlaying(false);
+                      setSelectedEvent(null);
+                      stopAnim();
+                    }
+                  }}
+                  className="rounded px-2 py-0.5"
+                  style={{
+                    backgroundColor: geoMode === mode ? 'rgba(94,234,212,0.18)' : 'transparent',
+                    color: geoMode === mode ? '#99f6e4' : '#94a3b8',
+                  }}
+                >
+                  {mode === 'novel' ? '演义' : '史地'}
+                </button>
+              ))}
+            </div>
+          )}
+          {geoMode === 'novel' && (
           <button
             type="button"
             onClick={() => setPlaying((p) => !p)}
@@ -592,6 +660,8 @@ export default function CampaignMap({ data, bookSlug }: Props) {
           >
             {playing ? '暂停回放' : '回放战役'}
           </button>
+          )}
+          {geoMode === 'novel' && (
           <label className="flex min-w-[12rem] flex-1 items-center gap-2">
             <span className="whitespace-nowrap text-slate-400">至第 {chapter} 回</span>
             <input
@@ -603,8 +673,19 @@ export default function CampaignMap({ data, bookSlug }: Props) {
               className="w-full accent-amber-400"
             />
           </label>
+          )}
+          {geoMode === 'shi' && songjie && (
+            <p className="flex-1 text-[11px] text-teal-200/80">
+              {songjie.note}
+              {songjie.corridors.map((c) => (
+                <a key={c.id} href={c.href} className="ml-2 underline decoration-teal-700 hover:text-teal-100">
+                  {c.title}
+                </a>
+              ))}
+            </p>
+          )}
           <div className="flex flex-wrap gap-1">
-            {(['walls', 'rivers', 'events', 'labels'] as LayerKey[]).map((k) => (
+            {(geoMode === 'shi' ? (['walls', 'rivers', 'labels'] as LayerKey[]) : (['walls', 'rivers', 'events', 'labels'] as LayerKey[])).map((k) => (
               <button
                 key={k}
                 type="button"
@@ -620,6 +701,7 @@ export default function CampaignMap({ data, bookSlug }: Props) {
             ))}
           </div>
         </div>
+        {geoMode === 'novel' && (
         <div className="flex flex-wrap items-center gap-1.5">
           {filterButtons.map((f) => (
             <button
@@ -643,11 +725,18 @@ export default function CampaignMap({ data, bookSlug }: Props) {
             {visibleCities.length} 城 · {visibleEvents.length} 事 · 染色随回目 · 城墙为示意尺度
           </span>
         </div>
-        {flips.length > 0 && (
+        )}
+        {geoMode === 'shi' && (
+          <p className="text-[11px] text-slate-500">
+            {songjie?.sites.length ?? 0} 处要地 · 虚线是史地取向 · 坐标仍比附，不是考古 GIS
+          </p>
+        )}
+        {geoMode === 'novel' && flips.length > 0 && (
           <p className="mt-1 text-[11px] text-amber-200/80">
             本回易手：{flips.map((f) => `${f.city.name}→${f.row.faction}`).join(' · ')}
           </p>
         )}
+        {geoMode === 'novel' && (
         <div className="mt-1.5 hidden flex-wrap gap-2 text-[11px] text-slate-500 sm:flex">
           {KINDS.map((k) => (
             <span key={k} className="inline-flex items-center gap-1">
@@ -656,6 +745,7 @@ export default function CampaignMap({ data, bookSlug }: Props) {
             </span>
           ))}
         </div>
+        )}
       </div>
     </div>
   );

@@ -36,4 +36,4 @@ source: chapters/三国演义/001.md
 
 ## 相关链接
 
-地理战役：`/sanguo/campaign?event=sgy-e-taoyuan`
+地理战役：`/sanguo/campaign?event=sgy-e-taoyuan` · 忠义：[/sanguo/zhongyi?focus=taoyuan](/sanguo/zhongyi?focus=taoyuan)

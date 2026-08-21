@@ -114,6 +114,9 @@ source: chapters/红楼梦/050.md
 - 第50回 · 推论 · 互文 → [[hl-s-meihua]] — 红梅与梅花象征互证
 - 第50回 · 推论 · 互文 → [hl-f-03](/honglou/imagery/hl-f-03) — 咏红梅预演，后占梅花签
 - 第50回 · 推论 · 互文 → [hl-p-29](/honglou/imagery/hl-p-29) — 三律后罚宝玉乞梅
+- 跨书 · 推论 · 互文 → [xyj-dan-jindan](/xiyouji/imagery/xyj-dan-jindan) — 误吞丹药移真骨 ↔ 金丹
+- 跨书 · 推论 · 互文 → [xyj-dan-longhu](/xiyouji/imagery/xyj-dan-longhu) — 红梅换骨丹药 ↔ 龙虎丹
+- 跨书 · 推论 · 互文 → [jpm-tune-jisheng](/jinpingmei/imagery/jpm-tune-jisheng) — 咏红梅换骨 ↔ 寄生草依附
 
 ## 评析
 

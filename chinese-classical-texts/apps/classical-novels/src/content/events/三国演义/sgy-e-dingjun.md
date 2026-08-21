@@ -36,3 +36,5 @@ source: chapters/三国演义/071.md
 ## 相关链接
 
 地理战役：`/sanguo/campaign?event=sgy-e-dingjun`
+
+汉中纵切：[/sanguo/hanzhong](/sanguo/hanzhong)

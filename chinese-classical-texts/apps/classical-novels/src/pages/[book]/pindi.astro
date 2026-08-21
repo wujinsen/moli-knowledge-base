@@ -1,0 +1,59 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import ShuihuPindi from '../../components/ShuihuPindi.tsx';
+import { getShuihuPindi } from '../../lib/shuihuPindi';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('pindi'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const pindi = getShuihuPindi(meta.slug);
+---
+
+<Base title={`${meta.book} · 金批品第`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">品</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">金批品第</h1>
+        <p class="mt-2 text-sm">
+          {pindi ? `${pindi.people.length} 人有等第 · 粗鲁对照 ${pindi.cucu.length} 人 · 评点图层` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      贯华堂《读第五才子书法》给点名的人定考上上到下下。这是评点图层，不是石碣座次，也不是身份栏。不给未点名的人补等第，不把宋江改写成奸臣。
+      地址栏加 <span class="chip">focus=武松</span> 可定位。总览见
+      <a href={`/${meta.slug}/topics/金批品第`} class="hover:underline" style="color: var(--accent)">金批品第</a>
+      ·
+      <a href={`/${meta.slug}/topics/读第五才子书法`} class="hover:underline" style="color: var(--accent)">读第五才子书法</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {pindi ? (
+      <ShuihuPindi index={pindi} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 水浒传.pindi.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    《读第五才子书法》（评点层，不进 chapters）·
+    <a href={`/${meta.slug}/bestiary`} class="hover:underline" style="color: var(--accent)">图鉴品第筛</a>
+    ·
+    <a href={`/${meta.slug}/compare`} class="hover:underline" style="color: var(--accent)">金批对勘</a>
+    ·
+    <a href={`/${meta.slug}/xing`} class="hover:underline" style="color: var(--accent)">石碣 · 职司</a>
+  </div>
+</Base>

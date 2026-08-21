@@ -37,6 +37,9 @@ source: chapters/红楼梦/005.md
 
 - 第5回 · 对应判词 → [[巧姐]] — 刘姥姥相救，败落后得安。
 - 第5回 · 推论 · 预示 → [[巧姐]] — 判词谶语
+- 跨书 · 推论 · 互文 → [jpm-name-pinger](/jinpingmei/imagery/jpm-name-pinger) — 势败瓶碎 ↔ 巧傍贵人
+- 跨书 · 推论 · 互文 → [jpm-obj-xueshizi](/jinpingmei/imagery/jpm-obj-xueshizi) — 巧姐势败幼弱 ↔ 雪狮子扑婴
+- 跨书 · 推论 · 互文 → [jpm-tune-jisheng](/jinpingmei/imagery/jpm-tune-jisheng) — 势败休云贵 ↔ 依附随主荣枯
 
 ## 评析
 

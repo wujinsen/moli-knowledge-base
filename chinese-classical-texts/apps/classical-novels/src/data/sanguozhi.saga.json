@@ -46,6 +46,17 @@
       "characters": ["曹操"]
     },
     {
+      "id": "sgz-e-tuntian",
+      "phase": "chaos",
+      "year": 196,
+      "when": "建安元年",
+      "title": "始兴屯田",
+      "summary": "武帝纪本文：用枣祗、韩浩等议始兴屯田。裴注《魏书》：募民屯田许下，得谷百万斛，州郡例置田官。",
+      "juan": ["wei-01", "wei-16"],
+      "characters": ["曹操"],
+      "caution": "许下百万斛在注，不写成无注本文。不倒灌毛评第10回「归农」。"
+    },
+    {
       "id": "sgz-e-xapi",
       "phase": "chaos",
       "year": 198,
@@ -224,11 +235,12 @@
       "year": 225,
       "when": "建兴三年",
       "title": "南中平定",
-      "summary": "诸葛亮传：南中平，即其渠率而用之。",
-      "juan": ["shu-05"],
-      "characters": ["诸葛亮"],
+      "summary": "后主纪：南征四郡皆平。亮传：三年春南征，其秋悉平，军资所出国以富饶。",
+      "juan": ["shu-03", "shu-05", "shu-13"],
+      "characters": ["诸葛亮", "马忠"],
+      "pei": "see-nanzhong",
       "yanyi": "sgy-e-qinqin",
-      "caution": "七纵七禽出裴注《汉晋春秋》，不是本文关目。"
+      "caution": "七纵七禽与「即其渠率而用之」同出裴注《汉晋春秋》，不是本文。"
     },
     {
       "id": "sgz-e-jieting",
@@ -264,7 +276,8 @@
       "summary": "曹真传附爽：宣王诛曹爽。魏政归司马氏。",
       "juan": ["wei-09"],
       "characters": ["曹爽"],
-      "caution": "司马懿无专传。爽附曹真传。不把晋书倒灌陈寿。"
+      "pei": "see-gaoping",
+      "caution": "司马懿无专传。爽附曹真传。桓范谏出裴注《世语》。不把晋书倒灌陈寿。"
     },
     {
       "id": "sgz-e-gaogui",
@@ -275,6 +288,7 @@
       "summary": "三少帝纪本文：五月己丑髙贵乡公卒年二十。评曰书自蹈大祸。",
       "juan": ["wei-04"],
       "characters": [],
+      "pei": "see-gaogui",
       "caution": "成济刺帝在裴注《汉晋春秋》。本文用卒。高贵乡公无专传。见书法专题。"
     },
     {
@@ -288,6 +302,18 @@
       "characters": ["刘禅", "邓艾", "钟会", "姜维"],
       "pei": "see-yinping",
       "yanyi": "sgy-e-yinping"
+    },
+    {
+      "id": "sgz-e-jinshan",
+      "phase": "unify",
+      "year": 265,
+      "when": "咸熙二年十二月",
+      "title": "晋受禅",
+      "summary": "三少帝纪：十二月壬戌，天禄永终，历数在晋，册禅位于晋嗣王，如汉魏故事。帝改次金墉。",
+      "juan": ["wei-04"],
+      "characters": [],
+      "pei": "see-jinshan",
+      "caution": "司马懿无专传。禅让仪式是本文。不把中正清洗写成陈寿。"
     },
     {
       "id": "sgz-e-wuwang",

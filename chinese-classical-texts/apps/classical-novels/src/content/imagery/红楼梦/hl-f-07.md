@@ -37,6 +37,10 @@ source: chapters/红楼梦/063.md
 
 - 第63回 · 推论 · 预示 → [[麝月]] — 韶华胜极，送春之谶
 - 第63回 · 推论 · 互文 → [[hl-s-luohua]] — 春事将尽，宝玉藏签
+- 跨书 · 推论 · 互文 → [jpm-tune-erba](/jinpingmei/imagery/jpm-tune-erba) — 花事了 ↔ 色谶骨髓枯
+- 跨书 · 推论 · 互文 → [jpm-obj-se](/jinpingmei/imagery/jpm-obj-se) — 荼蘼花事了 ↔ 色刮骨刀
+- 跨书 · 推论 · 互文 → [xyj-place-bikou](/xiyouji/imagery/xyj-place-bikou) — 荼蘼花事了 ↔ 比丘国戕婴
+- 跨书 · 推论 · 互文 → [xyj-place-huoyanshan](/xiyouji/imagery/xyj-place-huoyanshan) — 荼蘼花事了 ↔ 火焰山业火
 
 ## 评析
 

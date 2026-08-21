@@ -49,6 +49,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[李纨]] — 镜里恩情，梦里功名
 - 第5回 · 互文 → [[hl-j-11]]
 - 跨书 · 推论 · 互文 → [xyj-place-jingjieling](/xiyouji/imagery/xyj-place-jingjieling) — 镜里功名 ↔ 谈诗木性之障
+- 跨书 · 推论 · 互文 → [xyj-place-pingding](/xiyouji/imagery/xyj-place-pingding) — 晚韶华镜里功名 ↔ 金银名相
+- 跨书 · 推论 · 互文 → [jpm-name-mengyulou](/jinpingmei/imagery/jpm-name-mengyulou) — 镜里功名 ↔ 富贵如楼易主
 
 ## 评析
 

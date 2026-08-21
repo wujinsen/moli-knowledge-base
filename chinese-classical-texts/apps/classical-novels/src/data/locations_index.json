@@ -37,7 +37,9 @@
           "summary": "送灵、入朝守制途中的临时下榻处；第59回先遣人铺陈等候。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "下房",
@@ -68,7 +70,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "东角门",
@@ -103,7 +107,9 @@
           "summary": "荣府东侧角门；第7回周瑞家的由此至东院梨香院寻王夫人。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "临安伯府",
@@ -142,7 +148,9 @@
           "summary": "临安伯府；第93回请贾赦、宝玉听戏，戏班自南安王府来。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "临敬殿",
@@ -176,7 +184,9 @@
           "summary": "皇宫临敬殿；第16回贾政入朝在此陛见，元春晋封贤德妃。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "临昌伯府",
@@ -214,7 +224,9 @@
           "summary": "临昌伯府邸；第71回临昌伯诰命与锦乡侯诰命陪席贾母八旬寿宴。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "乐善郡王府",
@@ -253,7 +265,9 @@
           "summary": "乐善郡王府；第71回宁府寿宴与北静、南安诸王并提。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "二门",
@@ -290,7 +304,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "云步石梯",
@@ -323,7 +339,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "仪门",
@@ -365,7 +383,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "会芳园",
@@ -406,7 +426,9 @@
           },
           "manor_zone": "宁府园",
           "summary": "宁国府内花园，贾母曾在此赏花，内有天香楼。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "内茶房",
@@ -434,7 +456,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "凤姐院",
@@ -487,7 +511,9 @@
           },
           "manor_zone": "荣府侧",
           "summary": "王熙凤、贾琏所居之院，荣府家务与对牌收支中心，彩明、小红等曾在此当差。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "凸碧堂",
@@ -526,7 +552,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园中秋宴饮赏月之堂，与凹晶馆对称，第76回笛声催泪。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "凹晶馆",
@@ -563,7 +591,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园临水馆舍，第76回湘云、黛玉中秋联诗处，名联出于此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "北静王府",
@@ -606,7 +636,9 @@
           "capital_zone": "王府",
           "summary": "北静王水溶府邸；路谒可卿、寿宴赴贾母八旬。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "十里屯",
@@ -643,7 +675,9 @@
           },
           "capital_zone": "郊野",
           "summary": "城外驿路屯庄，王子腾路祭贾赦舅老爷时染病误药而卒。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "南安王府",
@@ -685,7 +719,9 @@
           "summary": "南安郡王府邸；贾母八旬寿宴与北静王府并提，南安王太妃入园。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "厢房",
@@ -715,7 +751,9 @@
           "summary": "荣府内厢房；第69回尤二姐入府后暂居厢房，一年后再圆房。",
           "aliases": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "可卿上房",
@@ -766,7 +804,9 @@
           },
           "manor_zone": "宁府轴",
           "summary": "秦可卿、贾蓉所居宁府上房；贾母赏花后在此歇，可卿病笃亦在此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "后廊",
@@ -797,7 +837,9 @@
           "summary": "荣府后廊一带；第24回贾芸为五嫂子之子，居此求琏、巴结宝玉。",
           "aliases": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "后门",
@@ -838,7 +880,9 @@
           "summary": "大观园后门；第37回贾芸候门送花，第52回宝玉由此潜听。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "周姨娘房",
@@ -873,7 +917,9 @@
             "荣府内宅"
           ],
           "summary": "周姨娘所居，荣府侧室院落；与赵姨娘房对照，写偏房无声命运。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "嘉荫堂",
@@ -912,7 +958,9 @@
           "garden_zone": "亭榭",
           "summary": "大观园内厅堂，贾母八旬荣寿时作接驾、茶叙与更衣之所，与缀锦阁同为寿宴空间。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "回廊",
@@ -945,7 +993,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "地藏庵",
@@ -980,7 +1030,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "外书房",
@@ -1011,7 +1063,9 @@
           "summary": "荣府外书房；第16回收拾停当，宝玉约秦钟读夜书。",
           "aliases": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "大观园",
@@ -1075,7 +1129,9 @@
           },
           "manor_zone": "荣府侧",
           "summary": "为元春省亲所建之园林，元春赐名「大观园」（第18回），后成宝玉与众姊妹日常起居与情节展开的核心空间。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "大观园厨房",
@@ -1114,7 +1170,9 @@
           "garden_zone": "服务",
           "summary": "园中炊事重地，柳家媳妇总管；玫瑰露、茯苓霜案发端于此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "天香楼",
@@ -1154,7 +1212,9 @@
           },
           "manor_zone": "宁府园",
           "summary": "宁国府会芳园中名楼，与尤二姐、柳湘莲等情节密切相关。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "太虚幻境",
@@ -1201,7 +1261,9 @@
             "谶语"
           ],
           "summary": "宝玉梦游之仙境，警幻主持，藏十二钗命运簿册与《红楼梦》曲。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "夹道",
@@ -1241,7 +1303,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "姑子庙",
@@ -1276,7 +1340,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "姑苏阊门",
@@ -1308,7 +1374,9 @@
             "江南"
           ],
           "summary": "姑苏城外阊门一带，葫芦庙与甄士隐宅所在，为红楼梦开篇地理。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "孙家",
@@ -1350,7 +1418,9 @@
           "capital_zone": "市井",
           "summary": "孙绍祖府邸；第79回求娶迎春，婚后虐迎春，宝玉第81回欲接回未果。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "孝幕",
@@ -1380,7 +1450,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "孝慈县",
@@ -1416,7 +1488,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "宁国府",
@@ -1469,7 +1543,9 @@
           },
           "manor_zone": "宁府轴",
           "summary": "贾家两府之一，贾珍长房所居，会芳园、天香楼在此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "宁荣街",
@@ -1523,7 +1599,9 @@
           "manor_zone": "连接",
           "capital_zone": "连接",
           "summary": "荣宁两府所在之街，贾家权势与日常出入的核心通道。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "家塾",
@@ -1567,7 +1645,9 @@
           },
           "manor_zone": "外联",
           "summary": "贾氏义学；第9回宝玉、秦钟入学，金荣闹学堂，茗烟挥板。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "小书房",
@@ -1604,7 +1684,9 @@
             "宝玉",
             "书房"
           ],
-          "summary": "荣府内宝玉常用小书房，挂美人图；第19回避戏至此，撞见茗烟事。"
+          "summary": "荣府内宝玉常用小书房，挂美人图；第19回避戏至此，撞见茗烟事。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "小花枝巷",
@@ -1647,7 +1729,9 @@
           },
           "capital_zone": "市井",
           "summary": "尤二姐、尤三姐所居之巷，贾琏在此偷娶尤二姐。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "尤氏上房",
@@ -1690,7 +1774,9 @@
           },
           "manor_zone": "宁府轴",
           "summary": "尤氏所居宁府上房，会芳园宴、可卿丧仪及抄检后惜春处皆经此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "忠顺王府",
@@ -1727,7 +1813,9 @@
           "summary": "忠顺亲王府；第33回索琪官，引发贾政笞挞宝玉。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "怡红院",
@@ -1799,7 +1887,9 @@
           },
           "garden_zone": "居所",
           "tour_order": 11,
-          "summary": "贾宝玉在大观园中的住所，初名红香绿玉，元春赐名怡红快绿，为全书最精工之院。"
+          "summary": "贾宝玉在大观园中的住所，初名红香绿玉，元春赐名怡红快绿，为全书最精工之院。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "急流津",
@@ -1836,7 +1926,9 @@
           },
           "capital_zone": "郊野",
           "summary": "第120回宝玉再遇甄士隐之渡口，全书「觉迷」收束之地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "抱厦",
@@ -1865,7 +1957,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "晓翠堂",
@@ -1908,7 +2002,9 @@
             "y": 265
           },
           "garden_zone": "亭榭",
-          "summary": "秋爽斋内厅堂，两宴大观园时在此摆席、行牙牌令。"
+          "summary": "秋爽斋内厅堂，两宴大观园时在此摆席、行牙牌令。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "暖香坞",
@@ -1950,7 +2046,9 @@
             "y": 395
           },
           "garden_zone": "居所",
-          "summary": "贾惜春在蓼风轩内的暖阁，作画清修，与蓼风轩并提。"
+          "summary": "贾惜春在蓼风轩内的暖阁，作画清修，与蓼风轩并提。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "曲径通幽",
@@ -1999,7 +2097,9 @@
           "garden_zone": "路径",
           "tour_order": 2,
           "summary": "大观园入口第一景，翠嶂留题「曲径通幽处」，为贾政试才首处。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "柳叶渚",
@@ -2037,7 +2137,9 @@
           "garden_zone": "水系",
           "summary": "大观园柳堤一带；第59回莺儿、蕊官编花篮，春燕护母冲突。",
           "occupants": [],
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "栊翠庵",
@@ -2086,7 +2188,9 @@
             "y": 105
           },
           "garden_zone": "寺观",
-          "summary": "大观园内庵堂，妙玉居此，刘姥姥游时在此品茶为全书名段。"
+          "summary": "大观园内庵堂，妙玉居此，刘姥姥游时在此品茶为全书名段。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "梦坡斋",
@@ -2125,7 +2229,9 @@
             "书房",
             "清客"
           ],
-          "summary": "贾政书房，清客相公随侍；宝玉挨打前后贾政常在此歇中觉、阅书。"
+          "summary": "贾政书房，清客相公随侍；宝玉挨打前后贾政常在此歇中觉、阅书。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "梨香院",
@@ -2170,7 +2276,9 @@
           },
           "manor_zone": "荣府侧",
           "summary": "荣国府内院，薛家初居之所，后亦安置梨香班。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "水月庵",
@@ -2217,7 +2325,9 @@
           },
           "capital_zone": "寺观",
           "summary": "贾府家庙，别号馒头庵；凤姐弄权、秦钟得趣及后文尼庵案皆在此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "永昌驸马府",
@@ -2255,7 +2365,9 @@
           "summary": "永昌驸马府；第71回宁府寿宴与北静、南安、乐善郡王并提。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "沁芳亭",
@@ -2316,7 +2428,9 @@
           },
           "garden_zone": "水系",
           "tour_order": 3,
-          "summary": "大观园沁芳溪上之亭，宝玉题「沁芳」匾及名联，为园中重要水景节点。"
+          "summary": "大观园沁芳溪上之亭，宝玉题「沁芳」匾及名联，为园中重要水景节点。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "沁芳闸",
@@ -2356,7 +2470,9 @@
           "garden_zone": "水系",
           "tour_order": 10,
           "summary": "大观园引外水入园之闸口，沁芳溪正源所在。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "洒泪亭",
@@ -2384,7 +2500,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "清虚观",
@@ -2422,7 +2540,9 @@
           },
           "capital_zone": "寺观",
           "summary": "端阳节贾府打醮之所，张道士提亲、宝玉砸玉、金玉口角皆起于此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "滴翠亭",
@@ -2458,7 +2578,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园中亭榭，宝钗在此偷听红玉私语，为「嫁祸黛玉」名场面发生地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "潇湘馆",
@@ -2527,7 +2649,9 @@
           },
           "garden_zone": "居所",
           "tour_order": 4,
-          "summary": "林黛玉在大观园中的住所，匾题「有凤来仪」，以翠竹幽栏著称。"
+          "summary": "林黛玉在大观园中的住所，匾题「有凤来仪」，以翠竹幽栏著称。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "玉皇庙",
@@ -2562,7 +2686,9 @@
           "summary": "原安置十二小沙弥于园中，后迁铁槛寺，由贾芹按月支领。",
           "aliases": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王夫人上房",
@@ -2612,7 +2738,9 @@
           },
           "manor_zone": "荣府轴",
           "summary": "王夫人所居上房，金钏之死、抄检令、日常搜检人参等情节发生地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "甄家",
@@ -2651,7 +2779,9 @@
           "summary": "江南甄家，与贾家「真假」对照；第57回宝玉拜甄夫人，后抄没入京。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "登仙阁",
@@ -2678,7 +2808,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "省亲别墅",
@@ -2731,7 +2863,9 @@
           },
           "garden_zone": "仪典",
           "tour_order": 9,
-          "summary": "大观园正殿区，为元春省亲驻跸之所；元春正殿赐匾「顾恩思义」（第18回）。"
+          "summary": "大观园正殿区，为元春省亲驻跸之所；元春正殿赐匾「顾恩思义」（第18回）。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "破寺",
@@ -2767,7 +2901,9 @@
           "summary": "城外破寺；第98回穷医毕知庵居此，识宝玉心病而愈。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "离恨天",
@@ -2797,7 +2933,9 @@
             "天上"
           ],
           "summary": "太虚幻境所在之天，警幻仙姑主司，与人间大观园互为镜像。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "秋爽斋",
@@ -2853,7 +2991,9 @@
             "y": 245
           },
           "garden_zone": "居所",
-          "summary": "贾探春在大观园中的住所，内设晓翠堂，格局开阔，陈设清雅而富。"
+          "summary": "贾探春在大观园中的住所，内设晓翠堂，格局开阔，陈设清雅而富。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "稻香村",
@@ -2918,7 +3058,9 @@
           },
           "garden_zone": "居所",
           "tour_order": 5,
-          "summary": "李纨在大观园中的住所，仿田园杏花村，匾题「杏帘在望」。"
+          "summary": "李纨在大观园中的住所，仿田园杏花村，匾题「杏帘在望」。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "穿堂",
@@ -2956,7 +3098,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "紫菱洲",
@@ -3000,7 +3144,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园水边洲渚，湘云来园时曾居此，刘姥姥游经荇叶渚、蓼溆一带。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "红香圃",
@@ -3044,7 +3190,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园怡红院外花圃，第62–63回宝玉生日群芳夜宴于此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "缀锦楼",
@@ -3095,7 +3243,9 @@
             "y": 315
           },
           "garden_zone": "居所",
-          "summary": "贾迎春在大观园中的住处，亦作存放围屏花灯之楼阁。"
+          "summary": "贾迎春在大观园中的住处，亦作存放围屏花灯之楼阁。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "缀锦阁",
@@ -3140,7 +3290,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园中楼阁，存围屏花灯；刘姥姥游时开阁，贾母寿宴亦用此地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "翠烟桥",
@@ -3174,7 +3326,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "腰门",
@@ -3206,7 +3360,9 @@
           "summary": "荣府腰门；第112回妙玉经腰门入惜春处，引发盗案。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "船坞",
@@ -3242,7 +3398,9 @@
           "summary": "大观园存舟之处；第40回刘姥姥游园由此撑船。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "芦雪庵",
@@ -3284,7 +3442,9 @@
           },
           "garden_zone": "亭榭",
           "summary": "大观园雪夜联诗之所，「芦雪庵即景联诗」为全书诗社名段。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "茶房",
@@ -3316,7 +3476,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "荣国府",
@@ -3373,7 +3535,9 @@
           },
           "manor_zone": "荣府轴",
           "summary": "贾家两府之一，贾母、贾政一支居此，大观园亦在其地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "荣庆堂",
@@ -3414,7 +3578,9 @@
           },
           "manor_zone": "荣府轴",
           "summary": "荣府寿宴正厅，贾母八旬寿诞拜寿入席处，与园中嘉荫堂配合使用。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "荣禧堂",
@@ -3454,7 +3620,9 @@
           },
           "manor_zone": "荣府轴",
           "summary": "荣国府正厅名，为府中礼仪与接待核心空间。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "葫芦庙",
@@ -3491,7 +3659,9 @@
             "士隐"
           ],
           "summary": "姑苏阊门外庙，甄士隐邻宅、贾雨村寄居，为全书缘起之地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "蓼溆",
@@ -3538,7 +3708,9 @@
           "garden_zone": "水系",
           "tour_order": 7,
           "summary": "大观园水边蓼花渚，刘姥姥游湖经此，与紫菱洲一带相连。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "蓼风轩",
@@ -3586,7 +3758,9 @@
             "y": 375
           },
           "garden_zone": "居所",
-          "summary": "贾惜春在大观园中的住所，常与暖香坞并提，为作画清修之所。"
+          "summary": "贾惜春在大观园中的住所，常与暖香坞并提，为作画清修之所。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "薛家",
@@ -3625,7 +3799,9 @@
             "寄居"
           ],
           "summary": "薛姨妈一家在荣府所居，与梨香院同一区域，为「金玉」叙事之空间依托。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "藕香榭",
@@ -3676,7 +3852,9 @@
             "y": 305
           },
           "garden_zone": "亭榭",
-          "summary": "大观园临水戏台，贾母两宴大观园时在此听戏。"
+          "summary": "大观园临水戏台，贾母两宴大观园时在此听戏。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "蘅芜苑",
@@ -3744,7 +3922,9 @@
           },
           "garden_zone": "居所",
           "tour_order": 8,
-          "summary": "薛宝钗在大观园中的住所，以蘅芜异香与素净陈设著称，与潇湘馆形成对照。"
+          "summary": "薛宝钗在大观园中的住所，以蘅芜异香与素净陈设著称，与潇湘馆形成对照。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "蜂腰桥",
@@ -3780,7 +3960,9 @@
           },
           "garden_zone": "路径",
           "summary": "大观园中板桥，第26回小红与贾芸蜂腰桥传帕定情。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "角门",
@@ -3823,7 +4005,9 @@
           "summary": "府第、园中侧门；第59回送灵时走西边小角门，园中角门关锁。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "议事厅",
@@ -3867,7 +4051,9 @@
           "garden_zone": "亭榭",
           "summary": "匾「辅仁谕德」，俗呼议事厅；探春、李纨协理荣府内事处。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "贡院",
@@ -3902,7 +4088,9 @@
           "summary": "都中会试考场；第119回宝玉、贾兰入场，宝玉于龙门口走失。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "贾政上房",
@@ -3947,7 +4135,9 @@
           },
           "manor_zone": "荣府轴",
           "summary": "贾政所居上房，宝玉挨打、严父训子等名场面发生地。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "贾母上房",
@@ -4007,7 +4197,9 @@
             "y": 200
           },
           "manor_zone": "荣府轴",
-          "summary": "荣国府贾母所居上房五间，全书最高辈分日常起居与家族议事中心。"
+          "summary": "荣国府贾母所居上房五间，全书最高辈分日常起居与家族议事中心。",
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "贾母套间",
@@ -4039,7 +4231,9 @@
             "内室"
           ],
           "summary": "贾母上房内套间，后文宝玉问安、家族变故时多次出现。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "贾氏宗祠",
@@ -4081,7 +4275,9 @@
           },
           "manor_zone": "外联",
           "summary": "荣宁合祭之宗祠，第53回除夕祭宗祠为全书礼仪描写高峰。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "赖大家",
@@ -4126,7 +4322,9 @@
           },
           "capital_zone": "市井",
           "summary": "总管赖大府邸与花园，贾母赴宴、柳湘莲打薛蟠等情节发生于此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "赵姨娘房",
@@ -4174,7 +4372,9 @@
           },
           "manor_zone": "荣府侧",
           "summary": "赵姨娘、贾环所居，荣府妾室院落；探春出阁后仍与正房分庭抗礼。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "达摩庵",
@@ -4207,7 +4407,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "邢夫人上房",
@@ -4249,7 +4451,9 @@
           },
           "manor_zone": "宁府轴",
           "summary": "邢夫人所居宁府上房，鸳鸯拒婚、迎春婚事等情节经此。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "郝家庄",
@@ -4283,7 +4487,9 @@
           "aliases": [],
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "金陵城",
@@ -4333,7 +4539,9 @@
           },
           "capital_zone": "都城",
           "summary": "贾府所在都城，荣宁两府及铁槛寺、水月庵等均在城外或城中。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "铁槛寺",
@@ -4378,7 +4586,9 @@
           },
           "capital_zone": "寺观",
           "summary": "贾府家庙，可卿出殡及小道士暂居之所，与「水月庵」并提。",
-          "furnishings": []
+          "furnishings": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "锦乡侯府",
@@ -4416,7 +4626,9 @@
           "summary": "锦乡侯府邸；第55回王夫人赴席，第71回诰命陪贾母寿宴。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "门上",
@@ -4454,7 +4666,9 @@
           "summary": "荣府门房值守处；第93回贾政唤门上人问临安伯请酒，非泛指「门上人」职役。",
           "occupants": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         }
       ]
     },
@@ -8251,7 +8465,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "两界山",
@@ -8288,7 +8504,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "乌鸡国",
@@ -8323,7 +8541,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "五庄观",
@@ -8361,7 +8581,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "兜率宫",
@@ -8394,7 +8616,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "普陀山",
@@ -8428,7 +8652,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "火云洞",
@@ -8466,7 +8692,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "天竺国",
@@ -8502,7 +8730,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "小雷音寺",
@@ -8539,7 +8769,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "莲花洞",
@@ -8577,7 +8809,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "幽冥地府",
@@ -8611,7 +8845,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "朱紫国",
@@ -8648,7 +8884,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "比丘国",
@@ -8685,7 +8923,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "流沙河",
@@ -8718,7 +8958,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "火焰山",
@@ -8754,7 +8996,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "灭法国",
@@ -8790,7 +9034,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "灵山",
@@ -8829,7 +9075,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "灵霄宝殿",
@@ -8864,7 +9112,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "狮驼岭",
@@ -8903,7 +9153,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "玉华州",
@@ -8942,7 +9194,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "白虎岭",
@@ -8976,7 +9230,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "祭赛国",
@@ -9011,7 +9267,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "荆棘岭",
@@ -9047,7 +9305,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "西梁女国",
@@ -9084,7 +9344,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "车迟国",
@@ -9119,7 +9381,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "通天河",
@@ -9155,7 +9419,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "金平府",
@@ -9192,7 +9458,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "长安城",
@@ -9229,7 +9497,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "高老庄",
@@ -9265,7 +9535,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "鹰愁涧",
@@ -9300,7 +9572,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "黄风岭",
@@ -9334,7 +9608,9 @@
           "nearby": [],
           "features": [],
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         }
       ]
     },
@@ -10559,9 +10835,9 @@
               "note": "汉中属蜀"
             },
             {
-              "chapter": 118,
+              "chapter": 116,
               "faction": "曹魏",
-              "note": "蜀亡"
+              "note": "钟会取汉中"
             }
           ],
           "layers": {
@@ -12837,6 +13113,295 @@
             "生辰纲"
           ],
           "summary": "杨志押梁中书生辰纲经此，白胜蒙汗药，七星取纲。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        }
+      ]
+    },
+    "liaozhai": {
+      "book": "聊斋志异",
+      "slug": "liaozhai",
+      "count": 0,
+      "entries": []
+    },
+    "fengshen": {
+      "book": "封神演义",
+      "slug": "fengshen",
+      "count": 0,
+      "entries": []
+    },
+    "shanhai": {
+      "book": "山海经",
+      "slug": "shanhai",
+      "count": 10,
+      "entries": [
+        {
+          "id": "三危山",
+          "type": "location",
+          "name": "三危山",
+          "aliases": [
+            "三危之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "三青鸟"
+          ],
+          "first_appear": "第2经",
+          "appear_in": [
+            "第2经"
+          ],
+          "tags": [
+            "西山经"
+          ],
+          "summary": "西次三经。三青鸟所居，广员百里。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "不周山",
+          "type": "location",
+          "name": "不周山",
+          "aliases": [
+            "不周之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [],
+          "first_appear": "第2经",
+          "appear_in": [
+            "第2经"
+          ],
+          "tags": [
+            "西山经",
+            "大荒西经"
+          ],
+          "summary": "西次三经山形有缺。大荒西经「有山而不合名曰不周负子」。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "丹穴山",
+          "type": "location",
+          "name": "丹穴山",
+          "aliases": [
+            "丹穴之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "凤凰"
+          ],
+          "first_appear": "第1经",
+          "appear_in": [
+            "第1经"
+          ],
+          "tags": [
+            "南山经"
+          ],
+          "summary": "南次三经。丹水南注渤海。凤凰所出。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "会稽山",
+          "type": "location",
+          "name": "会稽山",
+          "aliases": [
+            "会稽之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [],
+          "first_appear": "第1经",
+          "appear_in": [
+            "第1经"
+          ],
+          "tags": [
+            "南山经"
+          ],
+          "summary": "南次二经。四方，上多金玉。郭注山阴县南有禹冢。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "发鸠山",
+          "type": "location",
+          "name": "发鸠山",
+          "aliases": [
+            "发鸠之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "精卫"
+          ],
+          "first_appear": "第3经",
+          "appear_in": [
+            "第3经"
+          ],
+          "tags": [
+            "北山经"
+          ],
+          "summary": "北次三经。精卫所出。漳水东注于河。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "招摇山",
+          "type": "location",
+          "name": "招摇山",
+          "aliases": [
+            "招摇之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "狌狌"
+          ],
+          "first_appear": "第1经",
+          "appear_in": [
+            "第1经"
+          ],
+          "tags": [
+            "南山经"
+          ],
+          "summary": "南山经之首。临西海，多桂金玉。祝余、迷谷、狌狌所出。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "昆仑",
+          "type": "realm",
+          "name": "昆仑",
+          "aliases": [
+            "昆仑之丘",
+            "昆仑之墟"
+          ],
+          "book": "山海经",
+          "category": "仙山",
+          "occupants": [
+            "陆吾",
+            "开明兽",
+            "西王母"
+          ],
+          "first_appear": "第2经",
+          "appear_in": [
+            "第2经"
+          ],
+          "tags": [
+            "西山经",
+            "海内西经",
+            "大荒西经"
+          ],
+          "summary": "帝之下都。山经陆吾司之；海内开明守门；大荒亦有昆仑之丘。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "玉山",
+          "type": "location",
+          "name": "玉山",
+          "aliases": [
+            "玉山之山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "西王母"
+          ],
+          "first_appear": "第2经",
+          "appear_in": [
+            "第2经"
+          ],
+          "tags": [
+            "西山经"
+          ],
+          "summary": "西次三经。西王母所居。多玉石。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "羽山",
+          "type": "location",
+          "name": "羽山",
+          "aliases": [],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [],
+          "first_appear": "第1经",
+          "appear_in": [
+            "第1经"
+          ],
+          "tags": [
+            "南山经"
+          ],
+          "summary": "南次二经。多雨无草木。郭注或谓鲧殛处，又谓道里不相应。",
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "钟山",
+          "type": "location",
+          "name": "钟山",
+          "aliases": [
+            "钟山之山",
+            "章尾山"
+          ],
+          "book": "山海经",
+          "category": "山岭",
+          "occupants": [
+            "烛龙"
+          ],
+          "first_appear": "第8经",
+          "appear_in": [
+            "第8经"
+          ],
+          "tags": [
+            "海外北经",
+            "大荒北经"
+          ],
+          "summary": "海外北经钟山之神烛阴。大荒北经章尾山烛龙。",
+          "nearby": [],
+          "features": [],
           "furnishings": [],
           "plants": [],
           "control": [],

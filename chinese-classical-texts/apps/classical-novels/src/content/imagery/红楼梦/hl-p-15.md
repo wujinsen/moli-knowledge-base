@@ -51,6 +51,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[史湘云]] — 水逝云飞，双栖双飞
 - 第5回 · 互文 → [[hl-j-05]]
 - 跨书 · 推论 · 互文 → [xyj-place-xiliang](/xiyouji/imagery/xyj-place-xiliang) — 才貌仙郎 ↔ 女王招赘情关
+- 跨书 · 推论 · 互文 → [jpm-obj-jiu](/jinpingmei/imagery/jpm-obj-jiu) — 乐中悲好梦 ↔ 酒筵暗蚀
+- 跨书 · 推论 · 互文 → [jpm-tune-yuanxiao](/jinpingmei/imagery/jpm-tune-yuanxiao) — 乐中悲好梦 ↔ 元宵乐极哀生
 
 ## 评析
 

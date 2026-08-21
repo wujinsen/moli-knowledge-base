@@ -80,6 +80,8 @@ source: chapters/红楼梦/078.md
 - 第78回 · 推论 · 互文 → [[hl-p-05]] — 脂评：以姽婳词为宾，芙蓉诔为主
 - 第78回 · 推论 · 影射 → [[晴雯]] — 林四娘忠义与晴雯夭逝对读
 - 跨书 · 推论 · 互文 → [xyj-poem-c14](/xiyouji/imagery/xyj-poem-c14) — 挽战忠义 ↔ 心猿归正
+- 跨书 · 推论 · 互文 → [xyj-dan-longhu](/xiyouji/imagery/xyj-dan-longhu) — 闺阁英风 ↔ 降龙伏虎
+- 跨书 · 推论 · 互文 → [jpm-obj-jingzi](/jinpingmei/imagery/jpm-obj-jingzi) — 姽婳幻战 ↔ 镜花水月
 
 ## 评析
 

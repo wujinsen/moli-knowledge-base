@@ -33,6 +33,9 @@ source: chapters/金瓶梅/037.md
 
 - 推论 · 隐喻 → [[韩道国]]（极盛·热） — 「六儿」谐「溜儿」；夫妇逢迎、纵妻取利。
 - 推论 · 影射 → [[西门庆]]（极盛·热） — 以色事人、攀附取财，是帮闲附庸的市井样本。
+- 跨书 · 推论 · 互文 → [hl-f-05](/honglou/imagery/hl-f-05) — 以色事人 ↔ 湘云醉海棠
+- 跨书 · 推论 · 互文 → [xyj-place-pansidong](/xiyouji/imagery/xyj-place-pansidong) — 溜儿逢迎 ↔ 盘丝色陷
+- 跨书 · 推论 · 互文 → [hl-p-08](/honglou/imagery/hl-p-08) — 王六儿纵欲 ↔ 终身误
 
 ## 评析
 

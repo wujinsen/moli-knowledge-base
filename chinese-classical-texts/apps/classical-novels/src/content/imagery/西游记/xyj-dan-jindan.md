@@ -26,6 +26,9 @@ source: chapters/西游记/007.md
 
 - 第2回 · 推论 · 象征 → [[孙悟空]] — 悟空学得长生、又偷吃太上老君金丹，身具金丹之体——内丹修成的象征。
 - 跨书 · 推论 · 互文 → [hl-s-yu](/honglou/imagery/hl-s-yu) — 内丹之果 ↔ 通灵之玉
+- 跨书 · 推论 · 互文 → [hl-p-28](/honglou/imagery/hl-p-28) — 金丹 ↔ 红梅换骨
+- 跨书 · 推论 · 互文 → [jpm-name-sunxuee](/jinpingmei/imagery/jpm-name-sunxuee) — 金丹火候 ↔ 雪娥易消
+- 跨书 · 推论 · 互文 → [hl-f-03](/honglou/imagery/hl-f-03) — 金丹换骨 ↔ 梅花签自甘心
 
 ## 评析
 

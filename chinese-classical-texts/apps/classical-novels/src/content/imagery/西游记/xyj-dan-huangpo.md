@@ -37,6 +37,8 @@ source: chapters/西游记/022.md
 - 推论 · 调和 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 土调金：每劝悟空，即丹道「土调金」。
 - 推论 · 调和 → [xyj-dan-mumu](/xiyouji/imagery/xyj-dan-mumu) — 土调木：每劝八戒，即丹道「土调木」。
 - 跨书 · 推论 · 互文 → [hl-env-daguanyuan](/honglou/imagery/hl-env-daguanyuan) — 黄婆调和 ↔ 大观园容器
+- 跨书 · 推论 · 互文 → [hl-p-13](/honglou/imagery/hl-p-13) — 脾土调和 ↔ 留余庆得救
+- 跨书 · 推论 · 互文 → [jpm-name-jinlian](/jinpingmei/imagery/jpm-name-jinlian) — 黄婆媒合 ↔ 色中金莲
 
 ## 评析
 

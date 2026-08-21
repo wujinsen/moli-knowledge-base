@@ -63,7 +63,7 @@ export const KIND_COLOR: Record<string, string> = {
   论辩: '#3d7a5a',
 };
 
-/** 策展 18 条里出现的引书。及见 / 后出是阅读分层，不是给全注编目。 */
+/** 策展条目里出现的引书。及见 / 后出是阅读分层，不是给全注编目。 */
 export type CitedLayer = 'seen' | 'after' | 'pei';
 
 export interface CitedBook {

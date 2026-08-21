@@ -102,6 +102,8 @@ source: chapters/红楼梦/027.md
 - 第27回 · 推论 · 互文 → [[hl-s-luohua]] — 落花意象诗化总纲
 - 第27回 · 推论 · 互文 → [hl-p-27](/honglou/imagery/hl-p-27) — 红颜老死；后写五美吟命薄母题
 - 跨书 · 推论 · 互文 → [jpm-tune-erba](/jinpingmei/imagery/jpm-tune-erba) — 色谶总括 ↔ 葬花情死
+- 跨书 · 推论 · 互文 → [xyj-dan-renshenguo](/xiyouji/imagery/xyj-dan-renshenguo) — 葬花泪尽 ↔ 草还丹
+- 跨书 · 推论 · 互文 → [jpm-obj-xueshizi](/jinpingmei/imagery/jpm-obj-xueshizi) — 葬花夭折 ↔ 雪狮子扑婴
 
 ## 评析
 

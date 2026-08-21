@@ -156,16 +156,30 @@ function cardProps(c: (typeof entries)[number]) {
       </p>
     ) : slug === 'shuihu' ? (
       <p slot="module-extra" class="text-muted mt-2 text-sm">
-        {stats.groupCount} 组 · {stats.total} 人 · 星宿座次 / 职司可筛
+        {stats.groupCount} 组 · {stats.total} 人 · 星宿座次 / 职司 / 品第可筛
         <a href={`/${slug}/xing`} class="ml-2 hover:underline" style="color: var(--accent)">
           石碣 · 职司 →
+        </a>
+        <a href={`/${slug}/pindi`} class="ml-2 hover:underline" style="color: var(--accent)">
+          金批品第 →
         </a>
         <a href={`/${slug}/chain`} class="ml-2 hover:underline" style="color: var(--accent)">
           逼上梁山链 →
         </a>
+        <a href={`/${slug}/nv`} class="ml-2 hover:underline" style="color: var(--accent)">
+          女性纵切 →
+        </a>
         <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
           关系网 →
         </a>
+      </p>
+    ) : slug === 'liaozhai' ? (
+      <p slot="module-extra" class="text-muted mt-2 text-sm">
+        {stats.groupCount} 组 · {stats.total} 人 · 狐 / 鬼 / 花妖 / 精 / 仙 / 人
+      </p>
+    ) : slug === 'shanhai' ? (
+      <p slot="module-extra" class="text-muted mt-2 text-sm">
+        {stats.groupCount} 组 · {stats.total} 条 · 兽 / 鸟 / 神 / 人 · 不是西游妖怪
       </p>
     ) : (
       <p slot="module-extra" class="text-muted mt-2 text-sm">

@@ -5250,7 +5250,7 @@
     "sanguo": {
       "book": "三国演义",
       "slug": "sanguo",
-      "count": 54,
+      "count": 62,
       "entries": [
         {
           "id": "sgy-e-taoyuan",
@@ -6090,7 +6090,8 @@
           ],
           "characters": [
             "周瑜",
-            "曹操"
+            "曹操",
+            "蒋干"
           ],
           "prev": "sgy-z-shezhan",
           "next": "sgy-z-caochuan",
@@ -6399,6 +6400,42 @@
           "scoped_relations": []
         },
         {
+          "id": "sgy-z-guiyang",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "赵子龙计取桂阳",
+          "aliases": [
+            "计取桂阳"
+          ],
+          "planner": "赵云",
+          "stratagem_kind": "袭城",
+          "outcome": "成",
+          "layer": "演",
+          "moral": "义",
+          "chapters": [
+            52
+          ],
+          "characters": [
+            "赵云"
+          ],
+          "prev": "sgy-z-huarong",
+          "next": "sgy-z-yanyan",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "赵范结义后以寡嫂为饵；云拒娶，识陈应鲍隆诈降，借其军夜入桂阳。",
+          "source": "chapters/三国演义/052.md",
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
           "id": "sgy-z-meiren",
           "type": "event",
           "book": "三国演义",
@@ -6566,6 +6603,46 @@
           "scoped_relations": []
         },
         {
+          "id": "sgy-z-yanyan",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "张翼德义释严颜",
+          "aliases": [
+            "义释严颜"
+          ],
+          "planner": "张飞",
+          "stratagem_kind": "义释",
+          "outcome": "成",
+          "layer": "演",
+          "moral": "义",
+          "chapters": [
+            63
+          ],
+          "locations": [
+            "葭萌关",
+            "涪城"
+          ],
+          "characters": [
+            "张飞",
+            "严颜"
+          ],
+          "prev": "sgy-z-guiyang",
+          "next": "sgy-z-baiqi",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "飞先以假张飞赚严颜出城，生擒后见其「但有断头将军」，解缚而降。",
+          "source": "chapters/三国演义/063.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
           "id": "sgy-z-dandao",
           "type": "event",
           "book": "三国演义",
@@ -6644,6 +6721,88 @@
           "scoped_relations": []
         },
         {
+          "id": "sgy-z-baiqi",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "甘宁百骑劫魏营",
+          "aliases": [
+            "百骑劫营"
+          ],
+          "planner": "甘宁",
+          "stratagem_kind": "劫营",
+          "outcome": "成",
+          "layer": "演",
+          "moral": "混",
+          "chapters": [
+            68
+          ],
+          "locations": [
+            "濡须口"
+          ],
+          "characters": [
+            "甘宁",
+            "孙权",
+            "凌统",
+            "曹操"
+          ],
+          "prev": "sgy-z-yanyan",
+          "next": "sgy-z-wakou",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "宁只带百骑夜劫曹营，鹅翎为号，不折一人一骑而还。",
+          "source": "chapters/三国演义/068.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "sgy-z-wakou",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "猛张飞智取瓦口隘",
+          "aliases": [
+            "智取瓦口隘"
+          ],
+          "planner": "张飞",
+          "stratagem_kind": "疑兵",
+          "outcome": "成",
+          "layer": "演",
+          "moral": "义",
+          "chapters": [
+            70
+          ],
+          "locations": [
+            "汉中",
+            "葭萌关"
+          ],
+          "characters": [
+            "张飞",
+            "张郃",
+            "魏延"
+          ],
+          "prev": "sgy-z-baiqi",
+          "next": "sgy-z-yidailao",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "飞醉饮诱张郃下山，帐中是草人；后又循百姓小路抄瓦口关后。",
+          "source": "chapters/三国演义/070.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
           "id": "sgy-e-dingjun",
           "type": "event",
           "book": "三国演义",
@@ -6674,6 +6833,49 @@
           "summary": "法正策黄忠居高临下，斩夏侯渊，汉中归备。",
           "source": "chapters/三国演义/071.md",
           "aliases": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "sgy-z-yidailao",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "黄忠逸待劳",
+          "aliases": [
+            "占对山黄忠逸待劳"
+          ],
+          "planner": "法正",
+          "stratagem_kind": "待劳",
+          "outcome": "成",
+          "layer": "史核演饰",
+          "moral": "义",
+          "related_event": "sgy-e-dingjun",
+          "chapters": [
+            71
+          ],
+          "locations": [
+            "定军山",
+            "汉中"
+          ],
+          "characters": [
+            "黄忠",
+            "法正",
+            "夏侯渊",
+            "赵云"
+          ],
+          "prev": "sgy-z-wakou",
+          "next": "sgy-z-zhashu",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "法正授计占对山，白旗按兵、红旗下山，黄忠斩夏侯渊。",
+          "source": "chapters/三国演义/071.md",
           "monsters": [],
           "artifacts": [],
           "transaction_refs": [],
@@ -7153,6 +7355,46 @@
           "scoped_relations": []
         },
         {
+          "id": "sgy-z-zhashu",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "姜维诈献书",
+          "aliases": [
+            "破曹兵姜维诈献书"
+          ],
+          "planner": "姜维",
+          "stratagem_kind": "伪书",
+          "outcome": "成",
+          "layer": "演",
+          "moral": "术",
+          "chapters": [
+            97
+          ],
+          "locations": [
+            "祁山",
+            "陈仓"
+          ],
+          "characters": [
+            "姜维",
+            "诸葛亮"
+          ],
+          "prev": "sgy-z-yidailao",
+          "next": "sgy-z-sunjun",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "维遣心腹致书曹真，言烧蜀粮为内应；真使费耀来，耀中计自刎。",
+          "source": "chapters/三国演义/097.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
           "id": "sgy-z-zengzao",
           "type": "event",
           "book": "三国演义",
@@ -7356,6 +7598,85 @@
           "scoped_relations": []
         },
         {
+          "id": "sgy-z-sunjun",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "孙峻席间施密计",
+          "aliases": [
+            "席间施密计"
+          ],
+          "planner": "孙峻",
+          "stratagem_kind": "密计",
+          "outcome": "成",
+          "layer": "史核演饰",
+          "moral": "术",
+          "chapters": [
+            108
+          ],
+          "locations": [
+            "建业"
+          ],
+          "characters": [
+            "孙峻",
+            "诸葛恪",
+            "孙亮"
+          ],
+          "prev": "sgy-z-zhashu",
+          "next": "sgy-z-dingfeng",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "孙亮设席召诸葛恪，峻掷杯为号，席间斩之，夷其家。",
+          "source": "chapters/三国演义/108.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "sgy-z-dingfeng",
+          "type": "event",
+          "book": "三国演义",
+          "subtype": "stratagem",
+          "title": "丁奉定计斩孙綝",
+          "aliases": [
+            "定计斩孙綝"
+          ],
+          "planner": "丁奉",
+          "stratagem_kind": "密计",
+          "outcome": "成",
+          "layer": "史核演饰",
+          "moral": "混",
+          "chapters": [
+            113
+          ],
+          "locations": [
+            "建业"
+          ],
+          "characters": [
+            "丁奉",
+            "孙綝",
+            "孙休"
+          ],
+          "prev": "sgy-z-sunjun",
+          "tags": [
+            "智计",
+            "将佐"
+          ],
+          "summary": "张布荐丁奉；腊日大会，张布殿上擒綝，奉等斩其兄弟，掘峻墓戮尸。",
+          "source": "chapters/三国演义/113.md",
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
           "id": "sgy-e-yinping",
           "type": "event",
           "book": "三国演义",
@@ -7413,7 +7734,9 @@
             "建业"
           ],
           "characters": [
-            "司马懿"
+            "司马炎",
+            "司马昭",
+            "刘禅"
           ],
           "map_route": [
             "成都",
@@ -7590,7 +7913,8 @@
             "郓城县"
           ],
           "characters": [
-            "宋江"
+            "宋江",
+            "阎婆惜"
           ],
           "prev": "sh-e-shengchen",
           "next": "sh-e-dahu",
@@ -8030,6 +8354,389 @@
           "scoped_relations": []
         }
       ]
+    },
+    "liaozhai": {
+      "book": "聊斋志异",
+      "slug": "liaozhai",
+      "count": 0,
+      "entries": []
+    },
+    "fengshen": {
+      "book": "封神演义",
+      "slug": "fengshen",
+      "count": 12,
+      "entries": [
+        {
+          "id": "fs-e-nvwa",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "女娲宫进香",
+          "chapters": [
+            1
+          ],
+          "characters": [
+            "纣王",
+            "女娲"
+          ],
+          "next": "fs-e-nezha",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "纣王女娲宫进香。伐纣神魔缘起。",
+          "source": "chapters/封神演义/001.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-nezha",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "哪吒出世与莲花化身",
+          "chapters": [
+            12,
+            13,
+            14
+          ],
+          "characters": [
+            "哪吒",
+            "李靖",
+            "太乙真人",
+            "金吒",
+            "木吒"
+          ],
+          "next": "fs-e-weishui",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "陈塘关哪吒出世，太乙收石矶，莲花化身。",
+          "source": "chapters/封神演义/012.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-weishui",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "渭水聘贤",
+          "chapters": [
+            23,
+            24
+          ],
+          "characters": [
+            "姬昌",
+            "姜子牙"
+          ],
+          "next": "fs-e-feihu",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "文王夜梦飞熊，渭水聘子牙。",
+          "source": "chapters/封神演义/023.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-feihu",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "黄飞虎归周",
+          "chapters": [
+            30,
+            34
+          ],
+          "characters": [
+            "黄飞虎",
+            "黄天化",
+            "姜子牙"
+          ],
+          "next": "fs-e-shijue",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "武成王反商，第34回见子牙。",
+          "source": "chapters/封神演义/030.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-shijue",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "十绝阵",
+          "chapters": [
+            45,
+            46,
+            49
+          ],
+          "characters": [
+            "闻仲",
+            "姜子牙",
+            "燃灯道人"
+          ],
+          "next": "fs-e-wenzhong",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "燃灯议破十绝阵。武王曾失陷红沙阵。",
+          "source": "chapters/封神演义/045.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-wenzhong",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "闻仲归天",
+          "chapters": [
+            52
+          ],
+          "characters": [
+            "闻仲"
+          ],
+          "next": "fs-e-shen",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "绝龙岭闻仲归天。",
+          "source": "chapters/封神演义/052.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-shen",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "申公豹说反殷郊",
+          "chapters": [
+            63
+          ],
+          "characters": [
+            "申公豹",
+            "姜子牙"
+          ],
+          "next": "fs-e-zhuxian",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "申公豹说反殷郊。两教师兄弟拆台。",
+          "source": "chapters/封神演义/063.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-zhuxian",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "诛仙阵",
+          "chapters": [
+            73,
+            77,
+            78
+          ],
+          "characters": [
+            "通天教主",
+            "元始天尊",
+            "姜子牙",
+            "老子"
+          ],
+          "next": "fs-e-wanxian",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "第73回通天付多宝四剑摆诛仙阵。第78回三教会破。",
+          "source": "chapters/封神演义/073.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-wanxian",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "万仙阵",
+          "chapters": [
+            82,
+            83,
+            84
+          ],
+          "characters": [
+            "通天教主",
+            "元始天尊",
+            "姜子牙",
+            "申公豹"
+          ],
+          "next": "fs-e-zhaixing",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "第82回三教大会万仙阵。第83回三大士收狮象犼。第84回破阵，金灵圣母阵亡。",
+          "source": "chapters/封神演义/082.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-zhaixing",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "摘星楼自焚",
+          "chapters": [
+            97
+          ],
+          "characters": [
+            "纣王",
+            "妲己"
+          ],
+          "next": "fs-e-fengshen",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "摘星楼纣王自焚。",
+          "source": "chapters/封神演义/097.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-fengshen",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "姜子牙封神",
+          "chapters": [
+            99
+          ],
+          "characters": [
+            "姜子牙"
+          ],
+          "next": "fs-e-lieguo",
+          "tags": [
+            "大事记"
+          ],
+          "summary": "第99回归国封神。与第100回列国分表。",
+          "source": "chapters/封神演义/099.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        },
+        {
+          "id": "fs-e-lieguo",
+          "type": "event",
+          "book": "封神演义",
+          "subtype": "milestone",
+          "edition": "百回本",
+          "title": "分封列国",
+          "chapters": [
+            100
+          ],
+          "characters": [
+            "姬发",
+            "姜子牙"
+          ],
+          "tags": [
+            "大事记"
+          ],
+          "summary": "第100回周天子分封列国。不是第99回封神榜。",
+          "source": "chapters/封神演义/100.md",
+          "aliases": [],
+          "locations": [],
+          "monsters": [],
+          "artifacts": [],
+          "transaction_refs": [],
+          "variants": [],
+          "contradicts": [],
+          "scoped_relations": []
+        }
+      ]
+    },
+    "shanhai": {
+      "book": "山海经",
+      "slug": "shanhai",
+      "count": 0,
+      "entries": []
     }
   }
 }

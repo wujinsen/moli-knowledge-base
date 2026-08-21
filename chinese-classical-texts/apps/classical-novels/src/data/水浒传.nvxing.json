@@ -1,0 +1,158 @@
+{
+  "book": "水浒传",
+  "slug": "shuihu",
+  "title": "女性纵切",
+  "quote": "就县西巷内，讨了一所楼房，置办些家火什物，安顿了阎婆惜娘儿两个在那里居住",
+  "quote_chapter": 21,
+  "note": "女角少，纵切看见价值偏向：祸水线、女将、招安交际。分书不把金瓶人物页当水浒页。不写成性别理论专书。",
+  "chipTitle": "名册节点",
+  "chips": [
+    { "chapter": 3, "label": "金翠莲", "note": "被救，不是祸水" },
+    { "chapter": 7, "label": "林娘子", "note": "调戏→休书→自缢" },
+    { "chapter": 21, "label": "阎婆惜", "note": "挟招文袋" },
+    { "chapter": 24, "label": "潘金莲", "note": "杀嫂并西门" },
+    { "chapter": 45, "label": "潘巧云", "note": "翠屏山" },
+    { "chapter": 50, "label": "扈三娘", "note": "女将嫁王英" },
+    { "chapter": 72, "label": "李师师", "note": "上厅行首" }
+  ],
+  "phases": [
+    {
+      "id": "huoshui",
+      "title": "祸水",
+      "mood": "被写",
+      "range": [7, 67],
+      "summary": "林娘子被调戏而无独立行动；阎婆惜、潘金莲、潘巧云、贾氏被写成奸情与杀机。对照走武松杀嫂金水对照，不改挂金瓶页。"
+    },
+    {
+      "id": "nvjiang",
+      "title": "女将",
+      "mood": "入石碣",
+      "range": [27, 50],
+      "summary": "孙二娘、顾大嫂、扈三娘入地煞。十字坡是人肉店；登州劫狱；扈三娘祝家庄被擒，宋江主婚嫁王英。"
+    },
+    {
+      "id": "zhaojie",
+      "title": "交际",
+      "mood": "招安",
+      "range": [3, 72],
+      "summary": "金翠莲是鲁达拳打的起因，不是山寨女将。李师师是东京上厅行首，宋江要见一面「暗里取事」。招安线的女人在勾栏，不在忠义堂。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "jincuilian",
+      "phase": "zhaojie",
+      "chapter": 3,
+      "title": "金翠莲被骗",
+      "impact": "金老儿女儿小字翠莲，被镇关西郑屠强骗。鲁达拳打镇关西，回目为此而起。她是被救的市井女，不是祸水，也不是女将。",
+      "people": ["金翠莲", "鲁智深"],
+      "places": ["渭州"],
+      "source": "chapters/水浒传/003.md",
+      "event": "sh-e-quanxi"
+    },
+    {
+      "id": "linniangzi",
+      "phase": "huoshui",
+      "chapter": 7,
+      "title": "林娘子被调戏",
+      "impact": "岳庙五岳楼下，高衙内拦住林冲娘子。林冲认的是本管高太尉螟蛉之子，拳打不下去。第8回立休书；第20回小喽啰回报：娘子被高太尉威逼亲事，自缢身死。官逼从她身上起，她没有上山路径。",
+      "people": ["林娘子", "林冲", "高俅"],
+      "places": ["汴京"],
+      "source": "chapters/水浒传/007.md",
+      "event": "sh-e-linchong"
+    },
+    {
+      "id": "yanpoxi",
+      "phase": "huoshui",
+      "chapter": 21,
+      "title": "阎婆惜挟招文袋",
+      "impact": "宋江讨楼房安顿阎婆惜娘儿。招文袋挂床栏，婆惜冷笑后翻出晁盖书。杀惜是宋江上山的私仇入法，不是金瓶外宅账。",
+      "people": ["阎婆惜", "宋江"],
+      "places": ["郓城县"],
+      "source": "chapters/水浒传/021.md",
+      "event": "sh-e-shaxi"
+    },
+    {
+      "id": "panjinlian",
+      "phase": "huoshui",
+      "chapter": 24,
+      "title": "潘金莲",
+      "impact": "清河大户使女，倒赔房奁嫁武大。第24–26回挑逗武松、毒武大、被杀。水浒页在第26回结束；金瓶入西门府，第87回才死。分书不共用。",
+      "people": ["潘金莲", "武松", "西门庆", "武大郎", "王婆"],
+      "places": ["阳谷县"],
+      "source": "chapters/水浒传/024.md",
+      "event": "sh-e-shasao"
+    },
+    {
+      "id": "sunerniang",
+      "phase": "nvjiang",
+      "chapter": 27,
+      "title": "孙二娘十字坡",
+      "impact": "张青浑家姓孙，蒙汗药、人肉馒头。武松识破后结识，后入地煞地壮星座次103。女将从黑店来，不是扈家庄那一路。",
+      "people": ["孙二娘", "张青", "武松"],
+      "places": ["十字坡"],
+      "source": "chapters/水浒传/027.md"
+    },
+    {
+      "id": "liugaoqi",
+      "phase": "huoshui",
+      "chapter": 32,
+      "title": "刘高妻",
+      "impact": "清风山王英捉得妇人，自称清风寨文官刘高之妻。宋江看在花荣同僚面上救下。后文她在清风寨陷害宋江，把「及时雨」写成文官家里的仇人。",
+      "people": ["刘高妻", "宋江", "花荣", "王英"],
+      "places": ["清风山", "清风寨"],
+      "source": "chapters/水浒传/032.md"
+    },
+    {
+      "id": "panqiaoyun",
+      "phase": "huoshui",
+      "chapter": 45,
+      "title": "潘巧云翠屏山",
+      "impact": "小字巧云，七月七日生，晚嫁杨雄。与海阇黎裴如海通。石秀设计，翠屏山对质，杨雄杀妻。病关索上山从此起，不是金瓶故事。",
+      "people": ["潘巧云", "杨雄", "石秀"],
+      "places": [],
+      "source": "chapters/水浒传/045.md"
+    },
+    {
+      "id": "gudasao",
+      "phase": "nvjiang",
+      "chapter": 49,
+      "title": "顾大嫂劫狱",
+      "impact": "解珍解宝表姐，「母大虫顾大嫂，开张酒店，家里又杀牛开赌」，「有三二十人近他不得」。登州劫狱，后入地阴星座次101。",
+      "people": ["顾大嫂", "孙新", "解珍", "解宝"],
+      "places": ["登州"],
+      "source": "chapters/水浒传/049.md"
+    },
+    {
+      "id": "husan",
+      "phase": "nvjiang",
+      "chapter": 50,
+      "title": "扈三娘嫁王英",
+      "impact": "扈家庄一丈青，使日月双刀。三打被擒。宋江请出宋太公，众头领做媒，「贤妹与王英结为夫妇」。女将的结局是山寨婚约，石碣地慧星座次59。",
+      "people": ["扈三娘", "王英", "宋江"],
+      "places": ["祝家庄"],
+      "source": "chapters/水浒传/050.md",
+      "event": "sh-e-zhujia"
+    },
+    {
+      "id": "jiashi",
+      "phase": "huoshui",
+      "chapter": 61,
+      "title": "贾氏",
+      "impact": "卢俊义浑家，年二十五，姓贾。劝丈夫休听算命的去梁山。后与管家李固，卢俊义被陷。破大名后李固、贾氏钉陷车。计赚卢员外，家里先裂。",
+      "people": ["贾氏", "卢俊义"],
+      "places": ["大名府"],
+      "source": "chapters/水浒传/061.md"
+    },
+    {
+      "id": "lishishi",
+      "phase": "zhaojie",
+      "chapter": 72,
+      "title": "李师师",
+      "impact": "东京上厅行首。茶博士：「这是东京上厅行首，唤做李师师。」宋江附耳燕青：要见一面，「暗里取事」。招安从勾栏走，不从忠义堂。金批无此后半对照层。",
+      "people": ["李师师", "宋江", "燕青"],
+      "places": ["汴京"],
+      "source": "chapters/水浒传/072.md"
+    }
+  ]
+}

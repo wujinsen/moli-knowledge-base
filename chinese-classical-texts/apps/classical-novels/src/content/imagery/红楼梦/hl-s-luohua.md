@@ -55,6 +55,8 @@ source: chapters/红楼梦/027.md
 - 第27回 · 推论 · 互文 → [[hl-s-shuini]] — 葬花「质本洁来还洁去」与水/泥清浊母题互文。
 - 第70回 · 推论 · 预示 → [[贾探春]] — 「一帆风雨路三千」——柳絮飘零暗合探春远嫁。
 - 跨书 · 推论 · 互文 → [jpm-tune-erba](/jinpingmei/imagery/jpm-tune-erba) — 花落人亡 ↔ 暗里骨髓枯
+- 跨书 · 推论 · 互文 → [xyj-place-pansidong](/xiyouji/imagery/xyj-place-pansidong) — 落花飘零 ↔ 盘丝色陷
+- 跨书 · 推论 · 互文 → [jpm-obj-xie](/jinpingmei/imagery/jpm-obj-xie) — 落花柳絮 ↔ 三寸金莲鞋
 
 ## 评析
 

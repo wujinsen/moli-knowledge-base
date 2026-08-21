@@ -24,6 +24,9 @@ source: chapters/西游记/007.md
 ## 互文
 
 - 第7回 · 推论 · 象征 → [[孙悟空]] — 第7回太上老君以八卦炉炼悟空，反炼成火眼金睛——烈火淬炼的丹道功夫。
+- 跨书 · 推论 · 互文 → [jpm-obj-qi](/jinpingmei/imagery/jpm-obj-qi) — 八卦炉火 ↔ 气焰雷火
+- 跨书 · 推论 · 互文 → [hl-p-33](/honglou/imagery/hl-p-33) — 炼魔炉火 ↔ 炮竹化灰谶
+- 跨书 · 推论 · 互文 → [jpm-tune-shanpoyang](/jinpingmei/imagery/jpm-tune-shanpoyang) — 八卦炉火炼 ↔ 山坡羊幽怨
 
 ## 评析
 

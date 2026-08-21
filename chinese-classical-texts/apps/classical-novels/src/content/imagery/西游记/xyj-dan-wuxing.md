@@ -37,6 +37,8 @@ summary: "师徒五众分属五行：心猿金、木母木、黄婆土、意马�
 - 推论 · 相克 → [xyj-dan-mumu](/xiyouji/imagery/xyj-dan-mumu)
 - 推论 · 调和 → [xyj-dan-huangpo](/xiyouji/imagery/xyj-dan-huangpo)
 - 跨书 · 推论 · 互文 → [hl-p-07](/honglou/imagery/hl-p-07) — 五行攒簇 ↔ 飞鸟各投林总收
+- 跨书 · 推论 · 互文 → [jpm-tune-jiusecaiqi](/jinpingmei/imagery/jpm-tune-jiusecaiqi) — 五行归位 ↔ 四贪词开篇
+- 跨书 · 推论 · 互文 → [hl-j-11](/honglou/imagery/hl-j-11) — 五行配属 ↔ 李纨土德守节
 
 ## 评析
 

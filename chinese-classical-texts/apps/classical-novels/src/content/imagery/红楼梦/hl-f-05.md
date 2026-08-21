@@ -37,6 +37,9 @@ source: chapters/红楼梦/063.md
 
 - 第63回 · 推论 · 隐喻 → [[史湘云]] — 香梦沉酣，醉卧芍药裀
 - 第37回 · 推论 · 互文 → [hl-p-22](/honglou/imagery/hl-p-22) — 海棠社与海棠签互证
+- 跨书 · 推论 · 互文 → [jpm-name-wangliuer](/jinpingmei/imagery/jpm-name-wangliuer) — 湘云醉海棠 ↔ 溜儿逢迎
+- 跨书 · 推论 · 互文 → [xyj-dan-liuzei](/xiyouji/imagery/xyj-dan-liuzei) — 湘云醉海棠 ↔ 六贼迷乱
+- 跨书 · 推论 · 互文 → [xyj-place-bopo](/xiyouji/imagery/xyj-place-bopo) — 海棠醉卧 ↔ 波月情移
 
 ## 评析
 

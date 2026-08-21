@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[吴典恩]]（反噬·冷） — 「吴典恩」谐「无点恩」——受西门庆提携却恩将仇报，落井下石。
+- 跨书 · 推论 · 互文 → [hl-j-09](/honglou/imagery/hl-j-09) — 恩将仇报 ↔ 哭向金陵
+- 跨书 · 推论 · 互文 → [hl-p-09](/honglou/imagery/hl-p-09) — 无点恩反噬 ↔ 聪明累机关
+- 跨书 · 推论 · 互文 → [xyj-dan-jingubang](/xiyouji/imagery/xyj-dan-jingubang) — 无点恩无情 ↔ 金箍棒定心
 
 ## 评析
 

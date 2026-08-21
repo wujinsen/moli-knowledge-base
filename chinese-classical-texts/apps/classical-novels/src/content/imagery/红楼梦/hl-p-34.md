@@ -60,6 +60,8 @@ source: chapters/红楼梦/048.md
 - 第49回 · 推论 · 互文 → [hl-p-21](/honglou/imagery/hl-p-21) — 学诗成果见咏月首作
 - 第48回 · 推论 · 互文 → [hl-j-14](/honglou/imagery/hl-j-14) — 副册才思线，永团圆反讽
 - 跨书 · 推论 · 互文 → [xyj-dan-erxin](/xiyouji/imagery/xyj-dan-erxin) — 诗魔入迷 ↔ 去二心方一心
+- 跨书 · 推论 · 互文 → [xyj-poem-c59](/xiyouji/imagery/xyj-poem-c59) — 诗魔 ↔ 千思万虑成妄
+- 跨书 · 推论 · 互文 → [jpm-name-yingbojue](/jinpingmei/imagery/jpm-name-yingbojue) — 香菱学诗入魔 ↔ 应白嚼口舌
 
 ## 评析
 

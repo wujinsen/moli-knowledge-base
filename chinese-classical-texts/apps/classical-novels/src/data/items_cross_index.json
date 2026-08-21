@@ -24945,187 +24945,24 @@
       "slug": "sanguo",
       "count": 30,
       "byChapter": {
-        "14": [
+        "4": [
           {
             "id": "丞相",
             "name": "丞相",
             "kind": "custom"
           },
           {
-            "id": "丈八点钢矛",
-            "name": "丈八点钢矛",
+            "id": "七宝刀",
+            "name": "七宝刀",
             "kind": "artifact"
-          }
-        ],
-        "23": [
-          {
-            "id": "丞相",
-            "name": "丞相",
-            "kind": "custom"
-          },
-          {
-            "id": "衣带诏",
-            "name": "衣带诏",
-            "kind": "artifact"
-          }
-        ],
-        "91": [
-          {
-            "id": "丞相",
-            "name": "丞相",
-            "kind": "custom"
-          },
-          {
-            "id": "出师表",
-            "name": "出师表",
-            "kind": "artifact"
-          }
-        ],
-        "36": [
-          {
-            "id": "军师",
-            "name": "军师",
-            "kind": "custom"
-          }
-        ],
-        "65": [
-          {
-            "id": "军师",
-            "name": "军师",
-            "kind": "custom"
-          },
-          {
-            "id": "州牧与太守",
-            "name": "州牧与太守",
-            "kind": "custom"
-          },
-          {
-            "id": "左将军",
-            "name": "左将军",
-            "kind": "custom"
-          },
-          {
-            "id": "汉寿亭侯",
-            "name": "汉寿亭侯",
-            "kind": "custom"
-          }
-        ],
-        "44": [
-          {
-            "id": "大都督",
-            "name": "大都督",
-            "kind": "custom"
-          }
-        ],
-        "84": [
-          {
-            "id": "大都督",
-            "name": "大都督",
-            "kind": "custom"
-          }
-        ],
-        "2": [
-          {
-            "id": "州牧与太守",
-            "name": "州牧与太守",
-            "kind": "custom"
-          }
-        ],
-        "12": [
-          {
-            "id": "州牧与太守",
-            "name": "州牧与太守",
-            "kind": "custom"
-          }
-        ],
-        "20": [
-          {
-            "id": "左将军",
-            "name": "左将军",
-            "kind": "custom"
-          },
-          {
-            "id": "衣带诏",
-            "name": "衣带诏",
-            "kind": "artifact"
-          }
-        ],
-        "21": [
-          {
-            "id": "左将军",
-            "name": "左将军",
-            "kind": "custom"
-          },
-          {
-            "id": "传国玉玺",
-            "name": "传国玉玺",
-            "kind": "artifact"
-          },
-          {
-            "id": "衣带诏",
-            "name": "衣带诏",
-            "kind": "artifact"
-          }
-        ],
-        "26": [
-          {
-            "id": "汉寿亭侯",
-            "name": "汉寿亭侯",
-            "kind": "custom"
-          },
-          {
-            "id": "汉寿亭侯印",
-            "name": "汉寿亭侯印",
-            "kind": "artifact"
-          },
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          },
-          {
-            "id": "青龙偃月刀",
-            "name": "青龙偃月刀",
-            "kind": "artifact"
-          }
-        ],
-        "27": [
-          {
-            "id": "汉寿亭侯",
-            "name": "汉寿亭侯",
-            "kind": "custom"
-          },
-          {
-            "id": "汉寿亭侯印",
-            "name": "汉寿亭侯印",
-            "kind": "artifact"
-          },
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          },
-          {
-            "id": "青龙偃月刀",
-            "name": "青龙偃月刀",
-            "kind": "artifact"
-          }
-        ],
-        "10": [
-          {
-            "id": "行军教授",
-            "name": "行军教授",
-            "kind": "custom"
-          }
-        ],
-        "87": [
-          {
-            "id": "行军教授",
-            "name": "行军教授",
-            "kind": "custom"
           }
         ],
         "5": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
           {
             "id": "马弓手",
             "name": "马弓手",
@@ -25162,11 +24999,1651 @@
             "kind": "artifact"
           }
         ],
-        "4": [
+        "6": [
           {
-            "id": "七宝刀",
-            "name": "七宝刀",
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
             "kind": "artifact"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "7": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "14": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "16": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          }
+        ],
+        "17": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "18": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "19": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "20": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "21": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "22": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          }
+        ],
+        "23": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "24": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "25": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "26": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "27": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "28": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "29": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "30": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "31": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "32": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          }
+        ],
+        "33": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          }
+        ],
+        "35": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          }
+        ],
+        "36": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "39": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "40": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "41": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "倚天剑",
+            "name": "倚天剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "42": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "45": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "46": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "47": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "48": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "49": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "50": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "51": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "52": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "56": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "57": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "58": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "59": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "60": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "61": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "66": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "67": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          }
+        ],
+        "68": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "69": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "72": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "73": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          }
+        ],
+        "75": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "77": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "78": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "80": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "81": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "82": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "83": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "84": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "85": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "先主遗诏",
+            "name": "先主遗诏",
+            "kind": "artifact"
+          }
+        ],
+        "86": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "87": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "88": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "89": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "90": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "91": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          }
+        ],
+        "92": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "93": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "94": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "95": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "96": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "97": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "后出师表",
+            "name": "后出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "98": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "99": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "100": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "101": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "102": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "103": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "104": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "105": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "107": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          }
+        ],
+        "108": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          }
+        ],
+        "109": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "110": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "111": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "113": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "114": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "115": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          }
+        ],
+        "116": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          }
+        ],
+        "117": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "118": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "119": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          }
+        ],
+        "120": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          }
+        ],
+        "44": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "53": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          }
+        ],
+        "54": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "55": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "62": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "63": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "64": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "65": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          }
+        ],
+        "70": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "38": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          },
+          {
+            "id": "隆中对",
+            "name": "隆中对",
+            "kind": "artifact"
+          }
+        ],
+        "106": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "2": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "12": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "3": [
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "8": [
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          }
+        ],
+        "37": [
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          }
+        ],
+        "10": [
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
           }
         ],
         "1": [
@@ -25186,24 +26663,30 @@
             "kind": "artifact"
           }
         ],
-        "28": [
+        "11": [
           {
             "id": "丈八点钢矛",
             "name": "丈八点钢矛",
             "kind": "artifact"
-          }
-        ],
-        "81": [
+          },
           {
-            "id": "丈八点钢矛",
-            "name": "丈八点钢矛",
+            "id": "双股剑",
+            "name": "双股剑",
             "kind": "artifact"
-          }
-        ],
-        "6": [
+          },
           {
-            "id": "传国玉玺",
-            "name": "传国玉玺",
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
             "kind": "artifact"
           }
         ],
@@ -25214,112 +26697,10 @@
             "kind": "artifact"
           }
         ],
-        "17": [
-          {
-            "id": "传国玉玺",
-            "name": "传国玉玺",
-            "kind": "artifact"
-          }
-        ],
-        "41": [
-          {
-            "id": "倚天剑",
-            "name": "倚天剑",
-            "kind": "artifact"
-          },
-          {
-            "id": "青釭剑",
-            "name": "青釭剑",
-            "kind": "artifact"
-          }
-        ],
-        "85": [
-          {
-            "id": "先主遗诏",
-            "name": "先主遗诏",
-            "kind": "artifact"
-          }
-        ],
-        "104": [
-          {
-            "id": "出师表",
-            "name": "出师表",
-            "kind": "artifact"
-          },
-          {
-            "id": "羽扇",
-            "name": "羽扇",
-            "kind": "artifact"
-          },
-          {
-            "id": "连弩",
-            "name": "连弩",
-            "kind": "artifact"
-          },
-          {
-            "id": "锦囊",
-            "name": "锦囊",
-            "kind": "artifact"
-          }
-        ],
-        "11": [
-          {
-            "id": "双股剑",
-            "name": "双股剑",
-            "kind": "artifact"
-          }
-        ],
-        "31": [
-          {
-            "id": "双股剑",
-            "name": "双股剑",
-            "kind": "artifact"
-          }
-        ],
-        "97": [
-          {
-            "id": "后出师表",
-            "name": "后出师表",
-            "kind": "artifact"
-          }
-        ],
-        "3": [
+        "9": [
           {
             "id": "方天画戟",
             "name": "方天画戟",
-            "kind": "artifact"
-          },
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          }
-        ],
-        "16": [
-          {
-            "id": "方天画戟",
-            "name": "方天画戟",
-            "kind": "artifact"
-          }
-        ],
-        "102": [
-          {
-            "id": "木牛流马",
-            "name": "木牛流马",
-            "kind": "artifact"
-          }
-        ],
-        "103": [
-          {
-            "id": "木牛流马",
-            "name": "木牛流马",
-            "kind": "artifact"
-          }
-        ],
-        "109": [
-          {
-            "id": "木牛流马",
-            "name": "木牛流马",
             "kind": "artifact"
           }
         ],
@@ -25330,134 +26711,7 @@
             "kind": "artifact"
           }
         ],
-        "35": [
-          {
-            "id": "的卢",
-            "name": "的卢",
-            "kind": "artifact"
-          }
-        ],
-        "67": [
-          {
-            "id": "的卢",
-            "name": "的卢",
-            "kind": "artifact"
-          }
-        ],
-        "52": [
-          {
-            "id": "羽扇",
-            "name": "羽扇",
-            "kind": "artifact"
-          }
-        ],
-        "100": [
-          {
-            "id": "羽扇",
-            "name": "羽扇",
-            "kind": "artifact"
-          }
-        ],
-        "101": [
-          {
-            "id": "羽扇",
-            "name": "羽扇",
-            "kind": "artifact"
-          }
-        ],
-        "24": [
-          {
-            "id": "衣带诏",
-            "name": "衣带诏",
-            "kind": "artifact"
-          }
-        ],
-        "22": [
-          {
-            "id": "讨曹操檄",
-            "name": "讨曹操檄",
-            "kind": "artifact"
-          }
-        ],
-        "32": [
-          {
-            "id": "讨曹操檄",
-            "name": "讨曹操檄",
-            "kind": "artifact"
-          }
-        ],
-        "25": [
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          },
-          {
-            "id": "青龙偃月刀",
-            "name": "青龙偃月刀",
-            "kind": "artifact"
-          }
-        ],
-        "50": [
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          },
-          {
-            "id": "青龙偃月刀",
-            "name": "青龙偃月刀",
-            "kind": "artifact"
-          }
-        ],
-        "77": [
-          {
-            "id": "赤兔马",
-            "name": "赤兔马",
-            "kind": "artifact"
-          },
-          {
-            "id": "青龙偃月刀",
-            "name": "青龙偃月刀",
-            "kind": "artifact"
-          }
-        ],
-        "99": [
-          {
-            "id": "锦囊",
-            "name": "锦囊",
-            "kind": "artifact"
-          }
-        ],
-        "105": [
-          {
-            "id": "锦囊",
-            "name": "锦囊",
-            "kind": "artifact"
-          }
-        ],
-        "38": [
-          {
-            "id": "隆中对",
-            "name": "隆中对",
-            "kind": "artifact"
-          }
-        ],
-        "42": [
-          {
-            "id": "青釭剑",
-            "name": "青釭剑",
-            "kind": "artifact"
-          }
-        ],
-        "61": [
-          {
-            "id": "青釭剑",
-            "name": "青釭剑",
-            "kind": "artifact"
-          }
-        ],
-        "83": [
+        "74": [
           {
             "id": "青龙偃月刀",
             "name": "青龙偃月刀",

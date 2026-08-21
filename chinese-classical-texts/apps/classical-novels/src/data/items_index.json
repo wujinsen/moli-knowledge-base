@@ -8622,8 +8622,9 @@
               "note": "金兜洞六般兵器俱被套"
             }
           ],
-          "first_appear": "第51回",
+          "first_appear": "第4回",
           "appear_in": [
+            "第4回",
             "第51回",
             "第52回"
           ],
@@ -9592,6 +9593,1278 @@
     "shuihu": {
       "book": "水浒传",
       "slug": "shuihu",
+      "count": 14,
+      "entries": [
+        {
+          "id": "丈八蛇矛",
+          "type": "weapon",
+          "name": "丈八蛇矛",
+          "book": "水浒传",
+          "category": "兵器",
+          "owner": "林冲",
+          "abilities": [
+            "刺马"
+          ],
+          "relations": [
+            {
+              "target": "林冲",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第48回",
+          "appear_in": [
+            "第48回",
+            "第50回",
+            "第52回",
+            "第55回",
+            "第84回",
+            "第98回"
+          ],
+          "tags": [
+            "兵器",
+            "林冲",
+            "蛇矛"
+          ],
+          "summary": "林冲上山后的主兵器。第48回赞词「丈八蛇矛紧挺」「满山都唤小张飞」。草料场花枪是泛称，不建页。",
+          "kind": "artifact"
+        },
+        {
+          "id": "三碗不过冈",
+          "type": "wine",
+          "name": "三碗不过冈",
+          "book": "水浒传",
+          "category": "市井酒令",
+          "ingredients": [
+            "村酒",
+            "熟牛肉"
+          ],
+          "diet_axes": {
+            "alcohol": 4
+          },
+          "eaters": [
+            "武松"
+          ],
+          "location": "景阳冈",
+          "occasion": "过冈打虎前",
+          "literary_vs_real": "literary",
+          "first_appear": "第23回",
+          "appear_in": [
+            "第23回"
+          ],
+          "tags": [
+            "酒",
+            "市井",
+            "武松",
+            "透瓶香",
+            "出门倒"
+          ],
+          "summary": "景阳冈酒店招旗。酒名透瓶香、出门倒。武松破三碗之限，醉后打虎。不是菜谱。",
+          "kind": "dish"
+        },
+        {
+          "id": "刺字",
+          "type": "institution",
+          "name": "刺字",
+          "book": "水浒传",
+          "participants": [
+            "林冲",
+            "武松",
+            "宋江",
+            "杨志"
+          ],
+          "procedure": [
+            "唤文笔匠 / 文墨匠",
+            "刺面颊或两行金印"
+          ],
+          "legal_norm": "小说自注：犯人徒流迁徙，脸上刺字，唤做打金印。不是刑统专条。",
+          "first_appear": "第8回",
+          "appear_in": [
+            "第8回",
+            "第12回",
+            "第27回",
+            "第36回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "金印"
+          ],
+          "summary": "配军脸上的金印。第8回点明「打金印」；林冲刺面颊，杨志、武松刺两行。",
+          "kind": "custom"
+        },
+        {
+          "id": "刺配",
+          "type": "institution",
+          "name": "刺配",
+          "book": "水浒传",
+          "participants": [
+            "林冲",
+            "武松",
+            "宋江",
+            "杨志",
+            "高俅"
+          ],
+          "procedure": [
+            "招认拟罪",
+            "脊杖",
+            "刺面打金印",
+            "钉护身枷、防送公人",
+            "投牢城营"
+          ],
+          "legal_norm": "小说关目：徒流迁徙脸上刺字，量地远近配牢城。不是《宋刑统》条目。",
+          "first_appear": "第2回",
+          "appear_in": [
+            "第2回",
+            "第8回",
+            "第12回",
+            "第27回",
+            "第36回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "迭配"
+          ],
+          "summary": "脊杖之后刺面、钉枷、配牢城。林冲沧州、杨志大名、武松孟州、宋江江州。高俅自己先被迭配出界。",
+          "kind": "custom"
+        },
+        {
+          "id": "文状",
+          "type": "institution",
+          "name": "文状",
+          "book": "水浒传",
+          "participants": [
+            "高俅",
+            "宋江",
+            "武松",
+            "鲁智深"
+          ],
+          "procedure": [
+            "告状 / 口词",
+            "招状、款状",
+            "申解公文、海捕文书"
+          ],
+          "legal_norm": "小说里的词讼纸与缉捕文书。改招状可以减罪，海捕四处张挂。不是律典诉讼教程。",
+          "first_appear": "第2回",
+          "appear_in": [
+            "第2回",
+            "第3回",
+            "第22回",
+            "第27回",
+            "第36回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "海捕",
+            "招状"
+          ],
+          "summary": "告状的文状、改过的招状、申解与海捕文书。高俅因文状迭配；武松县里改招；鲁达、宋江都见过海捕。",
+          "kind": "custom"
+        },
+        {
+          "id": "杀威棒",
+          "type": "institution",
+          "name": "杀威棒",
+          "book": "水浒传",
+          "participants": [
+            "林冲",
+            "武松"
+          ],
+          "procedure": [
+            "初入牢城营",
+            "有人情书信则寄下",
+            "无则打一百"
+          ],
+          "legal_norm": "小说称太祖武德皇帝旧制：初到配军须打一百杀威棒。有钱可免。不是军法专书。",
+          "first_appear": "第9回",
+          "appear_in": [
+            "第9回",
+            "第12回",
+            "第28回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "牢城"
+          ],
+          "summary": "配军入营的见面打。有人情寄下，无则一百棒。林冲得柴进书免打；武松在孟州自己要打。",
+          "kind": "custom"
+        },
+        {
+          "id": "松纹古定剑",
+          "type": "weapon",
+          "name": "松纹古定剑",
+          "book": "水浒传",
+          "category": "兵器",
+          "owner": "公孙胜",
+          "abilities": [
+            "咒风"
+          ],
+          "relations": [
+            {
+              "target": "公孙胜",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第15回",
+          "appear_in": [
+            "第15回",
+            "第54回",
+            "第60回",
+            "第95回",
+            "第96回"
+          ],
+          "tags": [
+            "兵器",
+            "公孙胜",
+            "松文古定剑",
+            "松纹古铜剑"
+          ],
+          "summary": "公孙胜背负的道剑。第15回作松纹古铜剑；破高廉、破芒砀时作松文古定剑。仗剑念咒，不是砍杀器。",
+          "kind": "artifact"
+        },
+        {
+          "id": "枷锁",
+          "type": "institution",
+          "name": "枷锁",
+          "book": "水浒传",
+          "participants": [
+            "林冲",
+            "武松",
+            "宋江"
+          ],
+          "procedure": [
+            "长枷收监",
+            "断杖后换护身枷",
+            "贴封皮、防送公人"
+          ],
+          "legal_norm": "小说常用长枷收监、七斤半铁叶护身枷押解。水火棍是公人路上的家伙。不是刑具谱。",
+          "first_appear": "第8回",
+          "appear_in": [
+            "第8回",
+            "第9回",
+            "第22回",
+            "第27回",
+            "第33回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "护身枷",
+            "囚车"
+          ],
+          "summary": "监里长枷、路上护身枷，以及囚车。林冲、武松都钉过七斤半铁叶枷；野猪林公人使水火棍。",
+          "kind": "custom"
+        },
+        {
+          "id": "水磨禅杖",
+          "type": "weapon",
+          "name": "水磨禅杖",
+          "book": "水浒传",
+          "category": "兵器",
+          "owner": "鲁智深",
+          "weight": "六十二斤",
+          "abilities": [
+            "隔棍"
+          ],
+          "relations": [
+            {
+              "target": "鲁智深",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第4回",
+          "appear_in": [
+            "第4回",
+            "第7回",
+            "第9回",
+            "第27回"
+          ],
+          "tags": [
+            "兵器",
+            "禅杖",
+            "浑铁禅杖",
+            "鲁智深"
+          ],
+          "summary": "鲁智深离五台前打的禅杖。铁匠劝作六十二斤水磨禅杖；后文又称浑铁禅杖，头尾长五尺。野猪林隔开水火棍。",
+          "kind": "artifact"
+        },
+        {
+          "id": "菊花之会",
+          "type": "banquet",
+          "name": "菊花之会",
+          "book": "水浒传",
+          "category": "节令宴",
+          "ingredients": [],
+          "diet_axes": {
+            "alcohol": 3,
+            "feast_luxury": 2
+          },
+          "eaters": [
+            "宋江",
+            "宋清",
+            "武松",
+            "李逵"
+          ],
+          "location": "梁山泊",
+          "occasion": "重阳",
+          "literary_vs_real": "literary",
+          "first_appear": "第71回",
+          "appear_in": [
+            "第71回"
+          ],
+          "tags": [
+            "宴席",
+            "重阳",
+            "招安",
+            "忠义堂"
+          ],
+          "summary": "排座次后宋江叫宋清办重阳大筵，唤做菊花之会。席上《满江红》要招安，武松、李逵反对。寨里酒，不是朝廷宴。",
+          "kind": "dish"
+        },
+        {
+          "id": "配军",
+          "type": "institution",
+          "name": "配军",
+          "book": "水浒传",
+          "participants": [
+            "林冲",
+            "武松",
+            "杨志",
+            "柴进",
+            "王进"
+          ],
+          "procedure": [
+            "投牢城营",
+            "管营、差拨收管",
+            "初到或打杀威棒"
+          ],
+          "legal_norm": "小说把刺配人叫配军，收在州府牢城营。柴进庄专接流配。不是军籍沿革考。",
+          "first_appear": "第2回",
+          "appear_in": [
+            "第2回",
+            "第8回",
+            "第9回",
+            "第12回",
+            "第27回",
+            "第28回"
+          ],
+          "tags": [
+            "刑律",
+            "foundation",
+            "牢城"
+          ],
+          "summary": "刺配后的身份与收管处。牢城营有管营、差拨；柴进以铁券庄接待流配好汉。",
+          "kind": "custom"
+        },
+        {
+          "id": "雁翎甲",
+          "type": "implement",
+          "name": "雁翎甲",
+          "book": "水浒传",
+          "category": "军器",
+          "owner": "徐宁",
+          "abilities": [
+            "不透刀箭"
+          ],
+          "relations": [
+            {
+              "target": "徐宁",
+              "type": "拥有"
+            },
+            {
+              "target": "时迁",
+              "type": "盗取",
+              "note": "第56回梁上匣中盗出"
+            }
+          ],
+          "first_appear": "第56回",
+          "appear_in": [
+            "第56回",
+            "第57回"
+          ],
+          "tags": [
+            "军器",
+            "徐宁",
+            "时迁",
+            "赛唐猊"
+          ],
+          "summary": "徐宁祖传四代雁翎砌就圈金甲，人唤赛唐猊。时迁盗甲，汤隆赚徐宁上山，才教钩镰枪破连环马。",
+          "kind": "artifact"
+        },
+        {
+          "id": "青龙偃月刀",
+          "type": "weapon",
+          "name": "青龙偃月刀",
+          "book": "水浒传",
+          "category": "兵器",
+          "owner": "关胜",
+          "abilities": [
+            "斩将"
+          ],
+          "relations": [
+            {
+              "target": "关胜",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第63回",
+          "appear_in": [
+            "第63回",
+            "第84回",
+            "第86回",
+            "第111回",
+            "第112回",
+            "第119回"
+          ],
+          "tags": [
+            "兵器",
+            "关胜",
+            "大刀"
+          ],
+          "summary": "关胜主兵器。第63回「使一口青龙偃月刀，人称为大刀关胜」。本页不是三国关羽那一口，不写冷艳锯、不写八十二斤。",
+          "kind": "artifact"
+        },
+        {
+          "id": "黄封御酒",
+          "type": "wine",
+          "name": "黄封御酒",
+          "book": "水浒传",
+          "category": "朝仪酒",
+          "ingredients": [],
+          "diet_axes": {
+            "alcohol": 3,
+            "feast_luxury": 4
+          },
+          "eaters": [
+            "宋江"
+          ],
+          "location": "汴京",
+          "occasion": "招安",
+          "cost_estimate": "一百八瓶",
+          "literary_vs_real": "literary",
+          "first_appear": "第82回",
+          "appear_in": [
+            "第82回"
+          ],
+          "tags": [
+            "酒",
+            "招安",
+            "朝仪",
+            "宿太尉"
+          ],
+          "summary": "天子取金牌银牌锦匹，黄封御酒一百八瓶，付宿太尉招安。酒从寨里菊花会改成朝仪。金批无此后半。",
+          "kind": "dish"
+        }
+      ]
+    },
+    "liaozhai": {
+      "book": "聊斋志异",
+      "slug": "liaozhai",
+      "count": 0,
+      "entries": []
+    },
+    "fengshen": {
+      "book": "封神演义",
+      "slug": "fengshen",
+      "count": 24,
+      "entries": [
+        {
+          "id": "七宝妙树",
+          "type": "implement",
+          "name": "七宝妙树",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "准提道人",
+          "abilities": [
+            "金莲",
+            "刷剑"
+          ],
+          "relations": [
+            {
+              "target": "准提道人",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第78回",
+          "appear_in": [
+            "第78回",
+            "第84回"
+          ],
+          "tags": [
+            "西方教",
+            "诛仙阵",
+            "万仙阵"
+          ],
+          "summary": "准提所执。第78回金莲射住绝仙剑。第84回刷碎通天手中剑。未建准提人物页。",
+          "kind": "artifact"
+        },
+        {
+          "id": "九龙神火罩",
+          "type": "container",
+          "name": "九龙神火罩",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "太乙真人",
+          "owner": "太乙真人",
+          "abilities": [
+            "罩人",
+            "三昧火"
+          ],
+          "relations": [
+            {
+              "target": "太乙真人",
+              "type": "拥有"
+            },
+            {
+              "target": "哪吒",
+              "type": "赠与",
+              "note": "第13回尚不传哪吒"
+            }
+          ],
+          "first_appear": "第13回",
+          "appear_in": [
+            "第13回",
+            "第46回"
+          ],
+          "tags": [
+            "太乙真人",
+            "十绝阵"
+          ],
+          "summary": "太乙炼石矶、破化血阵所用罩。九条火龙盘绕。",
+          "kind": "artifact"
+        },
+        {
+          "id": "乾坤圈",
+          "type": "weapon",
+          "name": "乾坤圈",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "太乙真人",
+          "owner": "哪吒",
+          "abilities": [
+            "击人"
+          ],
+          "relations": [
+            {
+              "target": "太乙真人",
+              "type": "制造"
+            },
+            {
+              "target": "哪吒",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第12回",
+          "appear_in": [
+            "第12回",
+            "第13回",
+            "第14回",
+            "第49回"
+          ],
+          "tags": [
+            "哪吒",
+            "乾元山"
+          ],
+          "summary": "哪吒出世右腕金镯。本页是封神法宝，不是西游哪吒六般兵器。",
+          "kind": "artifact"
+        },
+        {
+          "id": "乾坤袋",
+          "type": "container",
+          "name": "乾坤袋",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "接引道人",
+          "abilities": [
+            "收有缘"
+          ],
+          "relations": [
+            {
+              "target": "接引道人",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第84回",
+          "appear_in": [
+            "第84回"
+          ],
+          "tags": [
+            "西方教",
+            "万仙阵"
+          ],
+          "summary": "接引在万仙阵打开，收红气三千之客往极乐。不是西游乾坤袋。未建接引人物页。",
+          "kind": "artifact"
+        },
+        {
+          "id": "五火七禽扇",
+          "type": "implement",
+          "name": "五火七禽扇",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "道德真君",
+          "abilities": [
+            "五火",
+            "焚形"
+          ],
+          "counters": [
+            "红水阵"
+          ],
+          "relations": [
+            {
+              "target": "道德真君",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第49回",
+          "appear_in": [
+            "第49回"
+          ],
+          "tags": [
+            "十绝阵",
+            "红水阵"
+          ],
+          "summary": "五火合成、七禽翎。道德真君一扇，王奕化红灰。",
+          "kind": "artifact"
+        },
+        {
+          "id": "困仙绳",
+          "type": "talisman",
+          "name": "困仙绳",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "惧留孙",
+          "owner": "惧留孙",
+          "abilities": [
+            "缚人"
+          ],
+          "relations": [
+            {
+              "target": "惧留孙",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第45回",
+          "appear_in": [
+            "第45回"
+          ],
+          "tags": [
+            "十绝阵",
+            "地烈阵"
+          ],
+          "summary": "惧留孙破地烈阵，命黄巾力士将赵江提往芦篷。底本作困仙绳。",
+          "kind": "artifact"
+        },
+        {
+          "id": "太极图",
+          "type": "talisman",
+          "name": "太极图",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "老子",
+          "owner": "老子",
+          "abilities": [
+            "收魂",
+            "化桥"
+          ],
+          "relations": [
+            {
+              "target": "老子",
+              "type": "拥有"
+            },
+            {
+              "target": "赤精子",
+              "type": "赠与",
+              "note": "暂借破阵"
+            }
+          ],
+          "first_appear": "第48回",
+          "appear_in": [
+            "第48回",
+            "第77回"
+          ],
+          "tags": [
+            "十绝阵",
+            "落魂阵",
+            "诛仙阵"
+          ],
+          "summary": "赤精子借来破落魂阵。第77回老子抖开化金桥，入陷仙门。",
+          "kind": "artifact"
+        },
+        {
+          "id": "定海珠",
+          "type": "talisman",
+          "name": "定海珠",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "赵公明",
+          "abilities": [
+            "击人"
+          ],
+          "relations": [
+            {
+              "target": "赵公明",
+              "type": "拥有"
+            },
+            {
+              "target": "萧升",
+              "type": "盗取",
+              "note": "第47回金钱落下"
+            }
+          ],
+          "first_appear": "第47回",
+          "appear_in": [
+            "第47回",
+            "第48回",
+            "第84回"
+          ],
+          "tags": [
+            "赵公明",
+            "截教",
+            "万仙阵"
+          ],
+          "summary": "二十四颗。第47回萧升金钱收去。第84回燃灯用以打死金灵圣母。",
+          "kind": "artifact"
+        },
+        {
+          "id": "定风珠",
+          "type": "talisman",
+          "name": "定风珠",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "慈航道人",
+          "abilities": [
+            "定风"
+          ],
+          "relations": [
+            {
+              "target": "慈航道人",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第45回",
+          "appear_in": [
+            "第45回",
+            "第46回"
+          ],
+          "tags": [
+            "十绝阵",
+            "风吼阵"
+          ],
+          "summary": "破风吼阵所借之珠。顶上有珠则黑风不至。",
+          "kind": "artifact"
+        },
+        {
+          "id": "戮仙剑",
+          "type": "weapon",
+          "name": "戮仙剑",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "分宝岩",
+          "owner": "通天教主",
+          "abilities": [
+            "倒悬门上",
+            "剑光"
+          ],
+          "relations": [
+            {
+              "target": "通天教主",
+              "type": "拥有"
+            },
+            {
+              "target": "多宝道人",
+              "type": "赠与",
+              "note": "第73回付与摆阵"
+            }
+          ],
+          "first_appear": "第73回",
+          "appear_in": [
+            "第73回",
+            "第77回",
+            "第78回",
+            "第84回"
+          ],
+          "tags": [
+            "诛仙阵",
+            "四剑",
+            "戳仙剑"
+          ],
+          "summary": "四剑之二。第73回名戮仙。第77回挂剑、第84回祭剑底本作戳仙，不改正文。",
+          "kind": "artifact"
+        },
+        {
+          "id": "打神鞭",
+          "type": "weapon",
+          "name": "打神鞭",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "元始天尊",
+          "owner": "姜子牙",
+          "abilities": [
+            "打神"
+          ],
+          "relations": [
+            {
+              "target": "元始天尊",
+              "type": "赠与"
+            },
+            {
+              "target": "姜子牙",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第40回",
+          "appear_in": [
+            "第40回",
+            "第42回",
+            "第84回"
+          ],
+          "tags": [
+            "姜子牙",
+            "玉虚",
+            "万仙阵"
+          ],
+          "summary": "玉虚所赐。二十六节，节上符印。只打神，打不得仙、打不得人。第84回万仙阵中任意施为。",
+          "kind": "artifact"
+        },
+        {
+          "id": "混元金斗",
+          "type": "container",
+          "name": "混元金斗",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "云霄",
+          "abilities": [
+            "装宝",
+            "转劫"
+          ],
+          "relations": [
+            {
+              "target": "云霄",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第50回",
+          "appear_in": [
+            "第50回",
+            "第99回"
+          ],
+          "tags": [
+            "三霄",
+            "天河阵"
+          ],
+          "summary": "三霄黄河阵所掌。第99回封坑三姑娘：混元金斗即人间之净桶。不是十绝阵。",
+          "kind": "artifact"
+        },
+        {
+          "id": "混天绫",
+          "type": "talisman",
+          "name": "混天绫",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "太乙真人",
+          "owner": "哪吒",
+          "abilities": [
+            "搅水",
+            "裹人"
+          ],
+          "relations": [
+            {
+              "target": "太乙真人",
+              "type": "制造"
+            },
+            {
+              "target": "哪吒",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第12回",
+          "appear_in": [
+            "第12回",
+            "第13回",
+            "第14回"
+          ],
+          "tags": [
+            "哪吒",
+            "乾元山"
+          ],
+          "summary": "哪吒肚上红绫。九湾河洗澡搅动东海。本页不是西游兵器。",
+          "kind": "artifact"
+        },
+        {
+          "id": "清净琉璃瓶",
+          "type": "container",
+          "name": "清净琉璃瓶",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "慈航道人",
+          "abilities": [
+            "吸入"
+          ],
+          "counters": [
+            "风吼阵"
+          ],
+          "relations": [
+            {
+              "target": "慈航道人",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第46回",
+          "appear_in": [
+            "第46回"
+          ],
+          "tags": [
+            "十绝阵",
+            "风吼阵"
+          ],
+          "summary": "慈航破风吼阵，命黄巾力士将瓶底朝天，吸董全入瓶。",
+          "kind": "artifact"
+        },
+        {
+          "id": "火尖枪",
+          "type": "weapon",
+          "name": "火尖枪",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "太乙真人",
+          "owner": "哪吒",
+          "abilities": [
+            "刺击"
+          ],
+          "relations": [
+            {
+              "target": "太乙真人",
+              "type": "赠与"
+            },
+            {
+              "target": "哪吒",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第14回",
+          "appear_in": [
+            "第14回",
+            "第49回"
+          ],
+          "tags": [
+            "哪吒"
+          ],
+          "summary": "莲花化身后太乙所授火尖。西游火尖枪是红孩儿兵器，不是哪吒。",
+          "kind": "artifact"
+        },
+        {
+          "id": "番天印",
+          "type": "weapon",
+          "name": "番天印",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "广成子",
+          "abilities": [
+            "击顶"
+          ],
+          "relations": [
+            {
+              "target": "广成子",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第46回",
+          "appear_in": [
+            "第46回",
+            "第51回",
+            "第64回"
+          ],
+          "tags": [
+            "十绝阵",
+            "金光阵"
+          ],
+          "summary": "底本作番天印。广成子破金光阵打碎镜子；后殷郊亦祭此印。",
+          "kind": "artifact"
+        },
+        {
+          "id": "绝仙剑",
+          "type": "weapon",
+          "name": "绝仙剑",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "分宝岩",
+          "owner": "通天教主",
+          "abilities": [
+            "倒悬门上",
+            "变化"
+          ],
+          "relations": [
+            {
+              "target": "通天教主",
+              "type": "拥有"
+            },
+            {
+              "target": "多宝道人",
+              "type": "赠与",
+              "note": "第73回付与摆阵"
+            }
+          ],
+          "first_appear": "第73回",
+          "appear_in": [
+            "第73回",
+            "第77回",
+            "第78回",
+            "第84回"
+          ],
+          "tags": [
+            "诛仙阵",
+            "四剑"
+          ],
+          "summary": "四剑之四。正北绝仙门。第78回道行摘剑；第84回改由玉鼎祭起。",
+          "kind": "artifact"
+        },
+        {
+          "id": "诛仙剑",
+          "type": "weapon",
+          "name": "诛仙剑",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "分宝岩",
+          "owner": "通天教主",
+          "abilities": [
+            "倒悬门上",
+            "剑光"
+          ],
+          "relations": [
+            {
+              "target": "通天教主",
+              "type": "拥有"
+            },
+            {
+              "target": "多宝道人",
+              "type": "赠与",
+              "note": "第73回付与摆阵"
+            }
+          ],
+          "first_appear": "第73回",
+          "appear_in": [
+            "第73回",
+            "第77回",
+            "第78回",
+            "第84回"
+          ],
+          "tags": [
+            "诛仙阵",
+            "四剑"
+          ],
+          "summary": "四剑之一。正东诛仙门。鸿钧分宝岩所出，通天付多宝摆阵。不是商周兵器。",
+          "kind": "artifact"
+        },
+        {
+          "id": "遁龙桩",
+          "type": "talisman",
+          "name": "遁龙桩",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "文殊广法天尊",
+          "abilities": [
+            "缚人"
+          ],
+          "relations": [
+            {
+              "target": "文殊广法天尊",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第14回",
+          "appear_in": [
+            "第14回",
+            "第45回"
+          ],
+          "tags": [
+            "十绝阵",
+            "天绝阵"
+          ],
+          "summary": "又名七宝金莲。第14回困哪吒；第45回缚秦完。",
+          "kind": "artifact"
+        },
+        {
+          "id": "金蛟剪",
+          "type": "weapon",
+          "name": "金蛟剪",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "未详",
+          "owner": "云霄",
+          "abilities": [
+            "剪坐骑"
+          ],
+          "relations": [
+            {
+              "target": "云霄",
+              "type": "拥有"
+            },
+            {
+              "target": "赵公明",
+              "type": "赠与",
+              "note": "暂借"
+            }
+          ],
+          "first_appear": "第47回",
+          "appear_in": [
+            "第47回",
+            "第48回",
+            "第50回"
+          ],
+          "tags": [
+            "三霄",
+            "赵公明"
+          ],
+          "summary": "赵公明往三仙岛借妹之金蛟剪。公明遗命用道服包定留给三妹。",
+          "kind": "artifact"
+        },
+        {
+          "id": "钉头七箭书",
+          "type": "talisman",
+          "name": "钉头七箭书",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "陆压",
+          "owner": "陆压",
+          "abilities": [
+            "咒杀"
+          ],
+          "relations": [
+            {
+              "target": "陆压",
+              "type": "制造"
+            },
+            {
+              "target": "姜子牙",
+              "type": "赠与"
+            }
+          ],
+          "first_appear": "第48回",
+          "appear_in": [
+            "第48回",
+            "第49回"
+          ],
+          "tags": [
+            "赵公明",
+            "陆压"
+          ],
+          "summary": "陆压付子牙：西山立草人，书赵公明三字，拜至二十一日。不是商周巫蛊信史。",
+          "kind": "artifact"
+        },
+        {
+          "id": "陆压葫芦",
+          "type": "container",
+          "name": "陆压葫芦",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "陆压",
+          "owner": "陆压",
+          "abilities": [
+            "取首"
+          ],
+          "relations": [
+            {
+              "target": "陆压",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第48回",
+          "appear_in": [
+            "第48回"
+          ],
+          "tags": [
+            "十绝阵",
+            "烈阵"
+          ],
+          "summary": "陆压破烈阵：葫芦内一线毫光，现有眉有目之物，钉白天君泥丸宫。原文未另起飞刀专名。",
+          "kind": "artifact"
+        },
+        {
+          "id": "陷仙剑",
+          "type": "weapon",
+          "name": "陷仙剑",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "分宝岩",
+          "owner": "通天教主",
+          "abilities": [
+            "倒悬门上",
+            "红光"
+          ],
+          "relations": [
+            {
+              "target": "通天教主",
+              "type": "拥有"
+            },
+            {
+              "target": "多宝道人",
+              "type": "赠与",
+              "note": "第73回付与摆阵"
+            }
+          ],
+          "first_appear": "第73回",
+          "appear_in": [
+            "第73回",
+            "第77回",
+            "第78回",
+            "第84回"
+          ],
+          "tags": [
+            "诛仙阵",
+            "四剑"
+          ],
+          "summary": "四剑之三。正西陷仙门。第78回玉鼎摘剑；第84回改由道行祭起。底本交叉，不改正文。",
+          "kind": "artifact"
+        },
+        {
+          "id": "风火轮",
+          "type": "implement",
+          "name": "风火轮",
+          "book": "封神演义",
+          "category": "法宝",
+          "maker": "太乙真人",
+          "owner": "哪吒",
+          "abilities": [
+            "飞行"
+          ],
+          "relations": [
+            {
+              "target": "太乙真人",
+              "type": "赠与"
+            },
+            {
+              "target": "哪吒",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第14回",
+          "appear_in": [
+            "第14回",
+            "第49回"
+          ],
+          "tags": [
+            "哪吒",
+            "莲花化身"
+          ],
+          "summary": "莲花化身后太乙所赐脚踏风火二轮。本页不是西游金兜洞火轮儿。",
+          "kind": "artifact"
+        }
+      ]
+    },
+    "shanhai": {
+      "book": "山海经",
+      "slug": "shanhai",
       "count": 0,
       "entries": []
     }

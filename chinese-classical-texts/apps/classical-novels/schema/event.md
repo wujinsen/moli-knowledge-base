@@ -6,8 +6,8 @@
 |---------|-----|------|
 | `tribulation` | 西游记 | `/xiyouji/nan` 八十一难 |
 | `financial` / `plot` | 金瓶梅 | `/jinpingmei/chain` |
-| `milestone` | 四书 + 水浒 | `/<slug>/saga`；三国演义另挂战役地图 |
-| （JSON 路径，非 event） | 水浒传 | `/shuihu/chain` 逼上梁山十条路径，见 `src/data/水浒传.chain.json`。**不要**建 financial/plot |
+| `milestone` | 四书 + 水浒 + 封神 | `/<slug>/saga`；三国演义另挂战役地图 |
+| （JSON 路径，非 event） | 水浒传 | `/shuihu/chain` 逼上梁山十二条路径，见 `src/data/水浒传.chain.json`。**不要**建 financial/plot |
 | `stratagem` | 三国演义 | `/sanguo/zhi` 智计谱 |
 
 《三国志》大事记**不走**本 schema：用 `src/data/sanguozhi.saga.json` 策展，挂 `/sanguozhi/saga`。不要建 `events/三国志/`，以免生成 `/sanguozhi/e/`、绑 `chapters` 回目或漏进战役地图。轴是纪传编年，不是 120 回。

@@ -29,6 +29,9 @@ chapters:
 
 - 推论 · 相济 → [xyj-dan-xinyuan](/xiyouji/imagery/xyj-dan-xinyuan) — 心猿（离火）与意马（坎水）相济，抽坎中之阳填离中之阴。
 - 推论 · 相济 → [xyj-dan-yima](/xiyouji/imagery/xyj-dan-yima)
+- 跨书 · 推论 · 互文 → [hl-s-jin](/honglou/imagery/hl-s-jin) — 坎离既济 ↔ 金玉良缘
+- 跨书 · 推论 · 互文 → [hl-p-08](/honglou/imagery/hl-p-08) — 水火相济 ↔ 终身误金玉
+- 跨书 · 推论 · 互文 → [jpm-name-changzhijie](/jinpingmei/imagery/jpm-name-changzhijie) — 坎离交媾有时 ↔ 穷帮闲无时节
 
 ## 评析
 

@@ -34,6 +34,9 @@ source: chapters/金瓶梅/014.md
 
 - 推论 · 谐音 → [[花子虚]]（欲起·热） — 「花」喻繁华，「子虚」即乌有；前期财富与权力的镜花水月。
 - 推论 · 流转 → [[李瓶儿]]（聚敛·热） — 花家财产经瓶儿之手流入西门庆，财富易主的第一环。
+- 跨书 · 推论 · 互文 → [hl-p-03](/honglou/imagery/hl-p-03) — 子虚乌有 ↔ 镜中花枉凝眉
+- 跨书 · 推论 · 互文 → [xyj-poem-c14](/xiyouji/imagery/xyj-poem-c14) — 子虚乌有 ↔ 佛即心兮
+- 跨书 · 推论 · 互文 → [xyj-place-huangfengling](/xiyouji/imagery/xyj-place-huangfengling) — 虚花一场 ↔ 黄风迷目
 
 ## 评析
 

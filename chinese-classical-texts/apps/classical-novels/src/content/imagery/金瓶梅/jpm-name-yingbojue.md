@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[应伯爵]]（聚敛·热） — 「应伯爵」谐「应白嚼」——白吃白喝的帮闲;西门庆死后即转投他门。
+- 跨书 · 推论 · 互文 → [hl-p-04](/honglou/imagery/hl-p-04) — 应白嚼 ↔ 螃蟹讽饕餮
+- 跨书 · 推论 · 互文 → [xyj-dan-liuzei](/xiyouji/imagery/xyj-dan-liuzei) — 应白嚼白吃 ↔ 六贼六根
+- 跨书 · 推论 · 互文 → [hl-p-34](/honglou/imagery/hl-p-34) — 应白嚼口舌 ↔ 香菱学诗入魔
 
 ## 评析
 

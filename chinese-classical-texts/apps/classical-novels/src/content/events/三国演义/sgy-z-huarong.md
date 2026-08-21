@@ -50,4 +50,5 @@ source: chapters/三国演义/050.md
 
 - 智计谱：[/sanguo/zhi?focus=sgy-z-huarong](/sanguo/zhi?focus=sgy-z-huarong)
 - 战役：[/sanguo/campaign?event=sgy-e-huarong](/sanguo/campaign?event=sgy-e-huarong)
+- 忠义：[/sanguo/zhongyi?focus=huarong](/sanguo/zhongyi?focus=huarong)
 - [[关羽]] · [[曹操]] · [[诸葛亮]]

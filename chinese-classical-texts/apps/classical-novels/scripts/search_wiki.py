@@ -37,7 +37,7 @@ WIKI_KINDS = [
 ]
 RAW_KINDS = ["chapters", "annals"]
 
-BOOKS = ["红楼梦", "金瓶梅", "西游记", "三国演义", "三国志", "水浒传"]
+BOOKS = ["红楼梦", "金瓶梅", "西游记", "三国演义", "三国志", "水浒传", "聊斋志异", "封神演义", "山海经"]
 
 _FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", re.S)
 _CJK = re.compile(r"[\u4e00-\u9fff]")

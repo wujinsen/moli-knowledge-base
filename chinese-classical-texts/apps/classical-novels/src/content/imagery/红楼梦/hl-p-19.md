@@ -45,6 +45,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 影射 → [[孙绍祖]] — 中山狼，无情兽
 - 第5回 · 互文 → [[hl-j-07]]
 - 跨书 · 推论 · 互文 → [jpm-name-ximenqing](/jinpingmei/imagery/jpm-name-ximenqing) — 中山狼 ↔ 西门庆反讽之庆
+- 跨书 · 推论 · 互文 → [jpm-name-handaoguo](/jinpingmei/imagery/jpm-name-handaoguo) — 一载荡悠悠 ↔ 汉盗纵妻
+- 跨书 · 推论 · 互文 → [xyj-poem-c14](/xiyouji/imagery/xyj-poem-c14) — 喜冤家反噬 ↔ 心猿归正
 
 ## 评析
 

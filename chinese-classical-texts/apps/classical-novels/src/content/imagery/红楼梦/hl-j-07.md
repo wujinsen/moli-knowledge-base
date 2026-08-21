@@ -43,6 +43,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[贾迎春]] — 中山狼指孙绍祖，一载赴黄粱言短命。
 - 第5回 · 推论 · 预示 → [[贾迎春]] — 判词谶语
 - 第5回 · 互文 → [[hl-p-19]]
+- 跨书 · 推论 · 互文 → [jpm-name-songhuilian](/jinpingmei/imagery/jpm-name-songhuilian) — 中山狼 ↔ 惠莲命贱自缢
+- 跨书 · 推论 · 互文 → [xyj-place-wudidong](/xiyouji/imagery/xyj-place-wudidong) — 迎春中山狼 ↔ 无底洞色陷
+- 跨书 · 推论 · 互文 → [jpm-obj-xie](/jinpingmei/imagery/jpm-obj-xie) — 迎春误嫁 ↔ 金莲绣鞋
 
 ## 评析
 

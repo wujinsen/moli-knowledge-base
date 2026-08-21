@@ -1,0 +1,65 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import JingzhouCut from '../../components/JingzhouCut.tsx';
+import { getHanzhongCut } from '../../lib/hanzhongCut';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('hanzhong'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getHanzhongCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 汉中纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">汉</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">汉中纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 入局 / 争汉 / 称王 / 失守` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      荆州是东线，汉中是西线。隆中对「出秦川」从这里走。小说汉中多等于南郑一带，不是斜谷骆谷阴平走廊，也不做宋杰要塞 GIS。
+      总览见 <a href={`/${meta.slug}/topics/汉中纵切`} class="hover:underline" style="color: var(--accent)">汉中纵切</a>
+      ·
+      <a href={`/${meta.slug}/jingzhou`} class="hover:underline" style="color: var(--accent)">荆州纵切</a>
+      ·
+      <a href={`/${meta.slug}/sima`} class="hover:underline" style="color: var(--accent)">司马氏链</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <JingzhouCut index={cut} idPrefix="hz" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 三国演义.hanzhong.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本第59、67、70–73、116回为主 ·
+    <a href={`/${meta.slug}/e/sgy-e-dingjun`} class="hover:underline" style="color: var(--accent)">定军山</a>
+    ·
+    <a href={`/${meta.slug}/e/sgy-e-hanzhongwang`} class="hover:underline" style="color: var(--accent)">汉中王</a>
+    ·
+    <a href={`/${meta.slug}/liang`} class="hover:underline" style="color: var(--accent)">粮草纵切</a>
+  </div>
+</Base>

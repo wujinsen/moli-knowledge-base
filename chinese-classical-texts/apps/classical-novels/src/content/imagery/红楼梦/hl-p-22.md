@@ -121,6 +121,9 @@ source: chapters/红楼梦/037.md
 - 第37回 · 推论 · 隐喻 → [[林黛玉]] — 风流别致夺魁，偷梨蕊借梅魂写孤高
 - 第37回 · 推论 · 隐喻 → [[薛宝钗]] — 含蓄浑厚，淡极知艳
 - 第38回 · 推论 · 互文 → [hl-p-23](/honglou/imagery/hl-p-23) — 海棠社起，次回即咏菊
+- 跨书 · 推论 · 互文 → [jpm-name-xiexida](/jinpingmei/imagery/jpm-name-xiexida) — 海棠诗社 ↔ 些须大帮闲
+- 跨书 · 推论 · 互文 → [xyj-dan-mumu](/xiyouji/imagery/xyj-dan-mumu) — 白海棠秋姿 ↔ 木母生情
+- 跨书 · 推论 · 互文 → [jpm-obj-se](/jinpingmei/imagery/jpm-obj-se) — 白海棠诗社 ↔ 色刮骨刀
 
 ## 评析
 

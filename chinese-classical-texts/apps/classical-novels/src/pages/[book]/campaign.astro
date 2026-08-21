@@ -5,6 +5,7 @@ import BackLink from '../../components/BackLink.astro';
 import CampaignMap from '../../components/CampaignMap.tsx';
 import { loadEvents } from '../../lib/loadEvents';
 import { loadLocations } from '../../lib/loadLocations';
+import { getSongjieLayer } from '../../lib/songjieLayer';
 import {
   chaptersOfAppear,
   eventKindFromTags,
@@ -66,6 +67,7 @@ const campaignEvents: CampaignEvent[] = events
 });
 
 const data: CampaignMapData = { cities, events: campaignEvents };
+const songjie = getSongjieLayer(meta.slug);
 ---
 
 <GraphLayout
@@ -88,7 +90,7 @@ const data: CampaignMapData = { cities, events: campaignEvents };
         <BackLink href={`/${meta.slug}`} label={meta.book} variant="dark" class="mt-6" />
       </div>
     ) : (
-      <CampaignMap data={data} bookSlug={meta.slug} client:only="react" />
+      <CampaignMap data={data} bookSlug={meta.slug} songjie={songjie} client:only="react" />
     )
   }
 </GraphLayout>

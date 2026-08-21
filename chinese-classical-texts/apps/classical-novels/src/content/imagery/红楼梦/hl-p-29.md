@@ -75,6 +75,9 @@ source: chapters/红楼梦/050.md
 - 第50回 · 推论 · 互文 → [hl-p-26](/honglou/imagery/hl-p-26) — 芦雪诗社同一雪日
 - 第50回 · 推论 · 互文 → [[hl-s-meihua]] — 槛外梅、佛院苔，妙玉孤高
 - 第50回 · 推论 · 隐喻 → [[贾宝玉]] — 入世离尘对照，挑梅染佛院苔
+- 跨书 · 推论 · 互文 → [xyj-place-wuzhuangguan](/xiyouji/imagery/xyj-place-wuzhuangguan) — 栊翠庵乞梅 ↔ 五庄观根本
+- 跨书 · 推论 · 互文 → [xyj-verse-huiqian](/xiyouji/imagery/xyj-verse-huiqian) — 乞梅入世离尘 ↔ 灵根育孕
+- 跨书 · 推论 · 互文 → [jpm-name-wuyueniang](/jinpingmei/imagery/jpm-name-wuyueniang) — 乞梅离尘 ↔ 月娘守节
 
 ## 评析
 

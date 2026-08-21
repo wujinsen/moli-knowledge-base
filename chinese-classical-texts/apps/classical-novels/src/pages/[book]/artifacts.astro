@@ -11,7 +11,7 @@ import { materialCrumbs, topicHubForModule } from '../../lib/materialModules';
 export async function getStaticPaths() {
   const books = await getBooks();
   return books
-    .filter((b) => ['西游记', '三国演义'].includes(b.data.book) && b.data.features.includes('items'))
+    .filter((b) => ['西游记', '三国演义', '水浒传', '封神演义'].includes(b.data.book) && b.data.features.includes('items'))
     .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
 }
 
@@ -23,6 +23,7 @@ const offices = grouped.custom;
 const topics = topicHubForModule(meta.slug, 'artifacts');
 const indexTitle = itemsIndexTitle(meta.book);
 const isSanguo = meta.book === '三国演义';
+const isShuihu = meta.book === '水浒传';
 
 const SANGUO_CAT_ORDER = ['告语', '兵器', '名马', '印绶', '印诏', '军器', '谋具', '仪容'];
 const groupedByCat = (() => {
@@ -53,14 +54,16 @@ const groupedByCat = (() => {
   <div class="content-page catalog-fold-page">
     <section class="surface relative mb-6 overflow-hidden px-6 py-7 sm:px-8">
       <div class="flex items-start gap-4">
-        <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">{isSanguo ? '器' : '宝'}</span>
-        <div>
-          <h1 class="brand text-4xl" style="color: var(--primary)">{indexTitle}</h1>
-          <p class="mt-2 text-sm text-muted">
-            {isSanguo
-              ? `刀枪 · 名马 · 印诏 · 告语 · 职官 · ${artifacts.length} 件名物${offices.length ? ` · ${offices.length} 条职官` : ''}`
-              : `兵器 · 容器 · 符咒 · ${artifacts.length} 条实体`}
-          </p>
+          <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">{isSanguo ? '器' : isShuihu ? '律' : '宝'}</span>
+          <div>
+            <h1 class="brand text-4xl" style="color: var(--primary)">{indexTitle}</h1>
+            <p class="mt-2 text-sm text-muted">
+              {isSanguo
+                ? `刀枪 · 名马 · 印诏 · 告语 · 职官 · ${artifacts.length} 件名物${offices.length ? ` · ${offices.length} 条职官` : ''}`
+                : isShuihu
+                  ? `刺字 · 配军 · 文状 · 枷锁 · ${offices.length} 条刑律 · ${artifacts.length} 件具名兵器 · 不开民俗顶栏`
+                  : `兵器 · 容器 · 符咒 · ${artifacts.length} 条实体`}
+            </p>
         </div>
       </div>
     </section>
@@ -104,6 +107,23 @@ const groupedByCat = (() => {
               sectionId="职官"
               sectionTitle="职官"
               showFoldBar={false}
+            />
+          )}
+        </>
+      ) : isShuihu ? (
+        <>
+          <MaterialCatalog
+            bookSlug={meta.slug}
+            items={offices}
+            sectionId="刑律"
+            sectionTitle="刑律"
+          />
+          {artifacts.length > 0 && (
+            <MaterialCatalog
+              bookSlug={meta.slug}
+              items={artifacts}
+              sectionId="具名兵器"
+              sectionTitle="具名兵器"
             />
           )}
         </>

@@ -38,3 +38,5 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[贾惜春]] — 勘破三春，缁衣青灯
 - 第5回 · 互文 → [[hl-j-08]] — 判词与曲互证
 - 跨书 · 推论 · 互文 → [xyj-verse-lingshanxin](/xiyouji/imagery/xyj-verse-lingshanxin) — 西方宝树出家 ↔ 灵山在心头
+- 跨书 · 推论 · 互文 → [jpm-tune-baojuan](/jinpingmei/imagery/jpm-tune-baojuan) — 虚花悟出家 ↔ 宝卷因果
+- 跨书 · 推论 · 互文 → [jpm-name-xiaogeer](/jinpingmei/imagery/jpm-name-xiaogeer) — 虚花悟出家 ↔ 孝哥出家偿业

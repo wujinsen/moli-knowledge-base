@@ -37,6 +37,9 @@ source: chapters/红楼梦/005.md
 
 - 第5回 · 对应判词 → [[李纨]] — 稻香村、课子守寡，与贾兰成器对照。
 - 第5回 · 推论 · 预示 → [[李纨]] — 判词谶语
+- 跨书 · 推论 · 互文 → [jpm-name-wuyueniang](/jinpingmei/imagery/jpm-name-wuyueniang) — 寡居守节 ↔ 无月暗室
+- 跨书 · 推论 · 互文 → [jpm-obj-yinzi](/jinpingmei/imagery/jpm-obj-yinzi) — 李纨晚景虚名 ↔ 白银聚散
+- 跨书 · 推论 · 互文 → [xyj-dan-wuxing](/xiyouji/imagery/xyj-dan-wuxing) — 李纨土德守节 ↔ 五行配属
 
 ## 评析
 

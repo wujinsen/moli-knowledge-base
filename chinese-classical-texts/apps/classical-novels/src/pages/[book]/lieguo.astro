@@ -1,0 +1,59 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import FengshenLieguo from '../../components/FengshenLieguo.tsx';
+import { getFengshenLieguo } from '../../lib/fengshenLieguo';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('bang'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const lieguo = getFengshenLieguo(meta.slug);
+---
+
+<Base title={`${meta.book} · 列国`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">国</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">列国</h1>
+        <p class="mt-2 text-sm">
+          {lieguo ? `第100回分封 · 具名 ${lieguo.named_count} · 正文自称 ${lieguo.claim_count} 国` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      周天子分茅列土。这是小说层的诸侯表，不是商周封建信史，也不做朝歌 GIS。与第99回封神榜是两张表；飞廉、恶来是续封神位，不进本表。
+      总览见 <a href={`/${meta.slug}/topics/列国总览`} class="hover:underline" style="color: var(--accent)">列国总览</a>
+      · 神位 <a href={`/${meta.slug}/bang`} class="hover:underline" style="color: var(--accent)">封神榜</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {lieguo ? (
+      <FengshenLieguo index={lieguo} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 封神演义.lieguo.json，请运行 python scripts/build_fengshen_lieguo.py。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    殆知阁百回本
+    <a href={`/${meta.slug}/read/100`} class="hover:underline" style="color: var(--accent)">第100回</a>
+    ·
+    <a href={`/${meta.slug}/e/fs-e-lieguo`} class="hover:underline" style="color: var(--accent)">列国关目</a>
+    ·
+    <a href={`/${meta.slug}/bang`} class="hover:underline" style="color: var(--accent)">封神榜</a>
+    ·
+    <a href={`/${meta.slug}/c/姜子牙`} class="hover:underline" style="color: var(--accent)">姜子牙</a>
+  </div>
+</Base>

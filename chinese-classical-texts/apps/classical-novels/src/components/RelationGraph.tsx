@@ -10,8 +10,11 @@ import { chainEventHref, silverEventHref } from '../lib/chain';
 import { characterHref, maxBetweenness, snaFocusHref, snaMetricsMap, type SnaMetric } from '../lib/sna';
 import {
   graphFactionBuckets,
+  graphOfficeBuckets,
   graphStratumBuckets,
+  hasGraphOffice,
   hasGraphStratum,
+  resolveGraphOffice,
   resolveGraphStratum,
 } from '../lib/bestiaryGroups';
 
@@ -36,10 +39,11 @@ interface Props {
 }
 
 type SizeMode = 'weight' | 'betweenness' | 'degree';
-type GraphFilterMode = 'all' | 'stratum' | 'faction';
+type GraphFilterMode = 'all' | 'stratum' | 'office' | 'faction';
 
 function bucketKey(mode: GraphFilterMode, bookSlug: string, n: Node): string {
   if (mode === 'faction') return n.faction;
+  if (mode === 'office') return resolveGraphOffice(n.id);
   return resolveGraphStratum(bookSlug, n.id, n.faction);
 }
 
@@ -232,9 +236,14 @@ export default function RelationGraph({ bookSlug }: Props) {
   }, [data.nodes]);
 
   const showStratum = hasGraphStratum(bookSlug);
+  const showOffice = hasGraphOffice(bookSlug);
   const stratumBuckets = useMemo(
     () => graphStratumBuckets(bookSlug, data.nodes),
     [bookSlug, data.nodes],
+  );
+  const officeBuckets = useMemo(
+    () => (showOffice ? graphOfficeBuckets(data.nodes) : []),
+    [showOffice, data.nodes],
   );
   const { top: topFactions, rest: restFactions } = useMemo(
     () => graphFactionBuckets(data.nodes, 12),
@@ -372,6 +381,10 @@ export default function RelationGraph({ bookSlug }: Props) {
             return `<strong style="font-size:15px">${d.name}</strong><br/><span style="color:${gt.accent}">版本异文议题</span><br/>${hint}${summary}`;
           }
           return `<strong style="font-size:15px">${d.name}</strong><br/>${
+            showOffice
+              ? `职司：${resolveGraphOffice(String(d.name ?? ''))}<br/>`
+              : ''
+          }${
             showStratum
               ? `圈层：${resolveGraphStratum(bookSlug, String(d.name ?? ''), String(d.faction ?? ''))}<br/>`
               : ''
@@ -519,7 +532,7 @@ export default function RelationGraph({ bookSlug }: Props) {
         },
       ],
     };
-  }, [factions, physics, query, selectedId, visibleEdges, visibleNodes, clusterPositions, factionLeaders, gt, sizeMode, snaMap, bcMax, bookSlug, showStratum, isFocusedView]);
+  }, [factions, physics, query, selectedId, visibleEdges, visibleNodes, clusterPositions, factionLeaders, gt, sizeMode, snaMap, bcMax, bookSlug, showStratum, showOffice, isFocusedView]);
 
   useEffect(() => {
     const el = chartRef.current;
@@ -689,6 +702,7 @@ export default function RelationGraph({ bookSlug }: Props) {
 
   const filterModeOptions: { mode: GraphFilterMode; label: string }[] = [
     { mode: 'all', label: gl.filterAll },
+    ...(showOffice ? [{ mode: 'office' as const, label: gl.filterOffice }] : []),
     ...(showStratum ? [{ mode: 'stratum' as const, label: gl.filterStratum }] : []),
     { mode: 'faction', label: gl.filterFaction },
   ];
@@ -818,6 +832,19 @@ export default function RelationGraph({ bookSlug }: Props) {
         </div>
 
         <div className="graph-left-dock__scroll min-h-0 flex-1 space-y-2 px-3 py-2.5">
+          {filterMode === 'all' && showOffice && officeBuckets.length > 0 && (
+            <>
+              <div className="graph-left-dock__section-label px-0.5">{gl.quickOffice}</div>
+              {officeBuckets.map((b, i) =>
+                renderSidebarBucket(b, factionColor(i), false, false, () => {
+                  setFilterMode('office');
+                  setActiveBuckets(new Set([b.key]));
+                  setSelectedId(null);
+                }),
+              )}
+            </>
+          )}
+
           {filterMode === 'all' && showStratum && stratumBuckets.length > 0 && (
             <>
               <div className="graph-left-dock__section-label px-0.5">{gl.quickStratum}</div>
@@ -830,6 +857,13 @@ export default function RelationGraph({ bookSlug }: Props) {
               )}
             </>
           )}
+
+          {filterMode === 'office' && showOffice &&
+            officeBuckets.map((b, i) => {
+              const active = activeBuckets.has(b.key);
+              const dimmed = activeBuckets.size > 0 && !active;
+              return renderSidebarBucket(b, factionColor(i), active, dimmed, () => toggleBucket(b.key));
+            })}
 
           {filterMode === 'stratum' && showStratum &&
             stratumBuckets.map((b, i) => {
@@ -982,7 +1016,9 @@ export default function RelationGraph({ bookSlug }: Props) {
                     ? bookSlug === 'jinpingmei'
                       ? gl.jpmTopic
                       : gl.hlmTopic
-                    : showStratum
+                    : showOffice
+                      ? `${resolveGraphOffice(selectedNode.id)} · ${selectedNode.faction} · ${selectedNode.type === 'monster' ? gl.monster : gl.character}`
+                      : showStratum
                       ? `${resolveGraphStratum(bookSlug, selectedNode.id, selectedNode.faction)} · ${selectedNode.faction} · ${selectedNode.type === 'monster' ? gl.monster : gl.character}`
                       : `${selectedNode.faction} · ${selectedNode.type === 'monster' ? gl.monster : gl.character}`}
                 </div>

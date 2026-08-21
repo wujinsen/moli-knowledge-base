@@ -93,6 +93,9 @@ source: chapters/红楼梦/070.md
 - 第70回 · 推论 · 互文 → [hl-p-14](/honglou/imagery/hl-p-14) — 海棠社改桃花社，黛玉任社主
 - 第70回 · 推论 · 互文 → [hl-p-01](/honglou/imagery/hl-p-01) — 泪干花憔悴，续葬花母题
 - 第70回 · 推论 · 互文 → [[hl-s-luohua]] — 花飞人倦，春尽飘零
+- 跨书 · 推论 · 互文 → [jpm-obj-honghua](/jinpingmei/imagery/jpm-obj-honghua) — 桃花泪尽春归 ↔ 红花血崩
+- 跨书 · 推论 · 互文 → [xyj-place-xieyue](/xiyouji/imagery/xyj-place-xieyue) — 桃花伤悼泪尽 ↔ 斜月三星心
+- 跨书 · 推论 · 互文 → [jpm-name-lijiaoer](/jinpingmei/imagery/jpm-name-lijiaoer) — 花飞人倦 ↔ 来处即归院
 
 ## 评析
 

@@ -1,6 +1,7 @@
 import { getCollection } from 'astro:content';
 import chaptersIndex from '../data/chapters_index.json';
 import { DEFAULT_EDITION } from './editions';
+import { unionByKey } from './contentSnapshot';
 
 export interface ChapterLite {
   book: string;
@@ -26,25 +27,34 @@ function fromSnapshot(book: string): ChapterLite[] {
   return out.sort((a, b) => a.number - b.number || a.edition.localeCompare(b.edition));
 }
 
-/** 列出某书全部回目元数据；content store 为空时回退 chapters_index.json */
+function asLite(
+  book: string,
+  number: number,
+  title: string,
+  edition: string,
+): ChapterLite {
+  return { book, number, title, edition };
+}
+
+/** 列出某书全部回目元数据；store 无本书时回退 chapters_index.json */
 export async function loadChapterList(book: string): Promise<ChapterLite[]> {
+  const snap = fromSnapshot(book);
   try {
     const fromStore = await getCollection('chapters');
     if (fromStore.length > 0) {
-      return fromStore
+      const ofBook = fromStore
         .filter((c) => c.data.book === book)
-        .map((c) => ({
-          book: c.data.book,
-          number: c.data.number,
-          title: c.data.title,
-          edition: c.data.edition ?? DEFAULT_EDITION,
-        }))
-        .sort((a, b) => a.number - b.number);
+        .map((c) =>
+          asLite(c.data.book, c.data.number, c.data.title, c.data.edition ?? DEFAULT_EDITION),
+        );
+      return unionByKey(ofBook, snap, (c) => `${c.edition}:${c.number}`).sort(
+        (a, b) => a.number - b.number || a.edition.localeCompare(b.edition),
+      );
     }
   } catch {
     /* content store unavailable */
   }
-  return fromSnapshot(book);
+  return snap;
 }
 
 export function filterChaptersByEdition(chapters: ChapterLite[], edition: string): ChapterLite[] {

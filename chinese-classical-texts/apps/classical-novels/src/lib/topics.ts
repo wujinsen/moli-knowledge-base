@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import topicsIndex from '../data/topics_index.json';
-import { snapshotEntries, wrapEntry, type SnapshotIndex } from './contentSnapshot';
+import { snapshotEntries, unionByKey, wrapEntry, type SnapshotIndex } from './contentSnapshot';
 
 export type TopicEntry = CollectionEntry<'topics'>;
 
@@ -55,17 +55,19 @@ function fromSnapshot(book: string): TopicEntry[] {
   });
 }
 
-/** 加载某书全部 topic；content store 为空时回退 topics_index.json */
+/** 加载某书全部 topic；store 无本书时回退 topics_index.json */
 export async function loadTopics(book: string): Promise<TopicEntry[]> {
+  const snap = fromSnapshot(book);
   try {
     const all = await getCollection('topics');
     if (all.length > 0) {
-      return all.filter((t) => t.data.book === book);
+      const ofBook = all.filter((t) => t.data.book === book);
+      return unionByKey(ofBook, snap, (t) => t.data.title);
     }
   } catch {
     /* content store unavailable */
   }
-  return fromSnapshot(book);
+  return snap;
 }
 
 export function byCategory(topics: TopicEntry[], category: string): TopicEntry[] {

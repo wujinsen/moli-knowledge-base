@@ -9,11 +9,11 @@ export async function getStaticPaths() {
   const books = await getBooks();
   return books.map((b) => ({
     params: { book: b.data.slug },
-    props: { bookName: b.data.book, slug: b.data.slug },
+    props: { bookName: b.data.book, slug: b.data.slug, features: b.data.features },
   }));
 }
 
-const { bookName, slug } = Astro.props;
+const { bookName, slug, features } = Astro.props;
 const initialEntityId = Astro.url.searchParams.get('entity') ?? undefined;
 const initialChapterRaw = Astro.url.searchParams.get('chapter');
 const initialChapter = initialChapterRaw ? Number.parseInt(initialChapterRaw, 10) : undefined;
@@ -42,7 +42,7 @@ for (const c of chapterEntries.filter((e) => e.data.book === bookName)) {
 const chapters = [...byNum.values()].sort((a, b) => a.n - b.n);
 ---
 
-<Base title="维护台" bookSlug={slug} bookName={bookName}>
+<Base title="维护台" bookSlug={slug} bookName={bookName} features={features}>
   <StudioWorkspace
     client:load
     book={bookName}

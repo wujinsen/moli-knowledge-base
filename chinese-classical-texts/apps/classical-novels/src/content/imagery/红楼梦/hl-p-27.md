@@ -103,6 +103,9 @@ source: chapters/红楼梦/064.md
 - 第64回 · 推论 · 互文 → [hl-p-01](/honglou/imagery/hl-p-01) — 红颜命薄，与葬花吟一脉
 - 第64回 · 推论 · 互文 → [hl-j-01](/honglou/imagery/hl-j-01) — 咏絮才翻古人之意
 - 第64回 · 推论 · 互文 → [hl-p-10](/honglou/imagery/hl-p-10) — 黛玉秋夜悲音与才思互证
+- 跨书 · 推论 · 互文 → [jpm-name-sunxuee](/jinpingmei/imagery/jpm-name-sunxuee) — 五美命薄 ↔ 雪易消
+- 跨书 · 推论 · 互文 → [xyj-dan-qianhong](/xiyouji/imagery/xyj-dan-qianhong) — 五美命薄 ↔ 铅汞姹女
+- 跨书 · 推论 · 互文 → [jpm-tune-jiusecaiqi](/jinpingmei/imagery/jpm-tune-jiusecaiqi) — 五美吟命薄 ↔ 酒色财气
 
 ## 评析
 

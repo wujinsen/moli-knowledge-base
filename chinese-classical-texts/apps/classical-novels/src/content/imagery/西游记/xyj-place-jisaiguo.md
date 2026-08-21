@@ -25,6 +25,9 @@ source: chapters/西游记/062.md
 ## 互文
 
 - 第62回 · 推论 · 隐喻 → [[孙悟空]] — 祭赛国金光寺宝塔失舍利、僧众蒙冤；悟空扫塔擒贼、还塔光明，喻涤心见性。
+- 跨书 · 推论 · 互文 → [hl-p-05](/honglou/imagery/hl-p-05) — 扫塔辨冤 ↔ 芙蓉女儿诔
+- 跨书 · 推论 · 互文 → [hl-s-furong](/honglou/imagery/hl-s-furong) — 祭塔雪冤 ↔ 芙蓉花神
+- 跨书 · 推论 · 互文 → [jpm-obj-deng](/jinpingmei/imagery/jpm-obj-deng) — 祭赛国扫塔 ↔ 元宵灯极盛
 
 ## 评析
 

@@ -1,0 +1,66 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import ShuihuCut from '../../components/ShuihuCut.tsx';
+import { getShuihuNvCut } from '../../lib/shuihuCuts';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('nvxing'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getShuihuNvCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 女性纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">女</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">女性纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 祸水 / 女将 / 交际` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      水浒女角少。祸水线是阎婆惜、潘金莲、潘巧云；女将是孙二娘、顾大嫂、扈三娘；李师师在招安勾栏。
+      分书不把金瓶人物页当水浒页。不写成性别理论专书。
+      总览见 <a href={`/${meta.slug}/topics/女性纵切`} class="hover:underline" style="color: var(--accent)">女性纵切</a>
+      ·
+      <a href={`/${meta.slug}/topics/武松杀嫂金水对照`} class="hover:underline" style="color: var(--accent)">金水对照</a>
+      ·
+      <a href={`/${meta.slug}/jiu`} class="hover:underline" style="color: var(--accent)">酒纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <ShuihuCut index={cut} idPrefix="nv" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 水浒传.nvxing.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    百二十回全传 · 按出场：金翠莲 → 林娘子 → 阎婆惜 → 潘金莲 → 潘巧云 → 女将 → 贾氏 → 李师师 ·
+    <a href={`/${meta.slug}/c/${encodeURIComponent('阎婆惜')}`} class="hover:underline" style="color: var(--accent)">阎婆惜</a>
+    ·
+    <a href={`/${meta.slug}/c/${encodeURIComponent('潘巧云')}`} class="hover:underline" style="color: var(--accent)">潘巧云</a>
+    ·
+    <a href={`/${meta.slug}/qian`} class="hover:underline" style="color: var(--accent)">金钱纵切</a>
+  </div>
+</Base>

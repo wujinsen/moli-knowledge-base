@@ -1,0 +1,65 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import ShuihuCut from '../../components/ShuihuCut.tsx';
+import { getShuihuQianCut } from '../../lib/shuihuCuts';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('qian'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getShuihuQianCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 金钱纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">钱</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">金钱纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 打点 / 疏财 / 军粮` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      银两是潜规则：刺配打点、及时雨疏财、庄院府库。挂刑律与柴进/宋江，不另开银两模块，不建金瓶式白银 SNA。
+      总览见 <a href={`/${meta.slug}/topics/金钱纵切`} class="hover:underline" style="color: var(--accent)">金钱纵切</a>
+      ·
+      <a href={`/${meta.slug}/artifacts`} class="hover:underline" style="color: var(--accent)">刑律刺配</a>
+      ·
+      <a href={`/${meta.slug}/jiu`} class="hover:underline" style="color: var(--accent)">酒纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <ShuihuCut index={cut} idPrefix="qian" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 水浒传.qian.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    百二十回全传 · 第8–9、16、18、21、50、67、71回 ·
+    <a href={`/${meta.slug}/c/${encodeURIComponent('柴进')}`} class="hover:underline" style="color: var(--accent)">柴进</a>
+    ·
+    <a href={`/${meta.slug}/c/${encodeURIComponent('宋江')}`} class="hover:underline" style="color: var(--accent)">宋江</a>
+    ·
+    <a href={`/${meta.slug}/nv`} class="hover:underline" style="color: var(--accent)">女性纵切</a>
+  </div>
+</Base>

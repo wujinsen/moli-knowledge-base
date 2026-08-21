@@ -44,6 +44,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[晴雯]] — 副册；与芙蓉、撕扇、夭逝互文。
 - 第5回 · 推论 · 预示 → [[晴雯]] — 判词谶语
 - 第5回 · 推论 · 互文 → [[hl-s-furong]] — 副册谶语经芙蓉象征在诔文中兑现
+- 跨书 · 推论 · 互文 → [jpm-obj-xie](/jinpingmei/imagery/jpm-obj-xie) — 风流灵巧 ↔ 三寸绣鞋私情
+- 跨书 · 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 晴雯夭逝 ↔ 圣婴火性
+- 跨书 · 推论 · 互文 → [jpm-name-songhuilian](/jinpingmei/imagery/jpm-name-songhuilian) — 风流灵巧招怨 ↔ 命贱可怜
 
 ## 评析
 

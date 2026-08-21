@@ -40,6 +40,8 @@ summary: "稻香村、李纨寡居清寒。"
 - 第50回 · 推论 · 互文 → [[hl-p-28]] — 咏红梅三律
 - 第63回 · 推论 · 互文 → [[hl-f-03]] — 梅花花签「竹篱茅舍自甘心」
 - 跨书 · 推论 · 互文 → [jpm-tune-shanpoyang](/jinpingmei/imagery/jpm-tune-shanpoyang) — 清寒孤高 ↔ 幽怨自况
+- 跨书 · 推论 · 互文 → [jpm-name-chunmei](/jinpingmei/imagery/jpm-name-chunmei) — 寡居清寒 ↔ 书名梅幸存
+- 跨书 · 推论 · 互文 → [xyj-poem-c58](/xiyouji/imagery/xyj-poem-c58) — 梅花清寒 ↔ 二心搅乱
 
 ## 评析
 

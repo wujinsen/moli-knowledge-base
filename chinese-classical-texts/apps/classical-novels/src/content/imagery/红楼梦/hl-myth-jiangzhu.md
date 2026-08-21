@@ -42,6 +42,7 @@ source: chapters/红楼梦/001.md
 - 跨书 · 推论 · 互文 → [xyj-place-tongtianhe](/xiyouji/imagery/xyj-place-tongtianhe) — 还泪 ↔ 通天大水
 - 跨书 · 推论 · 互文 → [xyj-dan-chanv](/xiyouji/imagery/xyj-dan-chanv) — 还泪/甘露 ↔ 姹女真汞
 - 跨书 · 推论 · 互文 → [xyj-dan-renshenguo](/xiyouji/imagery/xyj-dan-renshenguo) — 仙草还泪 ↔ 草还丹长生
+- 跨书 · 推论 · 互文 → [xyj-dan-qianhong](/xiyouji/imagery/xyj-dan-qianhong) — 还泪 ↔ 铅汞姹女
 
 ## 评析
 

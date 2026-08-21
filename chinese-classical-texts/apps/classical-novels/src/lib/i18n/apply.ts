@@ -41,15 +41,21 @@ export function startReadingLabel(
   if (locale === 'en') {
     if (book === 'honglou' && edition === 'zhiben') return `Read · Zhiping ch. ${chapter}`;
     if (book === 'jinpingmei' && edition === 'cihua') return `Read · Cihua ed. ch. ${chapter}`;
+    if (book === 'liaozhai') return `Read · tale ${chapter}`;
+    if (book === 'shanhai') return `Read · classic ${chapter}`;
     return `Read · ch. ${chapter}`;
   }
   if (locale === 'ja') {
     if (book === 'honglou' && edition === 'zhiben') return `読む · 脂本第${chapter}回`;
     if (book === 'jinpingmei' && edition === 'cihua') return `読む · 詞話本第${chapter}回`;
+    if (book === 'liaozhai') return `読む · 第${chapter}篇`;
+    if (book === 'shanhai') return `読む · 第${chapter}経`;
     return `読む · 第${chapter}回`;
   }
   if (book === 'honglou' && edition === 'zhiben') return `开始阅读 · 脂本第${chapter}回`;
   if (book === 'jinpingmei' && edition === 'cihua') return `开始阅读 · 词话本第${chapter}回`;
+  if (book === 'liaozhai') return `开始阅读 · 第${chapter}篇`;
+  if (book === 'shanhai') return `开始阅读 · 第${chapter}经`;
   return `开始阅读 · 第${chapter}回`;
 }
 
@@ -144,11 +150,27 @@ export function applySiteLocale(locale: SiteLocale): void {
   applyLocaleBodies(locale);
 
   const chapterPrefix = getByPath(copy, 'entity.chapterPrefix');
-  const chapterSuffix = getByPath(copy, 'entity.chapterSuffix');
-  if (typeof chapterPrefix === 'string' && typeof chapterSuffix === 'string') {
+  const defaultSuffix = getByPath(copy, 'entity.chapterSuffix');
+  if (typeof chapterPrefix === 'string' && typeof defaultSuffix === 'string') {
+    const bookTheme = document.documentElement.getAttribute('data-book') ?? '';
+    const suffix =
+      bookTheme === 'liaozhai'
+        ? (locale === 'en' ? '' : '篇')
+        : bookTheme === 'sanguozhi'
+          ? (locale === 'en' ? '' : '卷')
+          : bookTheme === 'shanhai'
+            ? (locale === 'en' ? '' : '经')
+            : defaultSuffix;
+    const prefix =
+      locale === 'en' && bookTheme === 'liaozhai'
+        ? 'Tale '
+        : locale === 'en' && bookTheme === 'shanhai'
+          ? 'Classic '
+          : chapterPrefix;
     document.querySelectorAll<HTMLElement>('[data-i18n-chapter]').forEach((el) => {
+      if (el.hasAttribute('data-i18n-reading') || el.closest('[data-i18n-reading]')) return;
       const n = el.dataset.i18nChapter;
-      if (n) el.textContent = `${chapterPrefix}${n}${chapterSuffix}`;
+      if (n) el.textContent = `${prefix}${n}${suffix}`;
     });
   }
 

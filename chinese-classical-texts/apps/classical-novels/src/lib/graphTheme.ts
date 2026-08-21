@@ -97,6 +97,30 @@ export const GRAPH_THEME: Record<string, GraphTheme> = {
     accentSoft: '#e6d09a',
     accentLine: 'rgba(196,160,90,0.42)',
   },
+  liaozhai: {
+    base: '#07090c',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(36,90,104,0.28) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(90,50,40,0.16) 0%, transparent 50%), linear-gradient(180deg, #10141a 0%, #07080a 100%)',
+    accent: '#6ec8c4',
+    accentSoft: '#c5ece8',
+    accentLine: 'rgba(110,200,196,0.42)',
+  },
+  fengshen: {
+    base: '#0c0806',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(154,42,42,0.28) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(168,120,40,0.18) 0%, transparent 50%), linear-gradient(180deg, #1a100c 0%, #090605 100%)',
+    accent: '#d4a24a',
+    accentSoft: '#f0d392',
+    accentLine: 'rgba(212,162,74,0.42)',
+  },
+  shanhai: {
+    base: '#070c0a',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(30,90,74,0.28) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(138,90,40,0.16) 0%, transparent 50%), linear-gradient(180deg, #101814 0%, #070a08 100%)',
+    accent: '#c4a060',
+    accentSoft: '#e6d09a',
+    accentLine: 'rgba(196,160,96,0.42)',
+  },
 };
 
 export function graphTheme(slug?: string): GraphTheme {

@@ -44,6 +44,9 @@ source: chapters/红楼梦/063.md
 - 第63回 · 推论 · 隐喻 → [[香菱]] — 联春绕瑞，连理枝头
 - 第63回 · 推论 · 互文 → [hl-j-14](/honglou/imagery/hl-j-14) — 副册香菱，婚姻谶语
 - 第49回 · 推论 · 互文 → [hl-p-21](/honglou/imagery/hl-p-21) — 学诗与夺魁同席
+- 跨书 · 推论 · 互文 → [jpm-name-guangeer](/jinpingmei/imagery/jpm-name-guangeer) — 并蒂连理 ↔ 官哥夭折
+- 跨书 · 推论 · 互文 → [xyj-place-zimuhe](/xiyouji/imagery/xyj-place-zimuhe) — 并蒂夭折 ↔ 子母河阴阳错乱
+- 跨书 · 推论 · 互文 → [jpm-name-pinger](/jinpingmei/imagery/jpm-name-pinger) — 并蒂难成 ↔ 瓶儿母子
 
 ## 评析
 

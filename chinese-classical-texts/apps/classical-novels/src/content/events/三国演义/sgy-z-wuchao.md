@@ -49,3 +49,4 @@ source: chapters/三国演义/030.md
 - 智计谱：[/sanguo/zhi?focus=sgy-z-wuchao](/sanguo/zhi?focus=sgy-z-wuchao)
 - 战役：[/sanguo/campaign?event=sgy-e-guandu](/sanguo/campaign?event=sgy-e-guandu)
 - [[曹操]] · [[袁绍]]
+- 粮草纵切：[/sanguo/liang](/sanguo/liang)

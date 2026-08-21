@@ -37,6 +37,9 @@ source: chapters/红楼梦/063.md
 
 - 第63回 · 推论 · 隐喻 → [[袭人]] — 武陵别景，桃红又是一年春
 - 第63回 · 推论 · 互文 → [[贾宝玉]] — 怡红院寿宴，袭人主盟
+- 跨书 · 推论 · 互文 → [jpm-name-lijiaoer](/jinpingmei/imagery/jpm-name-lijiaoer) — 桃花武陵 ↔ 勾栏娇出
+- 跨书 · 推论 · 互文 → [jpm-obj-husengyao](/jinpingmei/imagery/jpm-obj-husengyao) — 桃花勾栏 ↔ 胡僧药纵欲
+- 跨书 · 推论 · 互文 → [xyj-place-tongtianhe](/xiyouji/imagery/xyj-place-tongtianhe) — 桃花花签 ↔ 通天河流水
 
 ## 评析
 

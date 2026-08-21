@@ -60,6 +60,9 @@ source: chapters/红楼梦/038.md
 - 第38回 · 推论 · 隐喻 → [[林黛玉]] — 满纸自怜题素怨，孤标诉秋心
 - 第37回 · 推论 · 互文 → [hl-p-22](/honglou/imagery/hl-p-22) — 海棠社后菊花社，湘云请宴
 - 第38回 · 推论 · 互文 → [hl-p-04](/honglou/imagery/hl-p-04) — 同回藕香榭螃蟹宴与讽咏
+- 跨书 · 推论 · 互文 → [xyj-place-jingjieling](/xiyouji/imagery/xyj-place-jingjieling) — 秋心诗魔 ↔ 木仙谈诗
+- 跨书 · 推论 · 互文 → [jpm-tune-pipa](/jinpingmei/imagery/jpm-tune-pipa) — 咏菊秋心 ↔ 琵琶幽怨
+- 跨书 · 推论 · 互文 → [jpm-name-wuyueniang](/jinpingmei/imagery/jpm-name-wuyueniang) — 咏菊清淡 ↔ 月娘寡居
 
 ## 评析
 

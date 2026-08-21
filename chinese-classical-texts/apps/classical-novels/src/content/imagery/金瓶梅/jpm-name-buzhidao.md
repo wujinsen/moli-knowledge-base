@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[卜志道]]（欲起·冷） — 「卜志道」谐「不知道」——十兄弟结拜之初即已亡故，名字谶其速朽。
+- 跨书 · 推论 · 互文 → [hl-p-02](/honglou/imagery/hl-p-02) — 不知道 ↔ 好了歌色空
+- 跨书 · 推论 · 互文 → [xyj-poem-wuzizhenjing](/xiyouji/imagery/xyj-poem-wuzizhenjing) — 不知道转瞬成空 ↔ 无字真经
+- 跨书 · 推论 · 互文 → [xyj-dan-yima](/xiyouji/imagery/xyj-dan-yima) — 不知「道」 ↔ 意马不拴
 
 ## 评析
 

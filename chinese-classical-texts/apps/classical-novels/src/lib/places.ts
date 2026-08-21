@@ -46,6 +46,7 @@ const CATEGORY_ORDER = [
   '津渡',
   '关津',
   '山岭',
+  '仙山',
   '城关',
   '寺观',
   '其他',
@@ -108,6 +109,12 @@ export const BOOK_PLACE_ROOT: Partial<
     title: '水泊',
     pageTitle: '水浒传 · 地点图鉴',
     blurb: '水泊山岭 · 州县配所 · 酒肆庄院（小说地理，不是考古 GIS）',
+  },
+  山海经: {
+    id: '昆仑',
+    title: '名山',
+    pageTitle: '山海经 · 名山图鉴',
+    blurb: '昆仑 · 不周 · 玉山 · 招摇（经文地理，不是今地 GIS）',
   },
 };
 

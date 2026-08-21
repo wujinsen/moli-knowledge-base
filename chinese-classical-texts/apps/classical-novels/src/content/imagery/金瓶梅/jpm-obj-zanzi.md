@@ -35,6 +35,8 @@ source: chapters/金瓶梅/011.md
 - 推论 · 流转 → [[西门庆]]（聚敛·热） — 簪钗在妻妾之间转赐、争夺，标记宠幸与地位。
 - 推论 · 隐喻 → [[孟玉楼]]（聚敛·热） — 玉楼的陪嫁与簪环，是妻妾经济的缩影。
 - 跨书 · 推论 · 互文 → [hl-j-02](/honglou/imagery/hl-j-02) — 簪钗流转 ↔ 金簪雪里埋
+- 跨书 · 推论 · 互文 → [hl-s-bing](/honglou/imagery/hl-s-bing) — 金簪易主 ↔ 冷香晶莹
+- 跨书 · 推论 · 互文 → [xyj-verse-huiqian](/xiyouji/imagery/xyj-verse-huiqian) — 簪钗流转 ↔ 灵根心性
 
 ## 评析
 

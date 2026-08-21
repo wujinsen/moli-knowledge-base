@@ -30,6 +30,8 @@ source: chapters/西游记/001.md
 
 - 第1回 · 推论 · 预示 → [[孙悟空]] — 第一回回前诗，标举「灵根/心性」——全书修心总纲。
 - 跨书 · 推论 · 互文 → [hl-myth-stone](/honglou/imagery/hl-myth-stone) — 灵根育孕 ↔ 女娲弃石
+- 跨书 · 推论 · 互文 → [hl-p-29](/honglou/imagery/hl-p-29) — 灵根 ↔ 乞梅入世离尘
+- 跨书 · 推论 · 互文 → [jpm-obj-zanzi](/jinpingmei/imagery/jpm-obj-zanzi) — 灵根心性 ↔ 簪钗流转
 
 ## 评析
 

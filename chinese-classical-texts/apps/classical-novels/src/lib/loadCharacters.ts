@@ -2,7 +2,7 @@ import { getCollection, type CollectionEntry } from 'astro:content';
 import charactersIndex from '../data/characters_index.json';
 import { getBooks } from './getBooks';
 import { zhuanCatalog, zhuanPartForCharacter } from './sanguozhi';
-import { snapshotEntries, wrapEntry, type SnapshotIndex } from './contentSnapshot';
+import { snapshotEntries, unionByKey, wrapEntry, type SnapshotIndex } from './contentSnapshot';
 
 export type CharacterEntry = CollectionEntry<'characters'>;
 
@@ -31,20 +31,24 @@ async function characterStoreByKey(): Promise<Map<string, CharacterEntry>> {
   return new Map();
 }
 
-/** 列出某书全部人物；content store 为空时回退 characters_index.json */
+function sortByWeight(rows: CharacterEntry[]): CharacterEntry[] {
+  return rows.sort((a, b) => (b.data.weight ?? 0) - (a.data.weight ?? 0));
+}
+
+/** 列出某书全部人物；store 无本书时回退 characters_index.json */
 export async function loadCharacters(book: string): Promise<CharacterEntry[]> {
   if (book === '三国志') return loadSanguozhiCharacters();
+  const snap = fromSnapshot(book);
   try {
     const fromStore = await getCollection('characters');
     if (fromStore.length > 0) {
-      return fromStore
-        .filter((c) => c.data.book === book)
-        .sort((a, b) => (b.data.weight ?? 0) - (a.data.weight ?? 0));
+      const ofBook = fromStore.filter((c) => c.data.book === book);
+      return sortByWeight(unionByKey(ofBook, snap, (c) => c.data.id));
     }
   } catch {
     /* content store unavailable */
   }
-  return fromSnapshot(book);
+  return sortByWeight(snap);
 }
 
 /** 三国志图鉴复用演义人物页字段，阵营改成本传所在书；不复制 markdown */

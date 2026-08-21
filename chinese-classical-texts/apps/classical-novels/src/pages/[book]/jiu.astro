@@ -1,0 +1,72 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import ShuihuCut from '../../components/ShuihuCut.tsx';
+import { getShuihuJiuCut } from '../../lib/shuihuCuts';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('jiu'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getShuihuJiuCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 酒纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">酒</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">酒纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 市井 / 郁结 / 秩序` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      饮酒是身份与场面，不是菜谱。三碗不过冈、草料场、浔阳楼、菊花会、招安御酒，把市井、流配和朝仪串在同一条线上。
+      不采原文没有的「蓝尾酒」。不要做成红楼宴或金瓶酒账。
+      少量菜酒页：
+      <a href={`/${meta.slug}/i/${encodeURIComponent('三碗不过冈')}`} class="hover:underline" style="color: var(--accent)">三碗不过冈</a>
+      ·
+      <a href={`/${meta.slug}/i/${encodeURIComponent('菊花之会')}`} class="hover:underline" style="color: var(--accent)">菊花之会</a>
+      ·
+      <a href={`/${meta.slug}/i/${encodeURIComponent('黄封御酒')}`} class="hover:underline" style="color: var(--accent)">黄封御酒</a>。
+      总览见 <a href={`/${meta.slug}/topics/酒纵切`} class="hover:underline" style="color: var(--accent)">酒纵切</a>
+      ·
+      <a href={`/${meta.slug}/places`} class="hover:underline" style="color: var(--accent)">地点图鉴</a>
+      ·
+      <a href={`/${meta.slug}/qian`} class="hover:underline" style="color: var(--accent)">金钱纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <ShuihuCut index={cut} idPrefix="jiu" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 水浒传.jiu.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    百二十回全传 · 第4、10、23、27、29、39、71、82回 ·
+    <a href={`/${meta.slug}/l/${encodeURIComponent('浔阳楼')}`} class="hover:underline" style="color: var(--accent)">浔阳楼</a>
+    ·
+    <a href={`/${meta.slug}/chain`} class="hover:underline" style="color: var(--accent)">逼上梁山链</a>
+    ·
+    <a href={`/${meta.slug}/nv`} class="hover:underline" style="color: var(--accent)">女性纵切</a>
+  </div>
+</Base>

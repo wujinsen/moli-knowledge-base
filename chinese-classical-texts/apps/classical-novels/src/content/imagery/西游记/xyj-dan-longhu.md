@@ -29,6 +29,10 @@ chapters:
 
 - 推论 · 象征 → [[孙悟空]] — 虎喻心火（铅），龙喻肾水（汞）；降龙伏虎即调和水火。
 - 推论 · 相济 → [[白龙马]]
+- 跨书 · 推论 · 互文 → [hl-p-06](/honglou/imagery/hl-p-06) — 降龙伏虎 ↔ 姽婳挽战
+- 跨书 · 推论 · 互文 → [hl-p-28](/honglou/imagery/hl-p-28) — 龙虎丹 ↔ 咏红梅换骨
+- 跨书 · 推论 · 互文 → [jpm-obj-hongpao](/jinpingmei/imagery/jpm-obj-hongpao) — 降龙伏虎 ↔ 僭服蟒袍
+- 跨书 · 推论 · 互文 → [hl-j-05](/honglou/imagery/hl-j-05) — 降龙伏虎 ↔ 湘云英豪
 
 ## 评析
 

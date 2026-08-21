@@ -67,6 +67,8 @@ const MODULES: MaterialModuleDef[] = [
 const ARTIFACT_COPY: Record<string, { title: string; desc: string; glyph: string }> = {
   xiyouji: { title: '法宝谱系', desc: '制造 · 持有 · 克制关系', glyph: '宝' },
   sanguo: { title: '兵器名物', desc: '刀枪马玺 · 檄表诏 · 演义层', glyph: '器' },
+  shuihu: { title: '刑律刺配', desc: '刺字 · 配军 · 文状 · 枷锁 · 具名兵器', glyph: '律' },
+  fengshen: { title: '法宝谱系', desc: '十绝破阵 · 诛仙四剑 · 分书不共用西游', glyph: '宝' },
 };
 
 const JPM_EXTRA_TOPICS = ['西门府建筑名录', '版本对勘样本', '世情与贵族衰败对比'];
@@ -84,16 +86,22 @@ const BOOK_MODULE_TOPICS: Partial<
   sanguo: {
     artifacts: ['兵器名物总览', '檄表诏', '职官'],
   },
+  shuihu: {
+    artifacts: ['刑律刺配', '具名兵器'],
+  },
+  fengshen: {
+    artifacts: ['法宝谱系总览', '十绝阵', '诛仙阵', '万仙阵'],
+  },
 };
 
 export function hasMaterialFeature(features: string[], key: MaterialModuleKey): boolean {
   if (features.includes(key)) return true;
   if (key === 'artifacts') return features.includes('items');
-  return features.includes('items');
+  return false;
 }
 
 export function materialModulesForBook(bookSlug: string, features: string[]): MaterialModuleDef[] {
-  if (bookSlug === 'xiyouji' || bookSlug === 'sanguo') {
+  if (bookSlug === 'xiyouji' || bookSlug === 'sanguo' || bookSlug === 'shuihu' || bookSlug === 'fengshen') {
     return MODULES.filter((m) => m.key === 'artifacts' && hasMaterialFeature(features, 'artifacts')).map((m) => {
       const copy = ARTIFACT_COPY[bookSlug];
       return copy ? { ...m, ...copy } : m;
@@ -139,13 +147,15 @@ export function materialInferenceLabel(key: MaterialModuleKey): string | null {
 
 /** 详情页返回对应分类模块 */
 export function catalogHrefForKind(bookSlug: string, kind: ItemKind): string {
-  if (bookSlug === 'sanguo' && kind === 'custom') return `/${bookSlug}/artifacts`;
+  if ((bookSlug === 'sanguo' || bookSlug === 'shuihu') && kind === 'custom') return `/${bookSlug}/artifacts`;
+  if (bookSlug === 'shuihu' && kind === 'dish') return `/${bookSlug}/jiu`;
   const mod = MODULES.find((m) => m.kind === kind);
   if (!mod) return materialHubHref(bookSlug);
   return materialModuleHref(bookSlug, mod.key);
 }
 
 export function catalogLabelForKind(kind: ItemKind, bookSlug?: string): string {
+  if (bookSlug === 'shuihu' && kind === 'dish') return '酒纵切';
   return kindLabel(kind, bookSlug);
 }
 
@@ -223,6 +233,22 @@ export function hubExtraTopics(bookSlug: string): { title: string; slug: string 
     return [
       { slug: '兵器名物总览', title: '兵器名物总览' },
       { slug: '檄表诏', title: '檄表诏' },
+    ];
+  }
+  if (bookSlug === 'shuihu') {
+    return [
+      { slug: '刑律刺配', title: '刑律刺配' },
+      { slug: '具名兵器', title: '具名兵器' },
+    ];
+  }
+  if (bookSlug === 'fengshen') {
+    return [
+      { slug: '法宝谱系总览', title: '法宝谱系总览' },
+      { slug: '十绝阵', title: '十绝阵' },
+      { slug: '诛仙阵', title: '诛仙阵' },
+      { slug: '万仙阵', title: '万仙阵' },
+      { slug: '跨书哪吒对照', title: '跨书哪吒对照' },
+      { slug: '列国总览', title: '列国总览' },
     ];
   }
   return [];

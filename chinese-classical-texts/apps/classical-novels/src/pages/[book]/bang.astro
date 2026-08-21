@@ -1,0 +1,61 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import FengshenBang from '../../components/FengshenBang.tsx';
+import { getFengshenBang } from '../../lib/fengshenBang';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('bang'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const bang = getFengshenBang(meta.slug);
+---
+
+<Base title={`${meta.book} · 封神榜`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">榜</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">封神榜</h1>
+        <p class="mt-2 text-sm">
+          {bang ? `第99回神位表 · 具名 ${bang.named_count} · 正文自称 ${bang.claim_count}` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      姜子牙依玉虚敕命封神。这是小说层的神位表，不是商周祀典。第99回与第100回分封列国是两张表；飞廉、恶来在第100回开篇续封，仍挂本榜，不进列国。
+      总览见 <a href={`/${meta.slug}/topics/封神榜总览`} class="hover:underline" style="color: var(--accent)">封神榜总览</a>
+      · 列国 <a href={`/${meta.slug}/lieguo`} class="hover:underline" style="color: var(--accent)">第100回列国表</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {bang ? (
+      <FengshenBang index={bang} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 封神演义.bang.json，请运行 python scripts/build_fengshen_bang.py。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    殆知阁百回本
+    <a href={`/${meta.slug}/read/99`} class="hover:underline" style="color: var(--accent)">第99回</a>
+    · 续封
+    <a href={`/${meta.slug}/read/100`} class="hover:underline" style="color: var(--accent)">第100回</a>
+    ·
+    <a href={`/${meta.slug}/lieguo`} class="hover:underline" style="color: var(--accent)">列国</a>
+    ·
+    <a href={`/${meta.slug}/bestiary`} class="hover:underline" style="color: var(--accent)">人物图鉴</a>
+    ·
+    <a href={`/${meta.slug}/e/fs-e-fengshen`} class="hover:underline" style="color: var(--accent)">封神关目</a>
+  </div>
+</Base>

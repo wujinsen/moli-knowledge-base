@@ -25,6 +25,8 @@ summary: "「庆」字表喜庆，西门庆却以纵欲暴亡收场；名实相�
 
 - 推论 · 谐音 → [[西门庆]]（极盛·热） — 「庆」表喜庆，然一生纵欲聚敛、盛极暴亡，名实相反，是全书反讽的总枢。
 - 跨书 · 推论 · 互文 → [hl-p-19](/honglou/imagery/hl-p-19) — 纵欲暴亡 ↔ 中山狼无情
+- 跨书 · 推论 · 互文 → [xyj-place-shituoling](/xiyouji/imagery/xyj-place-shituoling) — 西门反讽之庆 ↔ 狮驼岭魔考
+- 跨书 · 推论 · 互文 → [hl-p-11](/honglou/imagery/hl-p-11) — 反讽之庆 ↔ 恨无常
 
 ## 评析
 

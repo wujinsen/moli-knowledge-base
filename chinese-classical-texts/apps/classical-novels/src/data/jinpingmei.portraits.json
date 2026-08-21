@@ -1,0 +1,468 @@
+{
+  "book": "金瓶梅",
+  "note": "据原文外貌/衣饰描写推绘，非绣像翻刻、非写真。出处回次链崇祯本。",
+  "portraits": {
+    "潘金莲": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch01-chanji",
+          "src": "/portraits/pan-jinlian-ch01.png",
+          "alt": "潘金莲 · 第1回缠髻扣身衫",
+          "scene": "张大户家出落",
+          "label": "出落",
+          "costume": "缠髻儿 · 扣身衫子",
+          "chapter": 1,
+          "quote": "梳一个缠髻儿，着一件扣身衫子……长成一十八岁，出落的脸衬桃花，眉弯新月"
+        },
+        {
+          "id": "ch09-yanse",
+          "src": "/portraits/pan-jinlian-ch09.png",
+          "alt": "潘金莲 · 第9回艳色服入府",
+          "scene": "入府拜见月娘",
+          "label": "入府",
+          "costume": "一套艳色服",
+          "chapter": 9,
+          "quote": "妇人换了一身艳色衣服……到第二日，妇人梳妆打扮，穿一套艳色服，春梅捧茶，走来后边大娘子吴月娘房里"
+        },
+        {
+          "id": "ch11-jiachang",
+          "src": "/portraits/pan-jinlian.png",
+          "alt": "潘金莲 · 第11回家常",
+          "scene": "花园亭下棋迎夫",
+          "label": "家常",
+          "costume": "银丝鬒髻 · 青宝石坠 · 白纱衫 · 银红比甲 · 挑线裙子",
+          "chapter": 11,
+          "quote": "家常都带着银丝鬒髻，露着四鬓，耳边青宝石坠子，白纱衫儿，银红比甲，挑线裙子，双弯尖翘，红鸳瘦小"
+        },
+        {
+          "id": "ch15-dengshi",
+          "src": "/portraits/pan-jinlian-ch15.png",
+          "alt": "潘金莲 · 第15回灯市",
+          "scene": "狮子街灯市倚楼",
+          "label": "灯市",
+          "costume": "白绫袄儿 · 蓝段裙 · 大红遍地金比甲 · 珠翠凤钗 · 翠面花",
+          "chapter": 15,
+          "quote": "李娇儿、孟玉楼、潘金莲都是白绫袄儿，蓝段裙。……潘金莲是大红遍地金比甲，头上珠翠堆盈，凤钗半卸"
+        },
+        {
+          "id": "ch27-xiazhuang",
+          "src": "/portraits/pan-jinlian-ch27.png",
+          "alt": "潘金莲 · 第27回翡翠轩夏装",
+          "scene": "翡翠轩浇花簪瑞香",
+          "label": "夏装",
+          "costume": "白银条纱衫 · 银红比甲 · 翠云网儿 · 额上三翠面花",
+          "chapter": 27,
+          "quote": "家常都是白银条纱衫儿，密合色纱挑线缕金拖泥裙子。……金莲是银红比甲。唯金莲不戴冠儿，拖着一窝子杭州撵翠云子网儿，露着四鬓，额上贴着三个翠面花儿"
+        },
+        {
+          "id": "ch75-qianse",
+          "src": "/portraits/pan-jinlian-ch75.png",
+          "alt": "潘金莲 · 第75回浅色赴宴",
+          "scene": "应伯爵家吃满月酒",
+          "label": "赴宴",
+          "costume": "白鬒髻 · 珠子箍儿 · 浅色衣服",
+          "chapter": 75,
+          "quote": "五个妇人会定了，都是白鬒髻，珠子箍儿，浅色衣服"
+        }
+      ]
+    },
+    "李瓶儿": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch13-chujian",
+          "src": "/portraits/li-pinger-ch13.png",
+          "alt": "李瓶儿 · 第13回二门初见",
+          "scene": "花宅二门撞见西门庆",
+          "label": "初见",
+          "costume": "银丝鬒髻 · 金镶紫瑛坠 · 藕丝对衿衫 · 白纱挑线镶边裙",
+          "chapter": 13,
+          "quote": "夏月间戴着银丝鬒髻，金镶紫瑛坠子，藕丝对衿衫，白纱挑线镶边裙……生的甚是白净，五短身才，瓜子面儿，细湾湾两道眉儿"
+        },
+        {
+          "id": "ch14-rexiao",
+          "src": "/portraits/li-pinger-ch14.png",
+          "alt": "李瓶儿 · 第14回热孝贺寿",
+          "scene": "热孝来与金莲做生日",
+          "label": "热孝",
+          "costume": "白绫袄儿 · 蓝织金裙 · 白纻布鬒髻 · 珠子箍儿",
+          "chapter": 14,
+          "quote": "穿白绫袄儿，蓝织金裙，白纻布鬒髻，珠子箍儿，来与金莲做生日"
+        },
+        {
+          "id": "ch20-rufu",
+          "src": "/portraits/li-pinger-ch20.png",
+          "alt": "李瓶儿 · 第20回入府递茶",
+          "scene": "入府后上房递茶",
+          "label": "入府",
+          "costume": "大红遍地金对襟罗衫 · 翠盖拖泥妆花罗裙 · 金玲珑草虫头面 · 松竹梅梳背",
+          "chapter": 20,
+          "quote": "上穿大红遍地金对襟罗衫儿，翠盖拖泥妆花罗裙……头上戴着一副金玲珑草虫儿头面，并金累丝松竹梅岁寒三友梳背儿"
+        },
+        {
+          "id": "ch27-xiazhuang",
+          "src": "/portraits/li-pinger-ch27.png",
+          "alt": "李瓶儿 · 第27回翡翠轩夏装",
+          "scene": "翡翠轩浇花簪瑞香",
+          "label": "夏装",
+          "costume": "白银条纱衫 · 密合色纱挑线缕金拖泥裙 · 大红焦布比甲",
+          "chapter": 27,
+          "quote": "潘金莲和李瓶儿家常都是白银条纱衫儿，密合色纱挑线缕金拖泥裙子。李瓶儿是大红焦布比甲"
+        },
+        {
+          "id": "ch41-jieqin",
+          "src": "/portraits/li-pinger-ch41.png",
+          "alt": "李瓶儿 · 第41回披红簪花",
+          "scene": "乔家结亲披红递酒",
+          "label": "结亲",
+          "costume": "簪花挂红（原文未写死其余花色）",
+          "chapter": 41,
+          "quote": "众堂客与吴月娘、乔大户娘子、李瓶儿三人都簪了花，挂了红，递了酒"
+        },
+        {
+          "id": "ch46-piao",
+          "src": "/portraits/li-pinger-ch46.png",
+          "alt": "李瓶儿 · 第46回貂鼠皮袄",
+          "scene": "雪天辞妗子归府",
+          "label": "皮袄",
+          "costume": "貂鼠皮袄",
+          "chapter": 46,
+          "quote": "当下月娘与玉楼、瓶儿俱是貂鼠皮袄，都穿在身上"
+        }
+      ]
+    },
+    "吴月娘": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch15-dengshi",
+          "src": "/portraits/wu-yueniang-ch15.png",
+          "alt": "吴月娘 · 第15回灯市",
+          "scene": "狮子街灯市倚楼",
+          "label": "灯市",
+          "costume": "大红妆花通袖袄 · 娇绿段裙 · 貂鼠皮袄",
+          "chapter": 15,
+          "quote": "吴月娘穿着大红妆花通袖袄儿，娇绿段裙，貂鼠皮袄"
+        },
+        {
+          "id": "ch21-jiachang",
+          "src": "/portraits/wu-yueniang-ch21.png",
+          "alt": "吴月娘 · 第21回家常",
+          "scene": "雪夜上房",
+          "label": "家常",
+          "costume": "大红路绸对衿袄 · 软黄裙 · 貂鼠卧兔儿 · 金满池娇分心",
+          "chapter": 21,
+          "quote": "灯前看见他家常穿着：大红路绸对衿袄儿，软黄裙子；头上戴着貂鼠卧兔儿，金满池娇分心"
+        },
+        {
+          "id": "ch46-piao",
+          "src": "/portraits/wu-yueniang-ch46.png",
+          "alt": "吴月娘 · 第46回貂鼠皮袄",
+          "scene": "雪天辞妗子归府",
+          "label": "皮袄",
+          "costume": "貂鼠皮袄",
+          "chapter": 46,
+          "quote": "当下月娘与玉楼、瓶儿俱是貂鼠皮袄，都穿在身上"
+        },
+        {
+          "id": "ch75-fuyan",
+          "src": "/portraits/wu-yueniang-ch75.png",
+          "alt": "吴月娘 · 第75回金梁冠赴宴",
+          "scene": "应伯爵家吃满月酒",
+          "label": "赴宴",
+          "costume": "白绉纱金梁冠 · 沉香遍地金妆花补子袄 · 纱绿遍地金裙",
+          "chapter": 75,
+          "quote": "惟吴月娘戴着白绉纱金梁冠儿，上穿着沉香遍地金妆花补子袄儿，纱绿遍地金裙"
+        },
+        {
+          "id": "ch80-zhongxiao",
+          "src": "/portraits/wu-yueniang-ch80.png",
+          "alt": "吴月娘 · 第80回重孝",
+          "scene": "灵前见蔡御史",
+          "label": "重孝",
+          "costume": "一身重孝",
+          "chapter": 80,
+          "quote": "月娘穿着一身重孝，出来回礼"
+        },
+        {
+          "id": "ch91-tongxiu",
+          "src": "/portraits/wu-yueniang-ch91.png",
+          "alt": "吴月娘 · 第91回通袖袍赴席",
+          "scene": "孟玉楼三日席",
+          "label": "赴席",
+          "costume": "满头珠翠 · 大红通袖袍 · 百花裙 · 蒙金带",
+          "chapter": 91,
+          "quote": "吴月娘那日亦满头珠翠，身穿大红通袖袍儿，百花裙，系蒙金带"
+        }
+      ]
+    },
+    "庞春梅": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch29-yunji",
+          "src": "/portraits/pang-chunmei-ch29.png",
+          "alt": "庞春梅 · 第29回银丝云髻",
+          "scene": "上房与月娘同站相面",
+          "label": "云髻",
+          "costume": "银丝云髻儿（其余为丫鬟常服，花色原文未写死）",
+          "chapter": 29,
+          "quote": "见春梅和你俱站在一处，又打扮不同，戴着银丝云髻儿"
+        },
+        {
+          "id": "ch46-bijia",
+          "src": "/portraits/pang-chunmei-ch46.png",
+          "alt": "庞春梅 · 第46回白绫比甲",
+          "scene": "灯夕围屏后看烟火",
+          "label": "比甲",
+          "costume": "新白绫袄子 · 大红遍地金比甲",
+          "chapter": 46,
+          "quote": "那日春梅穿着新白绫袄子，大红遍地金比甲"
+        },
+        {
+          "id": "ch86-rufu",
+          "src": "/portraits/pang-chunmei-ch86.png",
+          "alt": "庞春梅 · 第86回入守备府",
+          "scene": "发卖妆点送入府",
+          "label": "入府",
+          "costume": "围发云髻 · 满头珠翠 · 红段袄 · 蓝段裙 · 双鸾尖鞋",
+          "chapter": 86,
+          "quote": "戴着围发云髻儿，满头珠翠，穿上红段袄儿，蓝段裙子，脚上双鸾尖翘翘……比旧时越又红又白，身段儿不短不长"
+        },
+        {
+          "id": "ch89-jisi",
+          "src": "/portraits/pang-chunmei-ch89.png",
+          "alt": "庞春梅 · 第89回永福寺",
+          "scene": "清明永福寺祭扫",
+          "label": "祭扫",
+          "costume": "冠儿珠翠 · 凤钗半卸 · 大红妆花袄 · 翠兰缕金宽斓裙 · 丁当禁步",
+          "chapter": 89,
+          "quote": "出落得长大身材，面如满月……头上戴着冠儿，珠翠堆满，凤钗半卸，上穿大红妆花袄，下着翠兰缕金宽斓裙子，带着丁当禁步"
+        },
+        {
+          "id": "ch96-huifu",
+          "src": "/portraits/pang-chunmei-ch96.png",
+          "alt": "庞春梅 · 第96回麒麟袍回府",
+          "scene": "孝哥生日回西门府",
+          "label": "回府",
+          "costume": "金凤头面 · 胡珠环 · 大红通袖四兽朝麒麟袍 · 翠蓝十样锦百花裙 · 金带",
+          "chapter": 96,
+          "quote": "戴着满头珠翠金凤头面钗梳，胡珠环子。身穿大红通袖、四兽朝麒麟袍儿，翠蓝十样锦百花裙，玉玎当禁步，束着金带"
+        },
+        {
+          "id": "ch97-fengguan",
+          "src": "/portraits/pang-chunmei-ch97.png",
+          "alt": "庞春梅 · 第97回凤冠娶亲",
+          "scene": "为敬济娶葛翠屏",
+          "label": "娶亲",
+          "costume": "珠翠凤冠 · 通袖大红袍 · 金镶碧玉带",
+          "chapter": 97,
+          "quote": "春梅打扮珠翠凤冠，穿通袖大红袍儿，束金镶碧玉带"
+        }
+      ]
+    },
+    "李娇儿": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch09-erfang",
+          "src": "/portraits/li-jiaoer-ch09.png",
+          "alt": "李娇儿 · 第9回二房",
+          "scene": "金莲入府眼中的二房",
+          "label": "二房",
+          "costume": "二房常服（花色原文未写死）",
+          "chapter": 9,
+          "quote": "第二个李娇儿，乃院中唱的，生的肌肤丰肥，身体沉重，虽数名妓者之称，而风月多不及金莲也"
+        },
+        {
+          "id": "ch12-shulong",
+          "src": "/portraits/li-jiaoer-ch12.png",
+          "alt": "李娇儿 · 第12回梳笼桂姐",
+          "scene": "丽春院三日喜酒",
+          "label": "梳笼",
+          "costume": "院中喜宴（花色原文未写死）",
+          "chapter": 12,
+          "quote": "那李娇儿听见要梳笼他的侄女儿，如何不喜？连忙拿了一锭大元宝付与玳安……饮三日喜酒"
+        },
+        {
+          "id": "ch15-dengshi",
+          "src": "/portraits/li-jiaoer-ch15.png",
+          "alt": "李娇儿 · 第15回灯市沉香比甲",
+          "scene": "狮子街灯市倚楼",
+          "label": "灯市",
+          "costume": "白绫袄儿 · 蓝段裙 · 沉香色遍地金比甲",
+          "chapter": 15,
+          "quote": "李娇儿、孟玉楼、潘金莲都是白绫袄儿，蓝段裙。李娇儿是沉香色遍地金比甲"
+        },
+        {
+          "id": "ch75-qianse",
+          "src": "/portraits/li-jiaoer-ch75.png",
+          "alt": "李娇儿 · 第75回浅色赴宴",
+          "scene": "应伯爵家吃满月酒",
+          "label": "赴宴",
+          "costume": "白鬒髻 · 珠子箍儿 · 浅色衣服",
+          "chapter": 75,
+          "quote": "五个妇人会定了，都是白䯼髻，珠子箍儿，浅色衣服。惟吴月娘戴着白绉纱金梁冠儿"
+        },
+        {
+          "id": "ch75-piaoyi",
+          "src": "/portraits/li-jiaoer-ch75b.png",
+          "alt": "李娇儿 · 第75回皮袄归府",
+          "scene": "晚夕接回上房",
+          "label": "皮袄",
+          "costume": "皮袄（花色原文未写死；第74回称「李娇儿那皮袄」）",
+          "chapter": 75,
+          "quote": "晚夕接了月娘众人来家。都穿着皮袄，都到上房来拜西门庆"
+        },
+        {
+          "id": "ch80-guiyuan",
+          "src": "/portraits/li-jiaoer-ch80.png",
+          "alt": "李娇儿 · 第80回坐轿归院",
+          "scene": "盗财后打发归丽春院",
+          "label": "归院",
+          "costume": "衣服首饰尽与他（花色原文未写死）",
+          "chapter": 80,
+          "quote": "教月娘把他房中衣服、首饰、箱笼、床帐、家活尽与他，打发出门……李娇儿坐轿子，抬的往家去了"
+        }
+      ]
+    },
+    "孟玉楼": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch07-xiangkan",
+          "src": "/portraits/meng-yulou-ch07.png",
+          "alt": "孟玉楼 · 第7回相看",
+          "scene": "薛嫂引西门庆南门外相看",
+          "label": "相看",
+          "costume": "孀居常服（花色原文未写死）· 大红遍地金云头白绫高低鞋儿",
+          "chapter": 7,
+          "quote": "薛嫂见妇人立起身，就趁空儿轻轻用手掀起妇人裙子来，正露出一对刚三寸、恰半叉、尖尖趫趫金莲脚来，穿着双大红遍地金云头白绫高低鞋儿"
+        },
+        {
+          "id": "ch11-jiachang",
+          "src": "/portraits/meng-yulou-ch11.png",
+          "alt": "孟玉楼 · 第11回家常",
+          "scene": "花园亭下棋迎夫",
+          "label": "家常",
+          "costume": "银丝鬒髻 · 青宝石坠 · 白纱衫 · 银红比甲 · 挑线裙子",
+          "chapter": 11,
+          "quote": "看见二人家常都带着银丝鬒髻，露着四鬓，耳边青宝石坠子，白纱衫儿，银红比甲，挑线裙子，双弯尖翘，红鸳瘦小"
+        },
+        {
+          "id": "ch15-dengshi",
+          "src": "/portraits/meng-yulou-ch15.png",
+          "alt": "孟玉楼 · 第15回灯市绿比甲",
+          "scene": "狮子街灯市倚楼",
+          "label": "灯市",
+          "costume": "白绫袄儿 · 蓝段裙 · 绿遍地金比甲",
+          "chapter": 15,
+          "quote": "李娇儿、孟玉楼、潘金莲都是白绫袄儿，蓝段裙。……孟玉楼是绿遍地金比甲……这个穿绿遍地金比甲的，我不认的"
+        },
+        {
+          "id": "ch46-diao",
+          "src": "/portraits/meng-yulou-ch46.png",
+          "alt": "孟玉楼 · 第46回貂鼠皮袄",
+          "scene": "吴大妗子家雪夜归",
+          "label": "貂鼠",
+          "costume": "貂鼠皮袄",
+          "chapter": 46,
+          "quote": "当下月娘与玉楼、瓶儿俱是貂鼠皮袄，都穿在身上，拜辞吴大妗子、二妗子起身"
+        },
+        {
+          "id": "ch89-qingming",
+          "src": "/portraits/meng-yulou-ch89.png",
+          "alt": "孟玉楼 · 第89回清明祭扫",
+          "scene": "五里原上新坟",
+          "label": "清明",
+          "costume": "与月娘一般打扮（第91回李衙内所见；花色原文未写死）",
+          "chapter": 89,
+          "quote": "带了孟玉楼和小玉……递一根与玉楼……玉楼向前插上香，也深深拜下，同月娘大哭了一场"
+        },
+        {
+          "id": "ch91-gaijia",
+          "src": "/portraits/meng-yulou-ch91.png",
+          "alt": "孟玉楼 · 第91回金梁冠改嫁",
+          "scene": "辞灵过门李衙内",
+          "label": "改嫁",
+          "costume": "金梁冠儿 · 满头珠翠胡珠子 · 大红通袖袍儿 · 红罗销金盖袱 · 金宝瓶",
+          "chapter": 91,
+          "quote": "玉楼戴着金梁冠儿，插着满头珠翠、胡珠子，身穿大红通袖袍儿……媒人替他带上红罗销金盖袱，抱着金宝瓶"
+        }
+      ]
+    },
+    "孙雪娥": {
+      "edition": "崇祯本",
+      "credit": "据崇祯本该回描写推绘",
+      "slides": [
+        {
+          "id": "ch09-sifang",
+          "src": "/portraits/sun-xuee-ch09.png",
+          "alt": "孙雪娥 · 第9回四房",
+          "scene": "陪嫁戴鬒髻排行第四",
+          "label": "四房",
+          "costume": "鬒髻（其余为四房常服，花色原文未写死）",
+          "chapter": 9,
+          "quote": "先头陈家娘子陪嫁的，名唤孙雪娥，约二十年纪，生的五短身材，有姿色。西门庆与他戴了鬒髻，排行第四"
+        },
+        {
+          "id": "ch25-shangzao",
+          "src": "/portraits/sun-xuee-ch25.png",
+          "alt": "孙雪娥 · 第25回上灶",
+          "scene": "拘头面衣服罚上灶",
+          "label": "上灶",
+          "costume": "头面衣服已拘（厨下常服，花色原文未写死）",
+          "chapter": 25,
+          "quote": "这西门庆心中大怒，把孙雪娥打了一顿，被月娘再三劝了，拘了他头面衣服，只教他伴着家人媳妇上灶，不许他见人"
+        },
+        {
+          "id": "ch75-piaoyi",
+          "src": "/portraits/sun-xuee-ch75.png",
+          "alt": "孙雪娥 · 第75回皮袄归府",
+          "scene": "应伯爵家吃满月酒晚归",
+          "label": "皮袄",
+          "costume": "皮袄（第74回「把李娇儿那皮袄却与雪娥穿」；花色原文未写死）",
+          "chapter": 75,
+          "quote": "都穿着皮袄，都到上房来拜西门庆。惟雪娥与西门庆磕头，起来又与月娘磕头"
+        },
+        {
+          "id": "ch90-yetao",
+          "src": "/portraits/sun-xuee-ch90.png",
+          "alt": "孙雪娥 · 第90回夜逃",
+          "scene": "五更越房出城",
+          "label": "夜逃",
+          "costume": "手帕盖头 · 随身衣服（花色原文未写死）",
+          "chapter": 90,
+          "quote": "房里打点一大包钗环头面……用手帕盖了头，随身衣服……直等五更鼓，月黑之时，隔房扒过去"
+        },
+        {
+          "id": "ch90-ruchu",
+          "src": "/portraits/sun-xuee-ch90b.png",
+          "alt": "孙雪娥 · 第90回摘髻入厨",
+          "scene": "官卖入守备府上灶",
+          "label": "入厨",
+          "costume": "摘了髻儿 · 换了艳服",
+          "chapter": 90,
+          "quote": "与我把这贱人撮去了䯼髻，剥了上盖衣裳，打入厨下，与我烧火做饭……孙雪娥到此地步，只得摘了髻儿，换了艳服，满脸悲恸，往厨下去了"
+        },
+        {
+          "id": "ch94-jiudian",
+          "src": "/portraits/sun-xuee-ch94.png",
+          "alt": "孙雪娥 · 第94回洒店",
+          "scene": "临清洒家店供唱",
+          "label": "洒店",
+          "costume": "轻纱软绢衣裳",
+          "chapter": 94,
+          "quote": "打扮得如花似朵，都穿着轻纱软绢衣裳……妆点打扮，门前站立"
+        }
+      ]
+    }
+  }
+}

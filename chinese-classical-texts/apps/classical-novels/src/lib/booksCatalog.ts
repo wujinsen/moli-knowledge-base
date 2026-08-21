@@ -33,7 +33,7 @@ export const BOOKS_CATALOG: BookData[] = [
     slug: 'sanguo',
     author: '罗贯中',
     chapter_count: 120,
-    features: ['reader', 'graph', 'bestiary', 'places', 'campaign', 'saga', 'kaozheng', 'items', 'stratagem', 'compare', 'poems'],
+    features: ['reader', 'graph', 'bestiary', 'places', 'campaign', 'jingzhou', 'hanzhong', 'liangcao', 'sima', 'zhongyi', 'saga', 'kaozheng', 'items', 'stratagem', 'compare', 'poems'],
     summary: '从黄巾起义到三分归晋的历史演义，以州郡攻伐与英雄际会写乱世棋局。正文来自殆知阁毛评本系统。',
   },
   {
@@ -49,8 +49,32 @@ export const BOOKS_CATALOG: BookData[] = [
     slug: 'shuihu',
     author: '施耐庵',
     chapter_count: 120,
-    features: ['reader', 'graph', 'bestiary', 'places', 'saga', 'kaozheng', 'chain', 'compare', 'xing'],
+    features: ['reader', 'graph', 'bestiary', 'places', 'saga', 'kaozheng', 'chain', 'compare', 'xing', 'items', 'jiu', 'qian', 'nvxing', 'pindi'],
     summary: '官逼民反、聚义梁山、招安征讨。阅读底本为殆知阁百二十回全传；金批七十回可对勘。田虎王庆标后增。与金瓶梅分书，不共用人物页。',
+  },
+  {
+    book: '聊斋志异',
+    slug: 'liaozhai',
+    author: '蒲松龄',
+    chapter_count: 496,
+    features: ['reader', 'bestiary', 'kaozheng'],
+    summary: '淄川蒲松龄文言短篇。阅读底本为殆知阁十二卷本（近铸雪斋，496 篇）。女聊斋与俚曲另见考证。',
+  },
+  {
+    book: '封神演义',
+    slug: 'fengshen',
+    author: '待考',
+    chapter_count: 100,
+    features: ['reader', 'graph', 'bestiary', 'saga', 'kaozheng', 'bang', 'items', 'zhen'],
+    summary: '商周伐纣神魔百回。阅读底本为殆知阁百回本。核是封神榜与阐截两教。与西游记分书，不共用哪吒页。作者许/陈/陆诸说存疑。',
+  },
+  {
+    book: '山海经',
+    slug: 'shanhai',
+    author: '题禹益',
+    chapter_count: 18,
+    features: ['reader', 'bestiary', 'kaozheng', 'places'],
+    summary: '先秦地理博物。阅读底本为殆知阁四库郭璞注十八卷。单元是经不是回。神兽用 tags，不是西游妖怪。袁珂校注与广注只链。',
   },
 ];
 

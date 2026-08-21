@@ -2,6 +2,12 @@
 
 import { cardOutcome } from './bestiary';
 import { getShuihuXing, SHUIHU_OFFICE_ORDER, shuihuOfficeBucket } from './shuihuXing';
+import {
+  getShuihuPindi,
+  SHUIHU_PINDI_GRADE_ORDER,
+  SHUIHU_PINDI_UNRANKED,
+  shuihuPindiGrade,
+} from './shuihuPindi';
 import hlmCatalog from '../data/hongloumeng.bestiary.json';
 import jpmCatalog from '../data/jinpingmei.bestiary.json';
 import xyjCatalog from '../data/xiyouji.bestiary.json';
@@ -23,9 +29,12 @@ export const BESTIARY_CATALOGS: Record<string, BestiaryCatalog> = {
 const FACTION_ORDER: Record<string, readonly string[]> = {
   jinpingmei: ['西门府', '帮闲圈', '清河县', '朝廷'],
   xiyouji: ['取经队伍', '天界', '佛界', '仙界', '龙宫', '大唐', '西梁女国', '妖魔'],
-  sanguo: ['蜀汉', '曹魏', '东吴', '群雄', '汉廷'],
+  sanguo: ['蜀汉', '曹魏', '东吴', '群雄', '汉廷', '西晋'],
   sanguozhi: ['魏书', '蜀书', '吴书'],
   shuihu: ['天罡', '地煞', '朝廷', '市井', '梁山'],
+  liaozhai: ['狐', '鬼', '花妖', '精', '仙', '人'],
+  fengshen: ['阐教', '截教', '商', '周', '封神榜'],
+  shanhai: ['兽', '鸟', '神', '人'],
 };
 
 /** 按 catalog.groups 顺序分组；未列入者归入 restLabel */
@@ -188,6 +197,7 @@ export const BESTIARY_REST_BUCKETS = new Set([
   '归宿未明',
   '未归类',
   '未入座次',
+  '读法未考',
   '其他人物',
   '其他',
 ]);
@@ -237,6 +247,8 @@ const PROX_LABEL: Record<string, string> = {
 const PROX_ORDER = Object.values(PROX_LABEL);
 
 const OUTCOME_RULES: [string, RegExp][] = [
+  ['成圣 / 归山', /成圣|归山|归洞/],
+  ['封神', /第99回封|第100回封|封为|封东岳|封分水|正神|颁玉敕/],
   ['出家 / 遁世', /出家|遁入空门|为僧|为尼|做道士|出世|遁世/],
   ['横死 / 被害', /杀|害死|被害|凌迟|处死|自缢|自尽|投井|溺|惨死|暴亡|斩|阵亡|殒命/],
   ['早逝 / 病亡', /病亡|病死|夭|早亡|早逝|血崩|气病|脱阳|殁|卒/],
@@ -535,6 +547,31 @@ export function graphStratumBuckets(
   return result;
 }
 
+const OFFICE_UNBUCKETED = '未入计开';
+
+export function hasGraphOffice(bookSlug: string): boolean {
+  return bookSlug === 'shuihu' && getShuihuXing(bookSlug) != null;
+}
+
+export function resolveGraphOffice(nodeId: string): string {
+  return shuihuOfficeBucket(nodeId) ?? OFFICE_UNBUCKETED;
+}
+
+/** 水浒计开职司桶（图谱筛选；未入石碣编制者归「未入计开」） */
+export function graphOfficeBuckets(nodes: { id: string }[]): GraphFilterBucket[] {
+  const counts = new Map<string, number>();
+  for (const n of nodes) {
+    const key = resolveGraphOffice(n.id);
+    counts.set(key, (counts.get(key) ?? 0) + 1);
+  }
+  const result: GraphFilterBucket[] = [];
+  for (const label of [...SHUIHU_OFFICE_ORDER, OFFICE_UNBUCKETED]) {
+    const count = counts.get(label);
+    if (count) result.push({ key: label, count });
+  }
+  return result;
+}
+
 export function graphFactionBuckets(
   nodes: { faction?: string }[],
   topN = 12,
@@ -604,6 +641,23 @@ export function buildBestiaryGroupings<T extends GroupableEntry & { data: { fact
         const orderOf = (id: string) => officeIndex.people.find((p) => p.id === id)?.seat ?? 999;
         for (const s of officeSections) s.items.sort((a, b) => orderOf(a.data.id) - orderOf(b.data.id));
         out.push({ key: 'office', label: '职司', sections: officeSections });
+      }
+    }
+    const pindiIndex = getShuihuPindi('shuihu');
+    if (pindiIndex) {
+      const pindiSections = groupByKey(
+        list,
+        (e) => shuihuPindiGrade(e.data.id),
+        SHUIHU_PINDI_GRADE_ORDER,
+        SHUIHU_PINDI_UNRANKED,
+      );
+      if (pindiSections.some((s) => s.label !== SHUIHU_PINDI_UNRANKED && s.items.length > 0)) {
+        const orderOf = (id: string) => pindiIndex.people.findIndex((p) => p.id === id);
+        for (const s of pindiSections) {
+          if (s.label === SHUIHU_PINDI_UNRANKED) continue;
+          s.items.sort((a, b) => orderOf(a.data.id) - orderOf(b.data.id));
+        }
+        out.push({ key: 'pindi', label: '金批品第', sections: pindiSections });
       }
     }
   }

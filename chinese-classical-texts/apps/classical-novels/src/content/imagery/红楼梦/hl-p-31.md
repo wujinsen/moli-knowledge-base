@@ -129,6 +129,9 @@ source: chapters/红楼梦/051.md
 - 第51回 · 推论 · 隐喻 → [[薛宝琴]] — 才名压场，为提亲伏笔
 - 第37回 · 推论 · 互文 → [hl-p-22](/honglou/imagery/hl-p-22) — 诗社才思延续
 - 第50回 · 推论 · 互文 → [hl-p-32](/honglou/imagery/hl-p-32) — 同场由灯谜转入怀古猜物
+- 跨书 · 推论 · 互文 → [jpm-name-chenjingji](/jinpingmei/imagery/jpm-name-chenjingji) — 怀古名利 ↔ 经济反讽败家
+- 跨书 · 推论 · 互文 → [xyj-poem-kaipian](/xiyouji/imagery/xyj-poem-kaipian) — 怀古盛衰 ↔ 混沌开篇
+- 跨书 · 推论 · 互文 → [jpm-tune-haohua](/jinpingmei/imagery/jpm-tune-haohua) — 怀古盛衰 ↔ 豪华终灰
 
 ## 评析
 

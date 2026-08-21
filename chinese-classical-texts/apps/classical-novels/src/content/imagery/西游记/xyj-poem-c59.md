@@ -60,6 +60,9 @@ source: chapters/西游记/059.md
 - 第59回 · 推论 · 互文 → [xyj-dan-erxin](/xiyouji/imagery/xyj-dan-erxin) — 回前诗紧接第58回去二心
 - 第59回 · 推论 · 互文 → [xyj-place-huoyanshan](/xiyouji/imagery/xyj-place-huoyanshan) — 炼得金乌一样红，火性考验
 - 第59回 · 推论 · 互文 → [xyj-dan-wuxing](/xiyouji/imagery/xyj-dan-wuxing) — 若干种性本来同，五行和融
+- 跨书 · 推论 · 互文 → [hl-p-34](/honglou/imagery/hl-p-34) — 剪断二心 ↔ 香菱诗魔
+- 跨书 · 推论 · 互文 → [hl-p-32](/honglou/imagery/hl-p-32) — 二心诗 ↔ 猴儿灯谜
+- 跨书 · 推论 · 互文 → [jpm-tune-jiwen](/jinpingmei/imagery/jpm-tune-jiwen) — 剪断二心 ↔ 祭文情假
 
 ## 评析
 

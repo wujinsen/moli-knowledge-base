@@ -32,6 +32,9 @@ summary: "冷香、晶莹雪与宝钗性情。"
 - 第5回 · 推论 · 象征 → [[薛宝钗]] — 冷香、晶莹雪与宝钗性情。
 - 第5回 · 推论 · 互文 → [[hl-s-jin]] — 冷香/晶莹雪与金锁
 - 跨书 · 推论 · 互文 → [jpm-obj-hongpao](/jinpingmei/imagery/jpm-obj-hongpao) — 冷香晶莹 ↔ 蟒衣红袍极热
+- 跨书 · 推论 · 互文 → [jpm-name-sunxuee](/jinpingmei/imagery/jpm-name-sunxuee) — 冷香晶莹 ↔ 雪娥易消
+- 跨书 · 推论 · 互文 → [jpm-obj-zanzi](/jinpingmei/imagery/jpm-obj-zanzi) — 宝钗冷香 ↔ 簪钗流转
+- 跨书 · 推论 · 互文 → [xyj-place-huoyanshan](/xiyouji/imagery/xyj-place-huoyanshan) — 宝钗冷香 ↔ 无明业火
 
 ## 评析
 

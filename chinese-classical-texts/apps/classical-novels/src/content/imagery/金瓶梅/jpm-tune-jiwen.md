@@ -28,6 +28,8 @@ source: chapters/金瓶梅/词话本/063.md
 
 - 第63回 · 推论 · 预示 → [[西门庆]]（反噬·冷） — 西门庆哭祭李瓶儿、读祭文恸绝;难得一段真情，却也是盛极转衰的挽歌。
 - 跨书 · 推论 · 互文 → [hl-p-05](/honglou/imagery/hl-p-05) — 祭文 ↔ 芙蓉女儿诔
+- 跨书 · 推论 · 互文 → [hl-f-01](/honglou/imagery/hl-f-01) — 瓶儿祭文 ↔ 芙蓉花签
+- 跨书 · 推论 · 互文 → [xyj-poem-c59](/xiyouji/imagery/xyj-poem-c59) — 祭文情假 ↔ 剪断二心
 
 ## 评析
 

@@ -99,7 +99,7 @@ export default function ShuihuChain({ index, bookSlug }: Props) {
       </section>
 
       <section>
-        <h2 className="section-title mb-4 text-lg">十条路径</h2>
+        <h2 className="section-title mb-4 text-lg">{index.paths.length} 条路径</h2>
         <div className="tribulation-timeline">
           {filtered.map((p, i) => (
             <PathCard
@@ -259,6 +259,16 @@ function PathCard({
           ))}
         </ol>
         <div className="mt-3 flex flex-wrap gap-2">
+          {p.opponents?.map((name) => (
+            <a
+              key={name}
+              href={`/${bookSlug}/c/${encodeURIComponent(name)}`}
+              className="chip hover:opacity-80"
+              onClick={(e) => e.stopPropagation()}
+            >
+              对手 · {name}
+            </a>
+          ))}
           {p.lifeline && (
             <a
               href={`/${bookSlug}/lifeline/${encodeURIComponent(p.character)}`}

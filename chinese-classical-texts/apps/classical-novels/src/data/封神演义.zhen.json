@@ -1,0 +1,342 @@
+{
+  "work": "封神演义",
+  "edition": "百回本",
+  "generated": "2026-08-22",
+  "source": "chapters/封神演义/045.md",
+  "notes": [
+    "十绝、诛仙、万仙是小说层斗法表，不是商周军阵 GIS。",
+    "底本烈阵不写烈焰；赵汪是赵江 OCR。困仙绳从原文，不改捆。",
+    "戮仙剑第77回挂剑、第84回祭剑作戳仙，从第73回「戮」。",
+    "截教仙用 character，不建 monster 页。十天君、金灵已建人物页。"
+  ],
+  "arrays": [
+    {
+      "id": "shijue",
+      "label": "十绝阵",
+      "status": "seeded",
+      "event": "fs-e-shijue",
+      "chapters": [
+        45,
+        46,
+        48,
+        49,
+        51
+      ],
+      "rows": [
+        {
+          "seq": 1,
+          "id": "天绝阵",
+          "name": "天绝阵",
+          "lord": "秦完",
+          "lord_title": "秦天君",
+          "breaker": "文殊广法天尊",
+          "fallen": [
+            "邓华"
+          ],
+          "treasures": [
+            "遁龙桩"
+          ],
+          "chapter_set": 45,
+          "chapter_break": 45,
+          "note": "邓华先入阵亡。文殊喷金莲，撒遁龙桩缚秦完。"
+        },
+        {
+          "seq": 2,
+          "id": "地烈阵",
+          "name": "地烈阵",
+          "lord": "赵江",
+          "lord_title": "赵天君",
+          "breaker": "惧留孙",
+          "fallen": [
+            "韩毒龙"
+          ],
+          "treasures": [
+            "困仙绳"
+          ],
+          "chapter_set": 45,
+          "chapter_break": 45,
+          "note": "韩毒龙雷火成齑粉。惧留孙用困仙绳提赵江上芦篷。底本一处作赵汪。"
+        },
+        {
+          "seq": 3,
+          "id": "风吼阵",
+          "name": "风吼阵",
+          "lord": "董全",
+          "lord_title": "董天君",
+          "breaker": "慈航道人",
+          "fallen": [
+            "方弼"
+          ],
+          "treasures": [
+            "定风珠",
+            "清净琉璃瓶"
+          ],
+          "chapter_set": 45,
+          "chapter_break": 46,
+          "note": "方弼入阵亡。慈航定风珠克黑风，琉璃瓶吸董全。"
+        },
+        {
+          "seq": 4,
+          "id": "寒冰阵",
+          "name": "寒冰阵",
+          "lord": "袁角",
+          "lord_title": "袁天君",
+          "breaker": "普贤真人",
+          "fallen": [
+            "薛恶虎"
+          ],
+          "treasures": [],
+          "chapter_set": 46,
+          "chapter_break": 46,
+          "note": "薛恶虎被冰山磕成肉泥。普贤庆云金灯消化其冰，吴钩剑斩袁角。"
+        },
+        {
+          "seq": 5,
+          "id": "金光阵",
+          "name": "金光阵",
+          "lord": "金光圣母",
+          "lord_title": "金光圣母",
+          "breaker": "广成子",
+          "fallen": [
+            "萧臻"
+          ],
+          "treasures": [
+            "番天印"
+          ],
+          "chapter_set": 46,
+          "chapter_break": 46,
+          "note": "萧臻先入。广成子八卦仙衣裹身，番天印打碎镜子。"
+        },
+        {
+          "seq": 6,
+          "id": "化血阵",
+          "name": "化血阵",
+          "lord": "孙良",
+          "lord_title": "孙天君",
+          "breaker": "太乙真人",
+          "fallen": [
+            "乔坤"
+          ],
+          "treasures": [
+            "九龙神火罩"
+          ],
+          "chapter_set": 46,
+          "chapter_break": 46,
+          "note": "乔坤中黑沙化血。太乙九龙神火罩烧孙良。此为第六阵，后请赵公明。"
+        },
+        {
+          "seq": 7,
+          "id": "烈阵",
+          "name": "烈阵",
+          "name_raw": "烈阵",
+          "lord": "白礼",
+          "lord_title": "白天君",
+          "breaker": "陆压",
+          "fallen": [],
+          "treasures": [
+            "陆压葫芦"
+          ],
+          "chapter_set": 48,
+          "chapter_break": 48,
+          "note": "底本烈阵，不写烈焰。空中火、地中火、三昧火。陆压火内之珍，葫芦取首。"
+        },
+        {
+          "seq": 8,
+          "id": "落魂阵",
+          "name": "落魂阵",
+          "lord": "姚宾",
+          "lord_title": "姚天君",
+          "breaker": "赤精子",
+          "fallen": [
+            "方相"
+          ],
+          "treasures": [
+            "太极图"
+          ],
+          "chapter_set": 48,
+          "chapter_break": 48,
+          "note": "方相中黑沙而绝。赤精子借太极图破阵后送还玄都洞。"
+        },
+        {
+          "seq": 9,
+          "id": "红水阵",
+          "name": "红水阵",
+          "lord": "王奕",
+          "lord_title": "王天君",
+          "breaker": "道德真君",
+          "fallen": [],
+          "treasures": [
+            "五火七禽扇"
+          ],
+          "chapter_set": 48,
+          "chapter_break": 49,
+          "note": "王奕葫芦打红水。道德真君踏莲瓣，五火七禽扇扇作红灰。"
+        },
+        {
+          "seq": 10,
+          "id": "红沙阵",
+          "name": "红沙阵",
+          "lord": "张绍",
+          "lord_title": "张天君",
+          "breaker": "南极仙翁",
+          "fallen": [],
+          "treasures": [],
+          "chapter_set": 49,
+          "chapter_break": 51,
+          "note": "燃灯谓须福人。武王、哪吒、雷震子失陷百日。第51回南极仙翁破阵，燃灯丹药回生武王。"
+        }
+      ]
+    },
+    {
+      "id": "zhuxian",
+      "label": "诛仙阵",
+      "status": "seeded",
+      "event": "fs-e-zhuxian",
+      "chapters": [
+        73,
+        77,
+        78
+      ],
+      "rows": [
+        {
+          "seq": 1,
+          "id": "诛仙门",
+          "name": "诛仙门",
+          "lord": "通天教主",
+          "lord_title": "截教教主",
+          "breaker": "元始天尊",
+          "fallen": [],
+          "treasures": [
+            "诛仙剑"
+          ],
+          "chapter_set": 73,
+          "chapter_break": 78,
+          "note": "正东。第73回通天付多宝四剑与阵图，往界牌关摆阵。第77回元始进震方诛仙门，庆云金花射住诛仙剑。第78回广成子摘剑。"
+        },
+        {
+          "seq": 2,
+          "id": "戮仙门",
+          "name": "戮仙门",
+          "name_raw": "戳仙剑",
+          "lord": "通天教主",
+          "lord_title": "截教教主",
+          "breaker": "接引道人",
+          "fallen": [],
+          "treasures": [
+            "戮仙剑"
+          ],
+          "chapter_set": 73,
+          "chapter_break": 78,
+          "note": "正南。第73回名戮仙。第77回挂剑作戳仙。第78回接引三颗舍利子射住戮仙剑；赤精子摘剑。未建接引人物页。"
+        },
+        {
+          "seq": 3,
+          "id": "陷仙门",
+          "name": "陷仙门",
+          "lord": "通天教主",
+          "lord_title": "截教教主",
+          "breaker": "老子",
+          "fallen": [],
+          "treasures": [
+            "陷仙剑",
+            "太极图"
+          ],
+          "chapter_set": 73,
+          "chapter_break": 78,
+          "note": "正西。第77回老子太极图化金挢入门。第78回老子玲珑宝塔射住陷仙剑，风火蒲团拿多宝往玄都；玉鼎摘剑。"
+        },
+        {
+          "seq": 4,
+          "id": "绝仙门",
+          "name": "绝仙门",
+          "lord": "通天教主",
+          "lord_title": "截教教主",
+          "breaker": "准提道人",
+          "fallen": [],
+          "treasures": [
+            "绝仙剑",
+            "七宝妙树"
+          ],
+          "chapter_set": 73,
+          "chapter_break": 78,
+          "note": "正北。第78回准提七宝妙树金莲射住绝仙剑；道行摘剑。四剑既摘，阵破，通天逃归。未建准提人物页。"
+        }
+      ]
+    },
+    {
+      "id": "wanxian",
+      "label": "万仙阵",
+      "status": "seeded",
+      "event": "fs-e-wanxian",
+      "chapters": [
+        82,
+        83,
+        84
+      ],
+      "rows": [
+        {
+          "seq": 1,
+          "id": "太极阵",
+          "name": "太极阵",
+          "lord": "首仙",
+          "lord_title": "截教门人",
+          "breaker": "文殊广法天尊",
+          "fallen": [],
+          "treasures": [],
+          "chapter_set": 82,
+          "chapter_break": 83,
+          "note": "第83回文殊破太极阵。南极仙翁打出原身：青毛狮子，与文殊为坐骑。底本名首仙，不改俗本寿仙。元始所付名曰盘古，未另建页。"
+        },
+        {
+          "seq": 2,
+          "id": "两仪阵",
+          "name": "两仪阵",
+          "lord": "灵牙仙",
+          "lord_title": "截教门人",
+          "breaker": "普贤真人",
+          "fallen": [],
+          "treasures": [],
+          "chapter_set": 82,
+          "chapter_break": 83,
+          "note": "第83回破两仪阵。灵牙仙现原形白象，与普贤为坐骑。"
+        },
+        {
+          "seq": 3,
+          "id": "四象阵",
+          "name": "四象阵",
+          "lord": "金光仙",
+          "lord_title": "截教门人",
+          "breaker": "慈航道人",
+          "fallen": [],
+          "treasures": [],
+          "chapter_set": 82,
+          "chapter_break": 83,
+          "note": "第83回破四象阵。金光仙现原形金毛犼，与慈航为坐骑。回目狮象□犼是 OCR。此金光仙不是十绝金光圣母。"
+        },
+        {
+          "seq": 4,
+          "id": "万仙总阵",
+          "name": "万仙阵",
+          "lord": "通天教主",
+          "lord_title": "金灵圣母布阵",
+          "breaker": "四位教主",
+          "fallen": [
+            "金灵圣母"
+          ],
+          "treasures": [
+            "定海珠",
+            "诛仙剑",
+            "戮仙剑",
+            "陷仙剑",
+            "绝仙剑",
+            "乾坤袋",
+            "打神鞭"
+          ],
+          "chapter_set": 82,
+          "chapter_break": 84,
+          "note": "第82回通天亲至万仙阵。第84回燃灯定海珠打死金灵圣母；四剑罩阵；接引乾坤袋收有缘。长耳定光仙不发六魂（底本只写六魂，不写幡）。武当圣母先走。未建金灵、多宝人物页。"
+        }
+      ]
+    }
+  ]
+}

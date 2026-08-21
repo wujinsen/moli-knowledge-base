@@ -27,6 +27,9 @@ source: chapters/西游记/032.md
 ## 互文
 
 - 第32回 · 推论 · 隐喻 → [[孙悟空]] — 金角银角踞平顶山莲花洞，五件宝贝（葫芦/净瓶等）；喻金银财货、名相之执。
+- 跨书 · 推论 · 互文 → [jpm-obj-cai](/jinpingmei/imagery/jpm-obj-cai) — 金银法宝 ↔ 财夺命绳索
+- 跨书 · 推论 · 互文 → [hl-p-17](/honglou/imagery/hl-p-17) — 金银名相 ↔ 晚韶华虚名
+- 跨书 · 推论 · 互文 → [jpm-obj-pinger-cai](/jinpingmei/imagery/jpm-obj-pinger-cai) — 财货羁绊 ↔ 暴涨注入
 
 ## 评析
 

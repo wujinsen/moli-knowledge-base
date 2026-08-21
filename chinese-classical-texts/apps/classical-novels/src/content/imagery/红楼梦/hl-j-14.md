@@ -44,6 +44,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[香菱]] — 副册；甄英莲身世，荷花意象。
 - 第5回 · 推论 · 预示 → [[香菱]] — 判词谶语
 - 第49回 · 推论 · 互文 → [[hl-p-21]] — 咏月「永团圆」反扣返故乡
+- 跨书 · 推论 · 互文 → [jpm-name-ruyi](/jinpingmei/imagery/jpm-name-ruyi) — 永团圆难返 ↔ 如意名实反讽
+- 跨书 · 推论 · 互文 → [xyj-place-huangfengling](/xiyouji/imagery/xyj-place-huangfengling) — 香菱飘泊 ↔ 黄风岭神风
+- 跨书 · 推论 · 互文 → [xyj-dan-yinger](/xiyouji/imagery/xyj-dan-yinger) — 香菱根蒂 ↔ 婴儿火性
 
 ## 评析
 

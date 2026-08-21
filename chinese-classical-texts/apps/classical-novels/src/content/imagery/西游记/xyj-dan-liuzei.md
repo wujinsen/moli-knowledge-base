@@ -26,6 +26,8 @@ source: chapters/西游记/014.md
 
 - 第14回 · 推论 · 象征 → [[孙悟空]] — 第14回〈心猿归正，六贼无踪〉，六个毛贼即眼耳鼻舌身意六根之贼。
 - 跨书 · 推论 · 互文 → [jpm-obj-jiu](/jinpingmei/imagery/jpm-obj-jiu) — 六根之贼 ↔ 酒色财气之酒
+- 跨书 · 推论 · 互文 → [hl-f-05](/honglou/imagery/hl-f-05) — 六贼迷乱 ↔ 湘云醉海棠
+- 跨书 · 推论 · 互文 → [jpm-name-yingbojue](/jinpingmei/imagery/jpm-name-yingbojue) — 斩六贼 ↔ 头号帮闲
 
 ## 评析
 

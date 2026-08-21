@@ -56,6 +56,8 @@ source: chapters/红楼梦/005.md
 - 第5回 · 象征 → [[hl-s-jin]]
 - 第5回 · 象征 → [[hl-s-yu]]
 - 跨书 · 推论 · 互文 → [jpm-name-jinlian](/jinpingmei/imagery/jpm-name-jinlian) — 金玉良姻 ↔ 书名之金杀伐
+- 跨书 · 推论 · 互文 → [xyj-dan-kanli](/xiyouji/imagery/xyj-dan-kanli) — 终身误金玉 ↔ 坎离既济
+- 跨书 · 推论 · 互文 → [jpm-name-wangliuer](/jinpingmei/imagery/jpm-name-wangliuer) — 终身误 ↔ 王六儿纵欲
 
 ## 评析
 

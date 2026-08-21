@@ -25,6 +25,10 @@ source: chapters/西游记/020.md
 ## 互文
 
 - 第20回 · 推论 · 隐喻 → [[唐僧]] — 黄风怪三昧神风吹得天昏地暗、悟空眼伤；喻一阵昏风蔽却自性灵明。
+- 跨书 · 推论 · 互文 → [hl-p-14](/honglou/imagery/hl-p-14) — 神风昏蔽 ↔ 柳絮飘泊命薄
+- 跨书 · 推论 · 互文 → [hl-j-14](/honglou/imagery/hl-j-14) — 黄风岭神风 ↔ 香菱飘泊
+- 跨书 · 推论 · 互文 → [jpm-name-huazixu](/jinpingmei/imagery/jpm-name-huazixu) — 黄风迷目 ↔ 虚花一场
+- 跨书 · 推论 · 互文 → [hl-p-21](/honglou/imagery/hl-p-21) — 黄风迷目 ↔ 香菱咏月飘泊
 
 ## 评析
 

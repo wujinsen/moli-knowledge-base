@@ -43,6 +43,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 对应判词 → [[贾惜春]] — 出家为尼，三春景不长扣三春姊妹。
 - 第5回 · 推论 · 预示 → [[贾惜春]] — 判词谶语
 - 第5回 · 互文 → [[hl-p-20]]
+- 跨书 · 推论 · 互文 → [xyj-poem-wuzizhenjing](/xiyouji/imagery/xyj-poem-wuzizhenjing) — 青灯古佛 ↔ 无字真经
+- 跨书 · 推论 · 互文 → [jpm-name-xiaogeer](/jinpingmei/imagery/jpm-name-xiaogeer) — 勘破三春 ↔ 孝哥出家偿业
+- 跨书 · 推论 · 互文 → [xyj-place-lingtai](/xiyouji/imagery/xyj-place-lingtai) — 惜春出家 ↔ 灵台修心
 
 ## 评析
 

@@ -24,6 +24,9 @@ chapters:
 ## 互文
 
 - 推论 · 谐音 → [[常峙节]]（聚敛·热） — 「常峙节」谐「常时借」——常向西门庆借钱度日的穷帮闲。
+- 跨书 · 推论 · 互文 → [hl-p-04](/honglou/imagery/hl-p-04) — 常时借 ↔ 螃蟹讽喻
+- 跨书 · 推论 · 互文 → [hl-p-09](/honglou/imagery/hl-p-09) — 常时借穷帮闲 ↔ 聪明累机关
+- 跨书 · 推论 · 互文 → [xyj-dan-kanli](/xiyouji/imagery/xyj-dan-kanli) — 穷帮闲无时节 ↔ 坎离交媾有时
 
 ## 评析
 

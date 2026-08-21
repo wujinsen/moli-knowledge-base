@@ -55,6 +55,8 @@ source: chapters/金瓶梅/词话本/001.md
 - 第70回 · 推论 · 反讽 → [jpm-obj-hongpao](/jinpingmei/imagery/jpm-obj-hongpao)（极盛·热） — 蟒衣锦绣，骷髅败絮
 - 第1回 · 推论 · 隐喻 → [[西门庆]]（反噬·冷） — 看得破时忍不过，终归于空
 - 跨书 · 推论 · 互文 → [hl-p-02](/honglou/imagery/hl-p-02) — 骷髅败絮 ↔ 好了歌色空
+- 跨书 · 推论 · 互文 → [xyj-poem-c100](/xiyouji/imagery/xyj-poem-c100) — 冠冕皮囊粪土 ↔ 五圣收束
+- 跨书 · 推论 · 互文 → [hl-p-16](/honglou/imagery/hl-p-16) — 贯朽粟红 ↔ 虚名利
 
 ## 评析
 

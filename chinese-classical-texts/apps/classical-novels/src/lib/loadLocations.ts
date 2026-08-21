@@ -1,6 +1,6 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import locationsIndex from '../data/locations_index.json';
-import { snapshotEntries, wrapEntry, type SnapshotIndex } from './contentSnapshot';
+import { snapshotEntries, unionByKey, wrapEntry, type SnapshotIndex } from './contentSnapshot';
 
 export type LocationEntry = CollectionEntry<'locations'>;
 
@@ -12,15 +12,17 @@ function fromSnapshot(book: string): LocationEntry[] {
   });
 }
 
-/** 某书全部地点；content store 为空时回退 locations_index.json */
+/** 某书全部地点；store 无本书时回退 locations_index.json */
 export async function loadLocations(book: string): Promise<LocationEntry[]> {
+  const snap = fromSnapshot(book);
   try {
     const fromStore = await getCollection('locations');
     if (fromStore.length > 0) {
-      return fromStore.filter((l) => l.data.book === book);
+      const ofBook = fromStore.filter((l) => l.data.book === book);
+      return unionByKey(ofBook, snap, (l) => l.data.id);
     }
   } catch {
     /* content store unavailable */
   }
-  return fromSnapshot(book);
+  return snap;
 }

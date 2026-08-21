@@ -1,0 +1,65 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import JingzhouCut from '../../components/JingzhouCut.tsx';
+import { getLiangcaoCut } from '../../lib/liangcaoCut';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('liangcao'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cut = getLiangcaoCut(meta.slug);
+---
+
+<Base
+  title={`${meta.book} · 粮草纵切`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">粮</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">粮草纵切</h1>
+        <p class="mt-2 text-sm">
+          {cut ? `${cut.nodes.length} 关目 · 断粮 / 转运 / 体量` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      烧积粮可以赢一场，山路与国力决定赢不赢国。只收毛评具名的运粮、烧粮、缺粮、屯田；不做经济史户口表，不把赤壁算进劫粮。
+      总览见 <a href={`/${meta.slug}/topics/粮草纵切`} class="hover:underline" style="color: var(--accent)">粮草纵切</a>
+      ·
+      <a href={`/${meta.slug}/jingzhou`} class="hover:underline" style="color: var(--accent)">荆州纵切</a>
+      ·
+      <a href={`/${meta.slug}/hanzhong`} class="hover:underline" style="color: var(--accent)">汉中纵切</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {cut ? (
+      <JingzhouCut index={cut} idPrefix="lg" client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 三国演义.liangcao.json。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本第26、30、95、102、115回为主 ·
+    <a href={`/${meta.slug}/e/sgy-z-wuchao`} class="hover:underline" style="color: var(--accent)">乌巢烧粮</a>
+    ·
+    <a href={`/${meta.slug}/i/${encodeURIComponent('木牛流马')}`} class="hover:underline" style="color: var(--accent)">木牛流马</a>
+    ·
+    <a href={`/${meta.slug}/zhi`} class="hover:underline" style="color: var(--accent)">智计谱</a>
+  </div>
+</Base>

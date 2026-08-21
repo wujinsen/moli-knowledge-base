@@ -25,6 +25,9 @@ chapters:
 
 - 推论 · 预示 → [[潘金莲]]（极盛·冷） — 潘金莲屡唱〔山坡羊〕诉幽怨；曲词幽冷，是其孤注纵欲、终招杀身的画外音。
 - 跨书 · 推论 · 互文 → [hl-s-meihua](/honglou/imagery/hl-s-meihua) — 曲词幽冷 ↔ 竹篱茅舍清寒
+- 跨书 · 推论 · 互文 → [hl-p-24](/honglou/imagery/hl-p-24) — 山坡羊幽怨 ↔ 冷月葬花魂
+- 跨书 · 推论 · 互文 → [xyj-dan-baguelu](/xiyouji/imagery/xyj-dan-baguelu) — 山坡羊幽怨 ↔ 八卦炉火炼
+- 跨书 · 推论 · 互文 → [hl-p-10](/honglou/imagery/hl-p-10) — 山坡羊幽怨 ↔ 秋窗风雨
 
 ## 评析
 

@@ -38,6 +38,9 @@ source: chapters/红楼梦/005.md
 - 第5回 · 推论 · 预示 → [[王熙凤]] — 一从二令三人木
 - 第5回 · 互文 → [[hl-j-09]] — 判词与曲互证
 - 跨书 · 推论 · 互文 → [jpm-obj-qi](/jinpingmei/imagery/jpm-obj-qi) — 一从二令三人木 ↔ 颐指气使帮闲
+- 跨书 · 推论 · 互文 → [xyj-dan-jingubang](/xiyouji/imagery/xyj-dan-jingubang) — 聪明累机关 ↔ 金箍棒收放
+- 跨书 · 推论 · 互文 → [jpm-name-wudianen](/jinpingmei/imagery/jpm-name-wudianen) — 算尽太聪明 ↔ 无点恩反噬
+- 跨书 · 推论 · 互文 → [jpm-name-changzhijie](/jinpingmei/imagery/jpm-name-changzhijie) — 算尽太聪明 ↔ 依附借贷
 
 ## 评析
 
