@@ -309,6 +309,25 @@ BOOK_ITEM_EXTRA: dict[str, dict[str, str]] = {
         "九瓣铜锤": "九瓣铜锤",
         "铜锤": "九瓣铜锤",
     },
+    "三国演义": {
+        "冷艳锯": "青龙偃月刀",
+        "青龙刀": "青龙偃月刀",
+        "丈八蛇矛": "丈八点钢矛",
+        "蛇矛": "丈八点钢矛",
+        "赤兔": "赤兔马",
+        "的卢马": "的卢",
+        "玉玺": "传国玉玺",
+        "七宝刀": "七宝刀",
+        "方天戟": "方天画戟",
+        "倚天剑": "倚天剑",
+        "青釭": "青釭剑",
+        "木牛": "木牛流马",
+        "流马": "木牛流马",
+        "衣带诏": "衣带诏",
+        "出师表": "出师表",
+        "后出师表": "后出师表",
+        "汉寿亭侯印": "汉寿亭侯印",
+    },
 }
 
 BOOK_LOCATION_EXTRA: dict[str, dict[str, str]] = {
@@ -416,10 +435,22 @@ BOOK_LOCATION_EXTRA: dict[str, dict[str, str]] = {
         "吴道官": "玉皇庙",
         "间壁花家": "花家",
     },
+    "三国演义": {
+        "西川": "成都",
+        "雒阳": "洛阳",
+        "许县": "许昌",
+        "逍遥津": "合肥",
+        "赤壁矶": "赤壁",
+        "长坂桥": "长坂坡",
+        "汉津": "夏口",
+    },
 }
 
 LOCATION_BLOCK: dict[str, list[str]] = {
     "大观园": ["小大观园"],
+    "益州": ["益州郡"],
+    "汜水": ["汜水关"],
+    "白马": ["乌牛白马", "宰白马", "白马祭"],
 }
 
 # Vite SSR 对中文文件名 import 不稳，crosslinks 用 slug 文件名
@@ -460,8 +491,9 @@ def load_location_pairs(book: str) -> list[tuple[str, str]]:
             for a in fm.get("aliases") or []:
                 if len(a) >= 2:
                     pairs[a] = lid
-    for alias, lid in LOCATION_EXTRA.items():
-        pairs.setdefault(alias, lid)
+    if book == "红楼梦":
+        for alias, lid in LOCATION_EXTRA.items():
+            pairs.setdefault(alias, lid)
     for alias, lid in BOOK_LOCATION_EXTRA.get(book, {}).items():
         pairs.setdefault(alias, lid)
     return sorted(pairs.items(), key=lambda x: (-len(x[0]), x[0]))
@@ -506,10 +538,10 @@ def load_item_pairs(book: str) -> list[tuple[str, str]]:
                         pairs[iid] = iid
         except json.JSONDecodeError:
             pass
-    # Common in-text names
-    pairs.setdefault("通灵宝玉", "通灵宝玉")
-    pairs.setdefault("通灵玉", "通灵宝玉")
-    pairs.setdefault("金锁", "金锁")
+    if book == "红楼梦":
+        pairs.setdefault("通灵宝玉", "通灵宝玉")
+        pairs.setdefault("通灵玉", "通灵宝玉")
+        pairs.setdefault("金锁", "金锁")
     for alias, iid in BOOK_ITEM_EXTRA.get(book, {}).items():
         pairs.setdefault(alias, iid)
     return sorted(pairs.items(), key=lambda x: (-len(x[0]), x[0]))
@@ -763,6 +795,7 @@ def patch_chapter(
     location_ids: set[str],
     text: str,
     fields: set[str],
+    replace: bool = False,
 ) -> tuple[str, bool]:
     changed = False
     new_raw = raw
@@ -772,7 +805,10 @@ def patch_chapter(
         if existing is not None:
             detected = find_ids(text, loc_pairs, LOCATION_BLOCK)
             canonical_existing = canonicalize_ids(existing, loc_pairs)
-            merged = canonicalize_ids(merge_lists(existing, detected), loc_pairs)
+            if replace:
+                merged = canonicalize_ids(detected, loc_pairs)
+            else:
+                merged = canonicalize_ids(merge_lists(existing, detected), loc_pairs)
             if merged != canonical_existing or existing != canonical_existing:
                 new_raw = replace_list_field(new_raw, "locations", merged)
                 changed = True
@@ -785,7 +821,9 @@ def patch_chapter(
             inferred = items_for_characters(
                 char_ids, occupant_items, block=location_ids
             )
-            if not existing:
+            if replace:
+                merged = detected
+            elif not existing:
                 merged = merge_lists(detected, inferred)
             elif len(existing) > BLOATED_ITEMS_THRESHOLD:
                 merged = merge_lists(detected, inferred)
@@ -839,6 +877,11 @@ def main() -> int:
         default="all",
     )
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument(
+        "--replace",
+        action="store_true",
+        help="Overwrite locations[]/items[] with detected ids (do not merge)",
+    )
     args = ap.parse_args()
 
     fields = {"locations", "items", "summary"} if args.only == "all" else {args.only}
@@ -860,6 +903,7 @@ def main() -> int:
             location_ids=location_ids,
             text=text,
             fields=fields,
+            replace=args.replace,
         )
         if changed:
             updated += 1

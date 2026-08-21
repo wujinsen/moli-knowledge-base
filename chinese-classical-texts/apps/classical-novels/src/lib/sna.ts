@@ -30,6 +30,7 @@ export interface SnaData {
 }
 
 import jpmSnaJson from '../data/jinpingmei.sna.json';
+import { personLayer } from './sanguozhi';
 
 const SNA_BY_SLUG: Record<string, SnaData> = {
   jinpingmei: jpmSnaJson as SnaData,
@@ -79,8 +80,11 @@ export function graphFocusHref(bookSlug: string, id: string): string {
   return `/${bookSlug}/graph?focus=${encodeURIComponent(id)}`;
 }
 
-export function characterHref(bookSlug: string, id: string): string {
-  return `/${bookSlug}/c/${encodeURIComponent(id)}`;
+export function characterHref(bookSlug: string, id: string, opts?: { from?: string }): string {
+  if (bookSlug === 'sanguozhi') return personLayer(id).href;
+  const path = `/${bookSlug}/c/${encodeURIComponent(id)}`;
+  if (opts?.from) return `${path}?from=${encodeURIComponent(opts.from)}`;
+  return path;
 }
 
 export function silverHref(bookSlug: string, txId: string): string {

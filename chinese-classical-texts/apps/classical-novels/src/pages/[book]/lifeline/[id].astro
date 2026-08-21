@@ -173,6 +173,11 @@ const fortuneTag = (f?: number | null) =>
                 大事记 · 详情
               </a>
             )}
+            {a.event && features.includes('campaign') && (
+              <a href={`/${slug}/campaign?event=${a.event}`} class="chip hover:opacity-80" style="color: var(--accent)">
+                战役地图
+              </a>
+            )}
           </div>
         </div>
       </article>

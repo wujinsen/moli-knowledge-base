@@ -1,4 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import { graphLabelsFor } from '../lib/i18n/graph-labels';
+import { useSiteLocale } from '../lib/i18n/useSiteLocale';
 // 布局/底栏/链接改动验收：见 AGENTS.md §5.7 与 docs/关系图谱-前端布局规范.md（三步：全图可见 → 选中不空白 → 人物页 200）
 import { echarts, type EChartsOption } from '../lib/echartsCore';
 import { factionColor, relationColor, graphTheme } from '../lib/graphTheme';
@@ -195,6 +197,8 @@ function forceSettings(nodeCount: number, edgeCount: number) {
 }
 
 export default function RelationGraph({ bookSlug }: Props) {
+  const locale = useSiteLocale();
+  const gl = graphLabelsFor(locale);
   const data = useMemo(() => relationGraphForSlug(bookSlug), [bookSlug]);
   const gt = useMemo(() => graphTheme(bookSlug), [bookSlug]);
   const snaMap = useMemo(() => snaMetricsMap(bookSlug), [bookSlug]);
@@ -533,7 +537,7 @@ export default function RelationGraph({ bookSlug }: Props) {
       if (el.clientWidth < 16 || el.clientHeight < 16) {
         attempts += 1;
         if (attempts > 240) {
-          setChartError('图谱画布高度为 0，请刷新页面或点击全屏');
+          setChartError(gl.chartZeroHeight);
           return;
         }
         cancelAnimationFrame(rafId);
@@ -544,7 +548,7 @@ export default function RelationGraph({ bookSlug }: Props) {
         setChartError(null);
         chart = echarts.init(el, undefined, { renderer: 'canvas' });
       } catch (err) {
-        setChartError(err instanceof Error ? err.message : '图谱初始化失败');
+        setChartError(err instanceof Error ? err.message : gl.chartInitFailed);
         return;
       }
       chartInstance.current = chart;
@@ -684,19 +688,19 @@ export default function RelationGraph({ bookSlug }: Props) {
   const showRelationLegend = relationTypes.length > 0 && !selectedNode;
 
   const filterModeOptions: { mode: GraphFilterMode; label: string }[] = [
-    { mode: 'all', label: '全部' },
-    ...(showStratum ? [{ mode: 'stratum' as const, label: '社会圈层' }] : []),
-    { mode: 'faction', label: '阵营明细' },
+    { mode: 'all', label: gl.filterAll },
+    ...(showStratum ? [{ mode: 'stratum' as const, label: gl.filterStratum }] : []),
+    { mode: 'faction', label: gl.filterFaction },
   ];
 
   const renderFilterTabs = () => (
     <div
       className="graph-filter-tabs graph-filter-tabs--sidebar"
       role="tablist"
-      aria-label="分类视图"
+      aria-label={gl.filterView}
     >
       <div className="graph-filter-tabs__heading" style={{ color: gt.accentSoft }}>
-        分类视图
+        {gl.filterView}
       </div>
       {filterModeOptions.map(({ mode, label }) => {
         const active = filterMode === mode;
@@ -767,12 +771,9 @@ export default function RelationGraph({ bookSlug }: Props) {
         style={{ minHeight: graphHeight }}
       >
         <p className="mb-2 text-lg" style={{ color: gt.accentSoft }}>
-          关系图谱待生成
+          {gl.emptyTitle}
         </p>
-        <p className="max-w-md text-sm">
-          运行 <code className="mx-1 rounded px-2 py-0.5 bg-slate-900/80">python scripts/build_relations.py</code>{' '}
-          后刷新页面。
-        </p>
+        <p className="max-w-md text-sm">{gl.emptyBody}</p>
       </div>
     );
   }
@@ -786,7 +787,7 @@ export default function RelationGraph({ bookSlug }: Props) {
       {/* 左侧 · 分类筛选 */}
       <aside
         className="graph-left-dock pointer-events-auto flex shrink-0 flex-col border-r border-white/8 bg-slate-950/95 backdrop-blur-md"
-        aria-label="图谱分类筛选"
+        aria-label={gl.sidebarFilter}
         style={{ borderColor: gt.accentLine }}
       >
         {renderFilterTabs()}
@@ -794,12 +795,12 @@ export default function RelationGraph({ bookSlug }: Props) {
         <div className="graph-left-dock__meta shrink-0 space-y-2.5 border-b border-white/8 px-3.5 py-3">
           <div className="graph-stat-pill graph-stat-pill--dock w-full justify-center">
             <strong style={{ color: gt.accentSoft }}>{visibleNodes.length}</strong>
-            <span>节点</span>
+            <span>{gl.nodes}</span>
             <span className="text-slate-600">/</span>
             <span>{data.nodes.length}</span>
             <span className="text-slate-600">·</span>
             <strong style={{ color: gt.accentSoft }}>{visibleEdges.length}</strong>
-            <span>关系</span>
+            <span>{gl.edges}</span>
           </div>
           {filterMode !== 'all' && activeBuckets.size > 0 ? (
             <button
@@ -807,19 +808,19 @@ export default function RelationGraph({ bookSlug }: Props) {
               onClick={() => setActiveBuckets(new Set())}
               className="graph-left-dock__btn w-full rounded-lg border border-white/10 bg-slate-800/80 py-2 text-sm text-slate-200 hover:border-white/20 hover:text-white"
             >
-              清除筛选
+              {gl.clearFilter}
             </button>
           ) : filterMode !== 'all' ? (
-            <p className="graph-left-dock__hint text-center">点选下方标签聚焦 · 可多选</p>
+            <p className="graph-left-dock__hint text-center">{gl.filterHint}</p>
           ) : (
-            <p className="graph-left-dock__hint text-center">{factions.length} 个阵营</p>
+            <p className="graph-left-dock__hint text-center">{factions.length} {gl.factionCount}</p>
           )}
         </div>
 
         <div className="graph-left-dock__scroll min-h-0 flex-1 space-y-2 px-3 py-2.5">
           {filterMode === 'all' && showStratum && stratumBuckets.length > 0 && (
             <>
-              <div className="graph-left-dock__section-label px-0.5">快捷圈层</div>
+              <div className="graph-left-dock__section-label px-0.5">{gl.quickStratum}</div>
               {stratumBuckets.map((b, i) =>
                 renderSidebarBucket(b, factionColor(i), false, false, () => {
                   setFilterMode('stratum');
@@ -847,7 +848,7 @@ export default function RelationGraph({ bookSlug }: Props) {
               {restFactions.length > 0 && (
                 <details className="graph-faction-more pt-1">
                   <summary className="graph-left-dock__hint cursor-pointer select-none rounded px-0.5 py-1.5 hover:text-slate-200">
-                    其余 {restFactions.length} 个阵营
+                    {gl.restFactions} {restFactions.length} {gl.restFactionsSuffix}
                   </summary>
                   <div className="mt-1 space-y-1">
                     {restFactions.map((b, i) => {
@@ -891,7 +892,7 @@ export default function RelationGraph({ bookSlug }: Props) {
       <div className="graph-toolbar absolute left-0 right-0 top-0 z-10 flex h-12 items-center gap-2 px-3">
         <input
           type="search"
-          placeholder="搜索人物…"
+          placeholder={gl.searchPlaceholder}
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           className="w-40 rounded-lg border border-white/10 bg-slate-900/80 px-3 py-1.5 text-sm text-slate-100 placeholder:text-slate-500 backdrop-blur-sm focus:border-white/40 focus:outline-none sm:w-44"
@@ -901,14 +902,14 @@ export default function RelationGraph({ bookSlug }: Props) {
           onClick={resetView}
           className="rounded-lg border border-white/10 bg-slate-900/80 px-3 py-1.5 text-sm text-slate-300 backdrop-blur-sm hover:border-white/20 hover:text-white"
         >
-          重置
+          {gl.reset}
         </button>
         <button
           type="button"
           onClick={togglePhysics}
           className="hidden rounded-lg border border-white/10 bg-slate-900/80 px-3 py-1.5 text-sm text-slate-300 backdrop-blur-sm hover:border-white/20 hover:text-white sm:inline-block"
         >
-          {physics ? '固定布局' : '力导向'}
+          {physics ? gl.layoutFixed : gl.layoutForce}
         </button>
         {hasSna && (
           <button
@@ -925,7 +926,7 @@ export default function RelationGraph({ bookSlug }: Props) {
             }}
             title="J3：按 SNA 介数/度调整节点大小"
           >
-            {sizeMode === 'weight' ? '重要度' : sizeMode === 'betweenness' ? 'SNA·介数' : 'SNA·度'}
+            {sizeMode === 'weight' ? gl.sizeWeight : sizeMode === 'betweenness' ? gl.sizeBetweenness : gl.sizeDegree}
           </button>
         )}
         <button
@@ -933,7 +934,7 @@ export default function RelationGraph({ bookSlug }: Props) {
           onClick={toggleFullscreen}
           className="ml-auto rounded-lg border border-white/10 bg-slate-900/80 px-3 py-1.5 text-sm text-slate-300 backdrop-blur-sm hover:border-white/20 hover:text-white"
         >
-          全屏
+          {gl.fullscreen}
         </button>
       </div>
 
@@ -944,10 +945,10 @@ export default function RelationGraph({ bookSlug }: Props) {
         <aside
           className="graph-relation-legend pointer-events-auto absolute right-3 top-14 z-20 flex flex-col rounded-xl border bg-slate-900/92 shadow-lg backdrop-blur-md"
           style={{ borderColor: gt.accentLine }}
-          aria-label="关系类型图例"
+          aria-label={gl.relationLegend}
         >
           <div className="graph-relation-legend__title shrink-0" style={{ color: gt.accentSoft }}>
-            关系类型
+            {gl.relationTypes}
           </div>
           <ul className="graph-relation-legend__list min-h-0 flex-1 overflow-y-auto">
             {relationTypes.map((t) => (
@@ -960,7 +961,7 @@ export default function RelationGraph({ bookSlug }: Props) {
               </li>
             ))}
           </ul>
-          <p className="graph-relation-legend__foot shrink-0">虚线 = 推论 / 矛盾</p>
+          <p className="graph-relation-legend__foot shrink-0">{gl.legendFoot}</p>
         </aside>
       )}
 
@@ -979,11 +980,11 @@ export default function RelationGraph({ bookSlug }: Props) {
                 <div className="mt-0.5 text-xs text-slate-400">
                   {selectedNode.type === 'topic'
                     ? bookSlug === 'jinpingmei'
-                      ? '词话 · 崇祯 · 竹坡 异文'
-                      : '脂评 · 程高 版本争议'
+                      ? gl.jpmTopic
+                      : gl.hlmTopic
                     : showStratum
-                      ? `${resolveGraphStratum(bookSlug, selectedNode.id, selectedNode.faction)} · ${selectedNode.faction} · ${selectedNode.type === 'monster' ? '妖怪' : '人物'}`
-                      : `${selectedNode.faction} · ${selectedNode.type === 'monster' ? '妖怪' : '人物'}`}
+                      ? `${resolveGraphStratum(bookSlug, selectedNode.id, selectedNode.faction)} · ${selectedNode.faction} · ${selectedNode.type === 'monster' ? gl.monster : gl.character}`
+                      : `${selectedNode.faction} · ${selectedNode.type === 'monster' ? gl.monster : gl.character}`}
                 </div>
                 {selectedNode.type === 'topic' && selectedNode.summary && (
                   <p className="mt-2 text-xs leading-relaxed text-slate-400">{selectedNode.summary}</p>
@@ -993,17 +994,17 @@ export default function RelationGraph({ bookSlug }: Props) {
                 type="button"
                 onClick={() => setSelectedId(null)}
                 className="shrink-0 rounded-md p-1 text-slate-500 hover:bg-white/5 hover:text-slate-200"
-                aria-label="关闭详情"
+                aria-label={gl.closeDetail}
               >
                 ✕
               </button>
             </div>
             <div className="graph-stat-pill mt-2.5 w-fit text-[11px]">
               <strong style={{ color: gt.accentSoft }}>{selectedEdges.length}</strong>
-              <span>条邻接</span>
+              <span>{gl.adjEdges}</span>
               <span className="text-slate-600">·</span>
               <strong style={{ color: gt.accentSoft }}>{groupedSelectedEdges.length}</strong>
-              <span>类关系</span>
+              <span>{gl.relTypes}</span>
             </div>
             {selectedSna && (
               <div className="mt-2 text-xs text-slate-400">
@@ -1011,14 +1012,14 @@ export default function RelationGraph({ bookSlug }: Props) {
                 {selectedSna.betweenness_rank != null && ` · 介#${selectedSna.betweenness_rank}`}
                 {' · '}
                 <a href={snaFocusHref(bookSlug, selectedNode!.id)} className="hover:underline" style={{ color: gt.accent }}>
-                  分析页 →
+                  {gl.snaAnalysis}
                 </a>
               </div>
             )}
           </div>
           <div className="graph-panel-scroll min-h-0 flex-1 overflow-y-auto px-3 py-2 text-sm text-slate-200">
             {groupedSelectedEdges.length === 0 ? (
-              <p className="px-2 py-4 text-center text-xs text-slate-500">暂无邻接关系</p>
+              <p className="px-2 py-4 text-center text-xs text-slate-500">{gl.noAdjacency}</p>
             ) : (
               groupedSelectedEdges.map((group) => {
               const open = expandedEdgeTypes.has(group.type);
@@ -1055,7 +1056,7 @@ export default function RelationGraph({ bookSlug }: Props) {
                           </a>
                           {(item.inference || item.contradiction) && (
                             <span className="ml-1 text-xs text-slate-500">
-                              {item.contradiction ? '矛盾' : '推论'}
+                              {item.contradiction ? gl.contradiction : gl.inference}
                             </span>
                           )}
                         </li>
@@ -1068,7 +1069,7 @@ export default function RelationGraph({ bookSlug }: Props) {
             )}
             {selectedEdges.length > 12 && (
               <p className="px-1 py-2 text-center text-xs text-slate-500">
-                点击关系类型展开/收起 · 侧栏可滚动
+                {gl.expandHint}
               </p>
             )}
           </div>
@@ -1079,13 +1080,13 @@ export default function RelationGraph({ bookSlug }: Props) {
                 className="inline-block text-sm hover:underline"
                 style={{ color: gt.accent }}
               >
-                对勘第 {selectedNode.chapter} 回 →
+                {gl.compareChapter} {selectedNode.chapter} {gl.compareChapterSuffix}
               </a>
               <a
                 href={`/${bookSlug}/graph`}
                 className="block text-xs text-slate-500 hover:text-slate-300"
               >
-                返回全图
+                {gl.backFullGraph}
               </a>
             </div>
           ) : selectedNode.type !== 'topic' ? (
@@ -1095,11 +1096,11 @@ export default function RelationGraph({ bookSlug }: Props) {
                 className="inline-block text-sm hover:underline"
                 style={{ color: gt.accent }}
               >
-                查看人物页 →
+                {bookSlug === 'sanguozhi' ? '查看本传 →' : gl.viewCharacter}
               </a>
               {bookSlug === 'jinpingmei' && chainEvents.length > 0 && (
                 <div className="flex flex-wrap gap-1.5 pt-1">
-                  <span className="text-xs text-slate-500">衰败链</span>
+                  <span className="text-xs text-slate-500">{gl.decayChain}</span>
                   {chainEvents.slice(0, 3).map((ev) => (
                     <a
                       key={ev.id}

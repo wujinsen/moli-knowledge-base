@@ -10,10 +10,14 @@ const KIND_LABEL: Record<ItemKind, string> = {
   artifact: '法宝',
 };
 
-export function kindLabel(kind: ItemKind): string {
+export function kindLabel(kind: ItemKind, book?: string): string {
+  if (kind === 'artifact' && (book === '三国演义' || book === 'sanguo')) return '名物';
+  if (kind === 'custom' && (book === '三国演义' || book === 'sanguo')) return '职官';
   return KIND_LABEL[kind];
 }
 
 export function itemsIndexTitle(book: string): string {
-  return book === '西游记' ? '法宝谱系' : '名物百科';
+  if (book === '西游记') return '法宝谱系';
+  if (book === '三国演义') return '兵器名物';
+  return '名物百科';
 }

@@ -1,0 +1,86 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import { pingByPart, pingCatalog, pingJuanChip, PING_PARTS } from '../../lib/pingIndex';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.slug === 'sanguozhi')
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const cat = pingCatalog();
+---
+
+<Base title="三国志 · 评曰" bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}/zhuan`} label="纪传目录" />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">评</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">评曰</h1>
+        <p class="mt-2 text-sm text-muted">
+          陈寿卷末史论 {cat.count} 条 · {cat.edition} · 一卷一条（取卷末最后一条）
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      「评曰」是纪传体的史论格，不是演义回评，也不是裴注里的「徐众评曰」。点条进该卷阅读；原文只读，不在 annals 上另加锚点。
+    </p>
+    <div class="mt-4 flex flex-wrap gap-2">
+      <a href={`/${meta.slug}/zhuan`} class="chip" style="color: var(--primary)">纪传目录</a>
+      <a href={`/${meta.slug}/saga`} class="chip" style="color: var(--primary)">大事记</a>
+      <a href={`/${meta.slug}/zhuan/pei`} class="chip" style="color: var(--primary)">裴注四例</a>
+      <a href={`/${meta.slug}/topics/书法`} class="chip" style="color: var(--accent)">书法 · 崩殂薨卒</a>
+      <a href={`/${meta.slug}/topics/清人补表补志目录`} class="chip" style="color: var(--accent)">清人补表补志</a>
+    </div>
+  </section>
+
+  {
+    PING_PARTS.map((part) => {
+      const rows = pingByPart(part);
+      return (
+        <section class="mb-10">
+          <h2 class="section-title mb-3 text-lg">
+            {part} · {rows.length} 条
+          </h2>
+          <ul class="space-y-2">
+            {rows.map((row) => {
+              const chip = pingJuanChip(row.juan);
+              return (
+              <li class="surface rounded-xl px-4 py-3" style="border: 1px solid var(--line)">
+                <a href={chip.href} class="font-bold hover:underline" style="color: var(--primary)">
+                  {chip.label}
+                </a>
+                <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink)">
+                  评曰{row.text}
+                </p>
+              </li>
+              );
+            })}
+          </ul>
+        </section>
+      );
+    })
+  }
+
+  {
+    cat.missing.length > 0 && (
+      <section class="surface mb-10 p-4 text-sm">
+        <span class="chip">底本未切出</span>
+        {cat.missing.join(' · ')}
+        <p class="mt-2 text-muted">不补撰。武帝纪等若缺，多半是导入时裴注长注截断。</p>
+      </section>
+    )
+  }
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    {cat.source} · {cat.note}
+  </div>
+</Base>

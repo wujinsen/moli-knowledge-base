@@ -10,7 +10,7 @@ CHAR_DIR = CONTENT / "characters"
 CHAPTER_DIR = CONTENT / "chapters"
 DATA_DIR = ROOT / "src" / "data"
 
-BOOKS = ["红楼梦", "金瓶梅", "西游记"]
+BOOKS = ["红楼梦", "金瓶梅", "西游记", "三国演义", "水浒传"]
 
 try:
     import yaml  # type: ignore

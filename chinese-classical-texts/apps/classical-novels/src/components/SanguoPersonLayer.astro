@@ -1,0 +1,50 @@
+---
+import { zhuanHref, zhuanLabel, type ZhuanEntry } from '../lib/sanguozhi';
+
+interface Props {
+  links: ZhuanEntry[];
+}
+const { links } = Astro.props;
+---
+
+<nav class="sanguo-layer-switch" aria-label="演义与史传">
+  <span class="sanguo-layer-item is-active" title="当前：演义人物页">
+    <span class="chip-layer-tag" aria-hidden="true">演</span>
+    演义 · 本页
+  </span>
+  {
+    links.length > 0 ? (
+      links.map((z) => (
+        <a class="sanguo-layer-item" href={zhuanHref(z.id)} title="陈寿《三国志》纪传">
+          <span class="chip-layer-tag chip-layer-tag-zhuan" aria-hidden="true">
+            志
+          </span>
+          {zhuanLabel(z)}
+        </a>
+      ))
+    ) : (
+      <span class="sanguo-layer-item is-muted" title="陈寿无此专传，不另造卷">
+        <span class="chip-layer-tag chip-layer-tag-zhuan" aria-hidden="true">
+          志
+        </span>
+        三国志无专传
+      </span>
+    )
+  }
+</nav>
+<p class="sanguo-layer-hint">
+  本页情节、关系、首次登场均据<strong>毛评本演义</strong>。要读陈寿纪传，点「志」。
+</p>
+<p id="from-zhuan-note" class="sanguo-layer-from" hidden>
+  你从《三国志》点进来。下面仍是演义人物页，不是本卷原文。
+</p>
+<script is:inline>
+  (function () {
+    try {
+      if (new URLSearchParams(location.search).get('from') === 'zhuan') {
+        var n = document.getElementById('from-zhuan-note');
+        if (n) n.hidden = false;
+      }
+    } catch (e) {}
+  })();
+</script>

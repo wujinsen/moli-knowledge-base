@@ -178,6 +178,9 @@ function rehypeFoldLongTables() {
 
 export default defineConfig({
   site: 'https://chinese-classical-texts.wu-jinsen.com',
+  // 旧 /sanguo/zhuan 不配 config.redirects：目标实际是 /[book]/zhuan/[id]，
+  // Astro 不把 /sanguozhi/zhuan/[id] 当成已有路由（InvalidRedirectDestination）。
+  // 旧链在 src/pages/[book]/zhuan/*.astro 的 getStaticPaths 里 301。
   integrations: [react(), pagefind()],
   markdown: {
     // 关闭 Shiki 深色高亮（代码块多为 ASCII 示意/纯文本），改用纸色主题 CSS 渲染

@@ -7288,6 +7288,737 @@
           "_entry_id": "西游记/xyj-place-huangfengling"
         }
       ]
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 20,
+      "entries": [
+        {
+          "id": "sgy-p-c005-sanying",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "三英战吕布",
+          "text": "汉朝天数当桓灵，炎炎红日将西倾。奸臣董卓废少帝，刘协懦弱魂梦惊。曹操传檄告天下，诸侯奋怒皆兴兵。议立袁绍作盟主，誓扶王室定太平。温侯吕布世无比，雄才四海夸英伟。护躯银铠砌龙鳞，束发金冠簪雉尾。踊出燕人张冀德，手持蛇矛丈八枪。阵前恼起关云长，枭雄玄德掣双锋。顿断绒绦走赤兔，翻身飞上虎牢关。",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "刘备",
+            "关羽",
+            "张飞",
+            "吕布"
+          ],
+          "links": [
+            {
+              "target": "吕布",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 5,
+              "note": "温侯出关"
+            },
+            {
+              "target": "张飞",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 5,
+              "note": "先战吕布"
+            },
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 5,
+              "note": "夹攻"
+            },
+            {
+              "target": "刘备",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 5,
+              "note": "双股剑助战"
+            }
+          ],
+          "tags": [
+            "引古人"
+          ],
+          "summary": "第5回「古人曾有篇言语」长古风，单道三战吕布。引古人，不是后人有诗。",
+          "source": "chapters/三国演义/005.md",
+          "_entry_id": "三国演义/sgy-p-c005-sanying"
+        },
+        {
+          "id": "sgy-p-linjiangxian",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "临江仙",
+          "text": "滚滚长江东逝水，浪花淘尽英雄。是非成败转头空。青山依旧在，几度夕阳红。白发渔樵江渚上，惯看秋月春风。一壶浊酒喜相逢。古今多少事，都付笑谈中。——调寄《临江仙》",
+          "chapters": [
+            1
+          ],
+          "characters": [],
+          "links": [
+            {
+              "target": "sgy-p-c120-fenhe",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": true,
+              "chapter": 1,
+              "note": "毛本以临江仙起、分合古风收；嘉靖无此词"
+            }
+          ],
+          "tags": [
+            "毛本卷首"
+          ],
+          "summary": "毛评本卷首词，杨慎作。嘉靖壬午本无此词，是毛本系统标志，不是罗贯中原创。",
+          "source": "chapters/三国演义/001.md",
+          "_entry_id": "三国演义/sgy-p-linjiangxian"
+        },
+        {
+          "id": "sgy-p-c041-xiemin",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "临难仁心存百姓",
+          "text": "临难仁心存百姓，登舟挥泪动三军。至今凭吊襄江口，父老犹然忆使君。",
+          "chapters": [
+            41
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "links": [
+            {
+              "target": "刘备",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 41,
+              "note": "举大事者必以人为本"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第41回后人赞玄德携民渡江。仁君形象是演义主调。",
+          "source": "chapters/三国演义/041.md",
+          "_entry_id": "三国演义/sgy-p-c041-xiemin"
+        },
+        {
+          "id": "sgy-p-c104-tangshi",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "出师表唐人诗",
+          "text": "【杜工部】长星昨夜坠前营，讣报先生此日倾。虎帐不闻施号令，麟台惟显著勋名。空余门下三千客，辜负胸中十万兵。好看绿阴清昼里，于今无复雅歌声！【白乐天】先生晦迹卧山林，三顾那逢圣主寻。鱼到南阳方得水，龙飞天汉便为霖。托孤既尽殷勤礼，报国还倾忠义心。前后出师遗表在，令人一览泪沾襟。【元微之】拨乱扶危主，殷勤受托孤。英才过管乐，妙策胜孙吴。凛凛《出师表》，堂堂八阵图。如公全盛德，应叹古今无！",
+          "chapters": [
+            104
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "links": [
+            {
+              "target": "诸葛亮",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 104,
+              "note": "杜、白、元三家赞出师与托孤"
+            },
+            {
+              "target": "sgy-p-c104-sizhuge",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": false,
+              "chapter": 104,
+              "note": "同回：唐人挽诗与死诸葛后人诗"
+            }
+          ],
+          "tags": [
+            "引古人"
+          ],
+          "summary": "第104回孔明薨后，毛本连引杜工部、白乐天、元微之。本库只记毛评署谁，不考原作真伪。",
+          "source": "chapters/三国演义/104.md",
+          "_entry_id": "三国演义/sgy-p-c104-tangshi"
+        },
+        {
+          "id": "sgy-p-c038-dameng",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "大梦谁先觉",
+          "text": "大梦谁先觉？平生我自知，草堂春睡足，窗外日迟迟。",
+          "chapters": [
+            38
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "links": [
+            {
+              "target": "诸葛亮",
+              "target_kind": "character",
+              "predicate": "吟",
+              "inference": false,
+              "chapter": 38,
+              "note": "草堂昼寝未醒"
+            },
+            {
+              "target": "sgy-p-c038-longzhong",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": false,
+              "chapter": 38,
+              "note": "同回：自吟与后人赞隆中对"
+            }
+          ],
+          "tags": [
+            "人物吟"
+          ],
+          "summary": "第38回孔明草堂口吟。人物所作，不是后人有诗。",
+          "source": "chapters/三国演义/038.md",
+          "_entry_id": "三国演义/sgy-p-c038-dameng"
+        },
+        {
+          "id": "sgy-p-c084-futong",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "彝陵吴蜀大交兵",
+          "text": "彝陵吴蜀大交兵，陆逊施谋用火焚。至死犹然骂吴狗，傅彤不愧汉将军。",
+          "chapters": [
+            84
+          ],
+          "characters": [
+            "傅彤",
+            "陆逊"
+          ],
+          "links": [
+            {
+              "target": "傅彤",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 84,
+              "note": "断后死战，口中吐血"
+            },
+            {
+              "target": "陆逊",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 84,
+              "note": "火烧连营"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第84回后人赞傅彤死节。毛评作彝陵，不改作夷陵。",
+          "source": "chapters/三国演义/084.md",
+          "_entry_id": "三国演义/sgy-p-c084-futong"
+        },
+        {
+          "id": "sgy-p-c027-wuguan",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "挂印封金",
+          "text": "挂印封金辞汉相，寻兄遥望远途还。马骑赤兔行千里，刀偃青龙出五关。忠义慨然冲宇宙，英雄从此震江山。独行斩将应无敌，今古留题翰墨间。",
+          "chapters": [
+            27
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "links": [
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 27,
+              "note": "所历关隘五处，斩将六员"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第27回后人叹过五关斩六将。过关斩将是演义层。",
+          "source": "chapters/三国演义/027.md",
+          "_entry_id": "三国演义/sgy-p-c027-wuguan"
+        },
+        {
+          "id": "sgy-p-c050-huarong",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "放开金锁走蛟龙",
+          "text": "曹瞒兵败走华容，正与关公狭路逢。只为当初恩义重，放开金锁走蛟龙。",
+          "chapters": [
+            50
+          ],
+          "characters": [
+            "关羽",
+            "曹操"
+          ],
+          "links": [
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 50,
+              "note": "义重如山，放走曹操"
+            },
+            {
+              "target": "曹操",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 50,
+              "note": "兵败势危，望以昔日之情"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第50回后人咏华容义释。史传无此节，属演义层。",
+          "source": "chapters/三国演义/050.md",
+          "_entry_id": "三国演义/sgy-p-c050-huarong"
+        },
+        {
+          "id": "sgy-p-c104-sizhuge",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "死诸葛走生仲达",
+          "text": "长星半夜落天枢，奔走还疑亮未殂。关外至今人冷笑，头颅犹问有和无！",
+          "chapters": [
+            104
+          ],
+          "characters": [
+            "诸葛亮",
+            "司马懿"
+          ],
+          "links": [
+            {
+              "target": "诸葛亮",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 104,
+              "note": "木人退兵"
+            },
+            {
+              "target": "司马懿",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 104,
+              "note": "能料其生，不能料其死"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第104回蜀中谚语之后的后人诗。死诸葛走生仲达是演义关目。",
+          "source": "chapters/三国演义/104.md",
+          "_entry_id": "三国演义/sgy-p-c104-sizhuge"
+        },
+        {
+          "id": "sgy-p-c077-guanyu",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "汉末才无敌",
+          "text": "汉末才无敌，云长独出群：神威能奋武，儒雅更知文。天日心如镜，《春秋》义薄云。昭然垂万古，不止冠三分。",
+          "chapters": [
+            77
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "links": [
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 77,
+              "note": "父子遇害，建安二十四年冬"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第77回关羽遇害，后人叹。同回庙貌诗见关羽崇拜专题，不另建 imagery。",
+          "source": "chapters/三国演义/077.md",
+          "_entry_id": "三国演义/sgy-p-c077-guanyu"
+        },
+        {
+          "id": "sgy-p-c095-kongcheng",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "瑶琴三尺胜雄师",
+          "text": "瑶琴三尺胜雄师，诸葛西城退敌时。十五万人回马处，土人指点到今疑。",
+          "chapters": [
+            95
+          ],
+          "characters": [
+            "诸葛亮",
+            "司马懿"
+          ],
+          "links": [
+            {
+              "target": "诸葛亮",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 95,
+              "note": "焚香操琴，大开城门"
+            },
+            {
+              "target": "司马懿",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 95,
+              "note": "疑有埋伏，望北山路而退"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第95回后人赞西城退敌。正文无「空城计」三字；关目属演义层。",
+          "source": "chapters/三国演义/095.md",
+          "_entry_id": "三国演义/sgy-p-c095-kongcheng"
+        },
+        {
+          "id": "sgy-p-c048-duange",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "短歌行",
+          "text": "对酒当歌，人生几何：譬如朝露，去日苦多。慨当以慷，忧思难忘；何以解忧，惟有杜康。月明星稀，乌鹊南飞；绕树三匝，无枝可依。山不厌高，水不厌深：周公吐哺，天下归心。",
+          "chapters": [
+            48
+          ],
+          "characters": [
+            "曹操"
+          ],
+          "links": [
+            {
+              "target": "曹操",
+              "target_kind": "character",
+              "predicate": "吟",
+              "inference": false,
+              "chapter": 48,
+              "note": "横槊赋诗，酒奠于江"
+            },
+            {
+              "target": "sgy-p-c048-dumu",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": false,
+              "chapter": 48,
+              "note": "同回夜宴：杜牧诗与横槊歌"
+            }
+          ],
+          "tags": [
+            "人物吟"
+          ],
+          "summary": "第48回曹操横槊所歌。人物吟，不是后人有诗。毛本字句与今传《短歌行》略异。",
+          "source": "chapters/三国演义/048.md",
+          "_entry_id": "三国演义/sgy-p-c048-duange"
+        },
+        {
+          "id": "sgy-p-c001-guan-zhang",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "英雄露颖",
+          "text": "英雄露颖在今朝，一试矛兮一试刀。初出便将威力展，三分好把姓名标。",
+          "chapters": [
+            1
+          ],
+          "characters": [
+            "关羽",
+            "张飞"
+          ],
+          "links": [
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 1,
+              "note": "刀斩程远志"
+            },
+            {
+              "target": "张飞",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 1,
+              "note": "矛刺邓茂"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第1回后人赞关、张破黄巾初试。套语预标三分，不是史评。",
+          "source": "chapters/三国演义/001.md",
+          "_entry_id": "三国演义/sgy-p-c001-guan-zhang"
+        },
+        {
+          "id": "sgy-p-c041-zhaoyun",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "血染征袍",
+          "text": "血染征袍透甲红，当阳谁敢与争锋！古来冲阵扶危主，只有常山赵子龙。",
+          "chapters": [
+            41
+          ],
+          "characters": [
+            "赵云"
+          ],
+          "links": [
+            {
+              "target": "赵云",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 41,
+              "note": "怀抱后主直透重围"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第41回后人赞赵云长坂救阿斗。怀抱后主七进七出是演义关目。",
+          "source": "chapters/三国演义/041.md",
+          "_entry_id": "三国演义/sgy-p-c041-zhaoyun"
+        },
+        {
+          "id": "sgy-p-c038-longzhong",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "豫州当日叹孤穷",
+          "text": "豫州当日叹孤穷，何幸南阳有卧龙！欲识他年分鼎处，先生笑指画图中。",
+          "chapters": [
+            38
+          ],
+          "characters": [
+            "诸葛亮",
+            "刘备"
+          ],
+          "links": [
+            {
+              "target": "诸葛亮",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 38,
+              "note": "未出茅庐已知三分"
+            },
+            {
+              "target": "刘备",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 38,
+              "note": "三顾得对"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第38回后人赞隆中对。三分蓝图是史核；挂图是演义铺陈。",
+          "source": "chapters/三国演义/038.md",
+          "_entry_id": "三国演义/sgy-p-c038-longzhong"
+        },
+        {
+          "id": "sgy-p-c050-chibi",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "赤壁楼船一扫空",
+          "text": "魏吴争斗决雌雄，赤壁楼船一扫空。烈火初张照云海，周郎曾此破曹公。",
+          "chapters": [
+            50
+          ],
+          "characters": [
+            "周瑜"
+          ],
+          "links": [
+            {
+              "target": "周瑜",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 50,
+              "note": "火须兵应"
+            },
+            {
+              "target": "sgy-p-c050-huarong",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": false,
+              "chapter": 50,
+              "note": "同回：火攻后华容义释"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第50回后人咏赤壁火攻。同回另有「东风有意便周郎」一绝，不另建页。",
+          "source": "chapters/三国演义/050.md",
+          "_entry_id": "三国演义/sgy-p-c050-chibi"
+        },
+        {
+          "id": "sgy-p-c001-liubei",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "运筹决算",
+          "text": "运筹决算有神功，二虎还须逊一龙。初出便能垂伟绩，自应分鼎在孤穷。",
+          "chapters": [
+            1
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "links": [
+            {
+              "target": "刘备",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 1,
+              "note": "三路夹攻解青州之围"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第1回后人赞玄德解青州之围。二虎逊一龙，预写桃园主从。",
+          "source": "chapters/三国演义/001.md",
+          "_entry_id": "三国演义/sgy-p-c001-liubei"
+        },
+        {
+          "id": "sgy-p-c005-huaxiong",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "酒尚温时斩华雄",
+          "text": "威镇乾坤第一功，辕门画鼓响冬冬。云长停盏施英勇，酒尚温时斩华雄。",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "links": [
+            {
+              "target": "关羽",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 5,
+              "note": "其酒尚温"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第5回后人赞关羽斩华雄。史传无此关目，属演义层。",
+          "source": "chapters/三国演义/005.md",
+          "_entry_id": "三国演义/sgy-p-c005-huaxiong"
+        },
+        {
+          "id": "sgy-p-c048-dumu",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "铜雀春深锁二乔",
+          "text": "折戟沉沙铁未消，自将磨洗认前朝。东风不与周郎便，铜雀春深锁二乔。",
+          "chapters": [
+            48
+          ],
+          "characters": [
+            "曹操",
+            "周瑜"
+          ],
+          "links": [
+            {
+              "target": "周瑜",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 48,
+              "note": "东风不与周郎便"
+            },
+            {
+              "target": "曹操",
+              "target_kind": "character",
+              "predicate": "评",
+              "inference": false,
+              "chapter": 48,
+              "note": "操言娶二乔置铜雀"
+            }
+          ],
+          "tags": [
+            "引古人"
+          ],
+          "summary": "第48回引唐人杜牧。铜雀锁二乔是杜牧设辞，不是操语史实。",
+          "source": "chapters/三国演义/048.md",
+          "_entry_id": "三国演义/sgy-p-c048-dumu"
+        },
+        {
+          "id": "sgy-p-c120-fenhe",
+          "type": "imagery",
+          "book": "三国演义",
+          "subtype": "poem",
+          "title": "鼎足三分已成梦",
+          "text": "高祖提剑入咸阳，炎炎红日升扶桑；光武龙兴成大统，金乌飞上天中央；哀哉献帝绍海宇，红轮西坠咸池傍！……纷纷世事无穷尽，天数茫茫不可逃。鼎足三分已成梦，后人凭吊空牢骚。",
+          "chapters": [
+            120
+          ],
+          "characters": [],
+          "links": [
+            {
+              "target": "sgy-p-linjiangxian",
+              "target_kind": "imagery",
+              "predicate": "互文",
+              "inference": true,
+              "chapter": 120,
+              "note": "毛本首尾：临江仙与分合古风"
+            }
+          ],
+          "tags": [
+            "后人有诗"
+          ],
+          "summary": "第120回归晋后的古风一篇，收束分合。与卷首临江仙对读，是毛本首尾。",
+          "source": "chapters/三国演义/120.md",
+          "_entry_id": "三国演义/sgy-p-c120-fenhe"
+        }
+      ]
+    },
+    "shuihu": {
+      "book": "水浒传",
+      "slug": "shuihu",
+      "count": 0,
+      "entries": []
     }
   }
 }

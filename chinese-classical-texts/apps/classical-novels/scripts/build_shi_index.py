@@ -17,11 +17,12 @@ SLUG_BY_BOOK = {
     "红楼梦": "honglou",
     "金瓶梅": "jinpingmei",
     "西游记": "xiyouji",
+    "三国演义": "sanguo",
 }
 
 
 def is_imagery_id(s: str) -> bool:
-    return s.startswith(("hl-", "jpm-", "xyj-"))
+    return s.startswith(("hl-", "jpm-", "xyj-", "sgy-p-"))
 
 
 def load_extra_links(book: str) -> dict[str, list[dict]]:

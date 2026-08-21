@@ -1,0 +1,21 @@
+---
+import { personLayer } from '../lib/sanguozhi';
+
+interface Props {
+  id: string;
+  compact?: boolean;
+}
+const { id, compact = false } = Astro.props;
+const layer = personLayer(id);
+const isZhuan = layer.layer === 'zhuan';
+---
+
+<a
+  href={layer.href}
+  class:list={['chip', compact && 'chip-mini', isZhuan ? 'chip-zhuan' : 'chip-yanyi']}
+  title={layer.title}
+>
+  <span class:list={['chip-layer-tag', isZhuan && 'chip-layer-tag-zhuan']} aria-hidden="true">
+    {isZhuan ? '志' : '演'}
+  </span>{id}
+</a>

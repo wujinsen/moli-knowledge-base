@@ -10,6 +10,8 @@ interface Props {
   placeIds?: string[];
   linkCtx?: ChipLinkContext;
   faction?: string;
+  /** 覆盖阵营副行（水浒：天魁星 · 座次 1） */
+  subline?: string;
   summary?: string;
   tags?: string[];
   outcome?: string;
@@ -25,6 +27,7 @@ const {
   placeIds = [],
   linkCtx,
   faction,
+  subline,
   summary,
   tags = [],
   outcome,
@@ -32,7 +35,7 @@ const {
   keyItems = [],
   costumes = [],
 } = Astro.props;
-const subline = faction ?? '';
+const displaySub = subline || faction || '';
 const placeIdSet = new Set(placeIds);
 const chipLinkCtx: ChipLinkContext = linkCtx ?? { placeIds: placeIdSet };
 const hasDetailFields =
@@ -46,10 +49,10 @@ const hasDetailFields =
       <div class="bestiary-card-title-row">
         <h3 class="bestiary-card-name">{name}</h3>
         <span class={`bestiary-badge ${type === 'monster' ? 'bestiary-badge--monster' : 'bestiary-badge--char'}`}>
-          {type === 'monster' ? '妖怪' : '人物'}
+          <span data-i18n={type === 'monster' ? 'entity.monster' : 'entity.character'}>{type === 'monster' ? '妖怪' : '人物'}</span>
         </span>
       </div>
-      {subline && <p class="bestiary-card-sub">{subline}</p>}
+      {displaySub && <p class="bestiary-card-sub">{displaySub}</p>}
     </header>
 
     {summary && <p class="bestiary-card-summary">{summary}</p>}
@@ -60,7 +63,7 @@ const hasDetailFields =
           {
             outcome && (
               <div class="bestiary-card-field">
-                <span class="bestiary-card-label">结局</span>
+                <span class="bestiary-card-label" data-i18n="entity.outcome">结局</span>
                 <p class="bestiary-card-value">{outcome}</p>
               </div>
             )
@@ -68,7 +71,7 @@ const hasDetailFields =
           {
             costumes.length > 0 && bookSlug && (
               <div class="bestiary-card-field">
-                <span class="bestiary-card-label">服饰</span>
+                <span class="bestiary-card-label" data-i18n="entity.costume">服饰</span>
                 <BestiaryLinkChips bookSlug={bookSlug} items={costumes} linkCtx={chipLinkCtx} />
               </div>
             )
@@ -84,7 +87,7 @@ const hasDetailFields =
           {
             likes.length > 0 && bookSlug && (
               <div class="bestiary-card-field">
-                <span class="bestiary-card-label">喜好</span>
+                <span class="bestiary-card-label" data-i18n="entity.preferences">喜好</span>
                 <BestiaryLinkChips bookSlug={bookSlug} items={likes} linkCtx={chipLinkCtx} />
               </div>
             )

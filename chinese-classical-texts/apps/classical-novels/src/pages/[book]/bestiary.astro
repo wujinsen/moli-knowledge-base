@@ -8,6 +8,7 @@ import { buildFullRosterList, loadCharacterRoster, loadCharacterScope } from '..
 import { loadCharacters } from '../../lib/loadCharacters';
 import { loadLocations } from '../../lib/loadLocations';
 import { characterHref } from '../../lib/sna';
+import { shuihuCardSubline } from '../../lib/shuihuXing';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -78,6 +79,7 @@ const rosterBreakdown =
     : `${stats.total} 已建页 · ${pendingList.length} 待补建`;
 
 function cardProps(c: (typeof entries)[number]) {
+  const zhuan = slug === 'sanguozhi';
   return {
     href: characterHref(slug, c.data.id),
     name: c.data.name,
@@ -86,12 +88,13 @@ function cardProps(c: (typeof entries)[number]) {
     placeIds,
     linkCtx: { ...chipLinkCtx, placeIds: new Set(placeIds) },
     faction: c.data.faction,
+    subline: slug === 'shuihu' ? shuihuCardSubline(c.data.tags, c.data.faction) : undefined,
     summary: c.data.summary,
-    tags: c.data.tags,
-    outcome: cardOutcome(c.data) ?? c.data.结局,
-    likes: c.data.喜好,
-    costumes: c.data.服饰,
-    keyItems: c.data.关键物品,
+    tags: zhuan ? [] : c.data.tags,
+    outcome: zhuan ? undefined : cardOutcome(c.data) ?? c.data.结局,
+    likes: zhuan ? [] : c.data.喜好,
+    costumes: zhuan ? [] : c.data.服饰,
+    keyItems: zhuan ? [] : c.data.关键物品,
   };
 }
 ---
@@ -105,7 +108,7 @@ function cardProps(c: (typeof entries)[number]) {
         {stats.withPersonality} 有性格 · {stats.withLikes} 有喜好
         <span class="mx-1">·</span>
         {stats.withBacking} 有靠山 · {stats.withOutcome} 有结局
-        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)" data-i18n="pages.socialNet">
           社会网 →
         </a>
         <a href={`/${slug}/sna`} class="ml-2 hover:underline" style="color: var(--accent)">
@@ -119,10 +122,10 @@ function cardProps(c: (typeof entries)[number]) {
         {stats.withPersonality} 有性格 · {stats.withLikes} 有喜好
         <span class="mx-1">·</span>
         {stats.withOutcome} 有结局
-        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)" data-i18n="pages.relationNet">
           关系网 →
         </a>
-        <a href={`/${slug}/i`} class="ml-2 hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/i`} class="ml-2 hover:underline" style="color: var(--accent)" data-i18n="pages.itemsLink">
           名物 →
         </a>
       </p>
@@ -135,11 +138,33 @@ function cardProps(c: (typeof entries)[number]) {
         {stats.withPersonality} 有性格 · {stats.withLikes} 有喜好
         <span class="mx-1">·</span>
         {stats.withOutcome} 有结局
-        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)" data-i18n="pages.relationNet">
           关系网 →
         </a>
-        <a href={`/${slug}/nan`} class="ml-2 hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/nan`} class="ml-2 hover:underline" style="color: var(--accent)" data-i18n="pages.tribulationsLink">
           八十一难 →
+        </a>
+      </p>
+    ) : slug === 'sanguozhi' ? (
+      <p slot="module-extra" class="text-muted mt-2 text-sm">
+        {stats.groupCount} 书 · {stats.total} 人本传
+        <span class="mx-1">·</span>
+        卡片进纪传，不另建人物页
+        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
+          关系图谱 →
+        </a>
+      </p>
+    ) : slug === 'shuihu' ? (
+      <p slot="module-extra" class="text-muted mt-2 text-sm">
+        {stats.groupCount} 组 · {stats.total} 人 · 星宿座次 / 职司可筛
+        <a href={`/${slug}/xing`} class="ml-2 hover:underline" style="color: var(--accent)">
+          石碣 · 职司 →
+        </a>
+        <a href={`/${slug}/chain`} class="ml-2 hover:underline" style="color: var(--accent)">
+          逼上梁山链 →
+        </a>
+        <a href={`/${slug}/graph`} class="ml-2 hover:underline" style="color: var(--accent)">
+          关系网 →
         </a>
       </p>
     ) : (
@@ -153,8 +178,8 @@ function cardProps(c: (typeof entries)[number]) {
   {
     entries.length === 0 && (
       <div class="surface mb-8 p-8 text-center text-sm text-muted">
-        <p class="mb-2">暂无人物图鉴数据。</p>
-        <p>
+        <p class="mb-2" data-i18n="pages.bestiaryEmpty">暂无人物图鉴数据。</p>
+        <p data-i18n="pages.bestiaryEmptyHint">
           若 dev 下 content store 为空，请运行
           <code class="mx-1 rounded px-2 py-0.5" style="background: var(--base)">
             python scripts/build_content_snapshots.py --write
@@ -166,11 +191,13 @@ function cardProps(c: (typeof entries)[number]) {
   }
   <details class="bestiary-roster surface mb-8" open>
     <summary class="bestiary-roster-summary">
-      <span class="bestiary-roster-title">全部人物名录</span>
+      <span class="bestiary-roster-title" data-i18n="pages.rosterTitle">全部人物名录</span>
       <span class="bestiary-roster-count">
-        全书提及 {totalMentioned} 位（{rosterBreakdown}）
+        <span data-i18n="pages.rosterMentioned">全书提及</span> {totalMentioned} <span data-i18n="pages.rosterUnit">位</span>（{rosterBreakdown}）
       </span>
-      <span class="bestiary-roster-hint">已建页可点击追溯 · 灰色为待补建</span>
+      <span class="bestiary-roster-hint" data-i18n="pages.rosterHint">
+        {slug === 'sanguozhi' ? '点名进陈寿本传 · 不另建人物页' : '已建页可点击追溯 · 灰色为待补建'}
+      </span>
     </summary>
     {
       characterScope && (
@@ -236,7 +263,7 @@ function cardProps(c: (typeof entries)[number]) {
             }
           >
             {item.name}
-            <span class="chip-pending-tag">待补建</span>
+            <span class="chip-pending-tag" data-i18n="pages.rosterPending">待补建</span>
           </span>
         )
       )}
@@ -257,7 +284,7 @@ function cardProps(c: (typeof entries)[number]) {
   <div class="bestiary-switcher mb-6">
     {groupings.length > 1 && (
       <div class="bestiary-tabs" role="tablist" aria-label="分组依据">
-        <span class="bestiary-tabs-label">分组依据</span>
+        <span class="bestiary-tabs-label" data-i18n="pages.groupingLabel">分组依据</span>
         {groupings.map((g, i) => (
           <button
             type="button"
@@ -273,12 +300,12 @@ function cardProps(c: (typeof entries)[number]) {
       </div>
     )}
     <div class="bestiary-controls-btns">
-      <button type="button" class="bestiary-control-btn" data-bestiary-expand="all">全部展开</button>
-      <button type="button" class="bestiary-control-btn" data-bestiary-expand="none">全部折叠</button>
+      <button type="button" class="bestiary-control-btn" data-bestiary-expand="all" data-i18n="pages.expandAll">全部展开</button>
+      <button type="button" class="bestiary-control-btn" data-bestiary-expand="none" data-i18n="pages.collapseAll">全部折叠</button>
     </div>
   </div>
 
-  <p class="bestiary-fold-hint mb-4 hidden text-sm text-muted" data-bestiary-fold-hint hidden>
+  <p class="bestiary-fold-hint mb-4 hidden text-sm text-muted" data-bestiary-fold-hint hidden data-i18n="pages.foldHint">
     分组已折叠 — 点击「全部展开」查看人物卡片
   </p>
 

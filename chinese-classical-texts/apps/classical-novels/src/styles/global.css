@@ -60,6 +60,48 @@
   --line: #d6d6c7;
 }
 
+/* 三国演义 · 玄甲 + 朱旗 + 铜金 */
+[data-book="sanguo"] {
+  --paper: #efe6d4;
+  --paper-2: #f7f0e2;
+  --ink: #1c1712;
+  --ink-soft: #6a5846;
+  --primary: #8e2a2a;
+  --primary-soft: #c45c45;
+  --accent: #2f4d6a;
+  --gold: #c49a3c;
+  --seal: #9a2a2a;
+  --line: #e2d3b8;
+}
+
+/* 水浒传 · 芦荡褐绿 + 湖青（江湖，不与金瓶市井墨绿撞车） */
+[data-book="shuihu"] {
+  --paper: #efe8d0;
+  --paper-2: #f7f1de;
+  --ink: #1e1c14;
+  --ink-soft: #5c5646;
+  --primary: #4a5c2e;
+  --primary-soft: #7a8a4a;
+  --accent: #6b4423;
+  --gold: #c4a05a;
+  --seal: #8b3a2a;
+  --line: #e0d4b4;
+}
+
+/* 三国志 · 简牍灰青 + 铜金（史书，不与演义朱旗撞车） */
+[data-book="sanguozhi"] {
+  --paper: #ebe6dc;
+  --paper-2: #f4efe6;
+  --ink: #1a1a18;
+  --ink-soft: #5a564c;
+  --primary: #2c4a5a;
+  --primary-soft: #4a6e80;
+  --accent: #8a5a28;
+  --gold: #a88848;
+  --seal: #6b3a32;
+  --line: #d4cbb8;
+}
+
 /* 全站正文字号（非阅读器页） */
 :root {
   --type-xs: 0.875rem;
@@ -174,6 +216,16 @@ html:has(.reader-shell[data-reader-theme="dark"]) {
     color: var(--primary);
     background: #fdf7ec;
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.18);
+  }
+
+  .locale-body[hidden] {
+    display: none !important;
+  }
+  .locale-fallback-note[hidden] {
+    display: none !important;
+  }
+  [data-locale-text].locale-fallback {
+    font-style: italic;
   }
 
   /* 顶栏模块卡片（与书目页 module-card 同语汇，紧凑横滑） */
@@ -543,6 +595,78 @@ html:has(.reader-shell[data-reader-theme="dark"]) {
     padding: 0.18rem 0.58rem;
     font-weight: var(--type-label-weight);
     line-height: 1.35;
+  }
+  .chip-layer-tag {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 1.1em;
+    margin-right: 0.28em;
+    padding: 0 0.15em;
+    border-radius: 0.2em;
+    font-size: 0.85em;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0;
+    background: color-mix(in srgb, var(--accent) 22%, var(--paper-2));
+    color: var(--accent);
+  }
+  .chip-layer-tag-zhuan {
+    background: color-mix(in srgb, var(--primary) 18%, var(--paper-2));
+    color: var(--primary);
+  }
+  .chip-yanyi {
+    color: var(--ink);
+    border-color: color-mix(in srgb, var(--accent) 28%, transparent);
+    background: color-mix(in srgb, var(--accent) 8%, var(--paper-2));
+  }
+  .chip-zhuan {
+    color: var(--ink);
+    border-color: color-mix(in srgb, var(--primary) 28%, transparent);
+    background: color-mix(in srgb, var(--primary) 8%, var(--paper-2));
+  }
+
+  .sanguo-layer-switch {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-top: 0.85rem;
+  }
+  .sanguo-layer-item {
+    display: inline-flex;
+    align-items: center;
+    border-radius: 999px;
+    padding: 0.28rem 0.8rem;
+    font-size: var(--type-sm);
+    font-weight: var(--type-label-weight);
+    line-height: 1.4;
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    background: var(--paper-2);
+    color: var(--ink);
+  }
+  a.sanguo-layer-item:hover {
+    border-color: color-mix(in srgb, var(--primary) 40%, transparent);
+  }
+  .sanguo-layer-item.is-active {
+    border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+    background: color-mix(in srgb, var(--accent) 12%, var(--paper-2));
+  }
+  .sanguo-layer-item.is-muted {
+    color: var(--ink-soft);
+  }
+  .sanguo-layer-hint,
+  .sanguo-layer-from {
+    margin-top: 0.55rem;
+    font-size: var(--type-sm);
+    line-height: 1.65;
+    color: var(--ink-soft);
+  }
+  .sanguo-layer-from {
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 10%, var(--paper-2));
+    border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line));
+    border-radius: 8px;
+    padding: 0.55rem 0.8rem;
   }
 
   /* 图鉴人物卡 */
@@ -2540,6 +2664,47 @@ a.linked-item-chip:hover {
   background: color-mix(in srgb, #8fb89a 18%, transparent);
 }
 
+/* 三国志裴注（挂 /sanguo/zhuan，不进演义阅读器） */
+.annal-body .annal-p {
+  margin: 0 0 1.15em;
+  text-indent: 2em;
+}
+.reader-shell .pei-note,
+.reader-shell .annal-gloss {
+  display: inline;
+  font-size: calc(1em * var(--reader-annotation-scale));
+  font-weight: var(--type-body-weight);
+  color: color-mix(in srgb, var(--reader-accent) 72%, var(--reader-ink));
+  background: color-mix(in srgb, var(--reader-accent) 12%, transparent);
+  border-radius: 3px;
+  padding: 0.08em 0.28em;
+  margin: 0 0.06em;
+  line-height: 1.7;
+}
+.reader-shell .pei-fold,
+.reader-shell .siku-fold {
+  display: inline;
+  margin: 0 0.12em;
+}
+.reader-shell .pei-fold > summary,
+.reader-shell .siku-fold > summary {
+  display: inline;
+  cursor: pointer;
+  list-style: none;
+  font-size: calc(0.85em * var(--reader-annotation-scale));
+  color: color-mix(in srgb, var(--reader-accent) 80%, var(--reader-ink));
+  border-bottom: 1px dashed color-mix(in srgb, var(--reader-accent) 45%, transparent);
+}
+.reader-shell .pei-fold > summary::-webkit-details-marker,
+.reader-shell .siku-fold > summary::-webkit-details-marker {
+  display: none;
+}
+.reader-shell[data-pei='hidden'] .pei-fold,
+.reader-shell[data-pei='hidden'] .pei-note,
+.reader-shell[data-pei='hidden'] .siku-fold {
+  display: none;
+}
+
 /* 外层版本切换（目录 / 阅读入口） */
 .edition-tabs {
   border-color: var(--line) !important;
@@ -2909,6 +3074,39 @@ mark.compare-highlight--active {
 .route-leaflet-label::before {
   display: none;
 }
+
+.campaign-map .leaflet-tile-pane {
+  filter: sepia(0.22) saturate(0.72) contrast(1.06) brightness(0.96);
+}
+.campaign-label {
+  background: rgba(12, 10, 8, 0.78);
+  border: none;
+  border-radius: 3px;
+  color: #f4e6c4;
+  font-size: 11px;
+  padding: 0 5px;
+  box-shadow: none;
+  white-space: nowrap;
+}
+.campaign-label::before {
+  display: none;
+}
+.campaign-event-icon {
+  background: transparent;
+  border: none;
+}
+.campaign-event-icon span {
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  color: #0f172a;
+  font-size: 11px;
+  font-weight: 700;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+}
+
 .leaflet-container {
   /* !important 压过 leaflet.css 默认 #ddd 灰底，防缩放/平移到边界外露出浅灰接缝 */
   background: #0b1120 !important;
@@ -3318,6 +3516,21 @@ mark.compare-highlight--active {
   font-size: var(--type-xs);
   font-weight: var(--type-label-weight);
   color: color-mix(in srgb, var(--ink) 65%, var(--ink-soft));
+}
+
+.shuihu-xing-split {
+  display: grid;
+  gap: 1.5rem;
+}
+@media (min-width: 900px) {
+  .shuihu-xing-split {
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+.shuihu-xing .chip[aria-pressed="true"] {
+  border-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  background: color-mix(in srgb, var(--accent) 12%, var(--paper-2));
 }
 
 /* 物质模块导航 */

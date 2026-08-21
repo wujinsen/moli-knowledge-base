@@ -1,42 +1,59 @@
 ---
 /** 阅读页：浅色/深色 + 滚动/双栏 + 字号 + 行距 + 分段 */
+interface Props {
+  hideSegments?: boolean;
+}
+const { hideSegments = false } = Astro.props;
 ---
 
-<div class="reader-toolbar surface" data-pagefind-ignore role="toolbar" aria-label="阅读设置">
-  <div class="reader-toolbar-group" role="group" aria-label="配色">
-    <span class="reader-toolbar-label">配色</span>
-    <button type="button" class="reader-toggle" data-reader-theme="light" aria-pressed="true" title="白底阅读">浅色</button>
-    <button type="button" class="reader-toggle" data-reader-theme="dark" aria-pressed="false" title="暗色阅读">深色</button>
+<div
+  class="reader-toolbar surface"
+  data-pagefind-ignore
+  role="toolbar"
+  data-i18n-aria="reader.toolbarAria"
+  aria-label="阅读设置"
+  data-hide-segments={hideSegments ? '1' : undefined}
+>
+  <div class="reader-toolbar-group" role="group" data-i18n-aria="reader.themeGroup" aria-label="配色">
+    <span class="reader-toolbar-label" data-i18n="reader.themeGroup">配色</span>
+    <button type="button" class="reader-toggle" data-reader-theme="light" aria-pressed="true" title="白底阅读" data-i18n="reader.themeLight">浅色</button>
+    <button type="button" class="reader-toggle" data-reader-theme="dark" aria-pressed="false" title="暗色阅读" data-i18n="reader.themeDark">深色</button>
   </div>
   <span class="reader-toolbar-divider" aria-hidden="true"></span>
-  <div class="reader-toolbar-group" role="group" aria-label="版式">
-    <span class="reader-toolbar-label">版式</span>
-    <button type="button" class="reader-toggle" data-reader-layout="scroll" aria-pressed="true">滚动</button>
-    <button type="button" class="reader-toggle" data-reader-layout="columns" aria-pressed="false">双栏</button>
+  <div class="reader-toolbar-group" role="group" data-i18n-aria="reader.layoutGroup" aria-label="版式">
+    <span class="reader-toolbar-label" data-i18n="reader.layoutGroup">版式</span>
+    <button type="button" class="reader-toggle" data-reader-layout="scroll" aria-pressed="true" data-i18n="reader.layoutScroll">滚动</button>
+    <button type="button" class="reader-toggle" data-reader-layout="columns" aria-pressed="false" data-i18n="reader.layoutColumns">双栏</button>
   </div>
   <span class="reader-toolbar-divider" aria-hidden="true"></span>
-  <div class="reader-toolbar-group" role="group" aria-label="字号">
-    <span class="reader-toolbar-label">字号</span>
-    <button type="button" class="reader-toggle" data-reader-font="sm" aria-pressed="false" title="较小">小</button>
-    <button type="button" class="reader-toggle" data-reader-font="md" aria-pressed="true" title="默认">标准</button>
-    <button type="button" class="reader-toggle" data-reader-font="lg" aria-pressed="false" title="较大">大</button>
-    <button type="button" class="reader-toggle" data-reader-font="xl" aria-pressed="false" title="特大">特大</button>
+  <div class="reader-toolbar-group" role="group" data-i18n-aria="reader.fontGroup" aria-label="字号">
+    <span class="reader-toolbar-label" data-i18n="reader.fontGroup">字号</span>
+    <button type="button" class="reader-toggle" data-reader-font="sm" aria-pressed="false" data-i18n="reader.fontSm">小</button>
+    <button type="button" class="reader-toggle" data-reader-font="md" aria-pressed="true" data-i18n="reader.fontMd">标准</button>
+    <button type="button" class="reader-toggle" data-reader-font="lg" aria-pressed="false" data-i18n="reader.fontLg">大</button>
+    <button type="button" class="reader-toggle" data-reader-font="xl" aria-pressed="false" data-i18n="reader.fontXl">特大</button>
   </div>
   <span class="reader-toolbar-divider" aria-hidden="true"></span>
-  <div class="reader-toolbar-group" role="group" aria-label="行距">
-    <span class="reader-toolbar-label">行距</span>
-    <button type="button" class="reader-toggle" data-reader-leading="compact" aria-pressed="false" title="行距较紧">紧凑</button>
-    <button type="button" class="reader-toggle" data-reader-leading="normal" aria-pressed="false" title="适中">标准</button>
-    <button type="button" class="reader-toggle" data-reader-leading="relaxed" aria-pressed="true" title="默认，适合长段阅读">疏朗</button>
-    <button type="button" class="reader-toggle" data-reader-leading="loose" aria-pressed="false" title="行距最宽">很疏</button>
+  <div class="reader-toolbar-group" role="group" data-i18n-aria="reader.leadingGroup" aria-label="行距">
+    <span class="reader-toolbar-label" data-i18n="reader.leadingGroup">行距</span>
+    <button type="button" class="reader-toggle" data-reader-leading="compact" aria-pressed="false" data-i18n="reader.leadingCompact">紧凑</button>
+    <button type="button" class="reader-toggle" data-reader-leading="normal" aria-pressed="false" data-i18n="reader.leadingNormal">标准</button>
+    <button type="button" class="reader-toggle" data-reader-leading="relaxed" aria-pressed="true" data-i18n="reader.leadingRelaxed">疏朗</button>
+    <button type="button" class="reader-toggle" data-reader-leading="loose" aria-pressed="false" data-i18n="reader.leadingLoose">很疏</button>
   </div>
-  <span class="reader-toolbar-divider" aria-hidden="true"></span>
-  <div class="reader-toolbar-group" role="group" aria-label="分段">
-    <span class="reader-toolbar-label">分段</span>
-    <button type="button" class="reader-toggle" data-reader-segments="off" aria-pressed="false" title="整段连续阅读">连续</button>
-    <button type="button" class="reader-toggle" data-reader-segments="para" aria-pressed="true" title="按章回体例拆段（话说、却说等）">段落</button>
-    <button type="button" class="reader-toggle" data-reader-segments="clause" aria-pressed="false" title="按句号逐句分行">句读</button>
-  </div>
+  {
+    !hideSegments && (
+      <>
+        <span class="reader-toolbar-divider" aria-hidden="true"></span>
+        <div class="reader-toolbar-group" role="group" data-i18n-aria="reader.segmentGroup" aria-label="分段">
+          <span class="reader-toolbar-label" data-i18n="reader.segmentGroup">分段</span>
+          <button type="button" class="reader-toggle" data-reader-segments="off" aria-pressed="false" data-i18n="reader.segmentOff">连续</button>
+          <button type="button" class="reader-toggle" data-reader-segments="para" aria-pressed="true" data-i18n="reader.segmentPara">段落</button>
+          <button type="button" class="reader-toggle" data-reader-segments="clause" aria-pressed="false" data-i18n="reader.segmentClause">句读</button>
+        </div>
+      </>
+    )
+  }
 </div>
 
 <script>
@@ -143,7 +160,7 @@
     const next = normalizeSegmentMode(mode);
     const s = shell();
     const body = chapterBody();
-    if (!body) return;
+    if (!body || body.classList.contains('annal-body')) return;
 
     if (s) {
       s.dataset.readerSegments = next;
@@ -307,6 +324,7 @@
       localStorage.setItem(STORAGE_SEGMENTS, segments);
     } catch (_) {}
     syncButtons();
-    applySegmentMode(s.dataset.readerSegments ?? 'para');
+    const hideSeg = document.querySelector('.reader-toolbar')?.hasAttribute('data-hide-segments');
+    if (!hideSeg) applySegmentMode(s.dataset.readerSegments ?? 'para');
   })();
 </script>

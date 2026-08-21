@@ -1,5 +1,7 @@
 # moli-knowledge-base
 
+> **Languages / 语言** · **简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 **多领域 LLM Wiki 工作区** — 以结构化知识库 + 静态站点，把古典名著做成可检索、可溯源、可演化的数字文献。
 
 **在线演示**：[https://chinese-classical-texts.wu-jinsen.com/](https://chinese-classical-texts.wu-jinsen.com/)
@@ -152,10 +154,13 @@ moli-knowledge-base/
 ├── README.md                          # 本文件
 ├── README_PIC/                        # README 界面截图
 ├── LICENSE                            # MIT
-├── docs/                              # 工作区级规划文档
+├── docs/                              # 工作区级规划文档（en/ ja/ 中文）
+│   ├── 2026智能知识库演进路线.md
+│   ├── en/2026-knowledge-base-roadmap.md
+│   └── ja/2026-knowledge-base-roadmap.md
 └── chinese-classical-texts/           # 中国古籍领域（当前唯一落地领域）
     ├── raw/                           # 只读真相源（版本 txt、影印、扫描图）
-    ├── docs/                          # 域内架构、红学/金学/西游学研究文档
+    ├── docs/                          # 域内架构、红学/金学/西游学研究文档（en/ ja/ 中文）
     └── apps/
         ├── classical-novels/          # ★ 章回小说 Astro 站点 + wiki 数据
         │   ├── src/content/           # 人物、回目、名物、主题页（Markdown + YAML）
@@ -174,7 +179,11 @@ moli-knowledge-base/
 | 文档 | 说明 |
 |------|------|
 | [`chinese-classical-texts/docs/功能总览.md`](chinese-classical-texts/docs/功能总览.md) | **推荐首读**：已落地功能与数据规模 |
+| [`chinese-classical-texts/docs/en/feature-overview.md`](chinese-classical-texts/docs/en/feature-overview.md) | Feature overview (English) |
+| [`chinese-classical-texts/docs/ja/feature-overview.md`](chinese-classical-texts/docs/ja/feature-overview.md) | 機能総覧（日本語） |
 | [`docs/2026智能知识库演进路线.md`](docs/2026智能知识库演进路线.md) | 2026 五能力与 S0~S5 演进 |
+| [`docs/en/2026-knowledge-base-roadmap.md`](docs/en/2026-knowledge-base-roadmap.md) | 2026 roadmap (English) |
+| [`docs/ja/2026-knowledge-base-roadmap.md`](docs/ja/2026-knowledge-base-roadmap.md) | 2026 ロードマップ（日本語） |
 | [`chinese-classical-texts/apps/classical-novels/AGENTS.md`](chinese-classical-texts/apps/classical-novels/AGENTS.md) | 知识库维护「宪法」 |
 | [`chinese-classical-texts/apps/classical-novels/README.md`](chinese-classical-texts/apps/classical-novels/README.md) | App 架构与脚本说明 |
 | [`chinese-classical-texts/README.md`](chinese-classical-texts/README.md) | 古籍域 raw / wiki / apps 分层 |

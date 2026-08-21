@@ -1,0 +1,41 @@
+{
+  "book": "三国演义",
+  "chains": [
+    {
+      "id": "linjiangxian-fenhe",
+      "name": "临江仙→分合古风",
+      "summary": "毛本以杨慎词开篇、分合古风收束；嘉靖无临江仙",
+      "path": ["sgy-p-linjiangxian", "sgy-p-c120-fenhe"]
+    },
+    {
+      "id": "duange-caocao",
+      "name": "短歌行→曹操",
+      "summary": "第48回横槊所歌，人物吟，不是后人有诗",
+      "path": ["sgy-p-c048-duange", "曹操"]
+    },
+    {
+      "id": "huaxiong-guanyu",
+      "name": "斩华雄→关羽",
+      "summary": "酒尚温时斩华雄，演义关目",
+      "path": ["sgy-p-c005-huaxiong", "关羽"]
+    },
+    {
+      "id": "huarong-yi",
+      "name": "华容义释",
+      "summary": "后人诗：恩义重，放开金锁走蛟龙",
+      "path": ["曹操", "sgy-p-c050-huarong", "关羽"]
+    },
+    {
+      "id": "chushi-zhuge",
+      "name": "出师表诗→诸葛亮",
+      "summary": "第104回毛本引杜工部、白乐天、元微之",
+      "path": ["sgy-p-c104-tangshi", "诸葛亮"]
+    },
+    {
+      "id": "kongcheng-qin",
+      "name": "空城抚琴",
+      "summary": "瑶琴三尺胜雄师；正文无空城计三字",
+      "path": ["sgy-p-c095-kongcheng", "诸葛亮"]
+    }
+  ]
+}

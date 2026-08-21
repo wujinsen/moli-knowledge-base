@@ -9,7 +9,7 @@
 | `id` | ✅ | 规范名 |
 | `type` | ✅ | `festival` \| `wedding` \| `funeral` \| `ritual` \| `institution` \| `currency` |
 | `name` | ✅ | 显示名 |
-| `book` | ✅ | 红楼梦 |
+| `book` | ✅ | 红楼梦 / 金瓶梅 / 三国演义（三国用 `institution` 写职官，不启用民俗顶栏） |
 | `participants` | | 参与者 id 数组 |
 | `procedure` | | 礼仪程序数组 |
 | `location` | | 地点 id |

@@ -1,7 +1,8 @@
 import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
+import { localeTextSchema } from './lib/i18n/schema';
 
-export const BOOKS = ['红楼梦', '金瓶梅', '西游记'] as const;
+export const BOOKS = ['红楼梦', '金瓶梅', '西游记', '三国演义', '三国志', '水浒传'] as const;
 
 export const RELATION_TYPES = [
   // 亲属
@@ -35,7 +36,9 @@ const characterArc = z.object({
   chapter: z.number().optional(),
   stage: z.enum(ARC_STAGES).optional(),
   title: z.string(),
+  title_i18n: localeTextSchema,
   note: z.string().optional(),
+  note_i18n: localeTextSchema,
   fortune: z.number().min(-100).max(100).optional(),
   event: z.string().optional(),
 });
@@ -79,6 +82,8 @@ const characters = defineCollection({
     // 由 /consolidate 重算，勿手填
     weight: z.number().min(0).max(100).optional(),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -97,6 +102,8 @@ const chapters = defineCollection({
     locations: z.array(z.string()).default([]),
     items: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    title_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -108,9 +115,10 @@ const books = defineCollection({
     author: z.string(),
     chapter_count: z.number(),
     features: z.array(
-      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga'])
+      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga', 'campaign', 'stratagem', 'xing'])
     ),
     summary: z.string().optional(),
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -122,6 +130,8 @@ const LOCATION_CATEGORIES = [
   '街巷', '府治', '县治', '关津', '津渡', '河岸', '庄园', '园林', '宅', '寺',
   // 西游记 · 取经地理
   '国度', '山岭', '洞府', '水域', '天界', '地府', '仙山', '城关', '寺观',
+  // 三国演义 · 州郡战役地理
+  '都城', '郡城', '关隘', '战场', '州郡',
   '其他',
 ] as const;
 
@@ -159,6 +169,8 @@ const locations = defineCollection({
     appear_in: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
     map_zone: z.enum(['府内', '市井', '寺观', '城外']).optional(),
     garden_zone: z.enum(GARDEN_ZONES).optional(),
     manor_zone: z.enum(MANOR_ZONES).optional(),
@@ -171,6 +183,46 @@ const locations = defineCollection({
     /** 真实经纬度（取经路线方位投影用） */
     geo: z.object({ lat: z.number(), lng: z.number() }).optional(),
     route_order: z.number().optional(),
+    // 三国演义 · 战役地图
+    faction: z.string().optional(),
+    wall_km: z.number().optional(),
+    /** 势力消长：拖时间轴时按 chapter 取最后一条 faction */
+    control: z
+      .array(
+        z.object({
+          chapter: z.number(),
+          faction: z.string(),
+          note: z.string().optional(),
+        }),
+      )
+      .default([]),
+    /** 三国 · 小说 / 沈校 / 今地三栏（不改正文、不改 geo） */
+    layers: z
+      .object({
+        novel: z.string().optional(),
+        shen: z.string().optional(),
+        today: z.string().optional(),
+      })
+      .optional(),
+    geo_errors: z
+      .array(
+        z.object({
+          kind: z.enum([
+            '政区概念错误',
+            '大小地名混淆',
+            '误用后代地名',
+            '古今地名混用',
+            '方位错乱',
+            '地名误植',
+            '地名混位',
+            '地名文字错讹',
+          ]),
+          summary: z.string(),
+          chapter: z.number().optional(),
+          source: z.string().optional(),
+        }),
+      )
+      .default([]),
   }),
 });
 
@@ -208,6 +260,8 @@ const medicines = defineCollection({
     appear_in: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
     diet_axes: dietAxesSchema.optional(),
   }),
 });
@@ -233,6 +287,8 @@ const dishes = defineCollection({
     appear_in: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -253,6 +309,8 @@ const costumes = defineCollection({
     description: z.string().optional(),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -282,6 +340,8 @@ const artifacts = defineCollection({
     appear_in: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -301,6 +361,8 @@ const customs = defineCollection({
     appear_in: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -354,11 +416,17 @@ const imagery = defineCollection({
     links: z.array(imageryLink).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    title_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
     source: z.string().optional(),
   }),
 });
 
-const EVENT_SUBTYPES = ['tribulation', 'plot', 'financial', 'milestone'] as const;
+const EVENT_SUBTYPES = ['tribulation', 'plot', 'financial', 'milestone', 'stratagem'] as const;
+
+const STRATAGEM_OUTCOMES = ['成', '败', '混'] as const;
+const STRATAGEM_LAYERS = ['史', '演', '史核演饰'] as const;
+const STRATAGEM_MORALS = ['义', '术', '混'] as const;
 
 const FINANCIAL_KINDS = ['药铺', '放债', '贿赂', '遗产', '经营', '买卖'] as const;
 
@@ -385,6 +453,13 @@ const events = defineCollection({
     financial_kind: z.enum(FINANCIAL_KINDS).optional(),
     amount_liang: z.number().optional(),
     transaction_refs: z.array(z.string()).default([]),
+    // 三国演义 · 智计谱（献计者可无人物页；成败 / 史演 / 道术分层）
+    planner: z.string().optional(),
+    stratagem_kind: z.string().optional(),
+    outcome: z.enum(STRATAGEM_OUTCOMES).optional(),
+    layer: z.enum(STRATAGEM_LAYERS).optional(),
+    moral: z.enum(STRATAGEM_MORALS).optional(),
+    related_event: z.string().optional(),
     title: z.string(),
     aliases: z.array(z.string()).default([]),
     chapters: z.array(z.number()).default([]),
@@ -402,6 +477,8 @@ const events = defineCollection({
     contradicts: z.array(z.string()).default([]),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    title_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
     source: z.string().optional(),
   }),
 });
@@ -436,6 +513,7 @@ const transactions = defineCollection({
     edition: z.string().optional(),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    summary_i18n: localeTextSchema,
   }),
 });
 
@@ -505,8 +583,28 @@ const topics = defineCollection({
     created: z.coerce.date().optional(),
     tags: z.array(z.string()).default([]),
     summary: z.string().optional(),
+    title_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
     hypotheses: z.array(hypothesis).default([]),
     readings: z.array(reading).default([]),
+  }),
+});
+
+const annals = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/annals' }),
+  schema: z.object({
+    type: z.literal('annal'),
+    work: z.literal('三国志'),
+    host: z.enum(BOOKS),
+    id: z.string(),
+    kind: z.enum(['juan', 'memorial']),
+    juan: z.number(),
+    part: z.enum(['魏书', '蜀书', '吴书', '裴注']),
+    title: z.string(),
+    edition: z.string().optional(),
+    source: z.string().optional(),
+    characters: z.array(z.string()).default([]),
+    summary: z.string().optional(),
   }),
 });
 
@@ -525,4 +623,5 @@ export const collections = {
   events,
   variants: textVariants,
   imagery,
+  annals,
 };

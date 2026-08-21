@@ -43,10 +43,11 @@ const SLUG_BY_BOOK: Record<string, string> = {
   红楼梦: 'honglou',
   金瓶梅: 'jinpingmei',
   西游记: 'xiyouji',
+  三国演义: 'sanguo',
 };
 
 function isImageryId(id: string): boolean {
-  return id.startsWith('hl-') || id.startsWith('jpm-') || id.startsWith('xyj-');
+  return id.startsWith('hl-') || id.startsWith('jpm-') || id.startsWith('xyj-') || id.startsWith('sgy-p-');
 }
 
 function slugForBook(book: string): string | undefined {

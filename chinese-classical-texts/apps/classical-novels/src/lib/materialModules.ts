@@ -64,6 +64,11 @@ const MODULES: MaterialModuleDef[] = [
   },
 ];
 
+const ARTIFACT_COPY: Record<string, { title: string; desc: string; glyph: string }> = {
+  xiyouji: { title: '法宝谱系', desc: '制造 · 持有 · 克制关系', glyph: '宝' },
+  sanguo: { title: '兵器名物', desc: '刀枪马玺 · 檄表诏 · 演义层', glyph: '器' },
+};
+
 const JPM_EXTRA_TOPICS = ['西门府建筑名录', '版本对勘样本', '世情与贵族衰败对比'];
 
 /** 各书纵切主题：存在 topics/<书>/ 下的 slug；未列书目则用 MODULES 默认（红楼） */
@@ -76,6 +81,9 @@ const BOOK_MODULE_TOPICS: Partial<
     costume: [],
     custom: ['帮闲圈分析', '世情四横切面与社会推演'],
   },
+  sanguo: {
+    artifacts: ['兵器名物总览', '檄表诏', '职官'],
+  },
 };
 
 export function hasMaterialFeature(features: string[], key: MaterialModuleKey): boolean {
@@ -85,8 +93,11 @@ export function hasMaterialFeature(features: string[], key: MaterialModuleKey): 
 }
 
 export function materialModulesForBook(bookSlug: string, features: string[]): MaterialModuleDef[] {
-  if (bookSlug === 'xiyouji') {
-    return MODULES.filter((m) => m.key === 'artifacts' && hasMaterialFeature(features, 'artifacts'));
+  if (bookSlug === 'xiyouji' || bookSlug === 'sanguo') {
+    return MODULES.filter((m) => m.key === 'artifacts' && hasMaterialFeature(features, 'artifacts')).map((m) => {
+      const copy = ARTIFACT_COPY[bookSlug];
+      return copy ? { ...m, ...copy } : m;
+    });
   }
   return MODULES.filter((m) => m.key !== 'artifacts' && hasMaterialFeature(features, m.key));
 }
@@ -128,13 +139,14 @@ export function materialInferenceLabel(key: MaterialModuleKey): string | null {
 
 /** 详情页返回对应分类模块 */
 export function catalogHrefForKind(bookSlug: string, kind: ItemKind): string {
+  if (bookSlug === 'sanguo' && kind === 'custom') return `/${bookSlug}/artifacts`;
   const mod = MODULES.find((m) => m.kind === kind);
   if (!mod) return materialHubHref(bookSlug);
   return materialModuleHref(bookSlug, mod.key);
 }
 
-export function catalogLabelForKind(kind: ItemKind): string {
-  return kindLabel(kind);
+export function catalogLabelForKind(kind: ItemKind, bookSlug?: string): string {
+  return kindLabel(kind, bookSlug);
 }
 
 function effectiveTopicSlugs(bookSlug: string, key: MaterialModuleKey): string[] {
@@ -147,7 +159,8 @@ export function topicHubForModule(bookSlug: string, key: MaterialModuleKey): { t
   return effectiveTopicSlugs(bookSlug, key).map((slug) => ({ slug, title: slug }));
 }
 
-export function materialModuleTitle(key: MaterialModuleKey): string {
+export function materialModuleTitle(key: MaterialModuleKey, bookSlug?: string): string {
+  if (key === 'artifacts' && bookSlug && ARTIFACT_COPY[bookSlug]) return ARTIFACT_COPY[bookSlug].title;
   return MODULES.find((m) => m.key === key)?.title ?? key;
 }
 
@@ -183,7 +196,7 @@ export function materialCrumbs(
   },
 ): MaterialCrumb[] {
   const hubLabel = opts.hubLabel ?? '名物百科';
-  const title = materialModuleTitle(key);
+  const title = materialModuleTitle(key, bookSlug);
   const parent: MaterialCrumb =
     title === hubLabel && opts.bookName
       ? { href: `/${bookSlug}`, label: opts.bookName }
@@ -205,6 +218,12 @@ export function materialCrumbs(
 export function hubExtraTopics(bookSlug: string): { title: string; slug: string }[] {
   if (bookSlug === 'jinpingmei') {
     return JPM_EXTRA_TOPICS.map((slug) => ({ slug, title: slug }));
+  }
+  if (bookSlug === 'sanguo') {
+    return [
+      { slug: '兵器名物总览', title: '兵器名物总览' },
+      { slug: '檄表诏', title: '檄表诏' },
+    ];
   }
   return [];
 }

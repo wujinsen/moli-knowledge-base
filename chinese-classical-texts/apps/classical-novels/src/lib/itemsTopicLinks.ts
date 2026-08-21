@@ -2,6 +2,7 @@
 
 import honglouTopicsJson from '../data/hongloumeng.items_topics.json';
 import jpmTopicsJson from '../data/jinpingmei.items_topics.json';
+import sanguoTopicsJson from '../data/sanguo.items_topics.json';
 
 export interface ItemTopicLink {
   title: string;
@@ -16,6 +17,7 @@ type ItemsTopicsFile = {
 const TOPICS_BY_SLUG: Record<string, ItemsTopicsFile> = {
   honglou: honglouTopicsJson as ItemsTopicsFile,
   jinpingmei: jpmTopicsJson as ItemsTopicsFile,
+  sanguo: sanguoTopicsJson as ItemsTopicsFile,
 };
 
 export function getItemTopicLinks(bookSlug: string, itemId: string): ItemTopicLink[] {

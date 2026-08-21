@@ -21,6 +21,12 @@ export interface EventData {
   contradicts?: string[];
   tags: string[];
   summary?: string;
+  planner?: string;
+  stratagem_kind?: string;
+  outcome?: string;
+  layer?: string;
+  moral?: string;
+  related_event?: string;
 }
 
 export type EventEntry = { data: EventData };
@@ -105,9 +111,30 @@ export const XY_SAGA_PHASES: TimelinePhase[] = [
   { key: 'attain', label: '功成证真', range: [98, 100] },
 ];
 
+/** 三国演义 · 大事记五期（群雄→三分→归晋） */
+export const SGY_SAGA_PHASES: TimelinePhase[] = [
+  { key: 'chaos', label: '黄巾董卓·群雄', range: [1, 20] },
+  { key: 'split', label: '官渡赤壁·奠基', range: [21, 50] },
+  { key: 'triad', label: '入川取汉中·三分', range: [51, 80] },
+  { key: 'north', label: '夷陵北伐·五丈原', range: [81, 104] },
+  { key: 'unify', label: '后主降魏·归晋', range: [105, 120] },
+];
+
+/** 水浒传 · 大事记六期（百二十回；田虎王庆标后增） */
+export const SH_SAGA_PHASES: TimelinePhase[] = [
+  { key: 'scatter', label: '乱世零散', range: [1, 20] },
+  { key: 'marsh', label: '梁山聚义', range: [21, 71] },
+  { key: 'war', label: '两赢三败', range: [72, 82] },
+  { key: 'amnesty', label: '招安征辽', range: [83, 90] },
+  { key: 'insert', label: '田虎王庆·后增', range: [91, 110] },
+  { key: 'campaign', label: '征方腊·结局', range: [111, 120] },
+];
+
 export function sagaPhasesForBook(book: string): TimelinePhase[] {
   if (book === '金瓶梅') return JPM_SAGA_PHASES;
   if (book === '西游记') return XY_SAGA_PHASES;
+  if (book === '三国演义') return SGY_SAGA_PHASES;
+  if (book === '水浒传') return SH_SAGA_PHASES;
   return HLM_SAGA_PHASES;
 }
 
@@ -135,6 +162,8 @@ export function isChenggaoEvent(d: EventData): boolean {
 export function eventSubtypeLabel(subtype: string, financialKind?: string): string {
   if (subtype === 'financial') return financialKind ? `白银·${financialKind}` : '白银';
   if (subtype === 'plot') return '情节';
+  if (subtype === 'milestone') return '大事';
+  if (subtype === 'stratagem') return '智计';
   return '劫难';
 }
 

@@ -573,6 +573,18 @@
       "slug": "xiyouji",
       "count": 0,
       "entries": []
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 0,
+      "entries": []
+    },
+    "shuihu": {
+      "book": "水浒传",
+      "slug": "shuihu",
+      "count": 0,
+      "entries": []
     }
   }
 }

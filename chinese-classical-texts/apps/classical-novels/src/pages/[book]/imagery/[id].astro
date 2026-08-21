@@ -62,7 +62,7 @@ for (const l of [...extraLinks, ...crossLinks]) {
 const factLinks = mergedLinks.filter((l) => !l.inference);
 const infLinks = mergedLinks.filter((l) => l.inference);
 const isJpm = meta.slug === 'jinpingmei';
-const shiBackLabel = isJpm ? '名物谶纬' : '诗词意象';
+const shiBackLabel = isJpm ? '名物谶纬' : meta.slug === 'sanguo' ? '后人有诗' : '诗词意象';
 const displayCharacters = [...new Set([...d.characters, ...mergedLinks.filter((l) => l.target_kind === 'character').map((l) => l.target)])];
 ---
 
@@ -71,7 +71,10 @@ const displayCharacters = [...new Set([...d.characters, ...mergedLinks.filter((l
 
   <section class="surface mt-3 mb-6 px-6 py-7 sm:px-8">
     <div class="flex flex-wrap items-start gap-3">
-      <span class="chip">{subtypeLabel(d.subtype)}</span>
+      {d.subtype && <span class="chip">{subtypeLabel(d.subtype)}</span>}
+      {(d.tags ?? []).map((t) => (
+        <span class="chip">{t}</span>
+      ))}
       {d.layer && (
         <span class="chip" title="双层镜像">{d.layer === '太虚' ? '太虚幻境' : '人间贾府'}</span>
       )}

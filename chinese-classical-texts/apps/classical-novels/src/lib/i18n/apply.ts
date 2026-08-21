@@ -2,6 +2,7 @@ import { messages } from './messages';
 import type { BookSlug, SiteLocale } from './types';
 
 export const LOCALE_STORAGE = 'kb-home-locale';
+export const LOCALE_CHANGE_EVENT = 'kb-locale-change';
 export const DEFAULT_LOCALE: SiteLocale = 'zh';
 
 export const LOCALE_LABEL: Record<SiteLocale, string> = {
@@ -63,6 +64,33 @@ export function storeLocale(locale: SiteLocale): void {
   localStorage.setItem(LOCALE_STORAGE, locale);
 }
 
+function applyLocaleTextFields(locale: SiteLocale): void {
+  document.querySelectorAll<HTMLElement>('[data-locale-text]').forEach((el) => {
+    const ds = el.dataset;
+    const value = ds[locale] ?? ds.zh ?? '';
+    if (value) el.textContent = value;
+    const usingFallback =
+      locale !== 'zh' && Boolean(ds.zh) && (!ds[locale] || ds[locale] === ds.zh);
+    el.classList.toggle('locale-fallback', usingFallback);
+  });
+}
+
+function applyLocaleBodies(locale: SiteLocale): void {
+  document.querySelectorAll<HTMLElement>('[data-locale-article]').forEach((article) => {
+    article.querySelectorAll<HTMLElement>('[data-locale-body]').forEach((el) => {
+      const lang = el.dataset.localeBody as SiteLocale | undefined;
+      const active = lang === locale;
+      el.hidden = !active;
+      el.classList.toggle('is-active', active);
+    });
+    const hasTranslation = article.querySelector(`[data-locale-body="${locale}"]`);
+    const note = article.querySelector<HTMLElement>('[data-locale-fallback-note]');
+    if (note) {
+      note.hidden = locale === 'zh' || Boolean(hasTranslation);
+    }
+  });
+}
+
 export function applySiteLocale(locale: SiteLocale): void {
   const copy = messages[locale];
   document.documentElement.lang = HTML_LANG[locale];
@@ -70,10 +98,16 @@ export function applySiteLocale(locale: SiteLocale): void {
   document.querySelectorAll<HTMLElement>('[data-i18n]').forEach((el) => {
     const key = el.dataset.i18n;
     if (!key) return;
-    // 只改纯文本节点，避免误清空含子节点的容器
     if (el.childElementCount > 0) return;
     const value = getByPath(copy, key);
     if (typeof value === 'string') el.textContent = value;
+  });
+
+  document.querySelectorAll<HTMLElement>('[data-i18n-aria]').forEach((el) => {
+    const key = el.dataset.i18nAria;
+    if (!key) return;
+    const value = getByPath(copy, key);
+    if (typeof value === 'string') el.setAttribute('aria-label', value);
   });
 
   document.querySelectorAll<HTMLElement>('[data-i18n-modules]').forEach((el) => {
@@ -106,6 +140,37 @@ export function applySiteLocale(locale: SiteLocale): void {
     if (book) el.textContent = startReadingLabel(locale, book, chapter, edition);
   });
 
+  applyLocaleTextFields(locale);
+  applyLocaleBodies(locale);
+
+  const chapterPrefix = getByPath(copy, 'entity.chapterPrefix');
+  const chapterSuffix = getByPath(copy, 'entity.chapterSuffix');
+  if (typeof chapterPrefix === 'string' && typeof chapterSuffix === 'string') {
+    document.querySelectorAll<HTMLElement>('[data-i18n-chapter]').forEach((el) => {
+      const n = el.dataset.i18nChapter;
+      if (n) el.textContent = `${chapterPrefix}${n}${chapterSuffix}`;
+    });
+  }
+
+  const searchPh = getByPath(copy, 'ui.searchPlaceholder');
+  if (typeof searchPh === 'string') {
+    document
+      .querySelectorAll<HTMLInputElement>(
+        '.pagefind-ui input[type="search"], input[data-i18n-search]',
+      )
+      .forEach((el) => {
+        el.placeholder = searchPh;
+      });
+  }
+
   const pageTitle = document.body.dataset.pageTitle;
-  if (pageTitle) document.title = `${pageTitle} · ${copy.siteTitle}`;
+  if (pageTitle) {
+    const localizedTitle =
+      document.querySelector<HTMLElement>('[data-page-title-locale]')?.dataset[locale] ??
+      document.querySelector<HTMLElement>('[data-page-title-locale]')?.dataset.zh ??
+      pageTitle;
+    document.title = `${localizedTitle} · ${copy.siteTitle}`;
+  }
+
+  document.dispatchEvent(new CustomEvent(LOCALE_CHANGE_EVENT, { detail: { locale } }));
 }

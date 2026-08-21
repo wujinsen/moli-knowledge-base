@@ -1,4 +1,4 @@
-export type ThemeKey = 'honglou' | 'xiyouji' | 'jinpingmei';
+export type ThemeKey = 'honglou' | 'xiyouji' | 'jinpingmei' | 'sanguo' | 'sanguozhi' | 'shuihu';
 
 export interface ModulePreview {
   intro: string;
@@ -43,6 +43,24 @@ export const THEME_BY_SLUG: Record<string, BookTheme> = {
     tagline: '金银满箧 · 终归一梦',
     motifs: ['白银流转', '西门府', '市井百态'],
   },
+  sanguo: {
+    theme: 'sanguo',
+    essence: '一盘乱世英雄的三分棋局',
+    tagline: '滚滚长江 · 是非成败',
+    motifs: ['桃园结义', '赤壁鏖兵', '三分归晋'],
+  },
+  sanguozhi: {
+    theme: 'sanguozhi',
+    essence: '一部据事直书的纪传史',
+    tagline: '陈寿本文 · 裴注折叠',
+    motifs: ['武帝纪', '隆中对', '裴松之注'],
+  },
+  shuihu: {
+    theme: 'shuihu',
+    essence: '一场官逼民反的聚义传奇',
+    tagline: '替天行道 · 终归一梦',
+    motifs: ['逼上梁山', '石碣排座次', '忠义招安'],
+  },
 };
 
 export function themeFor(slug: string | undefined): ThemeKey | undefined {
@@ -57,6 +75,18 @@ export function moduleIsActive(path: string, bookSlug: string, m: BookModule): b
   const base = href.replace(/\/$/, '');
   if (norm === base) return true;
   if (m.key === 'read') return norm.startsWith(`/${bookSlug}/read`);
+  if (m.key === 'zhuan') {
+    return (
+      (norm === `/${bookSlug}/zhuan` || norm.startsWith(`/${bookSlug}/zhuan/`)) &&
+      !norm.includes('/zhuan/pei')
+    );
+  }
+  if (m.key === 'pei') {
+    return norm === `/${bookSlug}/zhuan/pei` || norm.startsWith(`/${bookSlug}/zhuan/pei`);
+  }
+  if (m.key === 'ping') {
+    return norm === `/${bookSlug}/ping` || norm.startsWith(`/${bookSlug}/ping`);
+  }
   if (m.key === 'edition') return norm.startsWith(`/${bookSlug}/compare`);
   if (m.key === 'maps') {
     if (bookSlug !== 'honglou') return false;
@@ -70,6 +100,12 @@ export function moduleIsActive(path: string, bookSlug: string, m: BookModule): b
   }
   if (m.key === 'route') return norm === `/${bookSlug}/route` || norm.startsWith(`/${bookSlug}/route/`);
   if (m.key === 'town') return norm === `/${bookSlug}/town` || norm.startsWith(`/${bookSlug}/town/`);
+  if (m.key === 'campaign') {
+    return norm === `/${bookSlug}/campaign` || norm.startsWith(`/${bookSlug}/campaign/`);
+  }
+  if (m.key === 'zhi') {
+    return norm === `/${bookSlug}/zhi` || norm.startsWith(`/${bookSlug}/e/sgy-z-`);
+  }
   if (base !== `/${bookSlug}` && norm.startsWith(`${base}/`)) return true;
   return false;
 }
@@ -412,17 +448,281 @@ export function modulesFor(slug: string, features: string[]): BookModule[] {
         },
         kaozhengModule(slug, has),
       ]);
+    case 'sanguo':
+      return withDevStudio(slug, [
+        { key: 'read', glyph: '读', title: '逐回精读', desc: '毛评本 120 回 · 嘉靖可对勘', status: 'live', href: `/${slug}/read/1` },
+        { key: 'saga', glyph: '纲', title: '大事记', desc: '黄巾到归晋 · 战役链按回目串联', ...live(has('saga'), slug, 'saga', `/${slug}/saga`) },
+        { key: 'graph', glyph: '谱', title: '人物关系', desc: '桃园结义 · 君臣师徒 · 魏蜀吴敌对', ...live(has('graph'), slug, 'graph', `/${slug}/graph`) },
+        { key: 'bestiary', glyph: '鉴', title: '人物图鉴', desc: '蜀汉曹魏东吴 · 群雄 · 性格结局', ...live(has('bestiary'), slug, 'bestiary', `/${slug}/bestiary`) },
+        { key: 'places', glyph: '城', title: '州郡图鉴', desc: '都城关隘战场 · 小说/沈校/今地', ...live(has('places'), slug, 'places', `/${slug}/places`) },
+        {
+          key: 'campaign',
+          glyph: '图',
+          title: '地理战役',
+          desc: '东汉末州郡底图 · 城墙 · 桃园/长坂/赤壁交互',
+          ...live(has('campaign'), slug, 'campaign', `/${slug}/campaign`),
+          preview: {
+            intro:
+              '《三国演义》的空间是真实的东汉末州郡：黄河、长江、汉水分割战场，城池有墙，关隘控喉。本模块把城镇、城墙和战役事件落到近似今地的地理底图上，支持时间轴回放与事件路线。选城可见小说 / 沈校 / 今地三栏；不改正文、不改坐标。',
+            dimensions: [
+              { title: '写实地理', desc: '都城 / 郡城多边形城墙 · 关隘 · 江河层' },
+              { title: '战役落点', desc: '桃园结义、三英战吕布、长坂坡、赤壁等事件钉在地图上' },
+              { title: '路线回放', desc: '过五关、华容道等 map_route 沿线动画' },
+              { title: '时间轴', desc: '按回目解锁事件与城池，魏蜀吴阵营筛选' },
+              { title: '地理讹误', desc: '弹层挂小说 / 沈校 / 今地；沈校不写入势力染色' },
+            ],
+            phases: [
+              'S1 导入 120 回原文 + 州郡经纬/城墙',
+              'S2 Leaflet 战役地图（城墙、江河、事件交互）',
+              'S3 大事记 / 人物关系 / 图鉴与地图互链',
+            ],
+            relatedDoc: '三国演义-知识图谱架构.md',
+          },
+        },
+        {
+          key: 'zhi',
+          glyph: '计',
+          title: '智计谱',
+          desc: '连环苦肉空城 · 成败 · 史/演 · 道制约术',
+          ...live(has('stratagem'), slug, 'zhi', `/${slug}/zhi`),
+          preview: {
+            intro:
+              '《三国演义》篇幅以战争为主，却斗智优于斗力。智计谱把毛评本具名计谋做成可筛时间轴：献计者、成败、史/演分层，并用「道制约术」标义/术，避免做成厚黑目录。',
+            dimensions: [
+              { title: '献计与成败', desc: '王允连环、周瑜苦肉、陆逊连营；成 / 败 / 混' },
+              { title: '史 / 演', desc: '乌巢、夷陵有史核；空城、草船、借东风属演义层' },
+              { title: '道制约术', desc: '利民讨贼为义；美人作饵、背信离间为术或混' },
+              { title: '战役互链', desc: '赤壁、街亭等计链回地理战役 milestone' },
+            ],
+            phases: [
+              'S1 二十一计种子 + /sanguo/zhi 筛选时间轴',
+              'S2 人物页与战役事件互链',
+              'S3 已补职官外交八计（二十九计；不套三十六计空名）',
+            ],
+            relatedDoc: '三国学分支与产品映射.md（§七 智计谱）',
+          },
+        },
+        {
+          key: 'items',
+          glyph: '器',
+          title: '兵器名物',
+          desc: '刀枪马玺 · 檄表诏 · 演义层标注',
+          ...live(has('items'), slug, 'items', `/${slug}/items`),
+          preview: {
+            intro:
+              '三国的名物不是衣食园子，而是战场上的具名刀枪、名马、印诏、军器，以及檄表诏对这类告语文体。青龙偃月、方天画戟多属演义层；史传不同处写在各页「史/演」，不改正文。全文仍在章回，名物页只摘起句。',
+            dimensions: [
+              { title: '兵器', desc: '青龙偃月、方天画戟、蛇矛、双股剑、青釭 / 倚天' },
+              { title: '名马', desc: '赤兔流转（卓→布→操→羽）；的卢跃檀溪' },
+              { title: '印诏', desc: '传国玉玺、衣带诏、汉寿亭侯印' },
+              { title: '告语', desc: '讨董檄、陈琳檄、衣带诏、隆中对、出师表、后出师表、先主遗诏' },
+              { title: '职官', desc: '州牧太守混称、行军教授、汉寿亭侯；挂目录折叠，不开民俗顶栏' },
+              { title: '军器谋具', desc: '木牛流马、连弩、锦囊、羽扇' },
+            ],
+            phases: [
+              'S1 十六件种子 artifacts + 人物关键物品对齐',
+              'S2 /sanguo/items 复用西游法宝页（标题改为兵器名物）',
+              'S3 告语七篇已入；只收原文具名器，泛称刀枪不建页',
+            ],
+            relatedDoc: '三国学分支与产品映射.md（§六 兵器名物）',
+          },
+        },
+        {
+          key: 'shi',
+          glyph: '诗',
+          title: '后人有诗',
+          desc: '临江仙 · 回评诗 · 人物吟 · 引古人',
+          ...live(has('poems'), slug, 'shi', `/${slug}/shi`),
+          preview: {
+            intro:
+              '毛评本几乎每回插「后人有诗赞曰」。本模块只收关目名篇与毛本标志（卷首《临江仙》），不做成全回诗库。分层：后人有诗 / 人物吟 / 引古人 / 毛本卷首。不套丹道五行、葬花判词、冷热金针。',
+            dimensions: [
+              { title: '毛本卷首', desc: '《临江仙》杨慎词；嘉靖无此词' },
+              { title: '后人有诗', desc: '斩华雄、华容、空城、彝陵、分合古风等关目赞' },
+              { title: '人物吟', desc: '孔明「大梦谁先觉」、曹操横槊《短歌行》' },
+              { title: '引古人', desc: '杜牧赤壁、杜白元挽孔明；只记毛本署谁' },
+            ],
+            phases: [
+              'S1 二十条关目诗 + /sanguo/shi',
+              'S2 读回 / 人物页反链（shi_index）',
+              'S3 《读三国志法》见考证台芯片 / topics/读三国志法，不与回评诗混页',
+            ],
+            relatedDoc: '三国学分支与产品映射.md（§三 回评诗）',
+          },
+        },
+        {
+          key: 'edition',
+          glyph: '勘',
+          title: '版本对勘',
+          desc: '嘉靖壬午 240 则 vs 毛评 120 回（两则合一回）',
+          ...live(has('compare'), slug, 'edition', `/${slug}/compare`),
+          preview: {
+            intro:
+              '版本学上嘉靖通俗演义与毛评是两套系统。对勘左栏嘉靖、右栏毛评；按毛评回数对齐（第 N 回 = 嘉靖则 2N−1 + 2N），不把毛本回目倒灌嘉靖。',
+            dimensions: [
+              { title: '结构', desc: '240 则单句则目 ↔ 120 回对偶回目' },
+              { title: '卷首', desc: '嘉靖无《临江仙》；毛本杨慎词开篇' },
+              { title: '删润', desc: '论赞、奏疏、曹操出场赞辞：嘉靖详、毛本删' },
+              { title: '用字', desc: '张飞益德（嘉靖）vs 翼德（毛评）' },
+            ],
+            phases: [
+              'S1 导入嘉靖 240 则并按 2:1 合成对勘回',
+              'S2 /sanguo/compare 双栏 + 回目/删润锚点',
+              'S3 志传本后置（花关索）；平话只链成书链，不对勘',
+            ],
+            relatedDoc: '三国学分支与产品映射.md（§一 版本学）',
+          },
+        },
+        kaozhengModule(slug, has),
+      ]);
+    case 'shuihu':
+      return withDevStudio(slug, [
+        { key: 'read', glyph: '读', title: '逐回精读', desc: '百二十回全传 · 田虎王庆标后增', status: 'live', href: `/${slug}/read/1` },
+        { key: 'saga', glyph: '纲', title: '大事记', desc: '逼上梁山 · 聚义招安 · 征辽方腊', ...live(has('saga'), slug, 'saga', `/${slug}/saga`) },
+        { key: 'chain', glyph: '链', title: '逼上梁山链', desc: '十条上山路径 · 官逼/失陷/义从/计赚', ...live(has('chain'), slug, 'chain', `/${slug}/chain`) },
+        { key: 'graph', glyph: '谱', title: '人物关系', desc: '结拜同僚 · 梁山仇敌 · 不套桃园', ...live(has('graph'), slug, 'graph', `/${slug}/graph`) },
+        { key: 'bestiary', glyph: '鉴', title: '人物图鉴', desc: '天罡地煞 · 职司可筛 · 分书不共用金瓶', ...live(has('bestiary'), slug, 'bestiary', `/${slug}/bestiary`) },
+        { key: 'xing', glyph: '碣', title: '石碣 · 职司', desc: '星宿座次 · 计开编制 · 不是判词', ...live(has('xing'), slug, 'xing', `/${slug}/xing`) },
+        { key: 'places', glyph: '地', title: '地点图鉴', desc: '水泊山岭 · 州县配所 · 酒肆庄院', ...live(has('places'), slug, 'places', `/${slug}/places`) },
+        {
+          key: 'edition',
+          glyph: '勘',
+          title: '版本对勘',
+          desc: '金批七十回 vs 百二十回全传（楔子＝第1回）',
+          ...live(has('compare'), slug, 'edition', `/${slug}/compare`),
+          preview: {
+            intro:
+              '阅读底本仍是百二十回全传。对勘左栏金批、右栏全传；金批按全传回次对齐（楔子＝第1回，金批第 N 回＝第 N+1 回）。72 回起金批无，走全传单栏。不是独立容与堂百回。',
+            dimensions: [
+              { title: '回次', desc: '金批楔子对全传第1回；其后错一位' },
+              { title: '腰斩', desc: '金批第70回惊恶梦对全传第71回排座次；无招安后半' },
+              { title: '读法', desc: '《读第五才子书法》综述专题，不进 chapters' },
+              { title: '分书', desc: '武松杀嫂对照金瓶，不共用人物页' },
+            ],
+            phases: [
+              'S3 导入金批 71 回 + /shuihu/compare',
+              '策展异文锚点，不做全本 auto-diff',
+              '简本 / 梅氏古本后置',
+            ],
+            relatedDoc: '水浒学分支与产品映射.md（§S3）',
+          },
+        },
+        kaozhengModule(slug, has),
+      ]);
+    case 'sanguozhi':
+      return withDevStudio(slug, [
+        {
+          key: 'zhuan',
+          glyph: '志',
+          title: '纪传阅读',
+          desc: '陈寿 65 卷 · 裴注折叠 · 魏蜀吴',
+          status: 'live',
+          href: `/${slug}/zhuan`,
+        },
+        {
+          key: 'bestiary',
+          glyph: '鉴',
+          title: '人物图鉴',
+          desc: '魏蜀吴本传 · 卡片进纪传',
+          status: 'live',
+          href: `/${slug}/bestiary`,
+        },
+        {
+          key: 'graph',
+          glyph: '谱',
+          title: '人物关系',
+          desc: '君臣同僚 · 合传同卷 · 无桃园',
+          status: 'live',
+          href: `/${slug}/graph`,
+        },
+        {
+          key: 'saga',
+          glyph: '纲',
+          title: '大事记',
+          desc: '纪传编年 · 不含桃园华容空城七擒',
+          ...live(has('saga'), slug, 'saga', `/${slug}/saga`),
+        },
+        {
+          key: 'pei',
+          glyph: '注',
+          title: '裴注四例',
+          desc: '补阙备异惩妄论辩 · 引书筛 · 互见',
+          status: 'live',
+          href: `/${slug}/zhuan/pei`,
+        },
+        {
+          key: 'ping',
+          glyph: '评',
+          title: '评曰',
+          desc: '陈寿卷末史论 · 魏蜀吴',
+          status: 'live',
+          href: `/${slug}/ping`,
+        },
+        {
+          key: 'yanyi',
+          glyph: '演',
+          title: '三国演义',
+          desc: '毛评 120 回 · 史传对照',
+          status: 'live',
+          href: '/sanguo',
+        },
+      ]);
     default:
       return [];
   }
 }
 
-/** 考证台模块（三书共用）：成书史 / 版本学 / 作者公案 / 假说卡（inference 分层） */
+/** 考证台模块（四书共用）：成书史 / 版本学 / 作者公案 / 假说卡（inference 分层） */
 function kaozhengModule(slug: string, has: (f: string) => boolean): BookModule {
   const descBySlug: Record<string, string> = {
     honglou: '版本（脂/程）· 曹家成书 · 探佚公案',
     jinpingmei: '三版本对勘 · 兰陵笑笑生公案',
     xiyouji: '世德堂成书 · 吴承恩/丘处机公案',
+    sanguo: '毛评 / 嘉靖对勘 · 罗贯中成书 · 史传与演义',
+    shuihu: '百二十回全传 · 金批对勘 · 招安公案',
+  };
+  const sanguoPreview = {
+    intro:
+      '三国考证台把「史传 / 话本 / 嘉靖演义 / 毛评通行」四层分开。罗贯中编次、毛氏评改、桃园仪式与空城计等一律作为假说卡，挂证据链，不写成信史；地理战役地图默认落的是演义关目。',
+    dimensions: [
+      { title: '成书史', desc: '陈寿裴注 → 至治平话（只链）→ 嘉靖演义 → 毛评 120 回' },
+      { title: '版本学', desc: '嘉靖 240 则 vs 毛评对偶回目；/sanguo/compare 双栏' },
+      { title: '史传与演义', desc: '陈寿 / 裴注 / 演义三层关目对照；人物页史传节' },
+      { title: '纪传阅读', desc: '独立书 /sanguozhi · 65 卷 + 裴注折叠' },
+      { title: '裴注四例', desc: '/sanguozhi/zhuan/pei 四例 + 引书筛 + 纪传互见；策展，非全注分类' },
+      { title: '评曰', desc: '/sanguozhi/ping 陈寿卷末史论索引' },
+      { title: '人物图鉴', desc: '/sanguozhi/bestiary 魏蜀吴本传卡片，进纪传，不复制演义页' },
+      { title: '人物关系', desc: '/sanguozhi/graph 君臣同僚合传；无桃园结拜' },
+      { title: '大事记', desc: '/sanguozhi/saga 纪传编年；不含桃园/华容/空城/七擒；不进战役地图' },
+      { title: '书法', desc: '崩殂薨卒 · 高贵乡公本文卒 vs 裴注刺帝；topics/书法' },
+      { title: '补表补志', desc: '清人目录 · 二十五史补编；不入库、不开顶栏' },
+      { title: '作者公案', desc: '罗贯中编次主流；毛氏是评改者；施耐庵说存疑' },
+      { title: '读三国志法', desc: '三绝 / 避犯 / 虚实；综述专题 + 芯片，不进 /shi' },
+      { title: '关羽崇拜', desc: '国士 → 义绝 → 玉泉建庙；关帝不写入人物身份' },
+      { title: '三国志平话', desc: '至治讲史近源；只链 raw，不进阅读器、不对勘' },
+    ],
+    phases: [
+      '成书源流 / 平话节点 / 嘉靖与毛评 / 史传与演义关目对照 / 纪传入库 / 裴注四例与互见 / 作者公案 / 读三国志法 / 关羽崇拜 topic 落地',
+      '假说卡（hypotheses）录入，标注 stance 与证据',
+      '与地理战役地图深链（演义层，不伪装历史 GIS）',
+    ],
+    relatedDoc: '三国学分支与产品映射.md · 三国志学分支与产品映射.md',
+  };
+  const defaultPreview = {
+    intro:
+      '考证台汇集一部书的「身世之谜」：成书源流、版本系统、作者公案。所有作者归属、探佚结论一律作为分层的「假说卡」（inference）呈现，挂证据链，绝不写成事实。',
+    dimensions: [
+      { title: '成书史', desc: '从素材到定本的演化（增删、话本、对勘）' },
+      { title: '版本学', desc: '版本系统与异文（脂/程、词话/崇祯/竹坡、世德堂…）' },
+      { title: '作者公案', desc: '作者归属诸说，逐条标可信度与证据' },
+      { title: '假说卡', desc: 'inference 分层：主流 / 存疑 / 少数 / 已弃' },
+    ],
+    phases: [
+      '成书史 / 版本学 / 作者公案 topic 落地',
+      '假说卡（hypotheses）录入，标注 stance 与证据',
+      '与版本对勘 / 探佚图谱矛盾边互链',
+    ],
+    relatedDoc: '红学/西游学/金学 分支与产品映射.md（考证台）',
   };
   return {
     key: 'kaozheng',
@@ -430,21 +730,6 @@ function kaozhengModule(slug: string, has: (f: string) => boolean): BookModule {
     title: '考证台',
     desc: descBySlug[slug] ?? '成书史 · 版本学 · 作者公案',
     ...live(has('kaozheng'), slug, 'kaozheng', `/${slug}/kaozheng`),
-    preview: {
-      intro:
-        '考证台汇集一部书的「身世之谜」：成书源流、版本系统、作者公案。所有作者归属、探佚结论一律作为分层的「假说卡」（inference）呈现，挂证据链，绝不写成事实。',
-      dimensions: [
-        { title: '成书史', desc: '从素材到定本的演化（增删、话本、对勘）' },
-        { title: '版本学', desc: '版本系统与异文（脂/程、词话/崇祯/竹坡、世德堂…）' },
-        { title: '作者公案', desc: '作者归属诸说，逐条标可信度与证据' },
-        { title: '假说卡', desc: 'inference 分层：主流 / 存疑 / 少数 / 已弃' },
-      ],
-      phases: [
-        '成书史 / 版本学 / 作者公案 topic 落地',
-        '假说卡（hypotheses）录入，标注 stance 与证据',
-        '与版本对勘 / 探佚图谱矛盾边互链',
-      ],
-      relatedDoc: '红学/西游学/金学 分支与产品映射.md（考证台）',
-    },
+    preview: slug === 'sanguo' ? sanguoPreview : defaultPreview,
   };
 }

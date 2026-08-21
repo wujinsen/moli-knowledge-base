@@ -16,9 +16,10 @@ OUT_INDEX = DATA_DIR / "items_cross_index.json"
 OUT_TOPICS_BY_SLUG = {
     "honglou": DATA_DIR / "hongloumeng.items_topics.json",
     "jinpingmei": DATA_DIR / "jinpingmei.items_topics.json",
+    "sanguo": DATA_DIR / "sanguo.items_topics.json",
 }
 
-SLUG_BY_BOOK = {"红楼梦": "honglou", "金瓶梅": "jinpingmei", "西游记": "xiyouji"}
+SLUG_BY_BOOK = {"红楼梦": "honglou", "金瓶梅": "jinpingmei", "西游记": "xiyouji", "三国演义": "sanguo"}
 KIND_DIRS = {
     "medicine": CONTENT / "medicines",
     "dish": CONTENT / "dishes",
@@ -70,6 +71,14 @@ def _characters(fm: dict) -> list[str]:
         for c in fm.get(key) or []:
             if isinstance(c, str) and c and not c.endswith("等"):
                 chars.add(c.split("等")[0].strip())
+    owner = fm.get("owner")
+    if isinstance(owner, str) and owner.strip():
+        chars.add(owner.strip())
+    for rel in fm.get("relations") or []:
+        if isinstance(rel, dict):
+            t = rel.get("target")
+            if isinstance(t, str) and t.strip():
+                chars.add(t.strip())
     return sorted(chars)
 
 
@@ -91,6 +100,8 @@ def load_crosslinks(book: str) -> tuple[dict[str, list[str]], dict[str, list[str
         path = DATA_DIR / "hongloumeng.crosslinks.json"
     elif book == "金瓶梅":
         path = DATA_DIR / "jinpingmei.crosslinks.json"
+    elif book == "三国演义":
+        path = DATA_DIR / "sanguo.crosslinks.json"
     else:
         path = DATA_DIR / "xiyouji.crosslinks.json"
     if not path.exists():
@@ -210,7 +221,7 @@ def main() -> None:
     index_payload = {"generated_by": "build_items_cross_index.py", "books": books_payload}
 
     topics_payloads: dict[str, dict] = {}
-    for slug, book in [("honglou", "红楼梦"), ("jinpingmei", "金瓶梅")]:
+    for slug, book in [("honglou", "红楼梦"), ("jinpingmei", "金瓶梅"), ("sanguo", "三国演义")]:
         item_ids = {i["id"] for i in books_payload[slug]["entries"]}
         topics_payloads[slug] = {
             "book": book,

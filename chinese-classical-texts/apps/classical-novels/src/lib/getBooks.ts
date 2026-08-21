@@ -14,25 +14,28 @@ function catalogEntries(): BookEntry[] {
 
 /**
  * 读取书目列表。优先 Astro content store；若 dev 下 data-store 写入失败导致空集合，回退静态 catalog。
- * features 与 BOOKS_CATALOG 取并集，避免陈旧 content store 漏掉 items / kaozheng 等开关导致模块 404 或空白。
+ * features 与 BOOKS_CATALOG 取并集；catalog 里有而 store 没有的书（如新开的三国志）一并并入。
  */
 export async function getBooks(): Promise<BookEntry[]> {
   try {
     const fromStore = await getCollection('books');
     if (fromStore.length > 0) {
-      return fromStore.map((entry) => {
+      const merged = fromStore.map((entry) => {
         const cat = catalogBookBySlug(entry.data.slug);
         if (!cat) return entry;
         const storeFeatures = entry.data.features ?? [];
-        const merged = [...new Set([...storeFeatures, ...cat.features])];
+        const mergedFeatures = [...new Set([...storeFeatures, ...cat.features])];
         const unchanged =
-          merged.length === storeFeatures.length && merged.every((f) => storeFeatures.includes(f));
+          mergedFeatures.length === storeFeatures.length &&
+          mergedFeatures.every((f) => storeFeatures.includes(f));
         if (unchanged) return entry;
         return {
           ...entry,
-          data: { ...entry.data, features: merged },
+          data: { ...entry.data, features: mergedFeatures },
         } as BookEntry;
       });
+      const seen = new Set(merged.map((e) => e.data.slug));
+      return [...merged, ...catalogEntries().filter((e) => !seen.has(e.data.slug))];
     }
   } catch {
     /* content store unavailable */

@@ -1,0 +1,371 @@
+{
+  "book": "水浒传",
+  "generated": "2026-08-20",
+  "note": "十条高光上山路径。不是108条，不是金瓶白银链，不是八十一难。晁盖是聚义，卢俊义是计赚。",
+  "kinds": [
+    "官逼",
+    "失陷",
+    "义从",
+    "计赚",
+    "聚义"
+  ],
+  "paths": [
+    {
+      "id": "sh-path-linchong",
+      "character": "林冲",
+      "nickname": "豹子头",
+      "kind": "官逼",
+      "seat": 6,
+      "star": "天雄星",
+      "arrive_chapter": 11,
+      "arrive_note": "雪夜上梁山；王伦不容，后火并。",
+      "summary": "高俅陷害，误入白虎堂，风雪山神庙。逼上梁山的典范，不是「主动落草」。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 7,
+          "title": "白虎堂",
+          "note": "高衙内调戏其妻，误入白虎堂。"
+        },
+        {
+          "chapter": 8,
+          "title": "野猪林",
+          "note": "刺配沧州，鲁智深相救。"
+        },
+        {
+          "chapter": 10,
+          "title": "风雪山神庙",
+          "note": "草料场火起，杀陆谦。",
+          "event": "sh-e-linchong"
+        },
+        {
+          "chapter": 11,
+          "title": "雪夜上梁山",
+          "note": "朱贵水亭，林冲入伙。"
+        },
+        {
+          "chapter": 19,
+          "title": "火并王伦",
+          "note": "推晁盖为寨主。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-luzhishen",
+      "character": "鲁智深",
+      "nickname": "花和尚",
+      "kind": "官逼",
+      "seat": 13,
+      "star": "天孤星",
+      "arrive_chapter": 58,
+      "arrive_note": "先占二龙山，三山聚义归水泊。",
+      "summary": "拳打镇关西后出家，野猪林救林冲；不是一出渭州就上梁山。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 3,
+          "title": "拳打镇关西",
+          "note": "为金翠莲三拳打死郑屠。",
+          "event": "sh-e-quanxi"
+        },
+        {
+          "chapter": 4,
+          "title": "五台出家",
+          "note": "赵员外荐，智真长老剃度。"
+        },
+        {
+          "chapter": 8,
+          "title": "野猪林",
+          "note": "救林冲，倒拔垂杨柳已在第7回。"
+        },
+        {
+          "chapter": 17,
+          "title": "二龙山",
+          "note": "与杨志占二龙山。"
+        },
+        {
+          "chapter": 58,
+          "title": "三山聚义",
+          "note": "打青州，同归梁山。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-yangzhi",
+      "character": "杨志",
+      "nickname": "青面兽",
+      "kind": "失陷",
+      "seat": 17,
+      "star": "天暗星",
+      "arrive_chapter": 58,
+      "arrive_note": "生辰纲失陷后占二龙山，后归水泊。",
+      "summary": "花石纲失陷、卖刀、生辰纲再失。是「失陷」不是林冲式官逼。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 12,
+          "title": "卖刀杀牛二",
+          "note": "高俅不容，汴京卖刀。"
+        },
+        {
+          "chapter": 16,
+          "title": "生辰纲失陷",
+          "note": "黄泥冈被晁盖七星所劫。",
+          "event": "sh-e-shengchen"
+        },
+        {
+          "chapter": 17,
+          "title": "二龙山",
+          "note": "与鲁智深入伙。"
+        },
+        {
+          "chapter": 58,
+          "title": "归梁山",
+          "note": "三山聚义。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-chaogai",
+      "character": "晁盖",
+      "nickname": "托塔天王",
+      "kind": "聚义",
+      "seat": null,
+      "star": null,
+      "arrive_chapter": 20,
+      "arrive_note": "生辰纲事发上梁山；不入石碣座次。",
+      "summary": "七星聚义取生辰纲，是主动落草的寨主线，不要写成官逼模板。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 14,
+          "title": "七星聚义",
+          "note": "刘唐报信，吴用定计。"
+        },
+        {
+          "chapter": 16,
+          "title": "智取生辰纲",
+          "note": "黄泥冈。",
+          "event": "sh-e-shengchen"
+        },
+        {
+          "chapter": 20,
+          "title": "火并后为寨主",
+          "note": "林冲杀王伦，晁盖坐第一。"
+        },
+        {
+          "chapter": 60,
+          "title": "曾头市中箭",
+          "note": "不入一百单八将。",
+          "event": "sh-e-zengtou"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-songjiang",
+      "character": "宋江",
+      "nickname": "呼保义",
+      "kind": "官逼",
+      "seat": 1,
+      "star": "天魁星",
+      "arrive_chapter": 42,
+      "arrive_note": "江州事后上山；后接寨主、招安。",
+      "summary": "私放、杀惜、反诗、劫法场。招安是后文，不是上山原因。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 18,
+          "title": "私放晁盖",
+          "note": "走透消息。"
+        },
+        {
+          "chapter": 21,
+          "title": "杀惜",
+          "note": "刺配江州。",
+          "event": "sh-e-shaxi"
+        },
+        {
+          "chapter": 39,
+          "title": "浔阳楼反诗",
+          "note": "戴宗传假信，问斩。"
+        },
+        {
+          "chapter": 40,
+          "title": "劫法场",
+          "note": "梁山救宋江、戴宗。",
+          "event": "sh-e-fachi"
+        },
+        {
+          "chapter": 42,
+          "title": "上梁山",
+          "note": "还道村受天书。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-wusong",
+      "character": "武松",
+      "nickname": "行者",
+      "kind": "官逼",
+      "seat": 14,
+      "star": "天伤星",
+      "arrive_chapter": 58,
+      "arrive_note": "鸳鸯楼后上二龙山，三山聚义归梁山。",
+      "summary": "打虎、杀嫂并西门庆、鸳鸯楼。水浒页，不是金瓶梅武松。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 23,
+          "title": "景阳冈打虎",
+          "note": "阳谷都头。",
+          "event": "sh-e-dahu"
+        },
+        {
+          "chapter": 26,
+          "title": "杀嫂祭兄",
+          "note": "并杀西门庆。",
+          "event": "sh-e-shasao"
+        },
+        {
+          "chapter": 31,
+          "title": "血溅鸳鸯楼",
+          "note": "张都监赚陷。",
+          "event": "sh-e-yuanyang"
+        },
+        {
+          "chapter": 32,
+          "title": "二龙山",
+          "note": "张青引荐，与鲁智深、杨志。"
+        },
+        {
+          "chapter": 58,
+          "title": "归梁山",
+          "note": "三山聚义。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-likui",
+      "character": "李逵",
+      "nickname": "黑旋风",
+      "kind": "义从",
+      "seat": 22,
+      "star": "天杀星",
+      "arrive_chapter": 41,
+      "arrive_note": "江州劫法场后随宋江上山。",
+      "summary": "不是官逼模板：江州结识宋江，板斧相随。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 38,
+          "title": "江州认宋江",
+          "note": "戴宗部下，抢鱼。"
+        },
+        {
+          "chapter": 40,
+          "title": "劫法场",
+          "note": "板斧开路。",
+          "event": "sh-e-fachi"
+        },
+        {
+          "chapter": 41,
+          "title": "随宋江上山",
+          "note": "江州事后入伙。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-huarong",
+      "character": "花荣",
+      "nickname": "小李广",
+      "kind": "义从",
+      "seat": 9,
+      "star": "天英星",
+      "arrive_chapter": 35,
+      "arrive_note": "清风寨救宋江，同反上山。",
+      "summary": "清风寨武知寨，为义兄宋江反出官军，属义从。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 33,
+          "title": "清风寨",
+          "note": "武知寨，箭法第一。"
+        },
+        {
+          "chapter": 34,
+          "title": "救宋江",
+          "note": "刘高陷害，花荣相救。"
+        },
+        {
+          "chapter": 35,
+          "title": "清风山同反",
+          "note": "与燕顺等同上梁山一路。"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-lujunyi",
+      "character": "卢俊义",
+      "nickname": "玉麒麟",
+      "kind": "计赚",
+      "seat": 2,
+      "star": "天罡星",
+      "arrive_chapter": 67,
+      "arrive_note": "吴用题诗赚上山，坐第二。",
+      "summary": "不是官逼：军师计赚大名员外。金批噩梦是评点结局，不改正文。",
+      "lifeline": true,
+      "nodes": [
+        {
+          "chapter": 61,
+          "title": "吴用赚卢",
+          "note": "算命题反诗。"
+        },
+        {
+          "chapter": 62,
+          "title": "中计离家",
+          "note": "燕青相随。"
+        },
+        {
+          "chapter": 67,
+          "title": "破大名入伙",
+          "note": "梁山救卢。"
+        },
+        {
+          "chapter": 71,
+          "title": "座次第二",
+          "note": "天罡星。",
+          "event": "sh-e-zuoci"
+        }
+      ]
+    },
+    {
+      "id": "sh-path-shijin",
+      "character": "史进",
+      "nickname": "九纹龙",
+      "kind": "官逼",
+      "seat": 23,
+      "star": "天微星",
+      "arrive_chapter": 59,
+      "arrive_note": "少华山在先，后随鲁智深打华州归水泊。",
+      "summary": "史家村烧庄上少华山，不是开篇就入梁山。",
+      "lifeline": false,
+      "nodes": [
+        {
+          "chapter": 2,
+          "title": "史家村",
+          "note": "王进传枪棒。"
+        },
+        {
+          "chapter": 3,
+          "title": "少华山",
+          "note": "与朱武等；渭州见鲁达。"
+        },
+        {
+          "chapter": 59,
+          "title": "打华州归梁山",
+          "note": "三山之后收少华。"
+        }
+      ]
+    }
+  ]
+}

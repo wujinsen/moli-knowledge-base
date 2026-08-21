@@ -1,0 +1,218 @@
+{
+  "book": "三国演义",
+  "slug": "sanguo",
+  "title": "荆州纵切",
+  "quote": "荆州北据汉、沔，利尽南海，东连吴会，西通巴、蜀，此用武之地",
+  "quote_chapter": 38,
+  "note": "关目里的「荆州」多等于江陵一座城，不是东汉一州。沈校三栏见地点页，不改正文、不另开 GIS。",
+  "jiangling": [
+    { "chapter": 41, "faction": "曹操", "note": "得荆，南郡" },
+    { "chapter": 52, "faction": "刘备", "note": "借荆州，关羽镇守" },
+    { "chapter": 75, "faction": "孙权", "note": "吕蒙白衣渡江取荆州" }
+  ],
+  "phases": [
+    {
+      "id": "yunyu",
+      "title": "孕育",
+      "mood": "兴起",
+      "range": [31, 53],
+      "summary": "投荆、隆中对、赤壁破局到取江南四郡。荆州从刘表的寄寓地变成刘备的原始积累。"
+    },
+    {
+      "id": "dingli",
+      "title": "鼎立",
+      "mood": "巅峰",
+      "range": [54, 67],
+      "summary": "立文书借荆、入川取蜀、关羽镇守，再还三郡暂缓孙刘。跨有荆益是隆中对的第一步。"
+    },
+    {
+      "id": "nizhuan",
+      "title": "逆转",
+      "mood": "拐点",
+      "range": [73, 77],
+      "summary": "襄樊水淹七军把声势推到顶，也把曹孙逼到一处。白衣渡江后，东线北伐基地被拔除。"
+    },
+    {
+      "id": "weisheng",
+      "title": "尾声",
+      "mood": "衰亡",
+      "range": [81, 104],
+      "summary": "夷陵火攻后孙刘两伤。失荆之后北伐只能走西北粮道，隆中对的两路出兵无法兑现。"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "toubiao",
+      "phase": "yunyu",
+      "chapter": 31,
+      "title": "刘备投刘表",
+      "impact": "官渡败后无立足地，孙乾说刘表「坐镇九郡」。荆州从此成为刘备的寄寓与后半部棋盘。第34回是新野屯驻，不是首次投荆。",
+      "people": ["刘备", "刘表", "关羽", "张飞"],
+      "places": ["襄阳"],
+      "source": "chapters/三国演义/031.md"
+    },
+    {
+      "id": "xinye",
+      "phase": "yunyu",
+      "chapter": 34,
+      "title": "屯驻新野",
+      "impact": "蔡氏忌备，刘表徙备于新野。荆州内部站稳，才有后文徐庶荐诸葛、三顾。",
+      "people": ["刘备", "刘表", "赵云"],
+      "places": ["新野", "襄阳"],
+      "source": "chapters/三国演义/034.md"
+    },
+    {
+      "id": "longzhong",
+      "phase": "yunyu",
+      "chapter": 38,
+      "title": "隆中对：跨有荆益",
+      "event": "sgy-e-longzhong",
+      "artifact": "隆中对",
+      "impact": "孔明把荆州定为东线大本营：待天下有变，上将将荆州之兵向宛洛，将军率益州之众出秦川。没有荆州，两路出兵无从谈起。",
+      "people": ["刘备", "诸葛亮", "关羽", "张飞"],
+      "places": ["隆中", "新野"],
+      "source": "chapters/三国演义/038.md"
+    },
+    {
+      "id": "nanjing",
+      "phase": "yunyu",
+      "chapter": 41,
+      "title": "曹操得荆 · 长坂",
+      "event": "sgy-e-changban",
+      "impact": "刘表卒、刘琮降，曹操轻取荆襄。刘备弃樊城走当阳，江陵第一次易手（control 第41回）。",
+      "people": ["刘备", "曹操", "赵云", "张飞"],
+      "places": ["襄阳", "樊城", "长坂坡", "江陵"],
+      "source": "chapters/三国演义/041.md"
+    },
+    {
+      "id": "chibi",
+      "phase": "yunyu",
+      "chapter": 50,
+      "title": "赤壁破局",
+      "event": "sgy-e-chibi",
+      "impact": "孙刘结盟火攻，阻断曹操一统。战后三分雏形：曹仍据北，周瑜取南郡一线，刘备随即南征四郡。",
+      "people": ["周瑜", "诸葛亮", "曹操", "孙权"],
+      "places": ["赤壁", "乌林", "柴桑"],
+      "source": "chapters/三国演义/049.md"
+    },
+    {
+      "id": "sijun",
+      "phase": "yunyu",
+      "chapter": 53,
+      "title": "取江南四郡",
+      "impact": "马良策：南征武陵、长沙、桂阳、零陵，「积收钱粮，以为根本」。四郡平后「钱粮广盛」。刘备完成寄寓到割据的原始积累。",
+      "people": ["刘备", "诸葛亮", "赵云", "张飞", "关羽"],
+      "places": ["江陵"],
+      "source": "chapters/三国演义/052.md"
+    },
+    {
+      "id": "jie",
+      "phase": "dingli",
+      "chapter": 54,
+      "title": "立文书借荆州",
+      "impact": "鲁肃索地，孔明立纸：暂借荆州，图西川后还。关目里的「借荆州」此后多等于江陵/南郡，不是一州移交。",
+      "people": ["刘备", "诸葛亮", "鲁肃", "孙权"],
+      "places": ["江陵"],
+      "source": "chapters/三国演义/054.md"
+    },
+    {
+      "id": "ruchuan",
+      "phase": "dingli",
+      "chapter": 60,
+      "title": "入川 · 关羽镇荆",
+      "event": "sgy-e-ruchuan",
+      "impact": "以荆州为后方取益州，留关羽镇守。隆中对「跨有荆、益」在关目上走完第一步。",
+      "people": ["刘备", "诸葛亮", "关羽"],
+      "places": ["江陵", "成都"],
+      "source": "chapters/三国演义/060.md"
+    },
+    {
+      "id": "sanjun",
+      "phase": "dingli",
+      "chapter": 67,
+      "title": "还三郡（不是「湘水」原文）",
+      "impact": "第66回刘备许长沙、零陵、桂阳，关羽不容赴任。第67回曹操已得东川，孔明改还江夏、长沙、桂阳，留南郡、零陵。史称湘水划界；毛评写的是还三郡。联盟裂痕加深。",
+      "people": ["刘备", "诸葛亮", "关羽", "孙权", "鲁肃", "诸葛瑾", "伊籍"],
+      "places": ["江陵", "汉中"],
+      "source": "chapters/三国演义/067.md"
+    },
+    {
+      "id": "fan",
+      "phase": "nizhuan",
+      "chapter": 74,
+      "title": "襄樊 · 水淹七军",
+      "event": "sgy-e-fan",
+      "zhi": "sgy-z-shuiyan",
+      "impact": "关羽决襄江，擒于禁、斩庞德，围曹仁于樊城（不是「梵城」）。声势顶峰，也打破三方平衡。",
+      "people": ["关羽", "于禁", "庞德", "曹仁"],
+      "places": ["樊城", "江陵"],
+      "source": "chapters/三国演义/074.md"
+    },
+    {
+      "id": "qian-du",
+      "phase": "nizhuan",
+      "chapter": 75,
+      "title": "迁都之议 · 曹孙密约",
+      "impact": "操欲迁都以避云长，司马懿、蒋济止之，遣使令孙权蹑其后。密约把樊城之围变成取荆州的窗口。",
+      "people": ["曹操", "司马懿", "孙权", "吕蒙", "关羽"],
+      "places": ["许昌", "樊城"],
+      "source": "chapters/三国演义/075.md"
+    },
+    {
+      "id": "baiyi",
+      "phase": "nizhuan",
+      "chapter": 75,
+      "title": "白衣渡江取江陵",
+      "event": "sgy-e-maicheng",
+      "impact": "吕蒙乘关羽远出，白衣渡江袭荆州。江陵第三次易手（control 第75回）。东线大本营陷落。",
+      "people": ["吕蒙", "关羽", "孙权"],
+      "places": ["江陵"],
+      "source": "chapters/三国演义/075.md"
+    },
+    {
+      "id": "maicheng",
+      "phase": "nizhuan",
+      "chapter": 77,
+      "title": "败走麦城",
+      "event": "sgy-e-maicheng",
+      "impact": "退路已断，关羽遇害。刘备在荆州的势力被拔除。东线向宛洛的一路，从此没有基地。",
+      "people": ["关羽", "吕蒙"],
+      "places": ["麦城", "江陵"],
+      "source": "chapters/三国演义/076.md"
+    },
+    {
+      "id": "yiling",
+      "phase": "weisheng",
+      "chapter": 84,
+      "title": "夷陵火攻",
+      "event": "sgy-e-yiling",
+      "zhi": "sgy-z-lianying",
+      "impact": "刘备为关张报仇并欲夺荆，连营被陆逊火攻。蜀汉精锐大损；孙吴保荆而元气亦伤。孙刘共同翻盘的窗口关上。",
+      "people": ["刘备", "陆逊", "孙权"],
+      "places": ["夷陵", "白帝城"],
+      "source": "chapters/三国演义/083.md"
+    },
+    {
+      "id": "baidi",
+      "phase": "weisheng",
+      "chapter": 85,
+      "title": "白帝托孤",
+      "impact": "刘备病逝白帝。荆州争夺这条主线在关目上收束；此后北伐不再有东线。",
+      "people": ["刘备", "诸葛亮"],
+      "places": ["白帝城"],
+      "source": "chapters/三国演义/085.md"
+    },
+    {
+      "id": "qishan",
+      "phase": "weisheng",
+      "chapter": 97,
+      "title": "祁山单线",
+      "event": "sgy-e-jieting",
+      "artifact": "出师表",
+      "impact": "失荆之后只能走西北。街亭、木牛流马、五丈原都是同一条粮道上的反复。两路出兵的隆中对无法兑现。人口「近半」是后设推论，原文只写四郡后钱粮广盛、失荆后东线不可复。",
+      "people": ["诸葛亮", "司马懿", "姜维"],
+      "places": ["祁山", "汉中"],
+      "source": "chapters/三国演义/095.md"
+    }
+  ]
+}

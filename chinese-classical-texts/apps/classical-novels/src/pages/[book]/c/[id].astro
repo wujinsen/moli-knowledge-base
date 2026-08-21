@@ -2,6 +2,7 @@
 import { render } from 'astro:content';
 import Base from '../../../layouts/Base.astro';
 import BackLink from '../../../components/BackLink.astro';
+import LocaleArticle from '../../../components/LocaleArticle.astro';
 import {
   relatedItemsForCharacter,
   relatedTransactionsForCharacter,
@@ -12,6 +13,8 @@ import { subtypeLabel } from '../../../lib/imagery';
 import LinkedItemChips from '../../../components/LinkedItemChips.astro';
 import { chapterLabel } from '../../../lib/events';
 import { graphFocusHref, characterHref } from '../../../lib/sna';
+import { zhuanLinksForCharacter } from '../../../lib/sanguozhi';
+import SanguoPersonLayer from '../../../components/SanguoPersonLayer.astro';
 import { readChapterPath } from '../../../lib/editions';
 import { keyItemsLabel } from '../../../lib/bestiary';
 import {
@@ -19,6 +22,8 @@ import {
   isSnapshotCharacterEntry,
   type CharacterPageProps,
 } from '../../../lib/loadCharacters';
+import { localeTextAttrs } from '../../../lib/i18n/content';
+import { renderI18nBodyHtml } from '../../../lib/i18n/loadBody';
 
 export async function getStaticPaths() {
   return characterPageStaticPaths();
@@ -44,25 +49,46 @@ const keyEvents = features.includes('saga')
 const relatedImagery = features.includes('poems')
   ? relatedImageryForCharacter(slug, d.id)
   : [];
+const zhuanLinks = slug === 'sanguo' ? zhuanLinksForCharacter(d.id) : [];
+const nameAttrs = localeTextAttrs(d.name, d.name_i18n);
+const summaryAttrs = localeTextAttrs(d.summary, d.summary_i18n);
+const bodyEn = await renderI18nBodyHtml('en', 'characters', d.book, d.id);
+const bodyJa = await renderI18nBodyHtml('ja', 'characters', d.book, d.id);
 ---
 
 <Base title={d.name} bookSlug={slug} bookName={d.book} features={features}>
-  <BackLink href={`/${slug}/bestiary`} label="图鉴" />
+  <BackLink href={`/${slug}/bestiary`} label="图鉴" i18nKey="entity.backBestiary" />
   <div
     class="content-page"
     data-pagefind-body
     data-pagefind-meta={`title:${d.name}`}
     data-pagefind-filter={`书:${d.book},类型:${d.type === 'monster' ? '妖怪' : '人物'}`}
+    data-page-title-locale
+    data-zh={d.name}
+    data-en={d.name_i18n?.en}
+    data-ja={d.name_i18n?.ja}
   >
   <div class="mt-3 flex flex-wrap items-center gap-3">
-    <h1 class="brand text-4xl" style="color: var(--primary)">{d.name}</h1>
-    <span class="chip chip-md">{d.type === 'monster' ? '妖怪' : '人物'}</span>
+    <h1 class="brand text-4xl" style="color: var(--primary)" {...nameAttrs}>{d.name}</h1>
+    <span
+      class="chip chip-md"
+      data-i18n={
+        d.type === 'monster'
+          ? 'entity.monster'
+          : slug === 'sanguo'
+            ? 'entity.yanyiCharacter'
+            : 'entity.character'
+      }
+    >
+      {d.type === 'monster' ? '妖怪' : slug === 'sanguo' ? '演义人物' : '人物'}
+    </span>
     {
       import.meta.env.DEV && (
         <a
           href={`/${slug}/studio?entity=${encodeURIComponent(d.id)}`}
           class="chip chip-md hover:underline"
           style="margin-left: auto"
+          data-i18n="entity.studioEdit"
         >
           维护台编辑 →
         </a>
@@ -70,9 +96,15 @@ const relatedImagery = features.includes('poems')
     }
   </div>
 
-  {d.aliases.length > 0 && <p class="mt-2 text-sm">别名：{d.aliases.join('、')}</p>}
+  {d.aliases.length > 0 && (
+    <p class="mt-2 text-sm">
+      <span data-i18n="entity.aliases">别名</span>：{d.aliases.join('、')}
+    </p>
+  )}
 
-  {d.summary && <p class="page-lead mt-2">{d.summary}</p>}
+  {d.summary && <p class="page-lead mt-2" {...summaryAttrs}>{d.summary}</p>}
+
+  {slug === 'sanguo' && <SanguoPersonLayer links={zhuanLinks} />}
 
   <dl class="entity-spec entity-spec-dl surface mt-4">
     {
@@ -80,31 +112,33 @@ const relatedImagery = features.includes('poems')
         <div class="entity-spec-meta">
           {d.faction && (
             <div class="entity-spec-meta-item">
-              <dt>阵营</dt>
+              <dt data-i18n="entity.faction">阵营</dt>
               <dd>{d.faction}</dd>
             </div>
           )}
           {d.first_appear && (
             <div class="entity-spec-meta-item">
-              <dt>首次登场</dt>
+              <dt data-i18n={slug === 'sanguo' ? 'entity.firstAppearYanyi' : 'entity.firstAppear'}>
+                {slug === 'sanguo' ? '演义首现' : '首次登场'}
+              </dt>
               <dd>{d.first_appear}</dd>
             </div>
           )}
           {d.ximen_proximity && (
             <div class="entity-spec-meta-item">
-              <dt>西门府距离</dt>
+              <dt data-i18n="entity.ximenProximity">西门府距离</dt>
               <dd>{d.ximen_proximity}</dd>
             </div>
           )}
           {d.靠山 && (
             <div class="entity-spec-meta-item">
-              <dt>靠山</dt>
+              <dt data-i18n="entity.patron">靠山</dt>
               <dd>{d.靠山}</dd>
             </div>
           )}
           {d.依附 && (
             <div class="entity-spec-meta-item">
-              <dt>依附</dt>
+              <dt data-i18n="entity.dependent">依附</dt>
               <dd>{d.依附}</dd>
             </div>
           )}
@@ -116,13 +150,13 @@ const relatedImagery = features.includes('poems')
         <div class="entity-spec-blocks">
           {d.结局 && (
             <div class="entity-spec-block">
-              <dt>结局</dt>
+              <dt data-i18n="entity.outcome">结局</dt>
               <dd>{d.结局}</dd>
             </div>
           )}
           {d.性格 && (
             <div class="entity-spec-block">
-              <dt>性格</dt>
+              <dt data-i18n="entity.personality">性格</dt>
               <dd>{d.性格}</dd>
             </div>
           )}
@@ -140,37 +174,37 @@ const relatedImagery = features.includes('poems')
         <div class="entity-spec-grid">
           {d.洞府 && (
             <div class="entity-spec-cell">
-              <dt>洞府</dt>
+              <dt data-i18n="entity.cave">洞府</dt>
               <dd>{d.洞府}</dd>
             </div>
           )}
           {d.原型 && (
             <div class="entity-spec-cell">
-              <dt>原型</dt>
+              <dt data-i18n="entity.prototype">原型</dt>
               <dd>{d.原型}</dd>
             </div>
           )}
           {d.能力.length > 0 && (
             <div class="entity-spec-cell">
-              <dt>能力</dt>
+              <dt data-i18n="entity.abilities">能力</dt>
               <dd>{d.能力.join('、')}</dd>
             </div>
           )}
           {d.法宝.length > 0 && (
             <div class="entity-spec-cell">
-              <dt>法宝</dt>
+              <dt data-i18n="entity.treasures">法宝</dt>
               <dd>{d.法宝.join('、')}</dd>
             </div>
           )}
           {d.收服者 && (
             <div class="entity-spec-cell">
-              <dt>收服者</dt>
+              <dt data-i18n="entity.subduer">收服者</dt>
               <dd>{d.收服者}</dd>
             </div>
           )}
           {d.服饰.length > 0 && (
             <div class="entity-spec-cell">
-              <dt>服饰</dt>
+              <dt data-i18n="entity.costume">服饰</dt>
               <dd>
                 <LinkedItemChips bookSlug={slug} items={d.服饰} />
               </dd>
@@ -190,7 +224,7 @@ const relatedImagery = features.includes('poems')
     {
       d.喜好.length > 0 && (
         <div class="entity-spec-block entity-spec-block--chips">
-          <dt>喜好</dt>
+          <dt data-i18n="entity.preferences">喜好</dt>
           <dd>
             <LinkedItemChips bookSlug={slug} items={d.喜好} />
           </dd>
@@ -208,9 +242,9 @@ const relatedImagery = features.includes('poems')
       >
         <span class="glyph shrink-0" style="width:2.4rem;height:2.4rem;font-size:1.3rem">途</span>
         <span class="min-w-0">
-          <span class="font-bold" style="color: var(--primary)">人生轨迹 · 命运曲线</span>
+          <span class="font-bold" style="color: var(--primary)" data-i18n="entity.lifeline">人生轨迹 · 命运曲线</span>
           <span class="block text-sm text-muted">
-            {d.arc.length} 个节点，从「{d.arc[0].title}」到「{d.arc[d.arc.length - 1].title}」 →
+            {d.arc.length}<span data-i18n="entity.lifelineNodes">个节点，从「</span>{d.arc[0].title}<span data-i18n="entity.lifelineTo">」到「</span>{d.arc[d.arc.length - 1].title}<span data-i18n="entity.lifelineArrow">」 →</span>
           </span>
         </span>
       </a>
@@ -220,7 +254,7 @@ const relatedImagery = features.includes('poems')
   {
     d.relations.length > 0 && (
       <div class="mt-6">
-        <h2 class="section-title mb-2">关系</h2>
+        <h2 class="section-title mb-2" data-i18n="entity.relations">关系</h2>
         <ul class="flex flex-wrap gap-2">
           {d.relations.map((r) => (
             <li>
@@ -237,7 +271,7 @@ const relatedImagery = features.includes('poems')
   {
     keyEvents.length > 0 && (
       <div class="mt-6">
-        <h2 class="section-title mb-2">关键事件</h2>
+        <h2 class="section-title mb-2" data-i18n="entity.keyEvents">关键事件</h2>
         <ul class="space-y-2">
           {keyEvents.map((ev) => (
             <li class="surface px-3 py-2">
@@ -248,9 +282,9 @@ const relatedImagery = features.includes('poems')
           ))}
         </ul>
         <div class="mt-2 flex flex-wrap gap-3 text-sm">
-          <a href={`/${slug}/saga`} class="hover:underline" style="color: var(--accent)">查看大事记 →</a>
+          <a href={`/${slug}/saga`} class="hover:underline" style="color: var(--accent)" data-i18n="entity.viewSaga">查看大事记 →</a>
           {features.includes('graph') && (
-            <a href={graphFocusHref(slug, d.id)} class="hover:underline" style="color: var(--accent)">在关系图谱中查看 →</a>
+            <a href={graphFocusHref(slug, d.id)} class="hover:underline" style="color: var(--accent)" data-i18n="entity.viewGraph">在关系图谱中查看 →</a>
           )}
         </div>
       </div>
@@ -260,7 +294,7 @@ const relatedImagery = features.includes('poems')
   {
     d.variants.length > 0 && (
       <div class="surface mt-6 p-4" style="border-color: var(--gold)">
-        <h2 class="mb-1 font-bold" style="color: var(--primary)">版本异文</h2>
+        <h2 class="mb-1 font-bold" style="color: var(--primary)" data-i18n="entity.variants">版本异文</h2>
         <ul>
           {d.variants.map((v) => (
             <li>【{v.edition}】{v.claim}{v.source ? `（${v.source}）` : ''}</li>
@@ -268,7 +302,10 @@ const relatedImagery = features.includes('poems')
         </ul>
         {d.contradicts.length > 0 && (
           <div class="mt-3 border-t pt-3" style="border-color: var(--gold)">
-            <span>版本争议（{contradictHint}）：</span>
+            <span data-i18n="entity.variantDispute">版本争议</span>
+            <span class="text-sm text-muted">
+              （<span data-i18n={d.book === '金瓶梅' ? 'entity.jpmContradict' : 'entity.hlmContradict'}>{contradictHint}</span>）：
+            </span>
             {d.contradicts.map((c) => (
               <a class="chip ml-1 hover:underline" href={`/${slug}/graph`}>{c}</a>
             ))}
@@ -281,9 +318,11 @@ const relatedImagery = features.includes('poems')
   {
     d.variants.length === 0 && d.contradicts.length > 0 && (
       <div class="surface mt-6 p-4" style="border-color: var(--gold)">
-        <h2 class="mb-1 font-bold" style="color: var(--primary)">版本争议</h2>
+        <h2 class="mb-1 font-bold" style="color: var(--primary)" data-i18n="entity.variantDispute">版本争议</h2>
         <div>
-          <span>{contradictHint}：</span>
+          <span class="text-sm text-muted">
+            （<span data-i18n={d.book === '金瓶梅' ? 'entity.jpmContradict' : 'entity.hlmContradict'}>{contradictHint}</span>）：
+          </span>
           {d.contradicts.map((c) => (
             <a class="chip ml-1 hover:underline" href={`/${slug}/graph`}>{c}</a>
           ))}
@@ -294,16 +333,16 @@ const relatedImagery = features.includes('poems')
 
   {
     Content && (
-      <article class="prose-cn mt-6 max-w-none">
+      <LocaleArticle enHtml={bodyEn} jaHtml={bodyJa} class="mt-6">
         <Content />
-      </article>
+      </LocaleArticle>
     )
   }
 
   {
     relatedImagery.length > 0 && (
       <div class="mt-6">
-        <h2 class="section-title mb-2">诗词意象</h2>
+        <h2 class="section-title mb-2" data-i18n="entity.relatedImagery">诗词意象</h2>
         <ul class="space-y-2">
           {relatedImagery.map((im) => (
             <li class="surface flex flex-wrap items-center gap-2 px-3 py-2 text-sm">
@@ -311,7 +350,7 @@ const relatedImagery = features.includes('poems')
                 {im.title}
               </a>
               <span class="chip">{subtypeLabel(im.subtype)}</span>
-              {im.hasInference && <span class="chip" title="推论边">推论</span>}
+              {im.hasInference && <span class="chip" title="推论边" data-i18n="entity.inference">推论</span>}
               {(im.chapters ?? []).map((ch) => (
                 <a class="chip hover:opacity-80" href={readChapterPath(slug, d.book, ch)}>
                   第{ch}回
@@ -320,7 +359,7 @@ const relatedImagery = features.includes('poems')
             </li>
           ))}
         </ul>
-        <a href={`/${slug}/shi`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/shi`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)" data-i18n="entity.imageryIndex">
           诗词意象索引 →
         </a>
       </div>
@@ -330,7 +369,7 @@ const relatedImagery = features.includes('poems')
   {
     relatedItems.length > 0 && (
       <div class="mt-6">
-        <h2 class="section-title mb-2">相关名物</h2>
+        <h2 class="section-title mb-2" data-i18n="entity.relatedItems">相关名物</h2>
         <ul class="flex flex-wrap gap-2">
           {relatedItems.map((item) => (
             <li>
@@ -347,7 +386,7 @@ const relatedImagery = features.includes('poems')
   {
     relatedTxs.length > 0 && (
       <div class="mt-6">
-        <h2 class="section-title mb-2">白银交易</h2>
+        <h2 class="section-title mb-2" data-i18n="entity.silverTx">白银交易</h2>
         <ul class="space-y-2">
           {relatedTxs.map((tx) => (
             <li class="surface px-3 py-2">
@@ -363,7 +402,7 @@ const relatedImagery = features.includes('poems')
             </li>
           ))}
         </ul>
-        <a href={`/${slug}/silver`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)">
+        <a href={`/${slug}/silver`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)" data-i18n="entity.silverFlow">
           查看白银流 →
         </a>
       </div>

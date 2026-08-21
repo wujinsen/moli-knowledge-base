@@ -4507,7 +4507,9 @@
           },
           "summary": "西门府后宅正院；吴月娘摆茶、孟玉楼寿席与家常理事的礼法中枢。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "东京",
@@ -4553,7 +4555,9 @@
           },
           "summary": "西门庆行贿蔡京、认干爹、得官的政商链远端；与清河本地网络以白银与书信相连。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "东平府",
@@ -4590,7 +4594,9 @@
           },
           "summary": "清河县所属东平府；西门庆下东平府并本县手本的行政上级。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "东昌府",
@@ -4632,7 +4638,9 @@
           },
           "summary": "东昌府（东平府）治；巡按住扎、西门庆迎蔡宋御史于新河口。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "临清酒店",
@@ -4676,7 +4684,9 @@
           },
           "summary": "临清码头谢家大酒店；后二十回韩道国、王六儿落脚，家业散场节点。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "临清钞关",
@@ -4717,7 +4727,9 @@
           },
           "summary": "临清钞关；韩道国杭州缎货直抵钞关，缺税钞未进城。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "丽春院",
@@ -4761,7 +4773,9 @@
           },
           "summary": "狮子街丽春院；李桂姐所在，与李娇儿院并列为西门庆勾栏双核。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "乔大户家",
@@ -4805,7 +4819,9 @@
           },
           "summary": "清河县乔大户宅；吴月娘乔亲家，开绒线铺、五七念经与长姐生日皆往来此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "五岳观",
@@ -4845,7 +4861,9 @@
           },
           "summary": "清河县门外五岳观；潘道士擅遣邪，李瓶儿病中应伯爵荐请。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "仪门",
@@ -4887,7 +4905,9 @@
           },
           "summary": "西门府后宅仪门；西门庆外出时月娘关锁门户，府内礼法与欲望的分界。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "何千户家",
@@ -4933,7 +4953,9 @@
           },
           "summary": "清河县何千户家；何太监设席赏蟒衣，西门庆同寅晚辈礼数。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "内相花园",
@@ -4972,7 +4994,9 @@
           },
           "summary": "清河县外二十里内相花园；应伯爵请西门庆郊外宴饮，优童弹唱。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "前厅书房",
@@ -5016,7 +5040,9 @@
           },
           "summary": "西门府大厅前书房；春鸿收拾，西门庆与温秀才坐；冬月改藏春阁。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "卧云亭",
@@ -5042,7 +5068,9 @@
           "features": [],
           "furnishings": [],
           "plants": [],
-          "tags": []
+          "tags": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "卷棚",
@@ -5086,7 +5114,9 @@
           },
           "summary": "花园边卷棚；黄主事吊孝、应伯爵便饭、陈敬济私会及血盆忏道场皆在此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "厢房",
@@ -5127,7 +5157,9 @@
           },
           "summary": "西门府厢房；西门庆寿日乐工在此吃饭，李瓶儿丧仪堂客请至厢中同坐。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "厨房",
@@ -5177,7 +5209,9 @@
             "y": 426
           },
           "summary": "西门府后部厨房；蕙莲烧猪头、厨役治斋、月娘吩咐取饭皆在此。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "县前街",
@@ -5220,7 +5254,9 @@
           },
           "summary": "清河县前大街；生药铺、武松客店、县东街买酒动线。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "县衙",
@@ -5262,7 +5298,9 @@
           },
           "summary": "清河县衙门；李拱极等五员官来府吊孝，西门庆亦赴衙内吃酒。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "后楼",
@@ -5303,7 +5341,9 @@
           },
           "summary": "西门府后宅楼阁；西门庆赴东京时敬济往后楼寻衣裳，月娘严紧跟监。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "吴月娘房",
@@ -5356,7 +5396,9 @@
             "y": 424
           },
           "summary": "西门庆正室吴月娘所居；持家宽厚，府内名分与银钱出入多经此房。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "吴道官道院",
@@ -5398,7 +5440,9 @@
           },
           "summary": "玉皇庙侧吴道官道院；十弟兄结拜、讨符镇邪、百日经皆倚此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "城西河边",
@@ -5437,7 +5481,9 @@
           },
           "summary": "清河县城西河边；狄斯彬验尸遇旋风，苗天秀案尸首现新河口。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "大厅",
@@ -5492,7 +5538,9 @@
             "y": 450
           },
           "summary": "西门府前厅；兑银交割、生日排场、五七转经坛与帮闲候见的核心公共空间。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "大街皇亲家",
@@ -5533,7 +5581,9 @@
           },
           "summary": "清河县大街皇亲宅；文嫂走跳主顾，与帅府、招宣府并置权贵网。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "大门首",
@@ -5581,7 +5631,9 @@
             "y": 458
           },
           "summary": "西门府临街大门外空间；堂客酒席、五七转经幡榜皆在此布置。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "夹道",
@@ -5623,7 +5675,9 @@
           },
           "summary": "西门府夹道；李桂姐吊孝打夹道内进去，与穿廊、大门首并置。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "孙雪娥房",
@@ -5671,7 +5725,9 @@
             "y": 429
           },
           "summary": "西门庆二房孙雪娥所居，原在厨房；地位较低，常与潘金莲冲突。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "孟玉楼房",
@@ -5718,7 +5774,9 @@
             "y": 430
           },
           "summary": "朱提刑之女孟玉楼所居；较持重，少涉府内纷争。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "守备府",
@@ -5762,7 +5820,9 @@
           },
           "summary": "清河县守备府；周守备帅府，西门庆赴宴、卸货报信及寿分资皆涉此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "对门楼",
@@ -5810,7 +5870,9 @@
             "y": 475
           },
           "summary": "县前大街药铺对门楼；韩道国货船缎货卸此，亦作西门庆外书房。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "崔中书家",
@@ -5851,7 +5913,9 @@
           },
           "summary": "清河县崔中书家；贲四抬盒送礼，与何千户宴饮动线相连。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "应伯爵家",
@@ -5902,7 +5966,9 @@
           },
           "summary": "清河县应伯爵寓；十弟兄聚会、满月酒与赏灯，帮闲圈据点。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "庞春梅房",
@@ -5945,7 +6011,9 @@
           },
           "summary": "吴月娘房大丫头庞春梅所居；后二十回嫁守备周秀，命运逆转。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "张亲家宅",
@@ -5988,7 +6056,9 @@
           },
           "summary": "清河县张亲家宅；李瓶儿丧借云板，灯节与荆、何夫人并席。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "怀庆府",
@@ -6029,7 +6099,9 @@
           },
           "summary": "怀庆府；提刑林承勋治所，西门庆赴京谢恩途经会林千户。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "扬州",
@@ -6066,7 +6138,9 @@
           },
           "summary": "苗天秀扬州行商冤案远端；勾栏「非常久恋之家」的空间对照。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "报国寺",
@@ -6103,7 +6177,9 @@
           },
           "summary": "清河县报国寺；西门庆首七十六众僧人做水陆，与第6回报恩寺伴灵分建。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "报恩寺",
@@ -6140,7 +6216,9 @@
           },
           "summary": "清河县报恩寺；武大郎丧仪请二禅和子晚夕伴灵拜忏。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "招宣府",
@@ -6183,7 +6261,9 @@
           },
           "summary": "清河县王招宣府；西门庆托文嫂初调林太太，皮袄亦出自此府。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "提刑千户所",
@@ -6231,7 +6311,9 @@
           },
           "summary": "清河县提刑千户衙门；西门庆、夏提刑当差之所，考察转正诏书递此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "新河口",
@@ -6271,7 +6353,9 @@
           },
           "summary": "东昌府郊新河口（百家村）；西门庆迎蔡、宋御史下船之处。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "木香棚",
@@ -6306,7 +6390,9 @@
           },
           "summary": "花园内棚架小径；帮闲经角门入园，抹过木香棚至翡翠轩候西门庆。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "李娇儿院",
@@ -6356,7 +6442,9 @@
             "y": 448
           },
           "summary": "清河县勾栏；李娇儿所居，西门庆、应伯爵等常在此吃花酒。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "李瓶儿房",
@@ -6406,7 +6494,9 @@
             "y": 434
           },
           "summary": "花子虚遗孀李瓶儿携巨资入府后所居；被潘金莲嫉妒陷害，早亡于此。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "杭州",
@@ -6450,7 +6540,9 @@
           },
           "summary": "韩道国、崔本南货线远端；杭州缎货经临清钞关卸入清河铺子。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "永福寺",
@@ -6485,7 +6577,9 @@
           },
           "summary": "清河县僧家；李瓶儿荐官、西门庆做佛事等多与此寺相关。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "永福禅林",
@@ -6505,7 +6599,9 @@
           "features": [],
           "furnishings": [],
           "plants": [],
-          "tags": []
+          "tags": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "清河县",
@@ -6577,7 +6673,9 @@
           },
           "summary": "故事主要发生的县级空间；西门庆任提刑千户，生药铺、勾栏、寺观皆在此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "潘金莲房",
@@ -6629,7 +6727,9 @@
             "y": 442
           },
           "summary": "潘金莲所居；与李瓶儿争宠，后害死李瓶儿，晚明妻妾斗争典型空间。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "潘家",
@@ -6674,7 +6774,9 @@
             "y": 493
           },
           "summary": "清河县紫石街武大郎家；潘金莲嫁西门庆前的居所，武松打虎后故事起点之一。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "灵堂",
@@ -6724,7 +6826,9 @@
             "y": 447
           },
           "summary": "西门府灵堂；李瓶儿停灵、堂客吊孝、五七转经摄召的核心丧仪空间。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "狮子街",
@@ -6769,7 +6873,9 @@
           },
           "summary": "清河县繁华市街；花子虚宅与西门府仅隔一壁，李娇儿勾栏亦在此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "玉皇庙",
@@ -6812,7 +6918,9 @@
             "y": 375
           },
           "summary": "西门庆与「十弟兄」结拜处；吴道官主持，初五上庙散福。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王六儿家",
@@ -6858,7 +6966,9 @@
           },
           "summary": "狮子街石桥东王六儿家；西门庆外宅散闷，韩道国铺中夜宿。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王婆茶坊",
@@ -6908,7 +7018,9 @@
             "y": 498
           },
           "summary": "清河县紫石街王婆茶坊；挨光十步计发端，武大捉奸前西门庆与金莲私会之所。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王家巷",
@@ -6951,7 +7063,9 @@
           },
           "summary": "清河县王家巷；文嫂迁居大南首，为西门庆牵线林太太。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王昭宣府",
@@ -6991,7 +7105,9 @@
           },
           "summary": "清河县大街王昭宣府；西门庆犀角带来处，显本地权贵网。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "王皇亲宅",
@@ -7032,7 +7148,9 @@
           },
           "summary": "清河县王皇亲宅；寿日拦郑爱月儿往宅里唱，后请王皇亲戏子。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "皇庄",
@@ -7078,7 +7196,9 @@
           },
           "summary": "清河县外皇庄；薛内相看春、摆酒送行，李瓶儿丧仪供材。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "石桥儿巷",
@@ -7120,7 +7240,9 @@
           },
           "summary": "清河县石桥儿巷；甘润（字出身）宅，应伯爵荐为缎货卖手。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "穿廊",
@@ -7171,7 +7293,9 @@
             "y": 432
           },
           "summary": "西门府穿廊；月娘廊下问话、蕙莲嗑瓜子、西门庆与陈敬济看手本之所。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "紫石街",
@@ -7218,7 +7342,9 @@
           },
           "summary": "清河县紫石街；潘家、王婆茶坊所在，挨光计与武大丧仪发端街巷。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "翟亲家宅",
@@ -7263,7 +7389,9 @@
           },
           "summary": "东京太师府翟亲家宅；央寻女子、帖金贺礼，清河往来讨书。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "翡翠轩",
@@ -7313,7 +7441,9 @@
             "y": 405
           },
           "summary": "花园内夏日卷棚；李瓶儿私语、潘金莲醉闹葡萄架皆在此。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "花园",
@@ -7363,7 +7493,9 @@
           },
           "summary": "西门府后部园林；西门庆消闲、妻妾宴饮、念经与私会并置的复合空间。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "花家",
@@ -7405,7 +7537,9 @@
           },
           "summary": "花子虚宅，与西门府仅隔一壁；李瓶儿携财入西门府前，巨产多出于此。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "莲花庵",
@@ -7447,7 +7581,9 @@
           },
           "summary": "清河县莲花庵；薛姑子血盆忏、坐胎符药，与观音庵王姑子分庵并提。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "蔡府",
@@ -7492,7 +7628,9 @@
           },
           "summary": "东京蔡京太师府；西门庆认干爹、进寿礼、拜府谢恩的政商链中枢。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "藏春坞",
@@ -7542,7 +7680,9 @@
             "y": 402
           },
           "summary": "花园内冬日暖阁书房；西门庆赏雪篦头、会客、督工打地炕之所。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "西门庆生药铺",
@@ -7593,7 +7733,9 @@
             "y": 472
           },
           "summary": "西门庆祖业；门面五间，清河县城前大街，与府宅相连，是府内经济起点。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "西门府",
@@ -7659,7 +7801,9 @@
           },
           "summary": "西门庆在清河县的七进深宅，门面五间到底七进；妻妾分院、帮闲出入、白银流转的核心场域。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "观音庵",
@@ -7701,7 +7845,9 @@
           },
           "summary": "清河县观音庵；王姑子为官哥起经，西门庆乘轿往庵参拜。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "角门",
@@ -7741,7 +7887,9 @@
           },
           "summary": "府内通花园的角门；鹿顶钻山后即至，小厮常于门外伺候。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "谢家酒楼",
@@ -7762,7 +7910,9 @@
           "features": [],
           "furnishings": [],
           "plants": [],
-          "tags": []
+          "tags": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "郑爱月儿院",
@@ -7806,7 +7956,9 @@
           },
           "summary": "狮子街郑爱月儿院；应伯爵初六置酒唱《西厢记》，西门庆寿日强唤郑爱月儿。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "铺子里",
@@ -7851,7 +8003,9 @@
           },
           "summary": "县前药铺营业间；伙计守铺、玳安夜饮，与府内书房动线对照。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "门房",
@@ -7894,7 +8048,9 @@
           },
           "summary": "县前药铺门房；平安守门、接拜帖，李瓶儿丧后夜间在此歇宿。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "阳谷县",
@@ -7934,7 +8090,9 @@
           },
           "summary": "阳谷县；狄斯彬（狄混）验苗天秀尸，知县狄斯朽赴西门府吊孝。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "雪涧洞",
@@ -7955,7 +8113,9 @@
           "features": [],
           "furnishings": [],
           "plants": [],
-          "tags": []
+          "tags": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "韩姨夫家",
@@ -8001,7 +8161,9 @@
           },
           "summary": "清河县韩姨夫家；孟玉楼姨夫，李瓶儿二七门外上祭，开铺挂红亦到。",
           "furnishings": [],
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         },
         {
           "id": "绒线铺",
@@ -8049,7 +8211,9 @@
             "y": 448
           },
           "summary": "西门庆出资、韩道国经营的绒线铺；后卷入拐逃、销赃等风波。",
-          "plants": []
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         }
       ]
     },
@@ -9171,6 +9335,3512 @@
           "features": [],
           "furnishings": [],
           "plants": []
+        }
+      ]
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 52,
+      "entries": [
+        {
+          "id": "下邳",
+          "type": "location",
+          "name": "下邳",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "吕布",
+          "geo": {
+            "lat": 34.311,
+            "lng": 117.941
+          },
+          "wall_km": 3.6,
+          "first_appear": "第19回",
+          "appear_in": [
+            "第19回"
+          ],
+          "tags": [
+            "郡城",
+            "吕布"
+          ],
+          "summary": "吕布末路。白门楼殒命处。",
+          "control": [
+            {
+              "chapter": 16,
+              "faction": "吕布",
+              "note": "吕布最后据点"
+            },
+            {
+              "chapter": 19,
+              "faction": "曹操",
+              "note": "白门楼斩吕布"
+            }
+          ],
+          "layers": {
+            "novel": "吕布末路。白门楼殒命处。",
+            "today": "比附今地约 34.311°N, 117.941°E。城垣 3.6 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "乌林",
+          "type": "location",
+          "name": "乌林",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "曹操",
+          "geo": {
+            "lat": 29.83,
+            "lng": 113.7
+          },
+          "wall_km": 0,
+          "first_appear": "第50回",
+          "appear_in": [
+            "第50回"
+          ],
+          "tags": [
+            "战场",
+            "曹操"
+          ],
+          "summary": "曹军水寨对岸，火烧连营后溃逃起点。",
+          "control": [
+            {
+              "chapter": 50,
+              "faction": "曹操",
+              "note": "曹军溃逃起点"
+            }
+          ],
+          "layers": {
+            "novel": "曹军水寨，赤壁火攻后溃逃起点（第50回）。",
+            "shen": "乌林在江北，与江南赤壁隔江。本库分成两点，勿当同一岸；亦勿与夷陵「连营」相混。",
+            "today": "比附洪湖乌林一带（江北）。"
+          },
+          "geo_errors": [
+            {
+              "kind": "方位错乱",
+              "summary": "乌林是江北水寨；与江南赤壁不是同一地点。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 50
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "五丈原",
+          "type": "location",
+          "name": "五丈原",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "蜀汉",
+          "geo": {
+            "lat": 34.38,
+            "lng": 107.85
+          },
+          "wall_km": 0,
+          "first_appear": "第104回",
+          "appear_in": [
+            "第104回"
+          ],
+          "tags": [
+            "战场",
+            "蜀汉"
+          ],
+          "summary": "诸葛亮病逝、秋风五丈原。",
+          "control": [
+            {
+              "chapter": 104,
+              "faction": "蜀汉",
+              "note": "孔明驻军，病逝"
+            },
+            {
+              "chapter": 105,
+              "faction": "曹魏",
+              "note": "退军后地仍属魏"
+            }
+          ],
+          "layers": {
+            "novel": "诸葛亮病逝、秋风五丈原。",
+            "today": "比附今地约 34.38°N, 107.85°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "京口",
+          "type": "location",
+          "name": "京口",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "孙权",
+          "geo": {
+            "lat": 32.204,
+            "lng": 119.452
+          },
+          "wall_km": 2.4,
+          "first_appear": "第29回",
+          "appear_in": [
+            "第29回"
+          ],
+          "tags": [
+            "郡城",
+            "孙权"
+          ],
+          "summary": "江东京口戍。孙权迁都前的江防重镇。",
+          "control": [
+            {
+              "chapter": 29,
+              "faction": "孙权",
+              "note": "江东京口戍"
+            }
+          ],
+          "layers": {
+            "novel": "江东京口戍。孙权迁都前的江防重镇。",
+            "shen": "东汉丹徒。京口之称盛于东晋以后；小说用后起军镇名。",
+            "today": "比附今镇江。"
+          },
+          "geo_errors": [
+            {
+              "kind": "误用后代地名",
+              "summary": "东汉丹徒；京口之称盛于东晋后。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 29
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "冀州",
+          "type": "location",
+          "name": "冀州",
+          "aliases": [
+            "信都"
+          ],
+          "book": "三国演义",
+          "category": "州郡",
+          "faction": "袁绍",
+          "geo": {
+            "lat": 37.07,
+            "lng": 114.5
+          },
+          "wall_km": 4.0,
+          "first_appear": "第7回",
+          "appear_in": [
+            "第7回"
+          ],
+          "tags": [
+            "州郡",
+            "袁绍"
+          ],
+          "summary": "袁绍基业。公孙瓒、袁曹河北争夺的轴心。",
+          "control": [
+            {
+              "chapter": 7,
+              "faction": "袁绍",
+              "note": "袁氏河北轴心"
+            },
+            {
+              "chapter": 32,
+              "faction": "曹操",
+              "note": "冀州入操"
+            },
+            {
+              "chapter": 80,
+              "faction": "曹魏",
+              "note": "魏河北"
+            }
+          ],
+          "layers": {
+            "novel": "袁绍基业，公孙瓒、袁曹河北争夺的轴心；书中常当一座城写。",
+            "shen": "冀州是州名，治所在邺。本库另有邺城页；此点落信都一带，勿与邺混为一城。",
+            "today": "坐标约信都/今冀州一带，不是邺城（临漳）。"
+          },
+          "geo_errors": [
+            {
+              "kind": "政区概念错误",
+              "summary": "冀州是州；治所在邺。小说有时当城，且与邺城页分开落点。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 7
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "剑阁",
+          "type": "location",
+          "name": "剑阁",
+          "aliases": [
+            "剑门"
+          ],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "刘备",
+          "geo": {
+            "lat": 32.288,
+            "lng": 105.524
+          },
+          "wall_km": 1.2,
+          "first_appear": "第65回",
+          "appear_in": [
+            "第65回",
+            "第117回"
+          ],
+          "tags": [
+            "关隘",
+            "刘备"
+          ],
+          "summary": "入川天险。姜维拒钟会处。",
+          "control": [
+            {
+              "chapter": 65,
+              "faction": "刘备",
+              "note": "入川天险"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "姜维拒钟会"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡后入魏"
+            }
+          ],
+          "layers": {
+            "novel": "入川天险。姜维拒钟会处。",
+            "today": "比附今地约 32.288°N, 105.524°E。城垣 1.2 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "华容道",
+          "type": "location",
+          "name": "华容道",
+          "aliases": [
+            "华容"
+          ],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "曹操",
+          "geo": {
+            "lat": 29.53,
+            "lng": 112.56
+          },
+          "wall_km": 0,
+          "first_appear": "第50回",
+          "appear_in": [
+            "第50回"
+          ],
+          "tags": [
+            "战场",
+            "曹操"
+          ],
+          "summary": "关羽义释曹操处。",
+          "control": [
+            {
+              "chapter": 50,
+              "faction": "曹操",
+              "note": "关羽义释"
+            }
+          ],
+          "layers": {
+            "novel": "曹操自乌林败走华容小道，关羽拦截义释（第50回）。",
+            "shen": "东汉华容属南郡（今监利北）。小说为关羽拦截设计的小路，与乌林北走路线不合。点是关目比附。",
+            "today": "比附监利北一带，不是实测古道，也不是沈校政区图。"
+          },
+          "geo_errors": [
+            {
+              "kind": "方位错乱",
+              "summary": "华容关目小路与乌林败走的实际方位不合；点为演义拦截而设。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 50
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "南皮",
+          "type": "location",
+          "name": "南皮",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "袁绍",
+          "geo": {
+            "lat": 38.04,
+            "lng": 116.7
+          },
+          "wall_km": 2.4,
+          "first_appear": "第33回",
+          "appear_in": [
+            "第33回"
+          ],
+          "tags": [
+            "郡城",
+            "袁绍"
+          ],
+          "summary": "袁谭败亡处。河北收官。",
+          "control": [
+            {
+              "chapter": 32,
+              "faction": "袁绍",
+              "note": "袁谭据南皮"
+            },
+            {
+              "chapter": 33,
+              "faction": "曹操",
+              "note": "斩袁谭，河北收官"
+            }
+          ],
+          "layers": {
+            "novel": "袁谭败亡处。河北收官。",
+            "today": "比附今地约 38.04°N, 116.7°E。城垣 2.4 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "博望坡",
+          "type": "location",
+          "name": "博望坡",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "刘备",
+          "geo": {
+            "lat": 32.85,
+            "lng": 112.55
+          },
+          "wall_km": 0,
+          "first_appear": "第39回",
+          "appear_in": [
+            "第39回"
+          ],
+          "tags": [
+            "战场",
+            "刘备"
+          ],
+          "summary": "诸葛亮初用兵，火烧博望。",
+          "control": [
+            {
+              "chapter": 39,
+              "faction": "刘备",
+              "note": "孔明火烧博望"
+            }
+          ],
+          "layers": {
+            "novel": "诸葛亮初用兵，火烧博望。",
+            "today": "比附今地约 32.85°N, 112.55°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "合肥",
+          "type": "location",
+          "name": "合肥",
+          "aliases": [
+            "合淝"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "曹操",
+          "geo": {
+            "lat": 31.82,
+            "lng": 117.227
+          },
+          "wall_km": 3.6,
+          "first_appear": "第53回",
+          "appear_in": [
+            "第53回",
+            "第67回"
+          ],
+          "tags": [
+            "郡城",
+            "曹操"
+          ],
+          "summary": "张辽威震逍遥津。江淮拉锯前线。",
+          "control": [
+            {
+              "chapter": 53,
+              "faction": "曹操",
+              "note": "孙权合肥战张辽"
+            },
+            {
+              "chapter": 67,
+              "faction": "曹操",
+              "note": "张辽威震逍遥津"
+            }
+          ],
+          "layers": {
+            "novel": "张辽威震逍遥津。江淮拉锯前线。",
+            "today": "比附今地约 31.82°N, 117.227°E。城垣 3.6 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "夏口",
+          "type": "location",
+          "name": "夏口",
+          "aliases": [
+            "汉口"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 30.57,
+            "lng": 114.3
+          },
+          "wall_km": 3.0,
+          "first_appear": "第41回",
+          "appear_in": [
+            "第41回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "刘备败走夏口，诸葛亮由此东下说孙权。",
+          "control": [
+            {
+              "chapter": 41,
+              "faction": "刘备",
+              "note": "败走夏口"
+            },
+            {
+              "chapter": 75,
+              "faction": "孙权",
+              "note": "荆州入吴后江夏属吴"
+            }
+          ],
+          "layers": {
+            "novel": "刘备败走夏口，诸葛亮由此东下说孙权。",
+            "shen": "夏口是津戍/江夏要口，不是后世汉口大城。别名「汉口」易与明清汉口混。",
+            "today": "比附武汉长江、汉水交汇一带；津戍尺度，不是近代汉口市区。"
+          },
+          "geo_errors": [
+            {
+              "kind": "大小地名混淆",
+              "summary": "夏口为津戍，不是后世汉口城；别名汉口易混时代。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 41
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "夷陵",
+          "type": "location",
+          "name": "夷陵",
+          "aliases": [
+            "猇亭"
+          ],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "孙权",
+          "geo": {
+            "lat": 30.7,
+            "lng": 111.286
+          },
+          "wall_km": 0,
+          "first_appear": "第84回",
+          "appear_in": [
+            "第84回"
+          ],
+          "tags": [
+            "战场",
+            "孙权"
+          ],
+          "summary": "陆逊火烧连营，刘备大败。",
+          "control": [
+            {
+              "chapter": 83,
+              "faction": "刘备",
+              "note": "连营七百里"
+            },
+            {
+              "chapter": 84,
+              "faction": "孙权",
+              "note": "陆逊火烧连营"
+            }
+          ],
+          "layers": {
+            "novel": "陆逊火烧连营，刘备大败。毛评本第84回后人诗与正文或作「彝陵」。",
+            "shen": "东汉县名夷陵。毛本第84回诗赞作「彝陵」；嘉靖则题用「夷陵」。文字异写，不另建城。",
+            "today": "比附今宜昌夷陵/猇亭一带。"
+          },
+          "geo_errors": [
+            {
+              "kind": "地名文字错讹",
+              "summary": "毛本或作彝陵，县名当作夷陵；嘉靖则题作夷陵。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 84
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "官渡",
+          "type": "location",
+          "name": "官渡",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "曹操",
+          "geo": {
+            "lat": 34.72,
+            "lng": 114.02
+          },
+          "wall_km": 0,
+          "first_appear": "第30回",
+          "appear_in": [
+            "第30回"
+          ],
+          "tags": [
+            "战场",
+            "曹操"
+          ],
+          "summary": "曹操与袁绍决战处。乌巢烧粮后袁军崩溃。",
+          "control": [
+            {
+              "chapter": 30,
+              "faction": "曹操",
+              "note": "乌巢烧粮，袁军崩溃"
+            }
+          ],
+          "layers": {
+            "novel": "曹操与袁绍决战处。乌巢烧粮后袁军崩溃。",
+            "today": "比附今地约 34.72°N, 114.02°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "定军山",
+          "type": "location",
+          "name": "定军山",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "刘备",
+          "geo": {
+            "lat": 33.12,
+            "lng": 106.94
+          },
+          "wall_km": 0,
+          "first_appear": "第71回",
+          "appear_in": [
+            "第71回"
+          ],
+          "tags": [
+            "战场",
+            "刘备"
+          ],
+          "summary": "黄忠斩夏侯渊处。",
+          "control": [
+            {
+              "chapter": 71,
+              "faction": "刘备",
+              "note": "黄忠斩夏侯渊"
+            }
+          ],
+          "layers": {
+            "novel": "黄忠斩夏侯渊处。",
+            "today": "比附今地约 33.12°N, 106.94°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "宛城",
+          "type": "location",
+          "name": "宛城",
+          "aliases": [
+            "南阳"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "曹操",
+          "geo": {
+            "lat": 32.99,
+            "lng": 112.528
+          },
+          "wall_km": 3.6,
+          "first_appear": "第16回",
+          "appear_in": [
+            "第16回"
+          ],
+          "tags": [
+            "郡城",
+            "曹操"
+          ],
+          "summary": "张绣据宛，曹操丧子之痛；后为南阳郡治。",
+          "control": [
+            {
+              "chapter": 16,
+              "faction": "群雄",
+              "note": "张绣据宛"
+            },
+            {
+              "chapter": 23,
+              "faction": "曹操",
+              "note": "张绣降操"
+            }
+          ],
+          "layers": {
+            "novel": "张绣据宛，曹操丧子之痛；后为南阳郡治。",
+            "today": "比附今地约 32.99°N, 112.528°E。城垣 3.6 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "寿春",
+          "type": "location",
+          "name": "寿春",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "袁术",
+          "geo": {
+            "lat": 32.317,
+            "lng": 116.507
+          },
+          "wall_km": 3.5,
+          "first_appear": "第17回",
+          "appear_in": [
+            "第17回"
+          ],
+          "tags": [
+            "郡城",
+            "袁术"
+          ],
+          "summary": "袁术称帝之地，后为淮南重镇。",
+          "control": [
+            {
+              "chapter": 17,
+              "faction": "袁术",
+              "note": "袁术称帝"
+            },
+            {
+              "chapter": 21,
+              "faction": "曹操",
+              "note": "袁术溃败后淮南入操"
+            }
+          ],
+          "layers": {
+            "novel": "袁术称帝之地，后为淮南重镇。",
+            "today": "比附今地约 32.317°N, 116.507°E。城垣 3.5 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "小沛",
+          "type": "location",
+          "name": "小沛",
+          "aliases": [
+            "沛县"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 34.396,
+            "lng": 117.331
+          },
+          "wall_km": 2.0,
+          "first_appear": "第16回",
+          "appear_in": [
+            "第16回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "刘备寄寓、吕布辕门射戟处。",
+          "control": [
+            {
+              "chapter": 16,
+              "faction": "刘备",
+              "note": "寄寓小沛、辕门射戟"
+            },
+            {
+              "chapter": 19,
+              "faction": "曹操",
+              "note": "徐州线收束后入操"
+            }
+          ],
+          "layers": {
+            "novel": "刘备寄寓、吕布辕门射戟处。",
+            "today": "比附今地约 34.396°N, 117.331°E。城垣 2.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "建业",
+          "type": "location",
+          "name": "建业",
+          "aliases": [
+            "建康",
+            "秣陵"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "孙权",
+          "geo": {
+            "lat": 32.06,
+            "lng": 118.796
+          },
+          "wall_km": 6.2,
+          "first_appear": "第29回",
+          "appear_in": [
+            "第29回"
+          ],
+          "tags": [
+            "都城",
+            "孙权"
+          ],
+          "summary": "孙权江东都城。后为六朝建康。",
+          "control": [
+            {
+              "chapter": 29,
+              "faction": "孙权",
+              "note": "江东都城"
+            }
+          ],
+          "layers": {
+            "novel": "孙权江东都城。书中亦称秣陵。",
+            "shen": "东汉秣陵，孙权改建业是当时史实。别名「建康」是东晋改名，提前写进别名会混时代。",
+            "today": "比附今南京。建康之名晚于本书所写孙吴前期。"
+          },
+          "geo_errors": [
+            {
+              "kind": "古今地名混用",
+              "summary": "建业是孙权时所改；建康为东晋名，不宜提前当作吴都别称。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 29
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "徐州",
+          "type": "location",
+          "name": "徐州",
+          "aliases": [
+            "彭城"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 34.261,
+            "lng": 117.186
+          },
+          "wall_km": 4.2,
+          "first_appear": "第11回",
+          "appear_in": [
+            "第11回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "陶谦三让刘备；后为吕布、曹操反复易手。",
+          "control": [
+            {
+              "chapter": 11,
+              "faction": "群雄",
+              "note": "陶谦为徐州牧"
+            },
+            {
+              "chapter": 12,
+              "faction": "刘备",
+              "note": "陶谦三让徐州"
+            },
+            {
+              "chapter": 16,
+              "faction": "吕布",
+              "note": "吕布袭取徐州"
+            },
+            {
+              "chapter": 19,
+              "faction": "曹操",
+              "note": "白门楼后徐州入操"
+            }
+          ],
+          "layers": {
+            "novel": "陶谦三让「徐州」，后吕布袭取、曹操白门楼收束，读起来像一座可让的城。",
+            "shen": "东汉徐州是州，州牧治下邳或郯，不是固定的「徐州城」（彭城）。小说把一州写成一座城。",
+            "today": "点落彭城/今徐州市区一带，便于战役地图，不是州境多边形。"
+          },
+          "geo_errors": [
+            {
+              "kind": "政区概念错误",
+              "summary": "陶谦所让是徐州牧之州，不是一座名叫徐州的城。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 12
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "成都",
+          "type": "location",
+          "name": "成都",
+          "aliases": [
+            "益州"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 30.659,
+            "lng": 104.066
+          },
+          "wall_km": 7.2,
+          "first_appear": "第65回",
+          "appear_in": [
+            "第65回"
+          ],
+          "tags": [
+            "都城",
+            "刘备"
+          ],
+          "summary": "蜀汉都城。刘备称帝、后主出降皆在此。",
+          "control": [
+            {
+              "chapter": 60,
+              "faction": "群雄",
+              "note": "刘璋益州治"
+            },
+            {
+              "chapter": 65,
+              "faction": "刘备",
+              "note": "取成都，领益州牧"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "先主称帝"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "邓艾入城，后主出降"
+            }
+          ],
+          "layers": {
+            "novel": "蜀汉都城。刘备称帝、后主出降皆在此。",
+            "today": "比附今地约 30.659°N, 104.066°E。城垣 7.2 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "新野",
+          "type": "location",
+          "name": "新野",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 32.521,
+            "lng": 112.36
+          },
+          "wall_km": 2.1,
+          "first_appear": "第35回",
+          "appear_in": [
+            "第35回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "刘备依刘表屯兵处。徐庶走马荐诸葛。",
+          "control": [
+            {
+              "chapter": 35,
+              "faction": "刘备",
+              "note": "依刘表屯新野"
+            },
+            {
+              "chapter": 40,
+              "faction": "曹操",
+              "note": "弃樊城新野，南奔"
+            }
+          ],
+          "layers": {
+            "novel": "刘备依刘表屯兵处。徐庶走马荐诸葛。",
+            "today": "比附今地约 32.521°N, 112.36°E。城垣 2.1 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "柴桑",
+          "type": "location",
+          "name": "柴桑",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "孙权",
+          "geo": {
+            "lat": 29.705,
+            "lng": 115.992
+          },
+          "wall_km": 3.0,
+          "first_appear": "第44回",
+          "appear_in": [
+            "第44回"
+          ],
+          "tags": [
+            "郡城",
+            "孙权"
+          ],
+          "summary": "周瑜大都督府所在。诸葛亮舌战群儒由此。",
+          "control": [
+            {
+              "chapter": 44,
+              "faction": "孙权",
+              "note": "周瑜都督府"
+            }
+          ],
+          "layers": {
+            "novel": "周瑜大都督府所在。诸葛亮舌战群儒由此。",
+            "today": "比附今地约 29.705°N, 115.992°E。城垣 3.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "樊城",
+          "type": "location",
+          "name": "樊城",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "曹操",
+          "geo": {
+            "lat": 32.044,
+            "lng": 112.144
+          },
+          "wall_km": 3.2,
+          "first_appear": "第73回",
+          "appear_in": [
+            "第73回"
+          ],
+          "tags": [
+            "郡城",
+            "曹操"
+          ],
+          "summary": "关羽围樊、水淹七军处。",
+          "control": [
+            {
+              "chapter": 41,
+              "faction": "曹操",
+              "note": "曹仁一线"
+            },
+            {
+              "chapter": 74,
+              "faction": "刘备",
+              "note": "关羽水淹七军、围樊"
+            },
+            {
+              "chapter": 76,
+              "faction": "曹操",
+              "note": "徐晃解围"
+            }
+          ],
+          "layers": {
+            "novel": "关羽围樊、水淹七军处。",
+            "today": "比附今地约 32.044°N, 112.144°E。城垣 3.2 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "武昌",
+          "type": "location",
+          "name": "武昌",
+          "aliases": [
+            "鄂县"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "孙权",
+          "geo": {
+            "lat": 30.36,
+            "lng": 114.89
+          },
+          "wall_km": 4.0,
+          "first_appear": "第82回",
+          "appear_in": [
+            "第82回"
+          ],
+          "tags": [
+            "郡城",
+            "孙权"
+          ],
+          "summary": "孙权一度都此，控长江中游。",
+          "control": [
+            {
+              "chapter": 82,
+              "faction": "孙权",
+              "note": "一度都鄂，拒刘备"
+            }
+          ],
+          "layers": {
+            "novel": "孙权一度都此，控长江中游，拒刘备东下。",
+            "shen": "孙权改鄂县为武昌，即今鄂州，不是今武汉市武昌区。",
+            "today": "坐标约 30.36°N, 114.89°E，偏今鄂州；不要按「武汉武昌」理解。"
+          },
+          "geo_errors": [
+            {
+              "kind": "地名混位",
+              "summary": "吴武昌＝今鄂州，不是武汉武昌区。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 82
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "汉中",
+          "type": "location",
+          "name": "汉中",
+          "aliases": [
+            "南郑"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 33.068,
+            "lng": 107.023
+          },
+          "wall_km": 4.0,
+          "first_appear": "第72回",
+          "appear_in": [
+            "第72回",
+            "第73回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "定军山战后刘备得汉中，称汉中王。",
+          "control": [
+            {
+              "chapter": 59,
+              "faction": "群雄",
+              "note": "张鲁据汉宁"
+            },
+            {
+              "chapter": 67,
+              "faction": "曹操",
+              "note": "张鲁降操"
+            },
+            {
+              "chapter": 73,
+              "faction": "刘备",
+              "note": "得汉中，称汉中王"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "汉中属蜀"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡"
+            }
+          ],
+          "layers": {
+            "novel": "定军山战后刘备得汉中，称汉中王。",
+            "today": "比附今地约 33.068°N, 107.023°E。城垣 4.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "汜水关",
+          "type": "location",
+          "name": "汜水关",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "董卓",
+          "geo": {
+            "lat": 34.73,
+            "lng": 112.87
+          },
+          "wall_km": 1.1,
+          "first_appear": "第5回",
+          "appear_in": [
+            "第5回"
+          ],
+          "tags": [
+            "关隘",
+            "董卓"
+          ],
+          "summary": "华雄镇守、关羽温酒斩华雄处。",
+          "control": [
+            {
+              "chapter": 5,
+              "faction": "董卓",
+              "note": "华雄镇守，温酒斩"
+            }
+          ],
+          "layers": {
+            "novel": "华雄镇守、关羽温酒斩华雄处；与虎牢关相邻而分写。",
+            "shen": "与虎牢地望相近，小说分成两关以便温酒斩与三英战两场戏。不宜当成东汉并立的两座关城。",
+            "today": "比附汜水一线；与虎牢关页分开落点，同是示意。"
+          },
+          "geo_errors": [
+            {
+              "kind": "地名混位",
+              "summary": "汜水关与虎牢关小说分置，地望实近；为关目分场，非两座并存的汉关。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 5
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "江陵",
+          "type": "location",
+          "name": "江陵",
+          "aliases": [
+            "荆州",
+            "南郡"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 30.332,
+            "lng": 112.238
+          },
+          "wall_km": 5.2,
+          "first_appear": "第41回",
+          "appear_in": [
+            "第41回"
+          ],
+          "tags": [
+            "都城",
+            "刘备"
+          ],
+          "summary": "荆州治所。刘备借荆州、关羽失荆州的枢纽。",
+          "control": [
+            {
+              "chapter": 41,
+              "faction": "曹操",
+              "note": "得荆，南郡"
+            },
+            {
+              "chapter": 52,
+              "faction": "刘备",
+              "note": "借荆州，关羽镇守"
+            },
+            {
+              "chapter": 75,
+              "faction": "孙权",
+              "note": "吕蒙白衣渡江取荆州"
+            }
+          ],
+          "layers": {
+            "novel": "「借荆州」「失荆州」在关目里多等于江陵一座城：刘备借荆、关羽镇守、吕蒙白衣渡江。",
+            "shen": "东汉荆州为州，江陵是南郡治。小说常把一州缩成一城；别名「荆州」即此混淆。",
+            "today": "比附今荆州市荆州区（江陵）。州境远大于此点。"
+          },
+          "geo_errors": [
+            {
+              "kind": "大小地名混淆",
+              "summary": "小说「荆州」多等于江陵城；东汉荆州是州，江陵是南郡治。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 52
+            },
+            {
+              "kind": "政区概念错误",
+              "summary": "借荆州、失荆州写成一座城的易手，不是一州十三郡的移交。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 75
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "泸水",
+          "type": "location",
+          "name": "泸水",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "津渡",
+          "faction": "南蛮",
+          "geo": {
+            "lat": 26.6,
+            "lng": 101.8
+          },
+          "wall_km": 0,
+          "first_appear": "第88回",
+          "appear_in": [
+            "第88回"
+          ],
+          "tags": [
+            "津渡",
+            "南蛮"
+          ],
+          "summary": "诸葛亮五月渡泸处。",
+          "control": [
+            {
+              "chapter": 88,
+              "faction": "南蛮",
+              "note": "五月渡泸"
+            },
+            {
+              "chapter": 90,
+              "faction": "刘备",
+              "note": "南征归途"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "南中属蜀"
+            }
+          ],
+          "layers": {
+            "novel": "诸葛亮五月渡泸处。",
+            "today": "比附今地约 26.6°N, 101.8°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "洛阳",
+          "type": "location",
+          "name": "洛阳",
+          "aliases": [
+            "洛都"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "汉廷",
+          "geo": {
+            "lat": 34.62,
+            "lng": 112.454
+          },
+          "wall_km": 8.0,
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回"
+          ],
+          "tags": [
+            "都城",
+            "汉廷"
+          ],
+          "summary": "东汉京都。董卓入京、迁都长安、后为司马氏受禅之地。",
+          "control": [
+            {
+              "chapter": 1,
+              "faction": "汉廷",
+              "note": "东汉京都"
+            },
+            {
+              "chapter": 3,
+              "faction": "董卓",
+              "note": "董卓入京废立"
+            },
+            {
+              "chapter": 14,
+              "faction": "曹操",
+              "note": "献帝都许后洛为操所控"
+            },
+            {
+              "chapter": 80,
+              "faction": "曹魏",
+              "note": "曹丕受禅"
+            },
+            {
+              "chapter": 119,
+              "faction": "司马",
+              "note": "司马炎代魏"
+            }
+          ],
+          "layers": {
+            "novel": "东汉京都。董卓入京、迁都长安、后为司马氏受禅之地。",
+            "today": "比附今地约 34.62°N, 112.454°E。城垣 8.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "涪城",
+          "type": "location",
+          "name": "涪城",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 31.47,
+            "lng": 104.68
+          },
+          "wall_km": 2.6,
+          "first_appear": "第62回",
+          "appear_in": [
+            "第62回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "刘备入川驻兵处，庞统落凤坡在其侧。",
+          "control": [
+            {
+              "chapter": 62,
+              "faction": "群雄",
+              "note": "二刘涪城相会"
+            },
+            {
+              "chapter": 63,
+              "faction": "刘备",
+              "note": "入川驻兵"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "蜀郡"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡"
+            }
+          ],
+          "layers": {
+            "novel": "刘备入川驻兵处，庞统落凤坡在其侧。",
+            "today": "比附今地约 31.47°N, 104.68°E。城垣 2.6 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "涿郡",
+          "type": "location",
+          "name": "涿郡",
+          "aliases": [
+            "涿县",
+            "楼桑"
+          ],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 39.485,
+            "lng": 115.974
+          },
+          "wall_km": 2.4,
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "刘备故乡。桃园结义在此。",
+          "control": [
+            {
+              "chapter": 1,
+              "faction": "刘备",
+              "note": "桃园结义故乡"
+            }
+          ],
+          "layers": {
+            "novel": "刘备故乡。桃园结义在此。",
+            "today": "比附今地约 39.485°N, 115.974°E。城垣 2.4 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "滇池",
+          "type": "location",
+          "name": "滇池",
+          "aliases": [
+            "益州郡"
+          ],
+          "book": "三国演义",
+          "category": "州郡",
+          "faction": "南蛮",
+          "geo": {
+            "lat": 24.85,
+            "lng": 102.68
+          },
+          "wall_km": 2.0,
+          "first_appear": "第87回",
+          "appear_in": [
+            "第87回"
+          ],
+          "tags": [
+            "州郡",
+            "南蛮"
+          ],
+          "summary": "南中腹地。七擒孟获后期战场。",
+          "control": [
+            {
+              "chapter": 87,
+              "faction": "南蛮",
+              "note": "南中腹地"
+            },
+            {
+              "chapter": 90,
+              "faction": "刘备",
+              "note": "七擒后南人不复反"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "南中属蜀"
+            }
+          ],
+          "layers": {
+            "novel": "南中腹地。七擒孟获后期战场。",
+            "today": "比附今地约 24.85°N, 102.68°E。城垣 2.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "潼关",
+          "type": "location",
+          "name": "潼关",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "曹操",
+          "geo": {
+            "lat": 34.613,
+            "lng": 110.239
+          },
+          "wall_km": 1.6,
+          "first_appear": "第58回",
+          "appear_in": [
+            "第58回"
+          ],
+          "tags": [
+            "关隘",
+            "曹操"
+          ],
+          "summary": "马超报仇大战曹操处，渭水之战门户。",
+          "control": [
+            {
+              "chapter": 58,
+              "faction": "群雄",
+              "note": "马超报仇大战曹操"
+            },
+            {
+              "chapter": 59,
+              "faction": "曹操",
+              "note": "抹书反间后关中定"
+            }
+          ],
+          "layers": {
+            "novel": "马超报仇大战曹操处，渭水之战门户。",
+            "today": "比附今地约 34.613°N, 110.239°E。城垣 1.6 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "濡须口",
+          "type": "location",
+          "name": "濡须口",
+          "aliases": [
+            "濡须"
+          ],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "孙权",
+          "geo": {
+            "lat": 31.55,
+            "lng": 117.85
+          },
+          "wall_km": 1.1,
+          "first_appear": "第68回",
+          "appear_in": [
+            "第68回"
+          ],
+          "tags": [
+            "关隘",
+            "孙权"
+          ],
+          "summary": "孙权筑坞拒曹的江北门户。",
+          "control": [
+            {
+              "chapter": 68,
+              "faction": "孙权",
+              "note": "孙权筑坞拒曹"
+            }
+          ],
+          "layers": {
+            "novel": "孙权筑坞拒曹的江北门户。",
+            "today": "比附今地约 31.55°N, 117.85°E。城垣 1.1 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "濮阳",
+          "type": "location",
+          "name": "濮阳",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "吕布",
+          "geo": {
+            "lat": 35.761,
+            "lng": 115.029
+          },
+          "wall_km": 3.2,
+          "first_appear": "第11回",
+          "appear_in": [
+            "第11回"
+          ],
+          "tags": [
+            "郡城",
+            "吕布"
+          ],
+          "summary": "吕布据兖州与曹操反复争夺。",
+          "control": [
+            {
+              "chapter": 11,
+              "faction": "吕布",
+              "note": "据兖州与曹操反复争夺"
+            },
+            {
+              "chapter": 12,
+              "faction": "曹操",
+              "note": "濮阳火攻后兖州入操"
+            }
+          ],
+          "layers": {
+            "novel": "吕布据兖州与曹操反复争夺。",
+            "today": "比附今地约 35.761°N, 115.029°E。城垣 3.2 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "白帝城",
+          "type": "location",
+          "name": "白帝城",
+          "aliases": [
+            "永安"
+          ],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "刘备",
+          "geo": {
+            "lat": 31.044,
+            "lng": 109.571
+          },
+          "wall_km": 2.0,
+          "first_appear": "第81回",
+          "appear_in": [
+            "第81回"
+          ],
+          "tags": [
+            "关隘",
+            "刘备"
+          ],
+          "summary": "刘备托孤处。控三峡西口。",
+          "control": [
+            {
+              "chapter": 81,
+              "faction": "刘备",
+              "note": "伐吴退守"
+            },
+            {
+              "chapter": 85,
+              "faction": "蜀汉",
+              "note": "永安托孤"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡"
+            }
+          ],
+          "layers": {
+            "novel": "刘备托孤处。控三峡西口。",
+            "today": "比附今地约 31.044°N, 109.571°E。城垣 2.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "白马",
+          "type": "location",
+          "name": "白马",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "袁绍",
+          "geo": {
+            "lat": 35.6,
+            "lng": 114.87
+          },
+          "wall_km": 1.4,
+          "first_appear": "第25回",
+          "appear_in": [
+            "第25回"
+          ],
+          "tags": [
+            "关隘",
+            "袁绍"
+          ],
+          "summary": "关羽斩颜良解白马之围处。",
+          "control": [
+            {
+              "chapter": 25,
+              "faction": "曹操",
+              "note": "关羽斩颜良，解白马之围"
+            }
+          ],
+          "layers": {
+            "novel": "关羽斩颜良解白马之围处。",
+            "today": "比附今地约 35.6°N, 114.87°E。城垣 1.4 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "祁山",
+          "type": "location",
+          "name": "祁山",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "山岭",
+          "faction": "蜀汉",
+          "geo": {
+            "lat": 34.05,
+            "lng": 105.3
+          },
+          "wall_km": 0,
+          "first_appear": "第97回",
+          "appear_in": [
+            "第97回"
+          ],
+          "tags": [
+            "山岭",
+            "蜀汉"
+          ],
+          "summary": "诸葛亮数出祁山伐魏的前进基地。",
+          "control": [
+            {
+              "chapter": 97,
+              "faction": "曹魏",
+              "note": "孔明数出祁山，地在魏境"
+            }
+          ],
+          "layers": {
+            "novel": "诸葛亮数出祁山伐魏的前进基地。",
+            "today": "比附今地约 34.05°N, 105.3°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "葭萌关",
+          "type": "location",
+          "name": "葭萌关",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "刘备",
+          "geo": {
+            "lat": 32.43,
+            "lng": 105.84
+          },
+          "wall_km": 1.2,
+          "first_appear": "第62回",
+          "appear_in": [
+            "第62回"
+          ],
+          "tags": [
+            "关隘",
+            "刘备"
+          ],
+          "summary": "刘备入川前线。霍魏延守关。",
+          "control": [
+            {
+              "chapter": 62,
+              "faction": "群雄",
+              "note": "刘璋前线"
+            },
+            {
+              "chapter": 62,
+              "faction": "刘备",
+              "note": "备取葭萌"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "蜀关"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡"
+            }
+          ],
+          "layers": {
+            "novel": "刘备入川前线。霍魏延守关。",
+            "today": "比附今地约 32.43°N, 105.84°E。城垣 1.2 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "虎牢关",
+          "type": "location",
+          "name": "虎牢关",
+          "aliases": [
+            "汜水"
+          ],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "董卓",
+          "geo": {
+            "lat": 34.755,
+            "lng": 112.94
+          },
+          "wall_km": 1.3,
+          "first_appear": "第5回",
+          "appear_in": [
+            "第5回"
+          ],
+          "tags": [
+            "关隘",
+            "董卓"
+          ],
+          "summary": "十八路诸侯会盟后，三英战吕布于此。",
+          "control": [
+            {
+              "chapter": 5,
+              "faction": "董卓",
+              "note": "三英战吕布"
+            }
+          ],
+          "layers": {
+            "novel": "十八路诸侯会盟后，三英战吕布于此；与汜水关分成两场戏。",
+            "shen": "东汉成皋。虎牢为后起/传说关名。小说又与汜水关分成两关，地望相近。",
+            "today": "比附荥阳汜水一带，不是考古关城。"
+          },
+          "geo_errors": [
+            {
+              "kind": "误用后代地名",
+              "summary": "东汉成皋；虎牢为后起关名。小说第5回已用虎牢。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 5
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "街亭",
+          "type": "location",
+          "name": "街亭",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "蜀汉",
+          "geo": {
+            "lat": 34.86,
+            "lng": 105.67
+          },
+          "wall_km": 0,
+          "first_appear": "第95回",
+          "appear_in": [
+            "第95回"
+          ],
+          "tags": [
+            "战场",
+            "蜀汉"
+          ],
+          "summary": "马谡失街亭，诸葛亮挥泪斩马谡。",
+          "control": [
+            {
+              "chapter": 95,
+              "faction": "蜀汉",
+              "note": "马谡守街亭"
+            },
+            {
+              "chapter": 95,
+              "faction": "曹魏",
+              "note": "张郃破街亭"
+            }
+          ],
+          "layers": {
+            "novel": "马谡失街亭，诸葛亮挥泪斩马谡（第95回）。",
+            "shen": "街亭今地有秦安陇城、庄浪等说。坐标是比附，争议不写成「正确今地」。",
+            "today": "比附陇东一带；多说并存，不是定点考古。"
+          },
+          "geo_errors": [
+            {
+              "kind": "地名混位",
+              "summary": "街亭今地有陇城、庄浪等争议；落点只是比附。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 95
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "襄阳",
+          "type": "location",
+          "name": "襄阳",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘表",
+          "geo": {
+            "lat": 32.009,
+            "lng": 112.122
+          },
+          "wall_km": 5.0,
+          "first_appear": "第34回",
+          "appear_in": [
+            "第34回"
+          ],
+          "tags": [
+            "郡城",
+            "刘表"
+          ],
+          "summary": "刘表荆州治所。刘备跃马檀溪在其侧。",
+          "control": [
+            {
+              "chapter": 34,
+              "faction": "刘表",
+              "note": "荆州治所"
+            },
+            {
+              "chapter": 41,
+              "faction": "曹操",
+              "note": "刘琮举州降"
+            }
+          ],
+          "layers": {
+            "novel": "刘表荆州治所。刘备跃马檀溪在其侧。",
+            "today": "比附今地约 32.009°N, 112.122°E。城垣 5.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "许昌",
+          "type": "location",
+          "name": "许昌",
+          "aliases": [
+            "许都"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "曹操",
+          "geo": {
+            "lat": 34.036,
+            "lng": 113.852
+          },
+          "wall_km": 5.2,
+          "first_appear": "第14回",
+          "appear_in": [
+            "第14回"
+          ],
+          "tags": [
+            "都城",
+            "曹操"
+          ],
+          "summary": "曹操迎献帝都许。煮酒论英雄、衣带诏皆在此。",
+          "control": [
+            {
+              "chapter": 14,
+              "faction": "曹操",
+              "note": "迎帝都许"
+            },
+            {
+              "chapter": 80,
+              "faction": "曹魏",
+              "note": "魏都之一"
+            },
+            {
+              "chapter": 119,
+              "faction": "司马",
+              "note": "归晋"
+            }
+          ],
+          "layers": {
+            "novel": "曹操迎献帝都许，书中径称许昌、许都。煮酒论英雄、衣带诏皆写于此。",
+            "shen": "东汉为颍川郡许县。曹丕黄初二年始改许昌。小说第14回迎帝即称许昌，把后代郡名提前了。",
+            "today": "比附今河南许昌市区一带；坐标是小说落点，不是汉许县城址实测。"
+          },
+          "geo_errors": [
+            {
+              "kind": "误用后代地名",
+              "summary": "东汉许县，黄初二年改许昌；小说迎帝都许即称许昌。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 14
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "赤壁",
+          "type": "location",
+          "name": "赤壁",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "孙权",
+          "geo": {
+            "lat": 29.725,
+            "lng": 113.889
+          },
+          "wall_km": 0,
+          "first_appear": "第49回",
+          "appear_in": [
+            "第49回"
+          ],
+          "tags": [
+            "战场",
+            "孙权"
+          ],
+          "summary": "周瑜火攻曹军处。三分局面由此奠定。",
+          "control": [
+            {
+              "chapter": 49,
+              "faction": "孙权",
+              "note": "周瑜火攻"
+            }
+          ],
+          "layers": {
+            "novel": "周瑜火攻曹军处，三分局面由此奠定；书中常把「赤壁」写成一整场。",
+            "shen": "火攻曹寨在江北乌林；赤壁在江南。小说常写成一体。本库与乌林分两点。",
+            "today": "比附赤壁矶一带（江南），不是乌林水寨。"
+          },
+          "geo_errors": [
+            {
+              "kind": "方位错乱",
+              "summary": "赤壁在江南，火攻曹寨在江北乌林；小说常混为一处。",
+              "source": "沈伯俊：地理错误的八种类型 / 《三国演义》校理",
+              "chapter": 49
+            }
+          ],
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": []
+        },
+        {
+          "id": "辽东",
+          "type": "location",
+          "name": "辽东",
+          "aliases": [
+            "襄平"
+          ],
+          "book": "三国演义",
+          "category": "州郡",
+          "faction": "公孙",
+          "geo": {
+            "lat": 41.12,
+            "lng": 122.07
+          },
+          "wall_km": 3.0,
+          "first_appear": "第33回",
+          "appear_in": [
+            "第33回"
+          ],
+          "tags": [
+            "州郡",
+            "公孙"
+          ],
+          "summary": "公孙康斩袁尚袁熙以献曹操。",
+          "control": [
+            {
+              "chapter": 33,
+              "faction": "公孙",
+              "note": "公孙康斩二袁献曹操"
+            }
+          ],
+          "layers": {
+            "novel": "公孙康斩袁尚袁熙以献曹操。",
+            "today": "比附今地约 41.12°N, 122.07°E。城垣 3.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "邺城",
+          "type": "location",
+          "name": "邺城",
+          "aliases": [
+            "邺"
+          ],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "曹操",
+          "geo": {
+            "lat": 36.351,
+            "lng": 114.539
+          },
+          "wall_km": 6.0,
+          "first_appear": "第32回",
+          "appear_in": [
+            "第32回"
+          ],
+          "tags": [
+            "都城",
+            "曹操"
+          ],
+          "summary": "冀州治所。曹操平袁后建为霸府，铜雀台在此。",
+          "control": [
+            {
+              "chapter": 7,
+              "faction": "袁绍",
+              "note": "冀州治、袁氏霸府"
+            },
+            {
+              "chapter": 32,
+              "faction": "曹操",
+              "note": "破袁入邺，铜雀台"
+            },
+            {
+              "chapter": 80,
+              "faction": "曹魏",
+              "note": "魏霸府"
+            },
+            {
+              "chapter": 119,
+              "faction": "司马",
+              "note": "归晋"
+            }
+          ],
+          "layers": {
+            "novel": "冀州治所。曹操平袁后建为霸府，铜雀台在此。",
+            "today": "比附今地约 36.351°N, 114.539°E。城垣 6.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "长坂坡",
+          "type": "location",
+          "name": "长坂坡",
+          "aliases": [
+            "当阳"
+          ],
+          "book": "三国演义",
+          "category": "战场",
+          "faction": "刘备",
+          "geo": {
+            "lat": 30.821,
+            "lng": 111.788
+          },
+          "wall_km": 0,
+          "first_appear": "第41回",
+          "appear_in": [
+            "第41回"
+          ],
+          "tags": [
+            "战场",
+            "刘备"
+          ],
+          "summary": "赵云怀抱阿斗七进七出、张飞喝退曹军处。",
+          "control": [
+            {
+              "chapter": 41,
+              "faction": "刘备",
+              "note": "当阳长坂，赵云救主"
+            }
+          ],
+          "layers": {
+            "novel": "赵云怀抱阿斗七进七出、张飞喝退曹军处。",
+            "today": "比附今地约 30.821°N, 111.788°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "长安",
+          "type": "location",
+          "name": "长安",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "都城",
+          "faction": "董卓",
+          "geo": {
+            "lat": 34.266,
+            "lng": 108.954
+          },
+          "wall_km": 7.0,
+          "first_appear": "第3回",
+          "appear_in": [
+            "第3回"
+          ],
+          "tags": [
+            "都城",
+            "董卓"
+          ],
+          "summary": "西京。董卓迁都、李傕郭汜交兵、献帝播迁由此。",
+          "control": [
+            {
+              "chapter": 3,
+              "faction": "汉廷",
+              "note": "西京"
+            },
+            {
+              "chapter": 6,
+              "faction": "董卓",
+              "note": "迁都长安"
+            },
+            {
+              "chapter": 9,
+              "faction": "群雄",
+              "note": "李傕郭汜破长安"
+            },
+            {
+              "chapter": 58,
+              "faction": "曹操",
+              "note": "关中入操"
+            },
+            {
+              "chapter": 80,
+              "faction": "曹魏",
+              "note": "魏关中"
+            }
+          ],
+          "layers": {
+            "novel": "西京。董卓迁都、李傕郭汜交兵、献帝播迁由此。",
+            "today": "比附今地约 34.266°N, 108.954°E。城垣 7.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "陈仓",
+          "type": "location",
+          "name": "陈仓",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "曹操",
+          "geo": {
+            "lat": 34.36,
+            "lng": 107.15
+          },
+          "wall_km": 2.0,
+          "first_appear": "第97回",
+          "appear_in": [
+            "第97回"
+          ],
+          "tags": [
+            "关隘",
+            "曹操"
+          ],
+          "summary": "郝昭拒诸葛亮处。",
+          "control": [
+            {
+              "chapter": 97,
+              "faction": "曹魏",
+              "note": "郝昭拒孔明"
+            }
+          ],
+          "layers": {
+            "novel": "郝昭拒诸葛亮处。",
+            "today": "比附今地约 34.36°N, 107.15°E。城垣 2.0 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "隆中",
+          "type": "location",
+          "name": "隆中",
+          "aliases": [
+            "卧龙岗"
+          ],
+          "book": "三国演义",
+          "category": "山岭",
+          "faction": "刘备",
+          "geo": {
+            "lat": 31.99,
+            "lng": 112.02
+          },
+          "wall_km": 0,
+          "first_appear": "第37回",
+          "appear_in": [
+            "第37回"
+          ],
+          "tags": [
+            "山岭",
+            "刘备"
+          ],
+          "summary": "诸葛亮隐居。三顾茅庐、隆中对在此。",
+          "control": [
+            {
+              "chapter": 37,
+              "faction": "刘表",
+              "note": "诸葛亮隐居，荆州境内"
+            },
+            {
+              "chapter": 41,
+              "faction": "曹操",
+              "note": "荆州入操"
+            }
+          ],
+          "layers": {
+            "novel": "诸葛亮隐居。三顾茅庐、隆中对在此。",
+            "today": "比附今地约 31.99°N, 112.02°E。无示意城垣（战场或山岭），非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "雒城",
+          "type": "location",
+          "name": "雒城",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "郡城",
+          "faction": "刘备",
+          "geo": {
+            "lat": 31.13,
+            "lng": 104.4
+          },
+          "wall_km": 2.5,
+          "first_appear": "第64回",
+          "appear_in": [
+            "第64回"
+          ],
+          "tags": [
+            "郡城",
+            "刘备"
+          ],
+          "summary": "围雒久攻，庞统中箭。",
+          "control": [
+            {
+              "chapter": 63,
+              "faction": "群雄",
+              "note": "刘璋将张任守雒"
+            },
+            {
+              "chapter": 64,
+              "faction": "刘备",
+              "note": "围雒，庞统中箭后下"
+            },
+            {
+              "chapter": 80,
+              "faction": "蜀汉",
+              "note": "蜀郡"
+            },
+            {
+              "chapter": 118,
+              "faction": "曹魏",
+              "note": "蜀亡"
+            }
+          ],
+          "layers": {
+            "novel": "围雒久攻，庞统中箭。",
+            "today": "比附今地约 31.13°N, 104.4°E。城垣 2.5 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        },
+        {
+          "id": "麦城",
+          "type": "location",
+          "name": "麦城",
+          "aliases": [],
+          "book": "三国演义",
+          "category": "关隘",
+          "faction": "蜀汉",
+          "geo": {
+            "lat": 30.82,
+            "lng": 111.77
+          },
+          "wall_km": 1.5,
+          "first_appear": "第77回",
+          "appear_in": [
+            "第77回"
+          ],
+          "tags": [
+            "关隘",
+            "蜀汉"
+          ],
+          "summary": "关羽败走麦城、被擒于临沮。",
+          "control": [
+            {
+              "chapter": 76,
+              "faction": "刘备",
+              "note": "关羽走麦城"
+            },
+            {
+              "chapter": 77,
+              "faction": "孙权",
+              "note": "临沮被擒，荆州全入吴"
+            }
+          ],
+          "layers": {
+            "novel": "关羽败走麦城、被擒于临沮。",
+            "today": "比附今地约 30.82°N, 111.77°E。城垣 1.5 km 为示意，非考古实测。"
+          },
+          "occupants": [],
+          "nearby": [],
+          "features": [],
+          "furnishings": [],
+          "plants": [],
+          "geo_errors": []
+        }
+      ]
+    },
+    "shuihu": {
+      "book": "水浒传",
+      "slug": "shuihu",
+      "count": 24,
+      "entries": [
+        {
+          "id": "二龙山",
+          "type": "location",
+          "name": "二龙山",
+          "aliases": [
+            "宝珠寺"
+          ],
+          "book": "水浒传",
+          "category": "山岭",
+          "occupants": [
+            "鲁智深",
+            "杨志",
+            "武松"
+          ],
+          "nearby": [
+            "十字坡",
+            "梁山泊"
+          ],
+          "features": [
+            "宝珠寺",
+            "三山聚义"
+          ],
+          "first_appear": "第16回",
+          "appear_in": [
+            "第16回",
+            "第17回",
+            "第32回",
+            "第58回"
+          ],
+          "tags": [
+            "山岭",
+            "山寨"
+          ],
+          "summary": "杨志押纲时途经地名；后鲁智深、杨志、武松占宝珠寺。三山聚义归水泊。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "五台山",
+          "type": "temple",
+          "name": "五台山",
+          "aliases": [
+            "五台山文殊院"
+          ],
+          "book": "水浒传",
+          "category": "寺观",
+          "occupants": [
+            "鲁智深"
+          ],
+          "nearby": [
+            "渭州"
+          ],
+          "features": [
+            "文殊院",
+            "智真长老",
+            "酒戒"
+          ],
+          "first_appear": "第4回",
+          "appear_in": [
+            "第4回",
+            "第5回"
+          ],
+          "tags": [
+            "寺观",
+            "鲁智深"
+          ],
+          "summary": "赵员外荐鲁达出家处。智真长老剃度，醉闹后被荐下山。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "十字坡",
+          "type": "location",
+          "name": "十字坡",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "关津",
+          "parent": "孟州",
+          "occupants": [
+            "张青",
+            "孙二娘",
+            "武松",
+            "鲁智深"
+          ],
+          "nearby": [
+            "孟州",
+            "二龙山"
+          ],
+          "features": [
+            "人肉馒头店",
+            "蒙汗药"
+          ],
+          "first_appear": "第17回",
+          "appear_in": [
+            "第17回",
+            "第27回",
+            "第31回"
+          ],
+          "tags": [
+            "关津",
+            "酒肆",
+            "分书"
+          ],
+          "summary": "孟州十字坡酒店。张青、孙二娘。鲁智深、武松先后投宿。水浒地点，不是金瓶页。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "大名府",
+          "type": "location",
+          "name": "大名府",
+          "aliases": [
+            "北京大名府",
+            "北京"
+          ],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "杨志",
+            "卢俊义",
+            "燕青"
+          ],
+          "nearby": [
+            "汴京",
+            "梁山泊"
+          ],
+          "features": [
+            "梁中书留守",
+            "生辰纲起点",
+            "卢员外宅"
+          ],
+          "first_appear": "第12回",
+          "appear_in": [
+            "第12回",
+            "第13回",
+            "第16回",
+            "第61回",
+            "第62回",
+            "第67回"
+          ],
+          "tags": [
+            "州郡",
+            "卢俊义",
+            "生辰纲"
+          ],
+          "summary": "北京大名府。杨志刺配投梁中书；生辰纲从此起运；吴用赚卢俊义。书中「北京」不是今北京市。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "孟州",
+          "type": "location",
+          "name": "孟州",
+          "aliases": [
+            "安平寨"
+          ],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "武松",
+            "施恩",
+            "蒋门神",
+            "张青",
+            "孙二娘"
+          ],
+          "nearby": [
+            "十字坡",
+            "快活林",
+            "二龙山"
+          ],
+          "features": [
+            "牢城",
+            "快活林",
+            "十字坡"
+          ],
+          "first_appear": "第17回",
+          "appear_in": [
+            "第17回",
+            "第27回",
+            "第28回",
+            "第29回",
+            "第30回",
+            "第31回"
+          ],
+          "tags": [
+            "州郡",
+            "刺配",
+            "武松"
+          ],
+          "summary": "鲁智深先过十字坡；武松配所。安平寨、快活林、鸳鸯楼。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "少华山",
+          "type": "location",
+          "name": "少华山",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "山岭",
+          "occupants": [
+            "史进",
+            "朱武",
+            "陈达",
+            "杨春"
+          ],
+          "nearby": [
+            "渭州"
+          ],
+          "features": [
+            "山寨",
+            "史家村邻近"
+          ],
+          "first_appear": "第2回",
+          "appear_in": [
+            "第2回",
+            "第3回",
+            "第59回"
+          ],
+          "tags": [
+            "山岭",
+            "山寨",
+            "史进"
+          ],
+          "summary": "朱武、陈达、杨春山寨。史进烧庄后来此，后打华州归水泊。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "山神庙",
+          "type": "temple",
+          "name": "山神庙",
+          "aliases": [
+            "沧州山神庙"
+          ],
+          "book": "水浒传",
+          "category": "祠",
+          "parent": "沧州",
+          "occupants": [
+            "林冲"
+          ],
+          "nearby": [
+            "沧州"
+          ],
+          "features": [
+            "草料场邻近",
+            "风雪"
+          ],
+          "first_appear": "第10回",
+          "appear_in": [
+            "第10回"
+          ],
+          "tags": [
+            "祠",
+            "林冲"
+          ],
+          "summary": "沧州草料场附近。林冲风雪夜在庙内听得陆谦放火，杀仇。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "快活林",
+          "type": "location",
+          "name": "快活林",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "市街",
+          "parent": "孟州",
+          "occupants": [
+            "施恩",
+            "武松",
+            "蒋门神"
+          ],
+          "nearby": [
+            "孟州"
+          ],
+          "features": [
+            "酒店",
+            "施恩产业"
+          ],
+          "first_appear": "第28回",
+          "appear_in": [
+            "第28回",
+            "第29回",
+            "第30回"
+          ],
+          "tags": [
+            "市街",
+            "酒肆",
+            "武松"
+          ],
+          "summary": "孟州道上酒店产业。施恩原占，蒋门神夺，武松醉打夺回。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "景阳冈",
+          "type": "location",
+          "name": "景阳冈",
+          "aliases": [
+            "景阳岗"
+          ],
+          "book": "水浒传",
+          "category": "山岭",
+          "parent": "阳谷县",
+          "occupants": [
+            "武松"
+          ],
+          "nearby": [
+            "阳谷县"
+          ],
+          "features": [
+            "山神庙榜文",
+            "大虫"
+          ],
+          "first_appear": "第23回",
+          "appear_in": [
+            "第23回"
+          ],
+          "tags": [
+            "山岭",
+            "武松"
+          ],
+          "summary": "阳谷境。武松打虎处。本页不是金瓶场景。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "曾头市",
+          "type": "location",
+          "name": "曾头市",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "市街",
+          "occupants": [
+            "晁盖",
+            "宋江"
+          ],
+          "nearby": [
+            "梁山泊"
+          ],
+          "features": [
+            "曾家五虎",
+            "法华寺",
+            "毒箭"
+          ],
+          "first_appear": "第60回",
+          "appear_in": [
+            "第60回",
+            "第68回"
+          ],
+          "tags": [
+            "市街",
+            "晁盖"
+          ],
+          "summary": "曾家五虎据市。晁盖中史文恭毒箭处。晁盖因此不入石碣。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "梁山泊",
+          "type": "location",
+          "name": "梁山泊",
+          "aliases": [
+            "梁山",
+            "水泊",
+            "宛子城"
+          ],
+          "book": "水浒传",
+          "category": "水域",
+          "occupants": [
+            "晁盖",
+            "宋江",
+            "卢俊义",
+            "吴用",
+            "林冲",
+            "朱贵"
+          ],
+          "nearby": [
+            "黄泥冈",
+            "曾头市"
+          ],
+          "features": [
+            "水寨",
+            "聚义厅",
+            "忠义堂",
+            "朱贵水亭"
+          ],
+          "first_appear": "第11回",
+          "appear_in": [
+            "第11回",
+            "第19回",
+            "第20回",
+            "第42回",
+            "第58回",
+            "第60回",
+            "第71回",
+            "第82回",
+            "第120回"
+          ],
+          "tags": [
+            "水域",
+            "聚义",
+            "石碣"
+          ],
+          "summary": "济州梁山泊水寨。林冲雪夜入伙，晁盖、宋江先后为寨主，石碣排座次。小说地理，不是考古 GIS。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "江州",
+          "type": "location",
+          "name": "江州",
+          "aliases": [
+            "浔阳"
+          ],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "宋江",
+            "戴宗",
+            "李逵"
+          ],
+          "nearby": [
+            "浔阳楼"
+          ],
+          "features": [
+            "牢城",
+            "浔阳江",
+            "法场"
+          ],
+          "first_appear": "第36回",
+          "appear_in": [
+            "第36回",
+            "第38回",
+            "第39回",
+            "第40回",
+            "第41回"
+          ],
+          "tags": [
+            "州郡",
+            "刺配",
+            "宋江"
+          ],
+          "summary": "宋江配所。浔阳楼反诗、劫法场。第16回「江州车儿」是车仗，不是本州。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "汴京",
+          "type": "location",
+          "name": "汴京",
+          "aliases": [
+            "东京",
+            "开封府"
+          ],
+          "book": "水浒传",
+          "category": "都城",
+          "occupants": [
+            "高俅",
+            "杨志",
+            "宋江"
+          ],
+          "nearby": [
+            "大名府"
+          ],
+          "features": [
+            "徽宗朝",
+            "开封府",
+            "招安关节"
+          ],
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回",
+            "第2回",
+            "第12回",
+            "第72回",
+            "第80回",
+            "第82回"
+          ],
+          "tags": [
+            "都城",
+            "朝廷"
+          ],
+          "summary": "东京开封府。洪太尉奉诏、高俅发迹、杨志卖刀、招安关节皆落此。书中多称东京。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "沧州",
+          "type": "location",
+          "name": "沧州",
+          "aliases": [
+            "横海郡"
+          ],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "林冲"
+          ],
+          "nearby": [
+            "野猪林",
+            "山神庙"
+          ],
+          "features": [
+            "刺配",
+            "草料场",
+            "柴进庄"
+          ],
+          "first_appear": "第8回",
+          "appear_in": [
+            "第8回",
+            "第9回",
+            "第10回",
+            "第11回",
+            "第22回"
+          ],
+          "tags": [
+            "州郡",
+            "刺配",
+            "林冲"
+          ],
+          "summary": "林冲刺配地。野猪林、草料场、山神庙。宋江曾拟投柴进庄。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "浔阳楼",
+          "type": "building",
+          "name": "浔阳楼",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "楼",
+          "parent": "江州",
+          "occupants": [
+            "宋江",
+            "戴宗"
+          ],
+          "nearby": [
+            "江州"
+          ],
+          "features": [
+            "酒楼",
+            "反诗"
+          ],
+          "first_appear": "第39回",
+          "appear_in": [
+            "第39回"
+          ],
+          "tags": [
+            "楼",
+            "宋江"
+          ],
+          "summary": "江州城酒楼。宋江醉后题反诗，由此问斩。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "清风寨",
+          "type": "location",
+          "name": "清风寨",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "城关",
+          "occupants": [
+            "花荣",
+            "宋江"
+          ],
+          "nearby": [
+            "清风山"
+          ],
+          "features": [
+            "武知寨",
+            "刘高文知寨"
+          ],
+          "first_appear": "第22回",
+          "appear_in": [
+            "第22回",
+            "第33回",
+            "第34回",
+            "第35回"
+          ],
+          "tags": [
+            "城关",
+            "花荣"
+          ],
+          "summary": "青州清风寨。花荣为武知寨。第22回宋江已拟来投，第33回夜奔。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "清风山",
+          "type": "location",
+          "name": "清风山",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "山岭",
+          "occupants": [
+            "燕顺",
+            "宋江",
+            "花荣"
+          ],
+          "nearby": [
+            "清风寨"
+          ],
+          "features": [
+            "山寨",
+            "燕顺"
+          ],
+          "first_appear": "第32回",
+          "appear_in": [
+            "第32回",
+            "第33回",
+            "第35回"
+          ],
+          "tags": [
+            "山岭",
+            "山寨",
+            "花荣"
+          ],
+          "summary": "青州清风山。燕顺等山寨。宋江被劫上山，后与花荣同反。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "渭州",
+          "type": "location",
+          "name": "渭州",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "鲁智深",
+            "史进"
+          ],
+          "nearby": [
+            "少华山",
+            "五台山"
+          ],
+          "features": [
+            "经略府",
+            "状元桥郑屠"
+          ],
+          "first_appear": "第3回",
+          "appear_in": [
+            "第3回"
+          ],
+          "tags": [
+            "州郡",
+            "鲁智深"
+          ],
+          "summary": "经略府提辖鲁达所在。拳打镇关西后弃官。史进来寻王进路过。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "登州",
+          "type": "location",
+          "name": "登州",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "州郡",
+          "occupants": [
+            "解珍",
+            "解宝",
+            "顾大嫂",
+            "孙新"
+          ],
+          "nearby": [
+            "梁山泊"
+          ],
+          "features": [
+            "猎户",
+            "劫狱"
+          ],
+          "first_appear": "第49回",
+          "appear_in": [
+            "第49回"
+          ],
+          "tags": [
+            "州郡",
+            "地煞"
+          ],
+          "summary": "解珍、解宝猎户被陷，顾大嫂劫狱。登州一线归梁山。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "祝家庄",
+          "type": "location",
+          "name": "祝家庄",
+          "aliases": [
+            "独龙岗"
+          ],
+          "book": "水浒传",
+          "category": "庄园",
+          "occupants": [
+            "扈三娘",
+            "时迁",
+            "石秀",
+            "宋江"
+          ],
+          "nearby": [
+            "梁山泊"
+          ],
+          "features": [
+            "独龙岗",
+            "盘陀路",
+            "三庄连气"
+          ],
+          "first_appear": "第46回",
+          "appear_in": [
+            "第46回",
+            "第47回",
+            "第48回",
+            "第49回",
+            "第50回"
+          ],
+          "tags": [
+            "庄园",
+            "战役"
+          ],
+          "summary": "独龙岗祝氏庄。时迁偷鸡起衅，三打祝家庄，扈三娘被俘。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "郓城县",
+          "type": "location",
+          "name": "郓城县",
+          "aliases": [
+            "郓城"
+          ],
+          "book": "水浒传",
+          "category": "县治",
+          "occupants": [
+            "宋江",
+            "宋清",
+            "晁盖",
+            "吴用"
+          ],
+          "nearby": [
+            "梁山泊",
+            "黄泥冈"
+          ],
+          "features": [
+            "东溪村",
+            "宋家村",
+            "押司衙门"
+          ],
+          "first_appear": "第13回",
+          "appear_in": [
+            "第13回",
+            "第14回",
+            "第18回",
+            "第21回",
+            "第22回"
+          ],
+          "tags": [
+            "县治",
+            "宋江",
+            "晁盖"
+          ],
+          "summary": "济州郓城县。晁盖东溪村、宋江押司杀惜。七星聚义从此起。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "野猪林",
+          "type": "location",
+          "name": "野猪林",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "山岭",
+          "occupants": [
+            "林冲",
+            "鲁智深"
+          ],
+          "nearby": [
+            "沧州"
+          ],
+          "features": [
+            "刺配路",
+            "开枷"
+          ],
+          "first_appear": "第8回",
+          "appear_in": [
+            "第8回"
+          ],
+          "tags": [
+            "山岭",
+            "林冲"
+          ],
+          "summary": "林冲刺配沧州路上。董超薛霸加害，鲁智深相救。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "阳谷县",
+          "type": "location",
+          "name": "阳谷县",
+          "aliases": [
+            "阳谷"
+          ],
+          "book": "水浒传",
+          "category": "县治",
+          "occupants": [
+            "武松",
+            "武大郎",
+            "潘金莲",
+            "西门庆",
+            "王婆"
+          ],
+          "nearby": [
+            "景阳冈"
+          ],
+          "features": [
+            "县治",
+            "武大门前",
+            "与金瓶清河分书"
+          ],
+          "first_appear": "第23回",
+          "appear_in": [
+            "第23回",
+            "第24回",
+            "第25回",
+            "第26回"
+          ],
+          "tags": [
+            "县治",
+            "武松",
+            "分书"
+          ],
+          "summary": "武松打虎后为都头，杀嫂并西门庆处。本页是水浒阳谷，不是金瓶清河。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
+        },
+        {
+          "id": "黄泥冈",
+          "type": "location",
+          "name": "黄泥冈",
+          "aliases": [],
+          "book": "水浒传",
+          "category": "山岭",
+          "occupants": [
+            "杨志",
+            "晁盖",
+            "吴用",
+            "白胜"
+          ],
+          "nearby": [
+            "大名府",
+            "梁山泊",
+            "二龙山"
+          ],
+          "features": [
+            "松林",
+            "生辰纲",
+            "蒙汗药"
+          ],
+          "first_appear": "第16回",
+          "appear_in": [
+            "第16回"
+          ],
+          "tags": [
+            "山岭",
+            "生辰纲"
+          ],
+          "summary": "杨志押梁中书生辰纲经此，白胜蒙汗药，七星取纲。",
+          "furnishings": [],
+          "plants": [],
+          "control": [],
+          "geo_errors": []
         }
       ]
     }

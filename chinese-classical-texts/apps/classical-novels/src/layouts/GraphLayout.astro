@@ -2,6 +2,7 @@
 import '../styles/global.css';
 import TopModuleNav from '../components/TopModuleNav.astro';
 import LangSwitch from '../components/LangSwitch';
+import LocaleBoot from '../components/LocaleBoot.astro';
 import { themeFor, modulesFor } from '../lib/books';
 import { graphTheme } from '../lib/graphTheme';
 
@@ -108,5 +109,6 @@ const moduleI18nKey = moduleKey ? `modules.${bookSlug}.${moduleKey}.title` : und
     <main class="graph-main relative">
       <slot />
     </main>
+    <LocaleBoot />
   </body>
 </html>

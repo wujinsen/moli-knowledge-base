@@ -1,0 +1,151 @@
+---
+import { getBooks } from '../../../lib/getBooks';
+import Base from '../../../layouts/Base.astro';
+import BackLink from '../../../components/BackLink.astro';
+import ReaderControls from '../../../components/ReaderControls.astro';
+import { catalogBookBySlug } from '../../../lib/booksCatalog';
+import { loadAnnals } from '../../../lib/loadAnnals';
+import { zhuanHref, zhuanLabel, zhuanNeighbors, zhuanById } from '../../../lib/sanguozhi';
+import SanguoPersonChip from '../../../components/SanguoPersonChip.astro';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  const host = books.find((b) => b.data.slug === 'sanguozhi');
+  const features = host?.data.features ?? catalogBookBySlug('sanguozhi')?.features ?? ['reader'];
+  const pages = (await loadAnnals()).filter((p) => p.data.id && p.html);
+  return pages.flatMap((page) => [
+    { params: { book: 'sanguozhi', id: page.data.id }, props: { page, features, redirectTo: null } },
+    {
+      params: { book: 'sanguo', id: page.data.id },
+      props: { page, features, redirectTo: zhuanHref(page.data.id) },
+    },
+  ]);
+}
+
+const { page, features, redirectTo } = Astro.props;
+if (redirectTo) {
+  return Astro.redirect(redirectTo, 301);
+}
+const d = page.data;
+const { prev, next } = zhuanNeighbors(d.id);
+const row = zhuanById(d.id);
+const isGuanYuJuan = d.id === 'shu-06';
+---
+
+<Base
+  title={`${d.part} · ${d.title}`}
+  bookSlug="sanguozhi"
+  bookName="三国志"
+  features={features}
+  readerWide
+>
+  <div
+    class="reader-shell"
+    id="reader-shell"
+    data-reader-theme="light"
+    data-reader-layout="scroll"
+    data-reader-font-size="md"
+    data-reader-leading="relaxed"
+    data-reader-segments="off"
+    data-pei="shown"
+  >
+    <script is:inline>
+      (function () {
+        var el = document.getElementById('reader-shell');
+        if (!el) return;
+        try {
+          var t = localStorage.getItem('reader-theme');
+          if (t === 'dark' || t === 'night') el.dataset.readerTheme = 'dark';
+          var pei = localStorage.getItem('zhuan-pei');
+          if (pei === 'hidden' || pei === 'shown') el.dataset.pei = pei;
+        } catch (e) {}
+      })();
+    </script>
+
+    <ReaderControls hideSegments />
+
+    <div class="reader-topbar mb-4 flex flex-wrap items-center gap-x-3 gap-y-2 text-sm" data-pagefind-ignore>
+      <BackLink href="/sanguozhi/zhuan" label="三国志目录" variant="reader" compact />
+      <span class="reader-nav-meta">四库本 · 裴注折叠</span>
+      <button type="button" class="reader-toggle" data-pei-toggle aria-pressed="true">裴注</button>
+      <a href="/sanguozhi/zhuan/pei" class="chip" style="color: var(--primary)">四例 · 互见</a>
+      <a href="/sanguozhi/ping" class="chip" style="color: var(--primary)">评曰</a>
+      <a href="/sanguo/topics/史传与演义" class="chip" style="color: var(--primary)">关目对照</a>
+    </div>
+
+    <article
+      class="reader-article"
+      data-pagefind-body
+      data-pagefind-meta={`title:${d.title}`}
+      data-pagefind-filter="书:三国志,类型:纪传"
+    >
+      <header class="mb-6">
+        <p class="text-sm text-muted">{row ? zhuanLabel(row) : d.part}</p>
+        <h1 class="brand mt-1 text-3xl" style="color: var(--primary)">{d.title}</h1>
+        {d.summary && <p class="mt-3 text-sm leading-relaxed">{d.summary}</p>}
+        {isGuanYuJuan && (
+          <p class="reader-edition-notice mt-3">
+            本卷关羽谥，四库改作「忠义」。陈寿原谥「壮缪」。不把关帝写入人物身份，见
+            <a href="/sanguo/topics/关羽崇拜">关羽崇拜</a>。
+          </p>
+        )}
+        {d.characters.length > 0 && (
+          <p class="mt-3 flex flex-wrap items-center gap-1 text-sm">
+            {d.characters.map((id) => (
+              <SanguoPersonChip id={id} compact />
+            ))}
+          </p>
+        )}
+      </header>
+
+      <p class="reader-zhipi-hint text-sm" data-pagefind-ignore>
+        正文为陈寿《三国志》。短注与折叠块是<strong>裴注</strong>，不是演义情节。
+      </p>
+      <div class="reader-body prose-cn reader-content annal-body" set:html={page.html} />
+    </article>
+
+    <nav
+      class="reader-nav surface sticky bottom-3 z-10 mt-10 py-3 backdrop-blur"
+      aria-label="卷次导航"
+      data-pagefind-ignore
+    >
+      <div class="flex items-center justify-between gap-2 text-sm">
+        {prev ? (
+          <BackLink href={zhuanHref(prev.id)} label={zhuanLabel(prev)} variant="reader" compact class="min-w-0 shrink" />
+        ) : (
+          <span class="reader-nav-muted px-3 py-2">← 已是首篇</span>
+        )}
+        <span class="brand reader-nav-meta shrink-0">三国志</span>
+        {next ? (
+          <BackLink
+            href={zhuanHref(next.id)}
+            label={zhuanLabel(next)}
+            variant="reader"
+            direction="forward"
+            compact
+            class="min-w-0 shrink"
+          />
+        ) : (
+          <span class="reader-nav-muted px-3 py-2">已是末卷 →</span>
+        )}
+      </div>
+    </nav>
+  </div>
+</Base>
+
+<script>
+  const shell = document.getElementById('reader-shell');
+  const btn = document.querySelector('[data-pei-toggle]');
+  function apply(shown: boolean) {
+    if (!shell || !btn) return;
+    shell.dataset.pei = shown ? 'shown' : 'hidden';
+    btn.setAttribute('aria-pressed', shown ? 'true' : 'false');
+    try {
+      localStorage.setItem('zhuan-pei', shown ? 'shown' : 'hidden');
+    } catch {}
+  }
+  if (shell && btn) {
+    apply(shell.dataset.pei !== 'hidden');
+    btn.addEventListener('click', () => apply(shell.dataset.pei === 'hidden'));
+  }
+</script>

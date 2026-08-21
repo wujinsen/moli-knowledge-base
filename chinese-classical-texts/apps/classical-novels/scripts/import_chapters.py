@@ -9,8 +9,15 @@
   金瓶梅张竹坡评本: editions/jinpingmei/JPM_Congzhen/html_ori/part*.html（100 回，含眉批旁批）
   西游记: editions/xiyouji/明代金陵世德堂本 简体版/*.txt（100 回）
   西游记通本: daizhige/集藏/小说/西游记.txt（殆知阁通本 100 回，与世德堂对勘）
+  三国演义: daizhige/集藏/演义/三国演义.txt（毛评本 120 回）
+  三国演义嘉靖本: daizhige/集藏/小说/三国志通俗演义嘉靖壬午本.txt
+    （24 卷 240 则；导入时两则合成一回以对勘毛评，不覆盖毛本目录）
+  水浒传: daizhige/集藏/小说/水浒传.txt（百二十回全传；田虎王庆标后增，非容与堂百回）
+  水浒传金批: daizhige/集藏/小说/金圣叹批评本水浒传.txt
+    （贯华堂七十回+楔子；入库按全传回次：楔子=1，金批第N回=N+1，共71回。
+     序与《读第五才子书法》不进 chapters）
 
-用法: python scripts/import_chapters.py [红楼梦|…|西游记通本|all|金瓶梅全部]
+用法: python scripts/import_chapters.py [红楼梦|…|水浒传|水浒传金批|三国演义嘉靖本|all|金瓶梅全部]
 """
 from __future__ import annotations
 
@@ -72,13 +79,40 @@ SOURCES: dict[str, dict] = {
         "book": "西游记",
         "out_subdir": "通本",
     },
+    "三国演义": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "演义" / "三国演义.txt",
+        "edition": "毛评本",
+        "kind": "daizhige_txt",
+        "book": "三国演义",
+    },
+    "三国演义嘉靖本": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "小说" / "三国志通俗演义嘉靖壬午本.txt",
+        "edition": "嘉靖壬午本",
+        "kind": "jiajing_sgy",
+        "book": "三国演义",
+        "out_subdir": "嘉靖壬午本",
+    },
+    "水浒传": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "小说" / "水浒传.txt",
+        "edition": "百二十回全传",
+        "kind": "daizhige_txt",
+        "book": "水浒传",
+    },
+    "水浒传金批": {
+        "path": CCT_ROOT / "raw" / "daizhige" / "集藏" / "小说" / "金圣叹批评本水浒传.txt",
+        "edition": "金圣叹七十回",
+        "kind": "jinpi_shuihu",
+        "book": "水浒传",
+        "out_subdir": "金圣叹七十回",
+    },
 }
 
 ZIPI = re.compile(r"【([^】]+)】")
 
 # 正文回目标题在同 line，或仅「第X回」且下一行是回目
+# 「回」后空格可缺（水浒第56回：第五十六  回吴用使…）
 CHAPTER_HEAD = re.compile(
-    r"^第\s*([一二三四五六七八九十百零〇两\d]+)\s*回[　\s]+(.{2,})$"
+    r"^第\s*([一二三四五六七八九十百零〇两\d]+)\s*回[　\s]*(.{2,})$"
 )
 CHAPTER_ONLY = re.compile(
     r"^第\s*([一二三四五六七八九十百零〇两\d]+)\s*回\s*$"
@@ -122,11 +156,18 @@ def cn_numeral_to_int(s: str) -> int | None:
 
 
 def find_body_start(lines: list[str]) -> int:
-    """跳过文件头目录：正文第一回下一行通常是「　　」起首段落。"""
+    """跳过文件头目录：目录行的下一非空行仍是回目；正文回目后才是段落。"""
     for i, line in enumerate(lines):
-        if CHAPTER_HEAD.match(line.strip()):
-            if i + 1 < len(lines) and lines[i + 1].startswith("　　"):
-                return i
+        if not (CHAPTER_HEAD.match(line.strip()) or CHAPTER_ONLY.match(line.strip())):
+            continue
+        j = i + 1
+        while j < len(lines) and not lines[j].strip():
+            j += 1
+        if j < len(lines):
+            nxt = lines[j].strip()
+            if CHAPTER_HEAD.match(nxt) or CHAPTER_ONLY.match(nxt):
+                continue
+        return i
     for i, line in enumerate(lines):
         if CHAPTER_HEAD.match(line.strip()) or CHAPTER_ONLY.match(line.strip()):
             return i
@@ -253,6 +294,12 @@ def split_daizhige_txt(text: str) -> list[tuple[int, str, str]]:
     return chapters
 
 
+def yaml_scalar(s: str) -> str:
+    if any(c in s for c in ':#\'"\n[]{}'):
+        return '"' + s.replace("\\", "\\\\").replace('"', '\\"') + '"'
+    return s
+
+
 def write_chapter(
     book: str,
     n: int,
@@ -268,7 +315,7 @@ def write_chapter(
         "type: chapter\n"
         f"book: {book}\n"
         f"number: {n}\n"
-        f"title: {title}\n"
+        f"title: {yaml_scalar(title)}\n"
         f"edition: {edition}\n"
         f"source: {source}\n"
         "characters: []\n"
@@ -505,6 +552,182 @@ def import_jpm_congzhen_html(
     return count
 
 
+JIAJING_VOL = re.compile(r"^卷之[一二三四五六七八九十]+$")
+JIAJING_STOP = "三国志宗僚"
+
+
+def parse_jiajing_toc(lines: list[str]) -> list[str]:
+    """卷首目录 24 卷 × 10 则 = 240。止于上海古籍出版社「前言」，不含序跋。"""
+    titles: list[str] = []
+    started = False
+    for line in lines:
+        s = line.strip()
+        if s == "卷之一":
+            started = True
+            continue
+        if not started:
+            continue
+        if s.startswith("前言"):
+            break
+        if not s or JIAJING_VOL.match(s):
+            continue
+        titles.append(s)
+    return titles
+
+
+def split_jiajing_thens(text: str) -> list[tuple[int, str, str]]:
+    """240 则正文；两则合成一回（毛评第 N 回 = 则 2N−1 + 则 2N）。"""
+    lines = text.splitlines()
+    titles = parse_jiajing_toc(lines)
+    if len(titles) != 240:
+        raise SystemExit(f"嘉靖 TOC 则数 {len(titles)} != 240")
+    if len(set(titles)) != 240:
+        dup = [t for t in titles if titles.count(t) > 1]
+        raise SystemExit(f"嘉靖则目重复: {dup[:5]}")
+
+    start: int | None = None
+    seen_yin = False
+    for i, line in enumerate(lines):
+        if line.strip() == "引":
+            seen_yin = True
+            continue
+        if seen_yin and line.strip() == titles[0]:
+            start = i
+            break
+    if start is None:
+        raise SystemExit("找不到嘉靖正文则首（引后「祭天地桃园结义」）")
+
+    def heading_index(raw: str, after: int) -> int | None:
+        """正文则题：独立行，或则目后粘了音注 / 「N犯中原」。"""
+        if raw.startswith(("　", " ", "\t")):
+            return None
+        s = raw.strip()
+        if not s or s == JIAJING_STOP:
+            return None
+        for idx in range(after + 1, len(titles)):
+            t = titles[idx]
+            if s == t or s.startswith(t):
+                return idx
+        return None
+
+    bodies: list[list[str]] = [[] for _ in titles]
+    current = 0
+    i = start + 1
+    while i < len(lines):
+        if lines[i].strip() == JIAJING_STOP:
+            break
+        nxt = heading_index(lines[i], current)
+        if nxt is not None:
+            current = nxt
+            i += 1
+            continue
+        bodies[current].append(lines[i])
+        i += 1
+
+    empty = [k + 1 for k, b in enumerate(bodies) if not "".join(b).strip()]
+    if empty:
+        print(f"  嘉靖目录有目、正文无独立则题 {len(empty)} 则（情节并入邻则）: {empty}")
+        stub = "（此则目录有目，正文未单独立则标题；情节见邻则。）"
+        for k in empty:
+            bodies[k - 1] = [stub]
+
+    chapters: list[tuple[int, str, str]] = []
+    for n in range(1, 121):
+        a, b = 2 * n - 2, 2 * n - 1
+        t1, t2 = titles[a], titles[b]
+        body1 = "\n".join(bodies[a]).strip()
+        body2 = "\n".join(bodies[b]).strip()
+        combined = (
+            f"【嘉靖则 {a + 1}】{t1}\n\n{body1}\n\n【嘉靖则 {b + 1}】{t2}\n\n{body2}"
+        )
+        chapters.append((n, f"{t1}　{t2}", combined))
+    return chapters
+
+
+def import_jiajing_sgy(book: str, src: Path, edition: str, out_subdir: str | None = None) -> int:
+    out_dir = CHAPTER_DIR / book / out_subdir if out_subdir else CHAPTER_DIR / book
+    text = src.read_text(encoding="utf-8")
+    rel = src.relative_to(CCT_ROOT).as_posix()
+    count = 0
+    for n, title, body_text in split_jiajing_thens(text):
+        body = plain_to_html(body_text)
+        write_chapter(book, n, title, body, edition, rel, out_dir)
+        count += 1
+    return count
+
+
+JINPI_XIEZI = re.compile(r"^[ \t　]*楔子[　\s]+(.+)$")
+JINPI_STOP_HEADS = ("附", "金圣叹先生传")
+
+
+def _jinpi_heading(line: str) -> tuple[int, str] | None:
+    """楔子 → (0, title)；第 N 回 → (N, title)。过长行不当回目。"""
+    s = line.rstrip()
+    if len(s.strip()) > 80:
+        return None
+    m = JINPI_XIEZI.match(s)
+    if m:
+        return 0, re.sub(r"[ \t]+", "　", m.group(1).strip())
+    parsed = parse_chapter_line([s], 0)
+    if parsed:
+        n, title = parsed
+        return n, re.sub(r"[ \t]+", "　", title)
+    return None
+
+
+def split_jinpi_shuihu(text: str) -> list[tuple[int, str, str]]:
+    """金批：跳过序/读法与目录楔子；楔子=全传第1回，第N回=全传第N+1回。"""
+    lines = text.splitlines()
+    heads: list[tuple[int, int, str]] = []
+    for i, line in enumerate(lines):
+        parsed = _jinpi_heading(line)
+        if not parsed:
+            continue
+        n, title = parsed
+        heads.append((i, n, title))
+
+    if len(heads) < 2:
+        raise SystemExit(f"金批回目过少: {len(heads)}")
+    # 第一处楔子是目录，正文从第二处楔子起
+    start_k = 0
+    if heads[0][1] == 0 and heads[1][1] == 0:
+        start_k = 1
+    heads = heads[start_k:]
+
+    stop_at = len(lines)
+    last_i = heads[-1][0]
+    for j in range(last_i + 1, len(lines)):
+        s = lines[j].strip()
+        if s in JINPI_STOP_HEADS or s.startswith("金圣叹先生传"):
+            stop_at = j
+            break
+
+    chapters: list[tuple[int, str, str]] = []
+    for k, (i, n, title) in enumerate(heads):
+        end = heads[k + 1][0] if k + 1 < len(heads) else stop_at
+        body = "\n".join(lines[i + 1 : end]).strip()
+        store_n = 1 if n == 0 else n + 1
+        store_title = f"楔子　{title}" if n == 0 else title
+        chapters.append((store_n, store_title, body))
+
+    nums = [c[0] for c in chapters]
+    if nums != list(range(1, 72)):
+        raise SystemExit(f"金批对齐回数异常: {nums[:5]}…{nums[-3:]} (期望 1–71)")
+    return chapters
+
+
+def import_jinpi_shuihu(book: str, src: Path, edition: str, out_subdir: str | None = None) -> int:
+    out_dir = CHAPTER_DIR / book / out_subdir if out_subdir else CHAPTER_DIR / book
+    text = src.read_text(encoding="utf-8")
+    rel = src.relative_to(CCT_ROOT).as_posix()
+    count = 0
+    for n, title, body_text in split_jinpi_shuihu(text):
+        body = plain_to_html(body_text, zhiben=True)
+        write_chapter(book, n, title, body, edition, rel, out_dir)
+        count += 1
+    return count
+
+
 def import_daizhige_txt(
     book: str, src: Path, edition: str, out_subdir: str | None = None, *, zhiben: bool = False
 ) -> int:
@@ -538,6 +761,10 @@ def import_book(key: str) -> int:
         n = import_jpm_latex_dir(book, src, edition, out_subdir)
     elif kind == "jpm_congzhen_html":
         n = import_jpm_congzhen_html(book, src, edition, out_subdir)
+    elif kind == "jiajing_sgy":
+        n = import_jiajing_sgy(book, src, edition, out_subdir)
+    elif kind == "jinpi_shuihu":
+        n = import_jinpi_shuihu(book, src, edition, out_subdir)
     else:
         raise SystemExit(f"未知 kind: {kind}")
     dest = CHAPTER_DIR / book / out_subdir if out_subdir else CHAPTER_DIR / book

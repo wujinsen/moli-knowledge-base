@@ -1,0 +1,68 @@
+---
+import { getBooks } from '../../../lib/getBooks';
+import Base from '../../../layouts/Base.astro';
+import BackLink from '../../../components/BackLink.astro';
+import PeiExplorer from '../../../components/PeiExplorer.tsx';
+import { loadCharacters } from '../../../lib/loadCharacters';
+import { buildPeiExplorerData, peiCatalog } from '../../../lib/peiIndex';
+import { zhuanHref } from '../../../lib/sanguozhi';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  const host = books.find((b) => b.data.slug === 'sanguozhi');
+  if (!host) return [];
+  return [
+    { params: { book: 'sanguozhi' }, props: { book: host, redirectTo: null as string | null } },
+    { params: { book: 'sanguo' }, props: { book: host, redirectTo: '/sanguozhi/zhuan/pei' } },
+  ];
+}
+
+const { book, redirectTo } = Astro.props;
+if (redirectTo) {
+  return Astro.redirect(redirectTo, 301);
+}
+const meta = book.data;
+const cat = peiCatalog();
+const chars = await loadCharacters('三国演义');
+const data = buildPeiExplorerData(chars.map((c) => c.data.id));
+---
+
+<Base title="三国志 · 裴注四例" bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}/zhuan`} label="纪传目录" />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">注</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">裴注四例 · 互见</h1>
+        <p class="mt-2 text-sm">
+          {cat.notes.length} 条四例 · {cat.seealso.length} 事互见 · 引书可筛 · 策展，非全注分类
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      对标智计谱的筛选条。四例依
+      <a href={zhuanHref('pei-biao')} class="hover:underline" style="color: var(--accent)">上三国志注表</a>
+      ，不把裴注佚闻写成演义情节。互见表把一事从武帝纪与诸传对读——这是纪传体能做、120 回做不到的。
+    </p>
+    <div class="mt-4 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/zhuan`} class="chip" style="color: var(--primary)">纪传目录</a>
+        <a href={`/${meta.slug}/saga`} class="chip" style="color: var(--primary)">大事记</a>
+        <a href={`/${meta.slug}/ping`} class="chip" style="color: var(--primary)">评曰</a>
+        <a href={`/${meta.slug}/topics/书法`} class="chip" style="color: var(--accent)">书法</a>
+        <a href={`/${meta.slug}/topics/清人补表补志目录`} class="chip" style="color: var(--accent)">清人补表补志</a>
+        <a href="/sanguo/topics/裴注四例与互见" class="chip" style="color: var(--primary)">专题页</a>
+      <a href="/sanguo/topics/史传与演义" class="chip" style="color: var(--primary)">关目对照</a>
+      <a href="/sanguo/zhi" class="chip" style="color: var(--accent)">智计谱</a>
+    </div>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    <PeiExplorer data={data} client:load />
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    {cat.edition} · {cat.source} · 不改正文 · 人物页仍在演义
+  </div>
+</Base>

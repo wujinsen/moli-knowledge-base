@@ -3,6 +3,7 @@ import '../styles/global.css';
 import TopModuleNav from '../components/TopModuleNav.astro';
 import ModuleContext from '../components/ModuleContext.astro';
 import LangSwitch from '../components/LangSwitch';
+import LocaleBoot from '../components/LocaleBoot.astro';
 import { themeFor, modulesFor, activeModule } from '../lib/books';
 
 interface Props {
@@ -71,6 +72,7 @@ const showModuleContext = Boolean(
                       href={`/${bookSlug}/studio`}
                       class="rounded px-2.5 py-1 text-sm font-semibold hover:bg-white/10"
                       style="color: color-mix(in srgb, var(--paper-2) 92%, var(--primary))"
+                      data-i18n="entity.studio"
                     >
                       维护台
                     </a>
@@ -154,5 +156,6 @@ const showModuleContext = Boolean(
         } catch (err) {}
       });
     </script>
+    <LocaleBoot />
   </body>
 </html>

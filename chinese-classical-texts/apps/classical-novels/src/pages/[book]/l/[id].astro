@@ -36,6 +36,8 @@ export async function getStaticPaths() {
 const { slug, entry, features } = Astro.props;
 const d = entry.data;
 const { Content } = await render(entry);
+const geoErrors = d.geo_errors ?? [];
+const geoLayers = d.layers;
 
 // 取经路线地点回链取经路线；金瓶梅 map_zone → 市井地图；红楼 garden_zone → 大观园地图
 const isRoute = features.includes('route') && !!d.layer;
@@ -55,7 +57,7 @@ const backHref = isRoute
           ? `/${slug}/capital`
           : `/${slug}/places`;
 const placesLabel =
-  slug === 'jinpingmei' ? '西门府' : slug === 'honglou' ? '建筑图鉴' : '地点';
+  slug === 'jinpingmei' ? '西门府' : slug === 'honglou' ? '建筑图鉴' : slug === 'shuihu' ? '地点图鉴' : '地点';
 const backLabel = isRoute
   ? '取经路线'
   : isTown
@@ -74,10 +76,23 @@ const keyEvents = features.includes('saga')
   ? await milestoneEventsForPlace(d.book, d.id)
   : [];
 const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
+const backI18nKey = isRoute
+  ? 'entity.backRoute'
+  : isTown
+    ? 'entity.backTownMap'
+    : isGarden
+      ? 'entity.backGardenMap'
+      : isManor
+        ? 'entity.backManorMap'
+        : isCapital
+          ? 'entity.backCapitalMap'
+          : slug === 'jinpingmei'
+            ? 'entity.backXimen'
+            : 'entity.backArchitecture';
 ---
 
 <Base title={d.name} bookSlug={slug} bookName={d.book} features={features}>
-  <BackLink href={backHref} label={backLabel} />
+  <BackLink href={backHref} label={backLabel} i18nKey={backI18nKey} />
   <div
     class="content-page"
     data-pagefind-body
@@ -91,9 +106,57 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     </div>
 
     {d.aliases.length > 0 && (
-      <p class="mt-2 text-sm">别名：{d.aliases.join('、')}</p>
+      <p class="mt-2 text-sm">
+        <span data-i18n="entity.aliases">别名</span>：{d.aliases.join('、')}
+      </p>
     )}
     {d.summary && <p class="page-lead mt-2">{d.summary}</p>}
+
+    {
+      (geoLayers || geoErrors.length > 0) && (
+        <div class="entity-spec surface mt-4 p-4 sm:p-5">
+          <div class="brand text-lg" style="color: var(--primary)">小说 / 沈校 / 今地</div>
+          {
+            geoErrors.length > 0 && (
+              <div class="mt-2 flex flex-wrap gap-1.5">
+                {geoErrors.map((err) => (
+                  <span class="chip chip-md">
+                    {err.kind}
+                    {err.chapter != null ? ` · 第${err.chapter}回` : ''}
+                  </span>
+                ))}
+              </div>
+            )
+          }
+          <div class="mt-3 grid gap-3 sm:grid-cols-3">
+            <div>
+              <div class="text-xs text-muted">小说</div>
+              <p class="mt-1 text-sm">{geoLayers?.novel ?? d.summary ?? '—'}</p>
+            </div>
+            <div>
+              <div class="text-xs text-muted">沈校</div>
+              <p class="mt-1 text-sm">{geoLayers?.shen ?? '无单独校记（不改正文）'}</p>
+            </div>
+            <div>
+              <div class="text-xs text-muted">今地</div>
+              <p class="mt-1 text-sm">{geoLayers?.today ?? '比附今地，非考古实测。'}</p>
+            </div>
+          </div>
+          {
+            geoErrors.length > 0 && (
+              <ul class="mt-3 space-y-1 text-sm text-muted">
+                {geoErrors.map((err) => (
+                  <li>
+                    {err.summary}
+                    {err.source ? `（${err.source}）` : ''}
+                  </li>
+                ))}
+              </ul>
+            )
+          }
+        </div>
+      )
+    }
 
     {
       d.plaque && (
@@ -164,7 +227,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     {
       d.nearby.length > 0 && (
         <div class="mt-6">
-          <h2 class="section-title mb-2">邻近</h2>
+          <h2 class="section-title mb-2" data-i18n="entity.nearby">邻近</h2>
           <div class="flex flex-wrap gap-2">
             {d.nearby.map((n) => (
               <a href={`/${slug}/l/${n}`} class="chip hover:underline">
@@ -179,7 +242,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     {
       keyEvents.length > 0 && (
         <div class="mt-6">
-          <h2 class="section-title mb-2">关键事件</h2>
+          <h2 class="section-title mb-2" data-i18n="entity.keyEvents">关键事件</h2>
           <ul class="space-y-2">
             {keyEvents.map((ev) => (
               <li class="surface px-3 py-2">
@@ -189,7 +252,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
               </li>
             ))}
           </ul>
-          <a href={`/${slug}/saga`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)">查看大事记 →</a>
+          <a href={`/${slug}/saga`} class="mt-2 inline-block text-sm hover:underline" style="color: var(--accent)" data-i18n="entity.viewSaga">查看大事记 →</a>
         </div>
       )
     }
@@ -197,7 +260,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     {
       routeEvents.length > 0 && (
         <div class="mt-6">
-          <h2 class="section-title mb-2">途经路线</h2>
+          <h2 class="section-title mb-2" data-i18n="entity.routePath">途经路线</h2>
           <ul class="space-y-2">
             {routeEvents.map((ev) => (
               <li class="surface px-3 py-2">
@@ -230,7 +293,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     {
       relatedItems.length > 0 && (
         <div class="mt-6">
-          <h2 class="section-title mb-2">相关名物</h2>
+          <h2 class="section-title mb-2" data-i18n="entity.relatedItems">相关名物</h2>
           <div class="flex flex-wrap gap-2">
             {relatedItems.map((item) => (
               <a href={`/${slug}/i/${item.id}`} class="chip hover:underline">
@@ -245,7 +308,7 @@ const routeEvents = isTown ? await routeEventsForPlace(d.book, d.id) : [];
     {
       chapterNums.length > 0 && (
         <div class="mt-6">
-          <h2 class="section-title mb-2">相关回目</h2>
+          <h2 class="section-title mb-2" data-i18n="entity.relatedChapters">相关回目</h2>
           <div class="flex flex-wrap gap-2">
             {chapterNums.map((num) => (
               <a href={`/${slug}/read/${num}`} class="chip hover:underline">

@@ -1,0 +1,94 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import GraphLayout from '../../layouts/GraphLayout.astro';
+import BackLink from '../../components/BackLink.astro';
+import CampaignMap from '../../components/CampaignMap.tsx';
+import { loadEvents } from '../../lib/loadEvents';
+import { loadLocations } from '../../lib/loadLocations';
+import {
+  chaptersOfAppear,
+  eventKindFromTags,
+  type CampaignCity,
+  type CampaignEvent,
+  type CampaignMapData,
+} from '../../lib/sanguoMap';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('campaign'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+
+const locations = await loadLocations(meta.book);
+const events = await loadEvents(meta.book);
+
+const cities: CampaignCity[] = locations
+  .filter((l) => l.data.geo)
+  .map((l) => {
+    const d = l.data;
+    const chapters = chaptersOfAppear(d.appear_in ?? []);
+    return {
+      id: d.id,
+      name: d.name,
+      aliases: d.aliases ?? [],
+      category: d.category ?? '其他',
+      faction: d.faction ?? '群雄',
+      geo: d.geo!,
+      wallKm: d.wall_km ?? (d.category === '都城' ? 6 : d.category === '郡城' ? 3 : 0),
+      summary: d.summary ?? '',
+      chapters,
+      firstAppear: d.first_appear,
+      control: (d as { control?: { chapter: number; faction: string; note?: string }[] }).control ?? [],
+      geoLayers: d.layers,
+      geoErrors: d.geo_errors ?? [],
+    };
+  });
+
+const campaignEvents: CampaignEvent[] = events
+  .filter((e) => e.data.subtype === 'milestone')
+  .map((e) => {
+  const d = e.data;
+  return {
+    id: d.id,
+    title: d.title,
+    kind: eventKindFromTags(d.tags ?? []),
+    chapters: d.chapters ?? [],
+    locations: d.locations ?? [],
+    characters: d.characters ?? [],
+    mapRoute: (d as { map_route?: string[] }).map_route ?? d.locations ?? [],
+    summary: d.summary ?? '',
+    tags: d.tags ?? [],
+  };
+});
+
+const data: CampaignMapData = { cities, events: campaignEvents };
+---
+
+<GraphLayout
+  title={`${meta.book} 地理战役`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+  moduleKey="campaign"
+  moduleLabel="地理战役"
+>
+  {
+    cities.length === 0 ? (
+      <div class="flex min-h-[70vh] flex-col items-center justify-center px-4 text-center text-slate-300">
+        <p class="mb-2 text-lg">战役地图待生成</p>
+        <p class="max-w-md text-sm text-slate-400">
+          运行
+          <code class="mx-1 rounded bg-slate-800 px-2 py-0.5 text-amber-300">python scripts/seed_sanguo.py</code>
+          注入州郡经纬、城墙与战役事件。
+        </p>
+        <BackLink href={`/${meta.slug}`} label={meta.book} variant="dark" class="mt-6" />
+      </div>
+    ) : (
+      <CampaignMap data={data} bookSlug={meta.slug} client:only="react" />
+    )
+  }
+</GraphLayout>

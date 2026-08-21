@@ -11,6 +11,7 @@ import {
   maxChapterForEdition,
   readChapterPath,
   readIndexPath,
+  JINPI_MAX,
   ZHIBEN_MAX,
 } from '../../../../lib/editions';
 import { loadChapterList, type ChapterLite } from '../../../../lib/loadChapters';
@@ -126,6 +127,17 @@ const max = maxChapterForEdition(book, editionName, total);
         第 {ZHIBEN_MAX + 1}–{total} 回仅程高本续书，见
         <a href={readIndexPath(slug, book, '程高本')} class="hover:underline" style="color: var(--primary)">
           程高本回目
+        </a>
+        。
+      </p>
+    )
+  }
+  {
+    book === '水浒传' && editionName === '金圣叹七十回' && (
+      <p class="mt-8 text-sm text-muted">
+        第 {JINPI_MAX + 1}–{total} 回金批无（招安及以后），见
+        <a href={readIndexPath(slug, book, '百二十回全传')} class="hover:underline" style="color: var(--primary)">
+          全传回目
         </a>
         。
       </p>

@@ -4,27 +4,48 @@ import Base from '../../layouts/Base.astro';
 import Breadcrumb from '../../components/Breadcrumb.astro';
 import MaterialModuleNav from '../../components/MaterialModuleNav.astro';
 import MaterialCatalog from '../../components/MaterialCatalog.astro';
+import CatalogFoldBar from '../../components/CatalogFoldBar.astro';
 import { groupByKind, itemsIndexTitle, loadBookItems } from '../../lib/items';
 import { materialCrumbs, topicHubForModule } from '../../lib/materialModules';
 
 export async function getStaticPaths() {
   const books = await getBooks();
   return books
-    .filter((b) => b.data.book === '西游记' && b.data.features.includes('items'))
+    .filter((b) => ['西游记', '三国演义'].includes(b.data.book) && b.data.features.includes('items'))
     .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
 }
 
 const { book } = Astro.props;
 const meta = book.data;
-const artifacts = groupByKind(await loadBookItems(meta.book)).artifact;
+const grouped = groupByKind(await loadBookItems(meta.book));
+const artifacts = grouped.artifact;
+const offices = grouped.custom;
 const topics = topicHubForModule(meta.slug, 'artifacts');
+const indexTitle = itemsIndexTitle(meta.book);
+const isSanguo = meta.book === '三国演义';
+
+const SANGUO_CAT_ORDER = ['告语', '兵器', '名马', '印绶', '印诏', '军器', '谋具', '仪容'];
+const groupedByCat = (() => {
+  if (!isSanguo) return null;
+  const map = new Map<string, typeof artifacts>();
+  for (const it of artifacts) {
+    const cat = it.entry.data.category ?? '其他';
+    const list = map.get(cat) ?? [];
+    list.push(it);
+    map.set(cat, list);
+  }
+  const ordered = SANGUO_CAT_ORDER.filter((c) => map.has(c)).map((c) => ({ cat: c, list: map.get(c)! }));
+  const rest = [...map.keys()].filter((c) => !SANGUO_CAT_ORDER.includes(c)).sort((a, b) => a.localeCompare(b, 'zh'));
+  for (const c of rest) ordered.push({ cat: c, list: map.get(c)! });
+  return ordered;
+})();
 ---
 
-<Base title={`${meta.book} · 法宝谱系`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+<Base title={`${meta.book} · ${indexTitle}`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
   <Breadcrumb
     items={materialCrumbs(meta.slug, 'artifacts', {
       view: 'catalog',
-      hubLabel: itemsIndexTitle(meta.book),
+      hubLabel: indexTitle,
       bookName: meta.book,
     })}
   />
@@ -32,10 +53,14 @@ const topics = topicHubForModule(meta.slug, 'artifacts');
   <div class="content-page catalog-fold-page">
     <section class="surface relative mb-6 overflow-hidden px-6 py-7 sm:px-8">
       <div class="flex items-start gap-4">
-        <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">宝</span>
+        <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">{isSanguo ? '器' : '宝'}</span>
         <div>
-          <h1 class="brand text-4xl" style="color: var(--primary)">法宝谱系</h1>
-          <p class="mt-2 text-sm text-muted">兵器 · 容器 · 符咒 · {artifacts.length} 条实体</p>
+          <h1 class="brand text-4xl" style="color: var(--primary)">{indexTitle}</h1>
+          <p class="mt-2 text-sm text-muted">
+            {isSanguo
+              ? `刀枪 · 名马 · 印诏 · 告语 · 职官 · ${artifacts.length} 件名物${offices.length ? ` · ${offices.length} 条职官` : ''}`
+              : `兵器 · 容器 · 符咒 · ${artifacts.length} 条实体`}
+          </p>
         </div>
       </div>
     </section>
@@ -59,6 +84,32 @@ const topics = topicHubForModule(meta.slug, 'artifacts');
       )
     }
 
-    <MaterialCatalog bookSlug={meta.slug} items={artifacts} />
+    {
+      groupedByCat ? (
+        <>
+          <CatalogFoldBar label="名物分组" />
+          {groupedByCat.map(({ cat, list }) => (
+            <MaterialCatalog
+              bookSlug={meta.slug}
+              items={list}
+              sectionId={cat}
+              sectionTitle={cat}
+              showFoldBar={false}
+            />
+          ))}
+          {offices.length > 0 && (
+            <MaterialCatalog
+              bookSlug={meta.slug}
+              items={offices}
+              sectionId="职官"
+              sectionTitle="职官"
+              showFoldBar={false}
+            />
+          )}
+        </>
+      ) : (
+        <MaterialCatalog bookSlug={meta.slug} items={artifacts} />
+      )
+    }
   </div>
 </Base>

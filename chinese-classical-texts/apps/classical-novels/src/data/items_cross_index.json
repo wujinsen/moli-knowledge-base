@@ -23176,8 +23176,28 @@
             "kind": "custom"
           },
           {
+            "id": "三尖两刃刀",
+            "name": "三尖两刃刀",
+            "kind": "artifact"
+          },
+          {
             "id": "三根救命毫毛",
             "name": "三根救命毫毛",
+            "kind": "artifact"
+          },
+          {
+            "id": "九转还魂丹",
+            "name": "九转还魂丹",
+            "kind": "artifact"
+          },
+          {
+            "id": "紧箍",
+            "name": "紧箍",
+            "kind": "artifact"
+          },
+          {
+            "id": "紫金铃",
+            "name": "紫金铃",
             "kind": "artifact"
           },
           {
@@ -23186,8 +23206,18 @@
             "kind": "artifact"
           },
           {
+            "id": "辟水金睛兽",
+            "name": "辟水金睛兽",
+            "kind": "artifact"
+          },
+          {
             "id": "金箍棒",
             "name": "金箍棒",
+            "kind": "artifact"
+          },
+          {
+            "id": "阴阳二气瓶",
+            "name": "阴阳二气瓶",
             "kind": "artifact"
           }
         ],
@@ -23196,6 +23226,48 @@
             "id": "斜月三星洞",
             "name": "斜月三星洞",
             "kind": "custom"
+          }
+        ],
+        "太上老君": [
+          {
+            "id": "七星剑",
+            "name": "七星剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "九转还魂丹",
+            "name": "九转还魂丹",
+            "kind": "artifact"
+          },
+          {
+            "id": "九齿钉钯",
+            "name": "九齿钉钯",
+            "kind": "artifact"
+          },
+          {
+            "id": "幌金绳",
+            "name": "幌金绳",
+            "kind": "artifact"
+          },
+          {
+            "id": "紫金红葫芦",
+            "name": "紫金红葫芦",
+            "kind": "artifact"
+          },
+          {
+            "id": "羊脂玉净瓶",
+            "name": "羊脂玉净瓶",
+            "kind": "artifact"
+          },
+          {
+            "id": "金刚琢",
+            "name": "金刚琢",
+            "kind": "artifact"
+          },
+          {
+            "id": "金箍棒",
+            "name": "金箍棒",
+            "kind": "artifact"
           }
         ],
         "金角大王": [
@@ -23249,6 +23321,55 @@
             "kind": "artifact"
           }
         ],
+        "观音菩萨": [
+          {
+            "id": "三根救命毫毛",
+            "name": "三根救命毫毛",
+            "kind": "artifact"
+          },
+          {
+            "id": "九瓣铜锤",
+            "name": "九瓣铜锤",
+            "kind": "artifact"
+          },
+          {
+            "id": "杨枝净瓶",
+            "name": "杨枝净瓶",
+            "kind": "artifact"
+          },
+          {
+            "id": "紧箍",
+            "name": "紧箍",
+            "kind": "artifact"
+          },
+          {
+            "id": "紫金铃",
+            "name": "紫金铃",
+            "kind": "artifact"
+          },
+          {
+            "id": "锦襴袈裟",
+            "name": "锦襴袈裟",
+            "kind": "artifact"
+          },
+          {
+            "id": "降魔杵",
+            "name": "降魔杵",
+            "kind": "artifact"
+          }
+        ],
+        "青牛精": [
+          {
+            "id": "三根救命毫毛",
+            "name": "三根救命毫毛",
+            "kind": "artifact"
+          },
+          {
+            "id": "金刚琢",
+            "name": "金刚琢",
+            "kind": "artifact"
+          }
+        ],
         "唐僧": [
           {
             "id": "九环锡杖",
@@ -23263,6 +23384,30 @@
           {
             "id": "锦襴袈裟",
             "name": "锦襴袈裟",
+            "kind": "artifact"
+          }
+        ],
+        "唐太宗": [
+          {
+            "id": "九环锡杖",
+            "name": "九环锡杖",
+            "kind": "artifact"
+          },
+          {
+            "id": "金箍棒",
+            "name": "金箍棒",
+            "kind": "artifact"
+          }
+        ],
+        "如来佛祖": [
+          {
+            "id": "九环锡杖",
+            "name": "九环锡杖",
+            "kind": "artifact"
+          },
+          {
+            "id": "金箍棒",
+            "name": "金箍棒",
             "kind": "artifact"
           }
         ],
@@ -23312,13 +23457,6 @@
           {
             "id": "九瓣铜锤",
             "name": "九瓣铜锤",
-            "kind": "artifact"
-          }
-        ],
-        "太上老君": [
-          {
-            "id": "九转还魂丹",
-            "name": "九转还魂丹",
             "kind": "artifact"
           }
         ],
@@ -23472,12 +23610,34 @@
             "id": "紫金铃",
             "name": "紫金铃",
             "kind": "artifact"
+          },
+          {
+            "id": "绣花针",
+            "name": "绣花针",
+            "kind": "artifact"
           }
         ],
         "金圣宫娘娘": [
           {
             "id": "五彩仙衣",
             "name": "五彩仙衣",
+            "kind": "artifact"
+          }
+        ],
+        "弥勒佛": [
+          {
+            "id": "人种袋",
+            "name": "人种袋",
+            "kind": "artifact"
+          },
+          {
+            "id": "白布搭包",
+            "name": "白布搭包",
+            "kind": "artifact"
+          },
+          {
+            "id": "金铙",
+            "name": "金铙",
             "kind": "artifact"
           }
         ],
@@ -23498,6 +23658,25 @@
             "kind": "artifact"
           }
         ],
+        "万圣龙王": [
+          {
+            "id": "佛骨舍利",
+            "name": "佛骨舍利",
+            "kind": "artifact"
+          }
+        ],
+        "九头虫": [
+          {
+            "id": "佛骨舍利",
+            "name": "佛骨舍利",
+            "kind": "artifact"
+          },
+          {
+            "id": "月牙铲",
+            "name": "月牙铲",
+            "kind": "artifact"
+          }
+        ],
         "金光寺塔": [
           {
             "id": "佛骨舍利",
@@ -23513,6 +23692,13 @@
           }
         ],
         "灵吉菩萨": [
+          {
+            "id": "定风丹",
+            "name": "定风丹",
+            "kind": "artifact"
+          }
+        ],
+        "芭蕉扇": [
           {
             "id": "定风丹",
             "name": "定风丹",
@@ -23540,17 +23726,39 @@
             "kind": "artifact"
           }
         ],
-        "九头虫": [
+        "金箍棒": [
           {
-            "id": "月牙铲",
-            "name": "月牙铲",
+            "id": "捣药杵",
+            "name": "捣药杵",
+            "kind": "artifact"
+          },
+          {
+            "id": "火尖枪",
+            "name": "火尖枪",
+            "kind": "artifact"
+          },
+          {
+            "id": "蟠龙拐",
+            "name": "蟠龙拐",
             "kind": "artifact"
           }
         ],
-        "观音菩萨": [
+        "人参果": [
           {
             "id": "杨枝净瓶",
             "name": "杨枝净瓶",
+            "kind": "artifact"
+          }
+        ],
+        "镇元子": [
+          {
+            "id": "杨枝净瓶",
+            "name": "杨枝净瓶",
+            "kind": "artifact"
+          },
+          {
+            "id": "金箍棒",
+            "name": "金箍棒",
             "kind": "artifact"
           }
         ],
@@ -23558,6 +23766,11 @@
           {
             "id": "混铁棍",
             "name": "混铁棍",
+            "kind": "artifact"
+          },
+          {
+            "id": "芭蕉扇",
+            "name": "芭蕉扇",
             "kind": "artifact"
           },
           {
@@ -23570,6 +23783,18 @@
           {
             "id": "火尖枪",
             "name": "火尖枪",
+            "kind": "artifact"
+          },
+          {
+            "id": "降魔杵",
+            "name": "降魔杵",
+            "kind": "artifact"
+          }
+        ],
+        "六耳猕猴": [
+          {
+            "id": "照妖镜",
+            "name": "照妖镜",
             "kind": "artifact"
           }
         ],
@@ -23594,10 +23819,24 @@
             "kind": "artifact"
           }
         ],
+        "人种袋": [
+          {
+            "id": "白布搭包",
+            "name": "白布搭包",
+            "kind": "artifact"
+          }
+        ],
         "乌鸡国王": [
           {
             "id": "紧箍",
             "name": "紧箍",
+            "kind": "artifact"
+          }
+        ],
+        "紫金铃": [
+          {
+            "id": "绣花针",
+            "name": "绣花针",
             "kind": "artifact"
           }
         ],
@@ -23629,13 +23868,6 @@
             "kind": "artifact"
           }
         ],
-        "青牛精": [
-          {
-            "id": "金刚琢",
-            "name": "金刚琢",
-            "kind": "artifact"
-          }
-        ],
         "七衣仙女": [
           {
             "id": "金箍棒",
@@ -23651,6 +23883,13 @@
           }
         ],
         "丘弘济": [
+          {
+            "id": "金箍棒",
+            "name": "金箍棒",
+            "kind": "artifact"
+          }
+        ],
+        "东海龙王": [
           {
             "id": "金箍棒",
             "name": "金箍棒",
@@ -23706,13 +23945,6 @@
             "kind": "artifact"
           }
         ],
-        "唐太宗": [
-          {
-            "id": "金箍棒",
-            "name": "金箍棒",
-            "kind": "artifact"
-          }
-        ],
         "四值功曹": [
           {
             "id": "金箍棒",
@@ -23742,13 +23974,6 @@
           }
         ],
         "太白金星": [
-          {
-            "id": "金箍棒",
-            "name": "金箍棒",
-            "kind": "artifact"
-          }
-        ],
-        "如来佛祖": [
           {
             "id": "金箍棒",
             "name": "金箍棒",
@@ -23872,6 +24097,11 @@
             "id": "金箍棒",
             "name": "金箍棒",
             "kind": "artifact"
+          },
+          {
+            "id": "金锁",
+            "name": "金锁",
+            "kind": "artifact"
           }
         ],
         "王母娘娘": [
@@ -23958,13 +24188,6 @@
             "kind": "artifact"
           }
         ],
-        "镇元子": [
-          {
-            "id": "金箍棒",
-            "name": "金箍棒",
-            "kind": "artifact"
-          }
-        ],
         "雷公": [
           {
             "id": "金箍棒",
@@ -24021,6 +24244,13 @@
             "kind": "artifact"
           }
         ],
+        "黑熊精": [
+          {
+            "id": "锦襴袈裟",
+            "name": "锦襴袈裟",
+            "kind": "artifact"
+          }
+        ],
         "大鹏精": [
           {
             "id": "阴阳二气瓶",
@@ -24043,6 +24273,13 @@
           }
         ],
         "哪吒": [
+          {
+            "id": "风火轮",
+            "name": "风火轮",
+            "kind": "artifact"
+          }
+        ],
+        "金刚琢": [
           {
             "id": "风火轮",
             "name": "风火轮",
@@ -24172,7 +24409,11 @@
             34,
             35
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "金角大王",
+            "银角大王"
+          ],
           "locations": []
         },
         {
@@ -24182,7 +24423,10 @@
           "chapters": [
             6
           ],
-          "characters": [],
+          "characters": [
+            "二郎神",
+            "孙悟空"
+          ],
           "locations": []
         },
         {
@@ -24193,7 +24437,11 @@
             42,
             52
           ],
-          "characters": [],
+          "characters": [
+            "孙悟空",
+            "观音菩萨",
+            "青牛精"
+          ],
           "locations": []
         },
         {
@@ -24205,7 +24453,11 @@
             13,
             100
           ],
-          "characters": [],
+          "characters": [
+            "唐僧",
+            "唐太宗",
+            "如来佛祖"
+          ],
           "locations": []
         },
         {
@@ -24216,7 +24468,10 @@
             47,
             49
           ],
-          "characters": [],
+          "characters": [
+            "灵感大王",
+            "观音菩萨"
+          ],
           "locations": []
         },
         {
@@ -24227,7 +24482,10 @@
             5,
             39
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "孙悟空"
+          ],
           "locations": []
         },
         {
@@ -24240,7 +24498,10 @@
             88,
             89
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "猪八戒"
+          ],
           "locations": []
         },
         {
@@ -24250,7 +24511,10 @@
           "chapters": [
             70
           ],
-          "characters": [],
+          "characters": [
+            "赛太岁",
+            "金圣宫娘娘"
+          ],
           "locations": []
         },
         {
@@ -24261,7 +24525,10 @@
             65,
             66
           ],
-          "characters": [],
+          "characters": [
+            "弥勒佛",
+            "黄眉怪"
+          ],
           "locations": []
         },
         {
@@ -24272,7 +24539,11 @@
             62,
             63
           ],
-          "characters": [],
+          "characters": [
+            "万圣龙王",
+            "九头虫",
+            "金光寺塔"
+          ],
           "locations": []
         },
         {
@@ -24284,7 +24555,9 @@
             38,
             39
           ],
-          "characters": [],
+          "characters": [
+            "井龙王"
+          ],
           "locations": []
         },
         {
@@ -24295,7 +24568,10 @@
             59,
             60
           ],
-          "characters": [],
+          "characters": [
+            "灵吉菩萨",
+            "芭蕉扇"
+          ],
           "locations": []
         },
         {
@@ -24306,7 +24582,11 @@
             32,
             34
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "金角大王",
+            "银角大王"
+          ],
           "locations": []
         },
         {
@@ -24316,7 +24596,10 @@
           "chapters": [
             95
           ],
-          "characters": [],
+          "characters": [
+            "玉兔精",
+            "金箍棒"
+          ],
           "locations": []
         },
         {
@@ -24326,7 +24609,9 @@
           "chapters": [
             63
           ],
-          "characters": [],
+          "characters": [
+            "九头虫"
+          ],
           "locations": []
         },
         {
@@ -24337,7 +24622,11 @@
             26,
             42
           ],
-          "characters": [],
+          "characters": [
+            "人参果",
+            "观音菩萨",
+            "镇元子"
+          ],
           "locations": []
         },
         {
@@ -24348,7 +24637,9 @@
             60,
             61
           ],
-          "characters": [],
+          "characters": [
+            "牛魔王"
+          ],
           "locations": []
         },
         {
@@ -24359,7 +24650,10 @@
             41,
             42
           ],
-          "characters": [],
+          "characters": [
+            "红孩儿",
+            "金箍棒"
+          ],
           "locations": []
         },
         {
@@ -24370,7 +24664,10 @@
             6,
             58
           ],
-          "characters": [],
+          "characters": [
+            "六耳猕猴",
+            "李靖"
+          ],
           "locations": []
         },
         {
@@ -24381,7 +24678,11 @@
             65,
             66
           ],
-          "characters": [],
+          "characters": [
+            "人种袋",
+            "弥勒佛",
+            "黄眉怪"
+          ],
           "locations": []
         },
         {
@@ -24393,7 +24694,11 @@
             27,
             56
           ],
-          "characters": [],
+          "characters": [
+            "唐僧",
+            "孙悟空",
+            "观音菩萨"
+          ],
           "locations": []
         },
         {
@@ -24406,7 +24711,11 @@
             34,
             35
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "金角大王",
+            "银角大王"
+          ],
           "locations": []
         },
         {
@@ -24417,7 +24726,11 @@
             70,
             71
           ],
-          "characters": [],
+          "characters": [
+            "孙悟空",
+            "观音菩萨",
+            "赛太岁"
+          ],
           "locations": []
         },
         {
@@ -24428,7 +24741,11 @@
             71,
             83
           ],
-          "characters": [],
+          "characters": [
+            "孙悟空",
+            "紫金铃",
+            "赛太岁"
+          ],
           "locations": []
         },
         {
@@ -24438,7 +24755,11 @@
           "chapters": [
             35
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "金角大王",
+            "银角大王"
+          ],
           "locations": []
         },
         {
@@ -24450,7 +24771,10 @@
             60,
             61
           ],
-          "characters": [],
+          "characters": [
+            "牛魔王",
+            "铁扇公主"
+          ],
           "locations": []
         },
         {
@@ -24460,7 +24784,10 @@
           "chapters": [
             79
           ],
-          "characters": [],
+          "characters": [
+            "白鹿精",
+            "金箍棒"
+          ],
           "locations": []
         },
         {
@@ -24470,7 +24797,10 @@
           "chapters": [
             61
           ],
-          "characters": [],
+          "characters": [
+            "孙悟空",
+            "牛魔王"
+          ],
           "locations": []
         },
         {
@@ -24482,7 +24812,10 @@
             51,
             52
           ],
-          "characters": [],
+          "characters": [
+            "太上老君",
+            "青牛精"
+          ],
           "locations": []
         },
         {
@@ -24496,7 +24829,11 @@
             88,
             100
           ],
-          "characters": [],
+          "characters": [
+            "东海龙王",
+            "太上老君",
+            "孙悟空"
+          ],
           "locations": []
         },
         {
@@ -24507,7 +24844,10 @@
             65,
             66
           ],
-          "characters": [],
+          "characters": [
+            "弥勒佛",
+            "黄眉怪"
+          ],
           "locations": []
         },
         {
@@ -24520,7 +24860,10 @@
             92,
             95
           ],
-          "characters": [],
+          "characters": [
+            "天庭",
+            "玉皇大帝"
+          ],
           "locations": []
         },
         {
@@ -24533,7 +24876,11 @@
             65,
             98
           ],
-          "characters": [],
+          "characters": [
+            "唐僧",
+            "观音菩萨",
+            "黑熊精"
+          ],
           "locations": []
         },
         {
@@ -24544,7 +24891,10 @@
             74,
             75
           ],
-          "characters": [],
+          "characters": [
+            "大鹏精",
+            "孙悟空"
+          ],
           "locations": []
         },
         {
@@ -24555,7 +24905,9 @@
             22,
             88
           ],
-          "characters": [],
+          "characters": [
+            "沙僧"
+          ],
           "locations": []
         },
         {
@@ -24565,7 +24917,11 @@
           "chapters": [
             42
           ],
-          "characters": [],
+          "characters": [
+            "木吒",
+            "红孩儿",
+            "观音菩萨"
+          ],
           "locations": []
         },
         {
@@ -24576,7 +24932,1366 @@
             51,
             52
           ],
-          "characters": [],
+          "characters": [
+            "哪吒",
+            "金刚琢"
+          ],
+          "locations": []
+        }
+      ]
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 30,
+      "byChapter": {
+        "14": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "23": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "91": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          }
+        ],
+        "36": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "65": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          }
+        ],
+        "44": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "84": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "2": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "12": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "20": [
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "21": [
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "26": [
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "27": [
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "10": [
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
+          }
+        ],
+        "87": [
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
+          }
+        ],
+        "5": [
+          {
+            "id": "马弓手",
+            "name": "马弓手",
+            "kind": "custom"
+          },
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "讨董檄",
+            "name": "讨董檄",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "4": [
+          {
+            "id": "七宝刀",
+            "name": "七宝刀",
+            "kind": "artifact"
+          }
+        ],
+        "1": [
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          },
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "28": [
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "81": [
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "6": [
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "15": [
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "17": [
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "41": [
+          {
+            "id": "倚天剑",
+            "name": "倚天剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "85": [
+          {
+            "id": "先主遗诏",
+            "name": "先主遗诏",
+            "kind": "artifact"
+          }
+        ],
+        "104": [
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "11": [
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          }
+        ],
+        "31": [
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          }
+        ],
+        "97": [
+          {
+            "id": "后出师表",
+            "name": "后出师表",
+            "kind": "artifact"
+          }
+        ],
+        "3": [
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "16": [
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          }
+        ],
+        "102": [
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "103": [
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "109": [
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "34": [
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          }
+        ],
+        "35": [
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          }
+        ],
+        "67": [
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          }
+        ],
+        "52": [
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "100": [
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "101": [
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          }
+        ],
+        "24": [
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          }
+        ],
+        "22": [
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          }
+        ],
+        "32": [
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          }
+        ],
+        "25": [
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "50": [
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "77": [
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "99": [
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "105": [
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          }
+        ],
+        "38": [
+          {
+            "id": "隆中对",
+            "name": "隆中对",
+            "kind": "artifact"
+          }
+        ],
+        "42": [
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "61": [
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "83": [
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ]
+      },
+      "byCharacter": {
+        "曹操": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
+          },
+          {
+            "id": "七宝刀",
+            "name": "七宝刀",
+            "kind": "artifact"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          },
+          {
+            "id": "倚天剑",
+            "name": "倚天剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          },
+          {
+            "id": "讨董檄",
+            "name": "讨董檄",
+            "kind": "artifact"
+          },
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "汉献帝": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          }
+        ],
+        "诸葛亮": [
+          {
+            "id": "丞相",
+            "name": "丞相",
+            "kind": "custom"
+          },
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "先主遗诏",
+            "name": "先主遗诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "后出师表",
+            "name": "后出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          },
+          {
+            "id": "羽扇",
+            "name": "羽扇",
+            "kind": "artifact"
+          },
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          },
+          {
+            "id": "锦囊",
+            "name": "锦囊",
+            "kind": "artifact"
+          },
+          {
+            "id": "隆中对",
+            "name": "隆中对",
+            "kind": "artifact"
+          }
+        ],
+        "刘备": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          },
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          },
+          {
+            "id": "左将军",
+            "name": "左将军",
+            "kind": "custom"
+          },
+          {
+            "id": "马弓手",
+            "name": "马弓手",
+            "kind": "custom"
+          },
+          {
+            "id": "先主遗诏",
+            "name": "先主遗诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "双股剑",
+            "name": "双股剑",
+            "kind": "artifact"
+          },
+          {
+            "id": "的卢",
+            "name": "的卢",
+            "kind": "artifact"
+          },
+          {
+            "id": "衣带诏",
+            "name": "衣带诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "隆中对",
+            "name": "隆中对",
+            "kind": "artifact"
+          }
+        ],
+        "徐庶": [
+          {
+            "id": "军师",
+            "name": "军师",
+            "kind": "custom"
+          }
+        ],
+        "周瑜": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "孙权": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "陆逊": [
+          {
+            "id": "大都督",
+            "name": "大都督",
+            "kind": "custom"
+          }
+        ],
+        "刘璋": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "刘表": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "陶谦": [
+          {
+            "id": "州牧与太守",
+            "name": "州牧与太守",
+            "kind": "custom"
+          }
+        ],
+        "关羽": [
+          {
+            "id": "汉寿亭侯",
+            "name": "汉寿亭侯",
+            "kind": "custom"
+          },
+          {
+            "id": "马弓手",
+            "name": "马弓手",
+            "kind": "custom"
+          },
+          {
+            "id": "汉寿亭侯印",
+            "name": "汉寿亭侯印",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          },
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ],
+        "荀攸": [
+          {
+            "id": "行军教授",
+            "name": "行军教授",
+            "kind": "custom"
+          }
+        ],
+        "袁术": [
+          {
+            "id": "马弓手",
+            "name": "马弓手",
+            "kind": "custom"
+          },
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "王允": [
+          {
+            "id": "七宝刀",
+            "name": "七宝刀",
+            "kind": "artifact"
+          }
+        ],
+        "董卓": [
+          {
+            "id": "七宝刀",
+            "name": "七宝刀",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "张苞": [
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "张飞": [
+          {
+            "id": "丈八点钢矛",
+            "name": "丈八点钢矛",
+            "kind": "artifact"
+          }
+        ],
+        "孙坚": [
+          {
+            "id": "传国玉玺",
+            "name": "传国玉玺",
+            "kind": "artifact"
+          }
+        ],
+        "刘禅": [
+          {
+            "id": "先主遗诏",
+            "name": "先主遗诏",
+            "kind": "artifact"
+          },
+          {
+            "id": "出师表",
+            "name": "出师表",
+            "kind": "artifact"
+          },
+          {
+            "id": "后出师表",
+            "name": "后出师表",
+            "kind": "artifact"
+          }
+        ],
+        "吕布": [
+          {
+            "id": "方天画戟",
+            "name": "方天画戟",
+            "kind": "artifact"
+          },
+          {
+            "id": "赤兔马",
+            "name": "赤兔马",
+            "kind": "artifact"
+          }
+        ],
+        "司马懿": [
+          {
+            "id": "木牛流马",
+            "name": "木牛流马",
+            "kind": "artifact"
+          }
+        ],
+        "袁绍": [
+          {
+            "id": "讨曹操檄",
+            "name": "讨曹操檄",
+            "kind": "artifact"
+          },
+          {
+            "id": "讨董檄",
+            "name": "讨董檄",
+            "kind": "artifact"
+          }
+        ],
+        "姜维": [
+          {
+            "id": "连弩",
+            "name": "连弩",
+            "kind": "artifact"
+          }
+        ],
+        "赵云": [
+          {
+            "id": "青釭剑",
+            "name": "青釭剑",
+            "kind": "artifact"
+          }
+        ],
+        "关兴": [
+          {
+            "id": "青龙偃月刀",
+            "name": "青龙偃月刀",
+            "kind": "artifact"
+          }
+        ]
+      },
+      "byLocation": {},
+      "entries": [
+        {
+          "id": "丞相",
+          "name": "丞相",
+          "kind": "custom",
+          "chapters": [
+            14,
+            23,
+            91
+          ],
+          "characters": [
+            "曹操",
+            "汉献帝",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "军师",
+          "name": "军师",
+          "kind": "custom",
+          "chapters": [
+            36,
+            65
+          ],
+          "characters": [
+            "刘备",
+            "徐庶",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "大都督",
+          "name": "大都督",
+          "kind": "custom",
+          "chapters": [
+            44,
+            84
+          ],
+          "characters": [
+            "周瑜",
+            "孙权",
+            "陆逊"
+          ],
+          "locations": []
+        },
+        {
+          "id": "州牧与太守",
+          "name": "州牧与太守",
+          "kind": "custom",
+          "chapters": [
+            2,
+            12,
+            65
+          ],
+          "characters": [
+            "刘备",
+            "刘璋",
+            "刘表",
+            "陶谦"
+          ],
+          "locations": []
+        },
+        {
+          "id": "左将军",
+          "name": "左将军",
+          "kind": "custom",
+          "chapters": [
+            20,
+            21,
+            65
+          ],
+          "characters": [
+            "刘备",
+            "曹操",
+            "汉献帝"
+          ],
+          "locations": []
+        },
+        {
+          "id": "汉寿亭侯",
+          "name": "汉寿亭侯",
+          "kind": "custom",
+          "chapters": [
+            26,
+            27,
+            65
+          ],
+          "characters": [
+            "关羽",
+            "曹操"
+          ],
+          "locations": []
+        },
+        {
+          "id": "行军教授",
+          "name": "行军教授",
+          "kind": "custom",
+          "chapters": [
+            10,
+            87
+          ],
+          "characters": [
+            "曹操",
+            "荀攸"
+          ],
+          "locations": []
+        },
+        {
+          "id": "马弓手",
+          "name": "马弓手",
+          "kind": "custom",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "关羽",
+            "刘备",
+            "袁术"
+          ],
+          "locations": []
+        },
+        {
+          "id": "七宝刀",
+          "name": "七宝刀",
+          "kind": "artifact",
+          "chapters": [
+            4
+          ],
+          "characters": [
+            "曹操",
+            "王允",
+            "董卓"
+          ],
+          "locations": []
+        },
+        {
+          "id": "丈八点钢矛",
+          "name": "丈八点钢矛",
+          "kind": "artifact",
+          "chapters": [
+            1,
+            5,
+            14,
+            28,
+            81
+          ],
+          "characters": [
+            "张苞",
+            "张飞"
+          ],
+          "locations": []
+        },
+        {
+          "id": "传国玉玺",
+          "name": "传国玉玺",
+          "kind": "artifact",
+          "chapters": [
+            6,
+            15,
+            17,
+            21
+          ],
+          "characters": [
+            "孙坚",
+            "曹操",
+            "袁术"
+          ],
+          "locations": []
+        },
+        {
+          "id": "倚天剑",
+          "name": "倚天剑",
+          "kind": "artifact",
+          "chapters": [
+            41
+          ],
+          "characters": [
+            "曹操"
+          ],
+          "locations": []
+        },
+        {
+          "id": "先主遗诏",
+          "name": "先主遗诏",
+          "kind": "artifact",
+          "chapters": [
+            85
+          ],
+          "characters": [
+            "刘备",
+            "刘禅",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "出师表",
+          "name": "出师表",
+          "kind": "artifact",
+          "chapters": [
+            91,
+            104
+          ],
+          "characters": [
+            "刘禅",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "双股剑",
+          "name": "双股剑",
+          "kind": "artifact",
+          "chapters": [
+            1,
+            5,
+            11,
+            31
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "locations": []
+        },
+        {
+          "id": "后出师表",
+          "name": "后出师表",
+          "kind": "artifact",
+          "chapters": [
+            97
+          ],
+          "characters": [
+            "刘禅",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "方天画戟",
+          "name": "方天画戟",
+          "kind": "artifact",
+          "chapters": [
+            3,
+            5,
+            16
+          ],
+          "characters": [
+            "吕布"
+          ],
+          "locations": []
+        },
+        {
+          "id": "木牛流马",
+          "name": "木牛流马",
+          "kind": "artifact",
+          "chapters": [
+            102,
+            103,
+            109
+          ],
+          "characters": [
+            "司马懿",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "汉寿亭侯印",
+          "name": "汉寿亭侯印",
+          "kind": "artifact",
+          "chapters": [
+            26,
+            27
+          ],
+          "characters": [
+            "关羽",
+            "曹操"
+          ],
+          "locations": []
+        },
+        {
+          "id": "的卢",
+          "name": "的卢",
+          "kind": "artifact",
+          "chapters": [
+            34,
+            35,
+            67
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "locations": []
+        },
+        {
+          "id": "羽扇",
+          "name": "羽扇",
+          "kind": "artifact",
+          "chapters": [
+            52,
+            100,
+            101,
+            104
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "衣带诏",
+          "name": "衣带诏",
+          "kind": "artifact",
+          "chapters": [
+            20,
+            21,
+            23,
+            24
+          ],
+          "characters": [
+            "刘备",
+            "曹操"
+          ],
+          "locations": []
+        },
+        {
+          "id": "讨曹操檄",
+          "name": "讨曹操檄",
+          "kind": "artifact",
+          "chapters": [
+            22,
+            32
+          ],
+          "characters": [
+            "曹操",
+            "袁绍"
+          ],
+          "locations": []
+        },
+        {
+          "id": "讨董檄",
+          "name": "讨董檄",
+          "kind": "artifact",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "曹操",
+            "袁绍"
+          ],
+          "locations": []
+        },
+        {
+          "id": "赤兔马",
+          "name": "赤兔马",
+          "kind": "artifact",
+          "chapters": [
+            3,
+            5,
+            25,
+            26,
+            27,
+            50,
+            77
+          ],
+          "characters": [
+            "关羽",
+            "吕布",
+            "董卓"
+          ],
+          "locations": []
+        },
+        {
+          "id": "连弩",
+          "name": "连弩",
+          "kind": "artifact",
+          "chapters": [
+            104
+          ],
+          "characters": [
+            "姜维",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "锦囊",
+          "name": "锦囊",
+          "kind": "artifact",
+          "chapters": [
+            99,
+            104,
+            105
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "隆中对",
+          "name": "隆中对",
+          "kind": "artifact",
+          "chapters": [
+            38
+          ],
+          "characters": [
+            "刘备",
+            "诸葛亮"
+          ],
+          "locations": []
+        },
+        {
+          "id": "青釭剑",
+          "name": "青釭剑",
+          "kind": "artifact",
+          "chapters": [
+            41,
+            42,
+            61
+          ],
+          "characters": [
+            "曹操",
+            "赵云"
+          ],
+          "locations": []
+        },
+        {
+          "id": "青龙偃月刀",
+          "name": "青龙偃月刀",
+          "kind": "artifact",
+          "chapters": [
+            1,
+            5,
+            25,
+            26,
+            27,
+            50,
+            77,
+            83
+          ],
+          "characters": [
+            "关兴",
+            "关羽"
+          ],
           "locations": []
         }
       ]

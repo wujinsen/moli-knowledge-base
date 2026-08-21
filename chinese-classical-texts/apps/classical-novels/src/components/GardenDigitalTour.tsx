@@ -62,6 +62,10 @@ export default function GardenDigitalTour({ data, bookSlug, baseImage }: Props) 
   const [viewReady, setViewReady] = useState(false);
   const dragRef = useRef<{ px: number; py: number; ox: number; oy: number } | null>(null);
   const userMovedRef = useRef(false);
+  const scaleRef = useRef(scale);
+  const panRef = useRef(pan);
+  scaleRef.current = scale;
+  panRef.current = pan;
 
   const activeGuideMeta = useMemo(
     () => GARDEN_GUIDES.find((g) => g.key === activeGuide) ?? GARDEN_GUIDES[0],
@@ -140,11 +144,30 @@ export default function GardenDigitalTour({ data, bookSlug, baseImage }: Props) 
     return () => window.removeEventListener('keydown', onKey);
   }, []);
 
+  const viewportCenter = useCallback(() => {
+    const rect = shellRef.current?.getBoundingClientRect();
+    return rect
+      ? { x: rect.width / 2, y: rect.height / 2 }
+      : { x: SCENE_W / 2, y: SCENE_H / 2 };
+  }, []);
+
+  /** 以视口锚点（默认中心）缩放，保持锚下场景点不动 */
+  const zoomAround = useCallback((factor: number, anchorX: number, anchorY: number) => {
+    userMovedRef.current = true;
+    const prevScale = scaleRef.current;
+    const prevPan = panRef.current;
+    const nextScale = Math.min(3, Math.max(0.55, prevScale * factor));
+    setScale(nextScale);
+    setPan({
+      x: anchorX - ((anchorX - prevPan.x) / prevScale) * nextScale,
+      y: anchorY - ((anchorY - prevPan.y) / prevScale) * nextScale,
+    });
+  }, []);
+
   const onWheel = (e: React.WheelEvent) => {
     e.preventDefault();
-    userMovedRef.current = true;
-    const delta = e.deltaY > 0 ? 0.92 : 1.08;
-    setScale((s) => Math.min(3, Math.max(0.55, s * delta)));
+    const { x, y } = viewportCenter();
+    zoomAround(e.deltaY > 0 ? 0.92 : 1.08, x, y);
   };
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -468,6 +491,28 @@ export default function GardenDigitalTour({ data, bookSlug, baseImage }: Props) 
         </label>
         <button
           type="button"
+          onClick={() => {
+            const { x, y } = viewportCenter();
+            zoomAround(0.88, x, y);
+          }}
+          className="rounded-lg border border-white/15 bg-slate-900/90 px-3 py-2 text-sm text-slate-200 backdrop-blur-md hover:bg-slate-800/90"
+          aria-label="缩小"
+        >
+          −
+        </button>
+        <button
+          type="button"
+          onClick={() => {
+            const { x, y } = viewportCenter();
+            zoomAround(1.14, x, y);
+          }}
+          className="rounded-lg border border-white/15 bg-slate-900/90 px-3 py-2 text-sm text-slate-200 backdrop-blur-md hover:bg-slate-800/90"
+          aria-label="放大"
+        >
+          ＋
+        </button>
+        <button
+          type="button"
           onClick={resetView}
           className="rounded-lg border border-white/15 bg-slate-900/90 px-3 py-2 text-sm text-slate-200 backdrop-blur-md hover:bg-slate-800/90"
         >
@@ -573,7 +618,7 @@ export default function GardenDigitalTour({ data, bookSlug, baseImage }: Props) 
       )}
 
       <p className="pointer-events-none absolute bottom-3 left-3 z-10 max-w-md text-[10px] leading-relaxed text-slate-500">
-        {GARDEN_DIGITAL_TOUR_PIN_NOTE.slice(0, 42)}… · 滚轮缩放 · 拖拽平移
+        {GARDEN_DIGITAL_TOUR_PIN_NOTE.slice(0, 42)}… · 滚轮/± 以视口中心缩放 · 拖拽平移
       </p>
     </div>
   );

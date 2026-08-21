@@ -29,7 +29,11 @@ const compareIntro =
     ? '世德堂 · 通本双版本双栏并排'
     : meta.slug === 'honglou'
       ? '脂砚斋本 · 程高本双栏并排（前 80 回；81–120 续书议题 + 单栏程高）'
-      : '词话 · 崇祯 · 竹坡三版本双栏并排';
+      : meta.slug === 'sanguo'
+        ? '嘉靖壬午本 · 毛评本双栏并排（240 则两则合一回，不把毛本倒灌嘉靖）'
+        : meta.slug === 'shuihu'
+          ? '金圣叹七十回 · 百二十回全传双栏并排（前 71 回按全传回次对齐；72–120 金批无，单栏全传）'
+          : '词话 · 崇祯 · 竹坡三版本双栏并排';
 const compareIndex = getCompareIndex(meta.slug);
 
 const jumpMarks = [1, 10, 20, 30, 50, 80, 100].filter((n) => n <= meta.chapter_count);
@@ -59,6 +63,14 @@ const jumpMarks = [1, 10, 20, 30, 50, 80, 100].filter((n) => n <= meta.chapter_c
         meta.slug === 'honglou' ? (
           <>
             默认对勘 <strong>{pair.label}</strong>；前 80 回双栏同步滚动（左栏含脂批），81 回起为程高续书单栏 + 版本议题锚点。
+          </>
+        ) : meta.slug === 'sanguo' ? (
+          <>
+            默认对勘 <strong>{pair.label}</strong>。左栏嘉靖原为 240 则，按毛评回数对齐：第 N 回 = 则 2N−1 + 则 2N。阅读底本仍是毛评；嘉靖只作并列，不用毛本覆盖。
+          </>
+        ) : meta.slug === 'shuihu' ? (
+          <>
+            默认对勘 <strong>{pair.label}</strong>。左栏金批按全传回次编号：楔子＝第 1 回，金批第 N 回＝第 N+1 回。阅读底本仍是百二十回全传；金批只作并列。72 回起金批无，走全传单栏。不是独立容与堂百回。
           </>
         ) : (
           <>
@@ -90,6 +102,18 @@ const jumpMarks = [1, 10, 20, 30, 50, 80, 100].filter((n) => n <= meta.chapter_c
         )
       }
       {
+        meta.slug === 'sanguo' && meta.features.includes('kaozheng') && (
+          <>
+            <a href={`/${meta.slug}/kaozheng`} class="chip" style="color: var(--accent)">
+              考证台 · 版本学
+            </a>
+            <a href={`/${meta.slug}/topics/嘉靖本与毛评本`} class="chip" style="color: var(--primary)">
+              嘉靖本与毛评本 →
+            </a>
+          </>
+        )
+      }
+      {
         meta.slug === 'honglou' && (
           <>
             <a href={`/${meta.slug}/kaozheng`} class="chip" style="color: var(--accent)">
@@ -100,6 +124,24 @@ const jumpMarks = [1, 10, 20, 30, 50, 80, 100].filter((n) => n <= meta.chapter_c
             </a>
             <a href={`/${meta.slug}/graph`} class="chip" style="color: var(--accent)">
               关系图谱 · 矛盾边
+            </a>
+          </>
+        )
+      }
+      {
+        meta.slug === 'shuihu' && (
+          <>
+            <a href={`/${meta.slug}/kaozheng`} class="chip" style="color: var(--accent)">
+              考证台 · 版本学
+            </a>
+            <a href={`/${meta.slug}/topics/繁本简本与回数`} class="chip" style="color: var(--primary)">
+              繁本 / 简本 / 回数 →
+            </a>
+            <a href={`/${meta.slug}/topics/读第五才子书法`} class="chip" style="color: var(--primary)">
+              读第五才子书法 →
+            </a>
+            <a href={`/${meta.slug}/topics/招安公案`} class="chip" style="color: var(--accent)">
+              招安公案 →
             </a>
           </>
         )

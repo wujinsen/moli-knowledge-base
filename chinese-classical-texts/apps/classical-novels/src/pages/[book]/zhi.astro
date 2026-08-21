@@ -1,0 +1,58 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import { loadEvents } from '../../lib/loadEvents';
+import { loadCharacters } from '../../lib/loadCharacters';
+import { buildZhiIndex } from '../../lib/zhiIndex';
+import ZhiExplorer from '../../components/ZhiExplorer.tsx';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('stratagem'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const events = await loadEvents(meta.book);
+const chars = await loadCharacters(meta.book);
+const zhi = buildZhiIndex(
+  events,
+  chars.map((c) => c.data.id),
+);
+---
+
+<Base title={`${meta.book} · 智计谱`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">计</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">智计谱 · 时间轴</h1>
+        <p class="mt-2 text-sm">
+          {zhi.total} 计 · 毛评本具名计谋 · 成败 / 史演 / 道制约术
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      每条 <code class="rounded px-1" style="background: color-mix(in srgb, var(--primary) 8%, transparent)">event</code>
+      的 subtype 为 <code>stratagem</code>，与大事记 milestone、战役地图隔离。计名以原文为准（连环、苦肉、空城），不套后起「三十六计」空名。
+      总览见 <a href={`/${meta.slug}/topics/智计谱总览`} class="hover:underline" style="color: var(--accent)">智计谱总览</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    <ZhiExplorer data={zhi} bookSlug={meta.slug} client:load />
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    毛评本 120 回 · 沈伯俊「斗智优于斗力」「道制约术」 ·
+    <a href={`/${meta.slug}/campaign`} class="hover:underline" style="color: var(--accent)">地理战役</a>
+    ·
+    <a href={`/${meta.slug}/saga`} class="hover:underline" style="color: var(--accent)">大事记</a>
+  </div>
+</Base>

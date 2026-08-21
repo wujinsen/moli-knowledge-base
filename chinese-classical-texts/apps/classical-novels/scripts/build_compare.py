@@ -12,7 +12,7 @@ from _common import CONTENT, DATA_DIR, parse_frontmatter
 ROOT = Path(__file__).resolve().parents[1]
 VARIANTS_DIR = CONTENT / "variants"
 
-SLUG_BY_BOOK = {"红楼梦": "honglou", "金瓶梅": "jinpingmei", "西游记": "xiyouji"}
+SLUG_BY_BOOK = {"红楼梦": "honglou", "金瓶梅": "jinpingmei", "西游记": "xiyouji", "三国演义": "sanguo", "水浒传": "shuihu"}
 
 COMPARE_PAIRS: dict[str, dict[str, dict[str, str]]] = {
     "jinpingmei": {
@@ -25,6 +25,12 @@ COMPARE_PAIRS: dict[str, dict[str, dict[str, str]]] = {
     },
     "honglou": {
         "zhiben-chenggao": {"left": "脂砚斋本", "right": "程高本", "label": "脂本 ↔ 程高"},
+    },
+    "sanguo": {
+        "jiajing-maoping": {"left": "嘉靖壬午本", "right": "毛评本", "label": "嘉靖 ↔ 毛评"},
+    },
+    "shuihu": {
+        "jinpi-quan120": {"left": "金圣叹七十回", "right": "百二十回全传", "label": "金批 ↔ 全传"},
     },
 }
 

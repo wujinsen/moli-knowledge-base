@@ -62,6 +62,9 @@ const stanceClass = (s: string) =>
         <a href={`/${meta.slug}/topics/版本对勘样本`} class="chip" style="color: var(--primary)">
           版本学专题 →
         </a>
+        <a href="/shuihu/topics/武松杀嫂金水对照" class="chip" style="color: var(--accent)">
+          水浒杀嫂对照（分书）
+        </a>
       </div>
     )
   }
@@ -74,6 +77,100 @@ const stanceClass = (s: string) =>
         </a>
         <a href={`/${meta.slug}/topics/世德堂与通本异文`} class="chip" style="color: var(--primary)">
           版本学专题 →
+        </a>
+      </div>
+    )
+  }
+
+  {
+    meta.slug === 'sanguo' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        {
+          meta.features.includes('compare') && (
+            <a href={`/${meta.slug}/compare`} class="chip" style="color: var(--accent)">
+              版本对勘 · 嘉靖 vs 毛评
+            </a>
+          )
+        }
+        <a href={`/${meta.slug}/campaign`} class="chip" style="color: var(--accent)">
+          地理战役 · 演义关目落点
+        </a>
+        <a href={`/${meta.slug}/topics/史传与演义`} class="chip" style="color: var(--primary)">
+          史传与演义 · 关目对照 →
+        </a>
+        <a href="/sanguozhi/zhuan" class="chip" style="color: var(--primary)">
+          三国志纪传 · 裴注折叠 →
+        </a>
+        <a href="/sanguozhi/zhuan/pei" class="chip" style="color: var(--primary)">
+          裴注四例 · 互见 →
+        </a>
+        <a href="/sanguozhi/ping" class="chip" style="color: var(--primary)">
+          评曰索引 →
+        </a>
+        <a href="/sanguozhi/saga" class="chip" style="color: var(--primary)">
+          三国志大事记 · 纪传编年 →
+        </a>
+        <a href="/sanguozhi/topics/书法" class="chip" style="color: var(--primary)">
+          书法 · 崩殂薨卒 →
+        </a>
+        <a href="/sanguozhi/topics/清人补表补志目录" class="chip" style="color: var(--primary)">
+          清人补表补志目录 →
+        </a>
+        <a href={`/${meta.slug}/topics/嘉靖本与毛评本`} class="chip" style="color: var(--primary)">
+          嘉靖 / 毛评 →
+        </a>
+        <a href={`/${meta.slug}/topics/读三国志法`} class="chip" style="color: var(--primary)">
+          读三国志法 →
+        </a>
+        <a href={`/${meta.slug}/topics/关羽崇拜`} class="chip" style="color: var(--primary)">
+          关羽崇拜 →
+        </a>
+        <a href={`/${meta.slug}/topics/三国志平话`} class="chip" style="color: var(--primary)">
+          三国志平话 →
+        </a>
+      </div>
+    )
+  }
+
+  {
+    meta.slug === 'shuihu' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/繁本简本与回数`} class="chip" style="color: var(--primary)">
+          繁本 / 简本 / 回数 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          施罗题署 →
+        </a>
+        <a href={`/${meta.slug}/topics/招安公案`} class="chip" style="color: var(--accent)">
+          招安公案 →
+        </a>
+        <a href="/jinpingmei/c/武松" class="chip" style="color: var(--accent)">
+          金瓶武松页（分书对照）
+        </a>
+        <a href={`/${meta.slug}/chain`} class="chip" style="color: var(--primary)">
+          逼上梁山链 →
+        </a>
+        <a href={`/${meta.slug}/xing`} class="chip" style="color: var(--primary)">
+          石碣 · 职司 →
+        </a>
+        <a href={`/${meta.slug}/topics/星宿座次`} class="chip" style="color: var(--primary)">
+          星宿座次 →
+        </a>
+        {
+          meta.features.includes('compare') && (
+            <a href={`/${meta.slug}/compare`} class="chip" style="color: var(--accent)">
+              版本对勘 · 金批 ↔ 全传
+            </a>
+          )
+        }
+        <a href={`/${meta.slug}/topics/读第五才子书法`} class="chip" style="color: var(--primary)">
+          读第五才子书法 →
+        </a>
+        <a href={`/${meta.slug}/topics/武松杀嫂金水对照`} class="chip" style="color: var(--accent)">
+          武松杀嫂 · 金水对照
         </a>
       </div>
     )
@@ -134,7 +231,7 @@ const stanceClass = (s: string) =>
                 <a href={topicHref(meta.slug, t)} class="surface block p-4 transition hover:-translate-y-0.5">
                   <div class="flex items-center gap-2">
                     <h3 class="font-bold" style="color: var(--accent)">{t.data.title}</h3>
-                    {t.data.hypotheses.length > 0 && <span class="chip chip-mini\">{t.data.hypotheses.length} 假说</span>}
+                    {t.data.hypotheses.length > 0 && <span class="chip chip-mini">{t.data.hypotheses.length} 假说</span>}
                   </div>
                   {t.data.summary && (
                     <p class="mt-1 text-sm leading-snug text-muted">{t.data.summary}</p>

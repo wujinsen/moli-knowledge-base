@@ -44,6 +44,7 @@ const categorySections = categories
   .filter(({ rest }) => rest.length > 0);
 
 const foldLabel = meta.book === '红楼梦' ? '建筑分组' : '地点分组';
+const geoNoted = meta.book === '三国演义' ? places.filter((p) => (p.data.geo_errors?.length ?? 0) > 0) : [];
 ---
 
 <Base title={root?.pageTitle ?? `${meta.book} · 建筑居所`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
@@ -64,12 +65,49 @@ const foldLabel = meta.book === '红楼梦' ? '建筑分组' : '地点分组';
         </a>
       )
     }
+    {
+      meta.features.includes('campaign') && (
+        <a href={`/${meta.slug}/campaign`} class="ml-2 hover:underline" style="color: var(--accent)">
+          → 地理战役
+        </a>
+      )
+    }
+    {
+      meta.book === '三国演义' && (
+        <a href={`/${meta.slug}/topics/地理讹误`} class="ml-2 hover:underline" style="color: var(--accent)">
+          → 地理讹误
+        </a>
+      )
+    }
   </p>
 
   <div class="content-page catalog-fold-page">
     {(hasRootSection || categorySections.length > 0) && (
       <CatalogFoldBar label={foldLabel} />
     )}
+
+    {
+      geoNoted.length > 0 && (
+        <CatalogFoldSection id="geo-errors" title="地理校记" count={geoNoted.length}>
+          <p class="mb-3 text-sm text-muted">
+            沈伯俊地理八种。只列有文献的城；无校记不编造。不改正文、不改坐标。
+          </p>
+          <div class="grid items-stretch gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
+            {geoNoted.map((entry) => (
+              <PlaceCard
+                href={`/${meta.slug}/l/${entry.data.id}`}
+                name={entry.data.name}
+                type={entry.data.type}
+                category={entry.data.category}
+                summary={entry.data.geo_errors.map((e) => e.kind).join(' · ') + '。' + (entry.data.layers?.shen ?? entry.data.summary ?? '')}
+                tags={entry.data.tags}
+                geoMark="校记"
+              />
+            ))}
+          </div>
+        </CatalogFoldSection>
+      )
+    }
 
     {
       hasRootSection && (
@@ -115,6 +153,7 @@ const foldLabel = meta.book === '红楼梦' ? '建筑分组' : '地点分组';
                 plaque={entry.data.plaque}
                 summary={entry.data.summary}
                 tags={entry.data.tags}
+                geoMark={(entry.data.geo_errors?.length ?? 0) > 0 ? '校记' : undefined}
               />
             ))}
           </div>

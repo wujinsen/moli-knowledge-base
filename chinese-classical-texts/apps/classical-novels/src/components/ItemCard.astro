@@ -6,16 +6,17 @@ interface Props {
   subtype?: string;
   summary?: string;
   tags?: string[];
+  bookSlug?: string;
 }
 
-const { href, name, kind, subtype, summary, tags = [] } = Astro.props;
+const { href, name, kind, subtype, summary, tags = [], bookSlug } = Astro.props;
 
 const kindLabel: Record<Props['kind'], string> = {
   medicine: '医药',
   dish: '饮食',
   costume: '服饰',
-  custom: '民俗',
-  artifact: '法宝',
+  custom: bookSlug === 'sanguo' ? '职官' : '民俗',
+  artifact: bookSlug === 'sanguo' ? '名物' : '法宝',
 };
 
 const kindColor: Record<Props['kind'], string> = {

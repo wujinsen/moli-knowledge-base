@@ -1,9 +1,8 @@
 ---
-import Search from 'astro-pagefind/components/Search.astro';
+import WikiSearch from './WikiSearch.tsx';
+import { buildSearchCatalog } from '../lib/wikiSearchIndex';
+
+const docs = buildSearchCatalog();
 ---
 
-<Search
-  className="pagefind-ui"
-  configOptions={{ language: 'zh-cn' }}
-  searchboxOptions={{ placeholder: '搜索人物 / 回目 / 主题…', autofocus: true }}
-/>
+<WikiSearch docs={docs} client:load />

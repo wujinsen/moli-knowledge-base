@@ -14,6 +14,7 @@ import { loadSagaEvents } from '../../lib/loadSagaEvents';
 import { readChapterPath } from '../../lib/editions';
 import { graphFocusHref } from '../../lib/sna';
 import { legacyDietHref } from '../../lib/materialModules';
+import ZhuanSaga from '../../components/ZhuanSaga.astro';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -25,8 +26,9 @@ export async function getStaticPaths() {
 const { book } = Astro.props;
 const meta = book.data;
 const isHonglou = meta.book === '红楼梦';
+const isZhuanSaga = meta.slug === 'sanguozhi';
 
-const events = sortChainEvents(await loadSagaEvents(meta.book));
+const events = isZhuanSaga ? [] : sortChainEvents(await loadSagaEvents(meta.book));
 
 const phases = sagaPhasesForBook(meta.book);
 const noById = new Map(events.map((e, i) => [e.data.id, i + 1]));
@@ -45,6 +47,8 @@ const SUBTITLE: Record<string, string> = {
   红楼梦: '贾史王薛四大家族兴衰 × 宝黛爱情悲剧 · 按回目串联',
   金瓶梅: '从暴发到灰飞烟灭的欲望深渊 · 西门府百年浮沉 · 按回目串联',
   西游记: '从叛逆到收心 · 九九八十一难的修心之旅 · 按回目串联',
+  三国演义: '从黄巾到归晋 · 州郡攻伐与英雄际会 · 按回目串联',
+  水浒传: '从误走妖魔到蓼儿洼 · 逼上梁山与招安征讨 · 田虎王庆标后增',
 };
 
 const chenggaoCount = isHonglou
@@ -54,28 +58,36 @@ const caoCount = events.length - chenggaoCount;
 
 const readerHref = isHonglou
   ? `/${meta.slug}/kaozheng`
-  : meta.features.includes('chain')
-    ? `/${meta.slug}/chain`
-    : meta.features.includes('nan')
-      ? `/${meta.slug}/nan`
-      : `/${meta.slug}`;
+  : meta.features.includes('campaign')
+    ? `/${meta.slug}/campaign`
+    : meta.features.includes('chain')
+      ? `/${meta.slug}/chain`
+      : meta.features.includes('nan')
+        ? `/${meta.slug}/nan`
+        : `/${meta.slug}`;
 const readerLabel = isHonglou
   ? '考证台'
-  : meta.features.includes('chain')
-    ? '发家衰败链'
-    : meta.features.includes('nan')
-      ? '八十一难'
-      : meta.book;
+  : meta.features.includes('campaign')
+    ? '地理战役'
+    : meta.slug === 'shuihu' && meta.features.includes('chain')
+      ? '逼上梁山链'
+      : meta.features.includes('chain')
+        ? '发家衰败链'
+        : meta.features.includes('nan')
+          ? '八十一难'
+          : meta.book;
 ---
 
 <Base title={`${meta.book} · 大事记`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
   <BackLink href={`/${meta.slug}`} label={meta.book} />
 
+  {isZhuanSaga ? <ZhuanSaga /> : (
+  <>
   <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
     <div class="flex items-start gap-4">
       <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">纲</span>
       <div>
-        <h1 class="brand text-4xl" style="color: var(--primary)">大事记 · 主线</h1>
+        <h1 class="brand text-4xl" style="color: var(--primary)"><span data-i18n="pages.sagaTitle">大事记 · 主线</span></h1>
         <p class="mt-2 text-sm">
           {events.length} 个关键节点 · {SUBTITLE[meta.book] ?? '全书重大转折点'}
         </p>
@@ -90,6 +102,14 @@ const readerLabel = isHonglou
             前八十回（{caoCount} 节）为曹雪芹原著（脂砚斋本），
             第 {HLM_CHENGGAO_FROM} 回起 {chenggaoCount} 节属<strong>程高本</strong>续补，
             人物走向（如「调包计」）学界存争议，详见各节「版本说明」。
+          </span>
+        )
+      }
+      {
+        meta.slug === 'sanguo' && (
+          <span style="color: var(--ink)">
+            节点按小说关目编排；桃园仪式、空城计、华容放曹等与史传的分层见
+            <a href={`/${meta.slug}/kaozheng`} class="hover:underline" style="color: var(--accent)">考证台</a>。
           </span>
         )
       }
@@ -197,6 +217,18 @@ const readerLabel = isHonglou
                       )
                     }
                     {
+                      (d.map_route?.length ?? 0) > 0 && meta.features.includes('campaign') && (
+                        <a
+                          href={`/${meta.slug}/campaign?event=${d.id}`}
+                          class="chip hover:opacity-80"
+                          style="color: var(--accent)"
+                          title="在地理战役地图定位本事件"
+                        >
+                          战役地图 · {d.map_route!.length}站
+                        </a>
+                      )
+                    }
+                    {
                       meta.features.includes('graph') && d.characters.length > 0 && (
                         <a
                           href={graphFocusHref(meta.slug, d.characters[0])}
@@ -242,7 +274,15 @@ const readerLabel = isHonglou
         <a href={legacyDietHref(meta.slug)} class="hover:underline" style="color: var(--accent)">膳食推演</a>
       </>
     )}
+    {meta.features.includes('kaozheng') && !isHonglou && (
+      <>
+        {' · '}
+        <a href={`/${meta.slug}/kaozheng`} class="hover:underline" style="color: var(--accent)">考证台</a>
+      </>
+    )}
     {' · '}
     <a href="/honglou/topics/三书结构对比" class="hover:underline" style="color: var(--accent)">三书结构对比 →</a>
   </div>
+  </>
+  )}
 </Base>

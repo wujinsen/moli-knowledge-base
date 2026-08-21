@@ -3,6 +3,7 @@ import { getCollection } from 'astro:content';
 import { getBooks } from '../../../lib/getBooks';
 import Base from '../../../layouts/Base.astro';
 import StudioWorkspace from '../../../components/studio/StudioWorkspace';
+import { defaultEditionForBook } from '../../../lib/editions';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -28,15 +29,17 @@ const entities = chars
   }));
 
 const chapterEntries = await getCollection('chapters');
-const seen = new Set<number>();
-const chapters: { n: number; title: string }[] = [];
+const preferredEd = defaultEditionForBook(bookName);
+const byNum = new Map<number, { n: number; title: string; edition: string }>();
 for (const c of chapterEntries.filter((e) => e.data.book === bookName)) {
   const n = c.data.number;
-  if (seen.has(n)) continue;
-  seen.add(n);
-  chapters.push({ n, title: c.data.title });
+  const edition = c.data.edition ?? preferredEd;
+  const prev = byNum.get(n);
+  if (!prev || edition === preferredEd) {
+    byNum.set(n, { n, title: c.data.title, edition });
+  }
 }
-chapters.sort((a, b) => a.n - b.n);
+const chapters = [...byNum.values()].sort((a, b) => a.n - b.n);
 ---
 
 <Base title="维护台" bookSlug={slug} bookName={bookName}>

@@ -1,0 +1,28 @@
+---
+interface Props {
+  enHtml?: string;
+  jaHtml?: string;
+  class?: string;
+}
+
+const { enHtml, jaHtml, class: className } = Astro.props;
+const hasI18n = Boolean(enHtml || jaHtml);
+---
+
+<article
+  class:list={['prose-cn', 'locale-article', 'max-w-none', className]}
+  data-locale-article={hasI18n ? '' : undefined}
+>
+  {
+    hasI18n && (
+      <p class="locale-fallback-note text-xs text-muted mb-3" data-locale-fallback-note hidden>
+        <span data-i18n="entity.localeFallback">（暂无译文，显示中文）</span>
+      </p>
+    )
+  }
+  <div data-locale-body="zh" class="locale-body is-active">
+    <slot />
+  </div>
+  {enHtml && <div data-locale-body="en" class="locale-body" hidden set:html={enHtml} />}
+  {jaHtml && <div data-locale-body="ja" class="locale-body" hidden set:html={jaHtml} />}
+</article>

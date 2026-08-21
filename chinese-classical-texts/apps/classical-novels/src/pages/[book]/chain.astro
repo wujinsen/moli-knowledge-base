@@ -5,9 +5,11 @@ import BackLink from '../../components/BackLink.astro';
 import JpmModuleNav from '../../components/JpmModuleNav.astro';
 import FinancialTracks from '../../components/FinancialTracks.tsx';
 import ChainTimeline from '../../components/ChainTimeline.tsx';
+import ShuihuChain from '../../components/ShuihuChain.tsx';
 import { loadEvents } from '../../lib/loadEvents';
 import type { FinancialData } from '../../lib/financial';
 import { getChainIndex } from '../../lib/chainIndex';
+import { getShuihuChain } from '../../lib/shuihuChain';
 import jpmFinancial from '../../data/jinpingmei.financial.json';
 
 export async function getStaticPaths() {
@@ -21,6 +23,8 @@ const { book } = Astro.props;
 const meta = book.data;
 const readEdition = meta.slug === 'jinpingmei' ? 'cihua' : '1';
 
+const isShuihu = meta.slug === 'shuihu';
+const shuihuChain = getShuihuChain(meta.slug);
 const chainIndex = getChainIndex(meta.slug);
 const allEvents = await loadEvents(meta.book);
 const financialCount =
@@ -35,7 +39,7 @@ const financialBySlug: Record<string, FinancialData> = {
 const financialData = financialBySlug[meta.slug];
 ---
 
-<Base title={`${meta.book} · 发家衰败链`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+<Base title={`${meta.book} · ${isShuihu ? '逼上梁山链' : '发家衰败链'}`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
   <BackLink href={`/${meta.slug}`} label={meta.book} />
 
   <div class="content-page">
@@ -43,13 +47,29 @@ const financialData = financialBySlug[meta.slug];
     <div class="flex items-start gap-4">
       <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">链</span>
       <div>
-        <h1 class="brand text-4xl" style="color: var(--primary)">发家 · 衰败链</h1>
+        <h1 class="brand text-4xl" style="color: var(--primary)">{isShuihu ? '逼上梁山链' : '发家 · 衰败链'}</h1>
         <p class="mt-2 text-sm text-muted">
-          {financialCount} 个白银节点 · {plotCount} 个情节节点 · 按回目串联西门府百年浮沉
-          {chainIndex && ` · JSON ${chainIndex.generated}`}
+          {isShuihu
+            ? `${shuihuChain?.paths.length ?? 0} 条高光路径 · 不是 108 条 · 不是金瓶白银链`
+            : `${financialCount} 个白银节点 · ${plotCount} 个情节节点 · 按回目串联西门府百年浮沉`}
+          {!isShuihu && chainIndex && ` · JSON ${chainIndex.generated}`}
+          {isShuihu && shuihuChain && ` · JSON ${shuihuChain.generated}`}
         </p>
       </div>
     </div>
+    {isShuihu ? (
+      <p class="mt-5 max-w-2xl text-sm leading-relaxed" style="color: var(--ink)">
+        林冲是官逼典范，晁盖是聚义，杨志是失陷，卢俊义是计赚——不要写成同一模板。
+        URL <code class="rounded px-1" style="background: color-mix(in srgb, var(--primary) 8%, transparent)">?focus=林冲</code>
+        可定位。宋江 / 林冲 / 武松 / 李逵 / 卢俊义另有
+        <a href={`/${meta.slug}/lifeline/宋江`} class="hover:underline" style="color: var(--accent)">命运曲线</a>
+        。图鉴可按
+        <a href={`/${meta.slug}/bestiary`} class="hover:underline" style="color: var(--accent)">星宿座次</a>
+        筛；编制见
+        <a href={`/${meta.slug}/xing`} class="hover:underline" style="color: var(--accent)">石碣 · 职司</a>
+        。不与金瓶人物页共用。
+      </p>
+    ) : (
     <p class="mt-5 max-w-2xl text-sm leading-relaxed" style="color: var(--ink)">
       每条
       <code class="rounded px-1" style="background: color-mix(in srgb, var(--primary) 8%, transparent)">event</code>
@@ -61,6 +81,7 @@ const financialData = financialBySlug[meta.slug];
       <a href={`/${meta.slug}/sna`} class="hover:underline" style="color: var(--accent)">SNA</a>
       （<code>?focus=</code>）互链。URL 加 <code>?focus=jpm-fe-003</code> 可深链定位节点。
     </p>
+    )}
   </section>
 
   {meta.slug === 'jinpingmei' && <JpmModuleNav bookSlug={meta.slug} features={meta.features} current="chain" />}
@@ -76,27 +97,48 @@ const financialData = financialBySlug[meta.slug];
     )
   }
 
-  <h2 class="section-title mb-4 text-lg">全书时间轴</h2>
   {
-    chainIndex ? (
+    isShuihu && shuihuChain ? (
       <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
-        <ChainTimeline
-          index={chainIndex}
-          bookSlug={meta.slug}
-          readEdition={readEdition}
-          features={meta.features}
-          client:only="react"
-        />
+        <ShuihuChain index={shuihuChain} bookSlug={meta.slug} client:only="react" />
       </div>
     ) : (
-      <p class="text-sm text-muted">缺少 chain.json，请运行 build_chain.py。</p>
+      <>
+        <h2 class="section-title mb-4 text-lg">全书时间轴</h2>
+        {chainIndex ? (
+          <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+            <ChainTimeline
+              index={chainIndex}
+              bookSlug={meta.slug}
+              readEdition={readEdition}
+              features={meta.features}
+              client:only="react"
+            />
+          </div>
+        ) : (
+          <p class="text-sm text-muted">缺少 chain.json，请运行 build_chain.py。</p>
+        )}
+      </>
     )
   }
 
   <div class="surface p-4 text-sm text-muted">
     <span class="chip">数据源</span>
-    financial_event + plot · build_chain.py ·
-    <a href={`/${meta.slug}/silver`} class="hover:underline" style="color: var(--accent)">白银流</a>
+    {isShuihu ? (
+      <>
+        src/data/水浒传.chain.json · 人物 arc ·
+        <a href={`/${meta.slug}/saga`} class="hover:underline" style="color: var(--accent)">大事记</a>
+        {' · '}
+        <a href={`/${meta.slug}/topics/逼上梁山链`} class="hover:underline" style="color: var(--accent)">专题</a>
+        {' · '}
+        <a href="/jinpingmei/c/武松" class="hover:underline" style="color: var(--accent)">金瓶武松（分书）</a>
+      </>
+    ) : (
+      <>
+        financial_event + plot · build_chain.py ·
+        <a href={`/${meta.slug}/silver`} class="hover:underline" style="color: var(--accent)">白银流</a>
+      </>
+    )}
     {meta.features.includes('sna') && (
       <>
         {' · '}

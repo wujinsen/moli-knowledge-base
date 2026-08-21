@@ -1,5 +1,7 @@
 # 古典小说知识库（classical-novels）
 
+> **Languages / 语言** · **简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 基于 Karpathy「LLM Wiki」模式的古典小说知识库 + 可视化站点。
 数据按书分（红楼梦 / 金瓶梅 / 西游记），应用统一一套。
 
@@ -52,10 +54,12 @@ npm run dev
 
 | 命令 | 作用 |
 |------|------|
+| `python scripts/search_wiki.py "<词>" [--book 书] [--kind ..]` | 维护期 BM25 检索（`/query` 首步定位候选页） |
+| `python scripts/prefill_scan.py [书] [--min N]` | `/prefill`：背景概念预扫（只报告，避免重复概念页） |
 | `python scripts/import_chapters.py <书>` | 把已有知识库原文导入 chapters |
 | `python scripts/build_relations.py [书]` | `/graph`：生成 relations.json |
 | `python scripts/trust_guard.py [书]` | `/guard`：内容出处校验（防幻觉） |
-| `python scripts/lint_kb.py [书]` | `/lint`：items/摘要/字段体检（只报告） |
+| `python scripts/lint_report.py [书] [--json]` | `/lint`：分级体检 + 主动建议（只报告） |
 | `python scripts/clean_chapter_items.py [书]` | 从 items[] 剔除 location 重复 |
 | `python scripts/consolidate.py [书] [--write]` | `/dream`：重算重要度、查别名冲突 |
 

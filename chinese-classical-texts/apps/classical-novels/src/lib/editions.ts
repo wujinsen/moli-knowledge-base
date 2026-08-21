@@ -10,6 +10,10 @@ export const EDITION_SHORT: Record<string, string> = {
   张竹坡评本: '竹坡本',
   世德堂本: '世德堂本',
   通本: '通本',
+  毛评本: '毛评本',
+  嘉靖壬午本: '嘉靖本',
+  百二十回全传: '百二十回',
+  金圣叹七十回: '金批',
 };
 
 /** 版本名 → URL 段 */
@@ -21,6 +25,10 @@ export const EDITION_SLUG: Record<string, string> = {
   张竹坡评本: 'zhupo',
   世德堂本: 'shide',
   通本: 'tongben',
+  毛评本: 'maoping',
+  嘉靖壬午本: 'jiajing',
+  百二十回全传: 'quan120',
+  金圣叹七十回: 'jinpi',
 };
 
 export const SLUG_TO_EDITION: Record<string, string> = Object.fromEntries(
@@ -28,11 +36,15 @@ export const SLUG_TO_EDITION: Record<string, string> = Object.fromEntries(
 );
 
 export const ZHIBEN_MAX = 80;
+/** 金批楔子+七十回按全传回次对齐后的双栏上限（72 起金批无） */
+export const JINPI_MAX = 71;
 
 export function readerEditions(book: string): string[] {
   if (book === '红楼梦') return ['脂砚斋本', '程高本'];
   if (book === '金瓶梅') return ['词话本', '崇祯本', '张竹坡评本'];
   if (book === '西游记') return ['世德堂本', '通本'];
+  if (book === '三国演义') return ['毛评本', '嘉靖壬午本'];
+  if (book === '水浒传') return ['百二十回全传', '金圣叹七十回'];
   return [DEFAULT_EDITION];
 }
 
@@ -59,6 +71,7 @@ export function defaultEditionForBook(book: string): string {
 /** 某一回应使用的默认版本（脂本仅前 80 回） */
 export function defaultEditionForChapter(book: string, chapter: number): string {
   if (book === '红楼梦' && chapter > ZHIBEN_MAX) return '程高本';
+  if (book === '水浒传' && chapter > JINPI_MAX) return '百二十回全传';
   return defaultEditionForBook(book);
 }
 
@@ -91,11 +104,13 @@ export function readChapterPath(
 
 export function maxChapterForEdition(book: string, edition: string, bookTotal: number): number {
   if (edition === '脂砚斋本' && book === '红楼梦') return ZHIBEN_MAX;
+  if (edition === '金圣叹七十回' && book === '水浒传') return JINPI_MAX;
   return bookTotal;
 }
 
 export function editionAvailable(book: string, chapter: number, edition: string): boolean {
   if (edition === '脂砚斋本' && book === '红楼梦') return chapter <= ZHIBEN_MAX;
+  if (edition === '金圣叹七十回' && book === '水浒传') return chapter <= JINPI_MAX;
   return readerEditions(book).includes(edition);
 }
 
@@ -114,6 +129,14 @@ export function editionTabMeta(book: string, edition: string): string | undefine
     if (edition === '世德堂本') return '100 回 · 万历金陵最早百回足本 · 默认';
     if (edition === '通本') return '100 回 · 殆知阁通行本 · 署吴承恩';
   }
+  if (book === '三国演义') {
+    if (edition === '毛评本') return '120 回对偶回目 · 临江仙 · 默认';
+    if (edition === '嘉靖壬午本') return '240 则两则合一回对勘 · 近罗本';
+  }
+  if (book === '水浒传') {
+    if (edition === '百二十回全传') return '120 回 · 田虎王庆后增 · 默认';
+    if (edition === '金圣叹七十回') return '楔子+70 回按全传回次对齐 · 含金批';
+  }
   return undefined;
 }
 
@@ -129,6 +152,12 @@ export const COMPARE_PAIRS_BY_BOOK: Record<string, Record<string, { left: string
   },
   honglou: {
     'zhiben-chenggao': { left: '脂砚斋本', right: '程高本', label: '脂本 ↔ 程高' },
+  },
+  sanguo: {
+    'jiajing-maoping': { left: '嘉靖壬午本', right: '毛评本', label: '嘉靖 ↔ 毛评' },
+  },
+  shuihu: {
+    'jinpi-quan120': { left: '金圣叹七十回', right: '百二十回全传', label: '金批 ↔ 全传' },
   },
 };
 
@@ -155,5 +184,16 @@ export function compareChapterPath(bookSlug: string, pairSlug: string, chapter: 
 export function defaultComparePair(bookSlug: string): string {
   const slugs = comparePairSlugs(bookSlug);
   return slugs[0] ?? 'cihua-chongzhen';
+}
+
+/** 双栏对勘用尽后的单栏阅读版本 slug */
+export function beyondDualEditionSlug(bookSlug: string): string {
+  if (bookSlug === 'shuihu') return 'quan120';
+  return 'chenggao';
+}
+
+export function beyondDualRowLabel(bookSlug: string): string {
+  if (bookSlug === 'shuihu') return '全传后半（单栏；金批无）';
+  return '程高续书（单栏）';
 }
 

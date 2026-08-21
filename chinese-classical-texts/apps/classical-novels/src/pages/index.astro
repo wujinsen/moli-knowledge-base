@@ -2,13 +2,13 @@
 import Base from '../layouts/Base.astro';
 import { THEME_BY_SLUG, modulesFor } from '../lib/books';
 import { getBooks } from '../lib/getBooks';
+import type { BookSlug } from '../lib/i18n/types';
 
-const order = ['honglou', 'xiyouji', 'jinpingmei'];
+const order = ['honglou', 'xiyouji', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu'];
 const books = (await getBooks()).sort(
   (a, b) => order.indexOf(a.data.slug) - order.indexOf(b.data.slug),
 );
 const booksMissing = books.length === 0;
-type BookSlug = 'honglou' | 'xiyouji' | 'jinpingmei';
 ---
 
 <Base title="首页">
@@ -17,12 +17,12 @@ type BookSlug = 'honglou' | 'xiyouji' | 'jinpingmei';
       中 国 古 典 名 著 · 知 识 图 谱
     </p>
     <h1 class="brand mb-4 text-5xl sm:text-6xl" style="color: var(--primary)" data-i18n="title">
-      三大奇书
+      古典名著
     </h1>
     <p class="mx-auto max-w-2xl text-base leading-relaxed text-muted">
       <span data-i18n="lead1">以 raw 只读真相源为根，LLM 维护的人物、关系、名物与版本图谱。</span>
       <br class="hidden sm:block" />
-      <span data-i18n="lead2">一部贵族挽歌，一程神魔修心，一面世情照妖镜。</span>
+      <span data-i18n="lead2">一部贵族挽歌，一程神魔修心，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义。</span>
     </p>
   </section>
 
@@ -41,7 +41,7 @@ type BookSlug = 'honglou' | 'xiyouji' | 'jinpingmei';
         </p>
       </div>
     ) : (
-      <div class="grid gap-6 lg:grid-cols-3">
+      <div class="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
     {
       books.map((b) => {
         const slug = b.data.slug as BookSlug;
@@ -56,7 +56,9 @@ type BookSlug = 'honglou' | 'xiyouji' | 'jinpingmei';
               </h2>
               <p class="mt-1 text-sm text-muted">
                 {b.data.author} · {b.data.chapter_count}
-                <span data-i18n="chapterUnit">回</span>
+                <span data-i18n={slug === 'sanguozhi' ? 'juanUnit' : 'chapterUnit'}>
+                  {slug === 'sanguozhi' ? '卷' : '回'}
+                </span>
               </p>
             </div>
             {t && (

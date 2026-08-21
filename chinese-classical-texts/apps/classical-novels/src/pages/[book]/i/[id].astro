@@ -12,7 +12,6 @@ import {
 } from '../../../lib/crosslinks';
 import {
   buildEntityIndex,
-  isEntityMetaLabel,
   renderWikiMarkdownBody,
 } from '../../../lib/entityLinks';
 import { getItemTopicLinks } from '../../../lib/itemsTopicLinks';
@@ -42,45 +41,45 @@ const fullEntry = (await getItemEntry(kind, d.id)) ?? entry;
 const entityIndex = await buildEntityIndex(d.book);
 const proseHtml = await renderWikiMarkdownBody(fullEntry.body ?? '', entityIndex, slug);
 
-const metaRows: [string, string | undefined][] = [];
+const metaRows: { i18n: string; value: string | undefined; link?: boolean }[] = [];
 if (kind === 'artifact') {
   metaRows.push(
-    ['类别', d.category ?? d.type],
-    ['制造', d.maker],
-    ['持有', d.owner],
-    ['重量', d.weight],
-    ['首现', d.first_appear],
+    { i18n: 'entity.metaCategory', value: d.category ?? d.type },
+    { i18n: 'entity.metaMaker', value: d.maker, link: true },
+    { i18n: 'entity.metaOwner', value: d.owner, link: true },
+    { i18n: 'entity.metaWeight', value: d.weight },
+    { i18n: 'entity.firstAppearShort', value: d.first_appear },
   );
 } else if (kind === 'medicine') {
   metaRows.push(
-    ['类别', d.category],
-    ['对象', d.patient],
-    ['开方', d.prescriber ?? d.physician],
-    ['证候', d.syndrome],
-    ['首现', d.first_appear],
+    { i18n: 'entity.metaCategory', value: d.category },
+    { i18n: 'entity.metaPatient', value: d.patient, link: true },
+    { i18n: 'entity.metaPrescriber', value: d.prescriber ?? d.physician, link: true },
+    { i18n: 'entity.metaSyndrome', value: d.syndrome },
+    { i18n: 'entity.firstAppearShort', value: d.first_appear },
   );
 } else if (kind === 'dish') {
   metaRows.push(
-    ['类别', d.category ?? d.type],
-    ['地点', d.location],
-    ['场合', d.occasion],
-    ['估价', d.cost_estimate],
-    ['首现', d.first_appear],
+    { i18n: 'entity.metaCategory', value: d.category ?? d.type },
+    { i18n: 'entity.metaLocation', value: d.location },
+    { i18n: 'entity.metaOccasion', value: d.occasion },
+    { i18n: 'entity.metaCost', value: d.cost_estimate },
+    { i18n: 'entity.firstAppearShort', value: d.first_appear },
   );
 } else if (kind === 'costume') {
   metaRows.push(
-    ['穿戴', d.wearer],
-    ['材质', d.material],
-    ['颜色', d.color],
-    ['场合', d.occasion],
-    ['首现', d.first_appear],
+    { i18n: 'entity.metaWearer', value: d.wearer, link: true },
+    { i18n: 'entity.metaMaterial', value: d.material },
+    { i18n: 'entity.metaColor', value: d.color },
+    { i18n: 'entity.metaOccasion', value: d.occasion },
+    { i18n: 'entity.firstAppearShort', value: d.first_appear },
   );
 } else {
   metaRows.push(
-    ['地点', d.location],
-    ['费用', d.economic],
-    ['礼制', d.legal_norm],
-    ['首现', d.first_appear],
+    { i18n: 'entity.metaLocation', value: d.location },
+    { i18n: 'entity.metaEconomic', value: d.economic },
+    { i18n: 'entity.metaLegal', value: d.legal_norm },
+    { i18n: 'entity.firstAppearShort', value: d.first_appear },
   );
 }
 
@@ -88,7 +87,7 @@ const locationId = itemLocationId(entry);
 const samePlace = await relatedItemsAtSameLocation(d.book, locationId, d.id);
 const chapterNums = chaptersFromAppearIn(d.appear_in ?? []);
 const catalogHref = catalogHrefForKind(slug, kind);
-const catalogLabel = catalogLabelForKind(kind);
+const catalogLabel = catalogLabelForKind(kind, slug);
 const artifactData = kind === 'artifact' ? (d as typeof d & { abilities?: string[]; counters?: string[]; relations?: { target: string; type: string; note?: string }[] }) : null;
 const allItems = await loadBookItems(d.book);
 const counterRefs = artifactData?.counters?.map((id) => allItems.find((i) => i.entry.data.id === id)).filter(Boolean) ?? [];
@@ -101,11 +100,11 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     class="content-page entity-detail"
     data-pagefind-body
     data-pagefind-meta={`title:${d.name}`}
-    data-pagefind-filter={`书:${d.book},类型:${kindLabel(kind)}`}
+    data-pagefind-filter={`书:${d.book},类型:${kindLabel(kind, d.book)}`}
   >
     <div class="mt-3 flex items-center gap-3">
       <h1 class="brand text-4xl" style="color: var(--primary)">{d.name}</h1>
-      <span class="chip chip-md">{kindLabel(kind)}</span>
+      <span class="chip chip-md">{kindLabel(kind, d.book)}</span>
     </div>
 
     {
@@ -115,14 +114,14 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     <div class="entity-spec surface mt-4 grid gap-2.5 p-4 sm:grid-cols-2 sm:p-5">
       {
         metaRows
-          .filter(([, v]) => v)
-          .map(([label, value]) => (
+          .filter((row) => row.value)
+          .map((row) => (
             <div>
-              {label}：
-              {isEntityMetaLabel(label) && value ? (
-                <EntityNameLink name={value} index={entityIndex} slug={slug} />
+              <span data-i18n={row.i18n}></span>：
+              {row.link && row.value ? (
+                <EntityNameLink name={row.value} index={entityIndex} slug={slug} />
               ) : (
-                value
+                row.value
               )}
             </div>
           ))
@@ -130,33 +129,33 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
       {
         d.eaters?.length > 0 && (
           <div>
-            食用：<EntityNameLinks names={d.eaters} index={entityIndex} slug={slug} />
+            <span data-i18n="entity.metaEaters">食用</span>：<EntityNameLinks names={d.eaters} index={entityIndex} slug={slug} />
           </div>
         )
       }
       {
         d.ingredients?.length > 0 && (
           <div>
-            配料：<EntityNameLinks names={d.ingredients} index={entityIndex} slug={slug} />
+            <span data-i18n="entity.metaIngredients">配料</span>：<EntityNameLinks names={d.ingredients} index={entityIndex} slug={slug} />
           </div>
         )
       }
       {
         d.participants?.length > 0 && (
           <div>
-            参与者：<EntityNameLinks names={d.participants} index={entityIndex} slug={slug} />
+            <span data-i18n="entity.metaParticipants">参与者</span>：<EntityNameLinks names={d.participants} index={entityIndex} slug={slug} />
           </div>
         )
       }
       {
         artifactData?.abilities && artifactData.abilities.length > 0 && (
-          <div>能力：{artifactData.abilities.join('、')}</div>
+          <div><span data-i18n="entity.abilities">能力</span>：{artifactData.abilities.join('、')}</div>
         )
       }
       {
         locationId && (
           <div>
-            地点：<a class="hover:underline" style="color: var(--primary)" href={`/${slug}/l/${locationId}`}>{locationId}</a>
+            <span data-i18n="entity.metaLocation">地点</span>：<a class="hover:underline" style="color: var(--primary)" href={`/${slug}/l/${locationId}`}>{locationId}</a>
           </div>
         )
       }
@@ -165,7 +164,7 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     {
       counterRefs.length > 0 && (
         <div class="entity-detail-links mt-6">
-          <h2 class="section-title mb-2.5">克制关系</h2>
+          <h2 class="section-title mb-2.5" data-i18n="entity.counterRelations">克制关系</h2>
           <div class="flex flex-wrap gap-2.5">
             {counterRefs.map((item) => item && (
               <a href={`/${slug}/i/${item.entry.data.id}`} class="chip chip-md hover:underline">
@@ -180,7 +179,7 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     {
       artifactData?.relations && artifactData.relations.length > 0 && (
         <div class="entity-detail-links mt-6">
-          <h2 class="section-title mb-2.5">谱系关系</h2>
+          <h2 class="section-title mb-2.5" data-i18n="entity.lineageRelations">谱系关系</h2>
           <ul class="entity-detail-relations space-y-2">
             {artifactData.relations.map((rel) => (
               <li>
@@ -201,7 +200,7 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     {
       samePlace.length > 0 && (
         <div class="entity-detail-links mt-6">
-          <h2 class="section-title mb-2.5">同地其他名物</h2>
+          <h2 class="section-title mb-2.5" data-i18n="entity.samePlaceItems">同地其他名物</h2>
           <div class="flex flex-wrap gap-2.5">
             {samePlace.map((item) => (
               <a href={`/${slug}/i/${item.id}`} class="chip chip-md hover:underline">
@@ -216,7 +215,7 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     {
       relatedTopics.length > 0 && (
         <div class="entity-detail-links mt-6">
-          <h2 class="section-title mb-2.5">相关纵切主题</h2>
+          <h2 class="section-title mb-2.5" data-i18n="entity.relatedTopics">相关纵切主题</h2>
           <div class="flex flex-wrap gap-2.5">
             {relatedTopics.map((t) => (
               <a href={`/${slug}/topics/${t.slug}`} class="chip chip-md hover:underline">
@@ -231,7 +230,7 @@ const relatedTopics = getItemTopicLinks(slug, d.id);
     {
       chapterNums.length > 0 && (
         <div class="entity-detail-links mt-6">
-          <h2 class="section-title mb-2.5">相关回目</h2>
+          <h2 class="section-title mb-2.5" data-i18n="entity.relatedChapters">相关回目</h2>
           <div class="flex flex-wrap gap-2.5">
             {chapterNums.map((num) => (
               <a href={`/${slug}/read/${num}`} class="chip chip-md hover:underline">

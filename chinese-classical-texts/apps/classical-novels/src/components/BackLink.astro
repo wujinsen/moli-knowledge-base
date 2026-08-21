@@ -2,6 +2,8 @@
 interface Props {
   href: string;
   label: string;
+  i18nKey?: string;
+  chapter?: number;
   variant?: 'default' | 'dark' | 'reader';
   direction?: 'back' | 'forward';
   compact?: boolean;
@@ -12,6 +14,8 @@ interface Props {
 const {
   href,
   label,
+  i18nKey,
+  chapter,
   variant = 'default',
   direction = 'back',
   compact = false,
@@ -35,6 +39,6 @@ const glyph = direction === 'forward' ? '→' : '←';
   data-pagefind-ignore
 >
   {direction === 'back' && <span class="back-link-glyph" aria-hidden="true">{glyph}</span>}
-  <span class="back-link-label">{label}</span>
+  <span class="back-link-label" data-i18n={i18nKey} data-i18n-chapter={chapter}>{label}</span>
   {direction === 'forward' && <span class="back-link-glyph" aria-hidden="true">{glyph}</span>}
 </a>

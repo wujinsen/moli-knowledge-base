@@ -12,7 +12,7 @@ import {
   editionLabel,
   editionSlug,
 } from '../../../../lib/editions';
-import { getCompareIndex, variantsForPairChapter } from '../../../../lib/compareIndex';
+import { getCompareIndex, variantsForPairChapter, dualChapterMaxFor } from '../../../../lib/compareIndex';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -76,8 +76,10 @@ const { Content: LeftContent } = await render(leftEntry);
 const { Content: RightContent } = await render(rightEntry);
 
 const titleDiff = leftEntry.data.title.trim() !== rightEntry.data.title.trim();
+const dualMax = dualChapterMaxFor(meta.slug, meta.book);
+const lastDual = dualMax ?? meta.chapter_count;
 const prev = chapter > 1 ? chapter - 1 : undefined;
-const next = chapter < meta.chapter_count ? chapter + 1 : undefined;
+const next = chapter < lastDual ? chapter + 1 : undefined;
 ---
 
 <Base
@@ -94,6 +96,20 @@ const next = chapter < meta.chapter_count ? chapter + 1 : undefined;
     <h1 class="brand text-2xl sm:text-3xl" style="color: var(--primary)">
       第 {chapter} 回 · {pair.label}
     </h1>
+    {
+      meta.slug === 'sanguo' && (
+        <p class="mt-2 text-sm text-muted">
+          嘉靖第 {chapter * 2 - 1}、{chapter * 2} 则 ⟷ 毛评第 {chapter} 回。左栏则界见「嘉靖则」标记。
+        </p>
+      )
+    }
+    {
+      meta.slug === 'shuihu' && (
+        <p class="mt-2 text-sm text-muted">
+          左栏金批按全传回次：楔子＝第 1 回，金批第 N 回＝第 {chapter === 1 ? '楔子' : chapter - 1} 回。阅读底本仍是百二十回全传。
+        </p>
+      )
+    }
     {
       titleDiff && (
         <div class="mt-3 grid gap-2 text-sm sm:grid-cols-2">

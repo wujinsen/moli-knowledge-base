@@ -28,6 +28,30 @@ export const BOOKS_CATALOG: BookData[] = [
     features: ['reader', 'graph', 'bestiary', 'places', 'town', 'silver', 'items', 'food', 'medicine', 'costume', 'custom', 'diet', 'sna', 'compare', 'chain', 'kaozheng', 'saga', 'poems'],
     summary: '借《水浒》西门庆故事敷演而成的世情小说，写市井家庭兴衰。正文来自殆知阁词话本。',
   },
+  {
+    book: '三国演义',
+    slug: 'sanguo',
+    author: '罗贯中',
+    chapter_count: 120,
+    features: ['reader', 'graph', 'bestiary', 'places', 'campaign', 'saga', 'kaozheng', 'items', 'stratagem', 'compare', 'poems'],
+    summary: '从黄巾起义到三分归晋的历史演义，以州郡攻伐与英雄际会写乱世棋局。正文来自殆知阁毛评本系统。',
+  },
+  {
+    book: '三国志',
+    slug: 'sanguozhi',
+    author: '陈寿',
+    chapter_count: 65,
+    features: ['reader', 'graph', 'bestiary', 'saga'],
+    summary: '陈寿纪传 65 卷，裴松之注折叠。四库本；按魏蜀吴读，不按 120 回切。',
+  },
+  {
+    book: '水浒传',
+    slug: 'shuihu',
+    author: '施耐庵',
+    chapter_count: 120,
+    features: ['reader', 'graph', 'bestiary', 'places', 'saga', 'kaozheng', 'chain', 'compare', 'xing'],
+    summary: '官逼民反、聚义梁山、招安征讨。阅读底本为殆知阁百二十回全传；金批七十回可对勘。田虎王庆标后增。与金瓶梅分书，不共用人物页。',
+  },
 ];
 
 export function catalogBookBySlug(slug: string): BookData | undefined {

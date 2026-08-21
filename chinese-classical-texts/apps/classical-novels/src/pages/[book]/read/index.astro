@@ -17,6 +17,9 @@ export async function getStaticPaths() {
 }
 
 const { book } = Astro.props;
+if (book.slug === 'sanguozhi') {
+  return Astro.redirect('/sanguozhi/zhuan');
+}
 if (hasMultipleEditions(book.book)) {
   return Astro.redirect(readIndexPath(book.slug, book.book));
 }

@@ -8,9 +8,10 @@ interface Props {
   plaque?: string;
   summary?: string;
   tags?: string[];
+  geoMark?: string;
 }
 
-const { href, name, type, category, parent, plaque, summary, tags = [] } = Astro.props;
+const { href, name, type, category, parent, plaque, summary, tags = [], geoMark } = Astro.props;
 
 const typeColor: Record<string, string> = {
   garden: 'bg-green-100 text-green-800',
@@ -28,9 +29,16 @@ const typeColor: Record<string, string> = {
 >
   <div class="flex items-start justify-between gap-2">
     <h3 class="catalog-card-title">{name}</h3>
-    <span class={`catalog-card-badge shrink-0 rounded px-2 py-0.5 ${typeColor[type] ?? 'bg-stone-100 text-stone-700'}`}>
-      {category ?? type}
-    </span>
+    <div class="flex shrink-0 flex-wrap items-center justify-end gap-1">
+      {
+        geoMark && (
+          <span class="catalog-card-badge rounded px-2 py-0.5 bg-amber-100 text-amber-800">{geoMark}</span>
+        )
+      }
+      <span class={`catalog-card-badge rounded px-2 py-0.5 ${typeColor[type] ?? 'bg-stone-100 text-stone-700'}`}>
+        {category ?? type}
+      </span>
+    </div>
   </div>
   {plaque && <p class="catalog-card-meta mt-1.5">匾：{plaque}</p>}
   {parent && !plaque && <p class="catalog-card-meta mt-1.5">属：{parent}</p>}

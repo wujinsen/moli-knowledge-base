@@ -28,6 +28,7 @@ export async function getStaticPaths() {
       allowed.add('plot');
     }
     if (feats.includes('saga')) allowed.add('milestone');
+    if (feats.includes('stratagem')) allowed.add('stratagem');
     if (allowed.size === 0) continue;
     for (const ev of events.filter((e) => e.data.book === b.data.book)) {
       if (!allowed.has(ev.data.subtype)) continue;
@@ -45,6 +46,7 @@ const meta = book.data;
 const d = ev.data;
 const isNan = d.subtype === 'tribulation';
 const isMilestone = d.subtype === 'milestone';
+const isStratagem = d.subtype === 'stratagem';
 const isChain = d.subtype === 'financial' || d.subtype === 'plot';
 const no = d.tribulation_no;
 const chapterHref = (c: number) => readChapterPath(meta.slug, meta.book, c);
@@ -52,10 +54,12 @@ const backHref = isNan
   ? `/${meta.slug}/nan`
   : isMilestone
     ? `/${meta.slug}/saga`
-    : `/${meta.slug}/chain`;
-const backLabel = isNan ? '八十一难时间轴' : isMilestone ? '大事记' : '发家衰败链';
-const prevLabel = isNan ? '← 上一难' : '← 上一节点';
-const nextLabel = isNan ? '下一难 →' : '下一节点 →';
+    : isStratagem
+      ? `/${meta.slug}/zhi`
+      : `/${meta.slug}/chain`;
+const backLabel = isNan ? '八十一难时间轴' : isMilestone ? '大事记' : isStratagem ? '智计谱' : '发家衰败链';
+const prevLabel = isNan ? '← 上一难' : isStratagem ? '← 上一计' : '← 上一节点';
+const nextLabel = isNan ? '下一难 →' : isStratagem ? '下一计 →' : '下一节点 →';
 const amount = formatLiangAmount(d.amount_liang);
 const subtype = eventSubtypeLabel(d.subtype, d.financial_kind);
 const snaMeta = meta.slug === 'jinpingmei' ? (jpmSna as { hubs?: string[]; bangxian_hubs?: string[] }) : {};
@@ -90,6 +94,10 @@ const { Content } = await render(ev);
         <div class="mb-2 flex flex-wrap gap-2">
           <span class="chip chip-md">{subtype}</span>
           {amount && <span class="chip chip-md">{amount}</span>}
+          {isStratagem && d.outcome && <span class="chip chip-md">成败 · {d.outcome}</span>}
+          {isStratagem && d.layer && <span class="chip chip-md">{d.layer}</span>}
+          {isStratagem && d.moral && <span class="chip chip-md">道术 · {d.moral}</span>}
+          {isStratagem && d.stratagem_kind && <span class="chip chip-md">{d.stratagem_kind}</span>}
         </div>
         <h1 class="brand text-3xl sm:text-4xl" style="color: var(--primary)">{displayTitle(d)}</h1>
         {
@@ -102,6 +110,14 @@ const { Content } = await render(ev);
     </div>
 
     <dl class="event-meta mt-6 grid gap-x-4 gap-y-3 sm:grid-cols-2">
+      {
+        isStratagem && d.planner && (
+          <>
+            <dt>献计者</dt>
+            <dd>{d.planner}</dd>
+          </>
+        )
+      }
       {
         d.chapters.length > 0 && (
           <>
@@ -221,8 +237,17 @@ const { Content } = await render(ev);
       {isMilestone && (
         <a href={`/${meta.slug}/saga#saga-${d.id}`} class="btn btn-ghost">大事记定位</a>
       )}
+      {isStratagem && (
+        <a href={`/${meta.slug}/zhi?focus=${d.id}`} class="btn btn-ghost">智计谱定位</a>
+      )}
+      {isStratagem && d.related_event && (
+        <a href={`/${meta.slug}/campaign?event=${d.related_event}`} class="btn btn-ghost">关联战役 →</a>
+      )}
       {(d.map_route?.length ?? 0) > 0 && meta.features.includes('town') && (
         <a href={`/${meta.slug}/town?route=${d.id}`} class="btn btn-ghost">在市井地图看路线 →</a>
+      )}
+      {(d.map_route?.length ?? 0) > 0 && meta.features.includes('campaign') && (
+        <a href={`/${meta.slug}/campaign?event=${d.id}`} class="btn btn-ghost">在战役地图看路线 →</a>
       )}
     </div>
 

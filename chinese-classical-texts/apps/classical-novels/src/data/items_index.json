@@ -728,11 +728,15 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 3
+          },
           "id": "劝食细粥",
           "type": "dish",
           "name": "劝食细粥",
           "book": "红楼梦",
           "category": "粥",
+          "temperature": "温",
           "eaters": [
             "尤氏",
             "贾珍"
@@ -821,11 +825,15 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 4
+          },
           "id": "南小菜",
           "type": "dish",
           "name": "南小菜",
           "book": "红楼梦",
           "category": "小菜",
+          "temperature": "凉",
           "eaters": [],
           "location": "水月庵",
           "first_appear": "第88回",
@@ -1200,6 +1208,10 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3,
+            "refined_grain": 1
+          },
           "id": "奶油松瓤卷酥",
           "type": "dish",
           "name": "奶油松瓤卷酥",
@@ -1355,11 +1367,15 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 3
+          },
           "id": "宝玉复生粥",
           "type": "dish",
           "name": "宝玉复生粥",
           "book": "红楼梦",
           "category": "粥",
+          "temperature": "温",
           "eaters": [
             "贾宝玉"
           ],
@@ -1816,6 +1832,10 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 1,
+            "feast_luxury": 2
+          },
           "id": "抄家席间",
           "type": "banquet",
           "name": "抄家席间",
@@ -2115,11 +2135,16 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2,
+            "refined_grain": 2
+          },
           "id": "枣儿粳米粥",
           "type": "dish",
           "name": "枣儿粳米粥",
           "book": "红楼梦",
           "category": "粥",
+          "temperature": "温",
           "eaters": [
             "贾母",
             "王夫人"
@@ -2164,11 +2189,16 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2,
+            "fine_tonic": 1
+          },
           "id": "桂圆汤",
           "type": "dish",
           "name": "桂圆汤",
           "book": "红楼梦",
           "category": "汤",
+          "temperature": "温",
           "eaters": [
             "贾宝玉",
             "麝月",
@@ -2469,11 +2499,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fine_tonic": 4
+          },
           "id": "燕窝汤",
           "type": "dish",
           "name": "燕窝汤",
           "book": "红楼梦",
           "category": "汤",
+          "temperature": "温",
           "eaters": [
             "贾宝玉",
             "林黛玉"
@@ -2496,11 +2530,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fine_tonic": 4
+          },
           "id": "燕窝粥",
           "type": "dish",
           "name": "燕窝粥",
           "book": "红楼梦",
           "category": "药膳",
+          "temperature": "温",
           "eaters": [
             "林黛玉"
           ],
@@ -2585,6 +2623,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 1,
+            "fine_tonic": 2
+          },
           "id": "玫瑰露",
           "type": "dish",
           "name": "玫瑰露",
@@ -2657,11 +2699,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 4
+          },
           "id": "甜烂之食",
           "type": "dish",
           "name": "甜烂之食",
           "book": "红楼梦",
           "category": "膳食偏好",
+          "temperature": "温",
           "eaters": [
             "贾母"
           ],
@@ -2759,6 +2805,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 4,
+            "refined_grain": 1
+          },
           "id": "省亲宴",
           "type": "banquet",
           "name": "省亲宴",
@@ -3018,11 +3068,16 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 1,
+            "refined_grain": 3
+          },
           "id": "红稻米粥",
           "type": "dish",
           "name": "红稻米粥",
           "book": "红楼梦",
           "category": "粥",
+          "temperature": "温",
           "eaters": [
             "贾母",
             "王熙凤",
@@ -3109,11 +3164,16 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 1,
+            "refined_grain": 4
+          },
           "id": "绿畦香稻饭",
           "type": "dish",
           "name": "绿畦香稻饭",
           "book": "红楼梦",
           "category": "饭",
+          "temperature": "平",
           "eaters": [
             "芳官"
           ],
@@ -3131,11 +3191,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2
+          },
           "id": "绿豆洗面",
           "type": "dish",
           "name": "绿豆洗面",
           "book": "红楼梦",
           "category": "盥洗",
+          "temperature": "凉",
           "eaters": [
             "贾母",
             "史湘云",
@@ -3254,6 +3318,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "feast_luxury": 1
+          },
           "id": "胭脂鹅脯",
           "type": "dish",
           "name": "胭脂鹅脯",
@@ -3295,11 +3363,16 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "feast_luxury": 4
+          },
           "id": "茄鲞",
           "type": "dish",
           "name": "茄鲞",
           "book": "红楼梦",
           "category": "点心",
+          "temperature": "温",
           "ingredients": [
             "茄子",
             "鸡",
@@ -3373,6 +3446,10 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 1,
+            "fine_tonic": 2
+          },
           "id": "茯苓霜",
           "type": "dish",
           "name": "茯苓霜",
@@ -3669,6 +3746,11 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "alcohol": 1,
+            "fat_sweet": 1,
+            "feast_luxury": 3
+          },
           "id": "螃蟹宴",
           "type": "banquet",
           "name": "螃蟹宴",
@@ -3791,6 +3873,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2,
+            "feast_luxury": 1
+          },
           "id": "贾母丧仪供饭",
           "type": "banquet",
           "name": "贾母丧仪供饭",
@@ -3812,6 +3898,10 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "feast_luxury": 4
+          },
           "id": "贾母八旬宴",
           "type": "banquet",
           "name": "贾母八旬宴",
@@ -4107,6 +4197,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "feast_luxury": 1
+          },
           "id": "酒酿蒸鸭",
           "type": "dish",
           "name": "酒酿蒸鸭",
@@ -4336,11 +4430,15 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 3
+          },
           "id": "面茶",
           "type": "dish",
           "name": "面茶",
           "book": "红楼梦",
           "category": "晨食",
+          "temperature": "温",
           "eaters": [
             "贾政",
             "贾环"
@@ -4388,11 +4486,16 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3,
+            "feast_luxury": 1
+          },
           "id": "风腌果子狸",
           "type": "dish",
           "name": "风腌果子狸",
           "book": "红楼梦",
           "category": "腌味",
+          "temperature": "温",
           "eaters": [
             "林黛玉",
             "贾宝玉"
@@ -4526,11 +4629,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 3
+          },
           "id": "香薷解暑汤",
           "type": "dish",
           "name": "香薷解暑汤",
           "book": "红楼梦",
           "category": "汤",
+          "temperature": "凉",
           "eaters": [
             "林黛玉"
           ],
@@ -4661,6 +4768,10 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 3,
+            "refined_grain": 3
+          },
           "id": "鸽子蛋",
           "type": "ingredient",
           "name": "鸽子蛋",
@@ -4837,6 +4948,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "feast_luxury": 1
+          },
           "id": "元宵圆子",
           "type": "dish",
           "name": "元宵圆子",
@@ -4932,6 +5047,9 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 1
+          },
           "id": "历日",
           "type": "dish",
           "name": "历日",
@@ -5276,6 +5394,10 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "feast_luxury": 2,
+            "refined_grain": 2
+          },
           "id": "寿面",
           "type": "dish",
           "name": "寿面",
@@ -5515,6 +5637,10 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "refined_grain": 1
+          },
           "id": "果馅金饼",
           "type": "dish",
           "name": "果馅金饼",
@@ -5541,6 +5667,10 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2,
+            "refined_grain": 1
+          },
           "id": "桂花饼",
           "type": "tea",
           "name": "桂花饼香茶",
@@ -5567,11 +5697,15 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2
+          },
           "id": "梅汤",
           "type": "tea",
           "name": "梅汤",
           "book": "金瓶梅",
           "category": "饮子",
+          "temperature": "凉",
           "ingredients": [
             "乌梅",
             "糖"
@@ -5657,6 +5791,9 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "alcohol": 3
+          },
           "id": "浙江酒",
           "type": "dish",
           "name": "浙江酒",
@@ -5760,6 +5897,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3,
+            "feast_luxury": 1
+          },
           "id": "烧猪头",
           "type": "dish",
           "name": "烧猪头",
@@ -5791,6 +5932,10 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3,
+            "feast_luxury": 2
+          },
           "id": "烧羊",
           "type": "dish",
           "name": "烧羊",
@@ -5817,11 +5962,16 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3,
+            "feast_luxury": 1
+          },
           "id": "烧鹅",
           "type": "dish",
           "name": "烧鹅",
           "book": "金瓶梅",
           "category": "主菜",
+          "temperature": "温",
           "ingredients": [
             "鹅"
           ],
@@ -6094,6 +6244,10 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "alcohol": 1,
+            "fat_sweet": 2
+          },
           "id": "糟鲥鱼",
           "type": "dish",
           "name": "糟鲥鱼",
@@ -6270,6 +6424,10 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "alcohol": 2,
+            "fine_tonic": 1
+          },
           "id": "药五香酒",
           "type": "wine",
           "name": "药五香酒",
@@ -6298,6 +6456,9 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2
+          },
           "id": "荷花细饼",
           "type": "dish",
           "name": "荷花细饼",
@@ -6325,6 +6486,9 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "alcohol": 3
+          },
           "id": "葡萄酒",
           "type": "dish",
           "name": "葡萄酒",
@@ -6413,6 +6577,10 @@
           "kind": "medicine"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 1,
+            "feast_luxury": 2
+          },
           "id": "螃蟹鲜",
           "type": "dish",
           "name": "螃蟹鲜",
@@ -6470,6 +6638,10 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 1,
+            "fat_sweet": 1
+          },
           "id": "衣梅",
           "type": "dish",
           "name": "衣梅",
@@ -6674,6 +6846,9 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3
+          },
           "id": "酥油泡螺儿",
           "type": "dish",
           "name": "酥油泡螺儿",
@@ -6704,6 +6879,9 @@
           "kind": "dish"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 3
+          },
           "id": "酥酥",
           "type": "dish",
           "name": "酥酥",
@@ -6752,6 +6930,9 @@
           "kind": "costume"
         },
         {
+          "diet_axes": {
+            "alcohol": 3
+          },
           "id": "金华酒",
           "type": "wine",
           "name": "金华酒",
@@ -6939,11 +7120,16 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "coarse_balance": 2,
+            "refined_grain": 1
+          },
           "id": "面汤",
           "type": "dish",
           "name": "面汤",
           "book": "金瓶梅",
           "category": "主食",
+          "temperature": "温",
           "ingredients": [
             "面",
             "汤"
@@ -7044,6 +7230,9 @@
           "kind": "custom"
         },
         {
+          "diet_axes": {
+            "fat_sweet": 2
+          },
           "id": "鲜猪",
           "type": "dish",
           "name": "鲜猪",
@@ -8447,6 +8636,964 @@
           "kind": "artifact"
         }
       ]
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 30,
+      "entries": [
+        {
+          "id": "七宝刀",
+          "type": "weapon",
+          "name": "七宝刀",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "王允",
+          "abilities": [
+            "行刺"
+          ],
+          "relations": [
+            {
+              "target": "曹操",
+              "type": "赠与",
+              "note": "第4回王允借刀刺卓"
+            },
+            {
+              "target": "董卓",
+              "type": "赠与",
+              "note": "事败，操跪献为宝刀"
+            }
+          ],
+          "first_appear": "第4回",
+          "appear_in": [
+            "第4回"
+          ],
+          "tags": [
+            "七星宝刀",
+            "演义层"
+          ],
+          "summary": "王允七宝嵌饰佩刀。曹操借以刺董卓，事泄改称献刀。通行「七星宝刀」之称，本版原文作七宝刀。",
+          "kind": "artifact"
+        },
+        {
+          "id": "丈八点钢矛",
+          "type": "weapon",
+          "name": "丈八点钢矛",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "张飞",
+          "abilities": [
+            "刺将"
+          ],
+          "relations": [
+            {
+              "target": "张飞",
+              "type": "拥有"
+            },
+            {
+              "target": "张苞",
+              "type": "拥有",
+              "note": "第81回手挺父矛"
+            }
+          ],
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回",
+            "第5回",
+            "第14回",
+            "第28回",
+            "第81回"
+          ],
+          "tags": [
+            "丈八蛇矛",
+            "演义层"
+          ],
+          "summary": "张飞主兵器。第1回作「丈八点钢矛」，交战时多称「丈八蛇矛」。",
+          "kind": "artifact"
+        },
+        {
+          "id": "丞相",
+          "type": "institution",
+          "name": "丞相",
+          "book": "三国演义",
+          "participants": [
+            "曹操",
+            "诸葛亮",
+            "汉献帝"
+          ],
+          "procedure": [],
+          "legal_norm": "史：建安十三年曹操为丞相。小说第14回已称丞相。诸葛亮是蜀汉开府丞相。",
+          "first_appear": "第14回",
+          "appear_in": [
+            "第14回",
+            "第23回",
+            "第91回"
+          ],
+          "tags": [
+            "职官",
+            "称呼",
+            "演义层"
+          ],
+          "summary": "小说早以丞相称曹操（第14回夏侯惇口中已见）。史在建安十三年。孔明后为蜀汉丞相，勿与操职混为一谈。",
+          "kind": "custom"
+        },
+        {
+          "id": "传国玉玺",
+          "type": "talisman",
+          "name": "传国玉玺",
+          "book": "三国演义",
+          "category": "印绶",
+          "owner": "曹操",
+          "abilities": [
+            "受命"
+          ],
+          "relations": [
+            {
+              "target": "孙坚",
+              "type": "拥有",
+              "note": "第6回井中得玺"
+            },
+            {
+              "target": "袁术",
+              "type": "拥有",
+              "note": "孙策质玺借兵"
+            },
+            {
+              "target": "曹操",
+              "type": "赠与",
+              "note": "第21回徐璆夺玺献操"
+            }
+          ],
+          "first_appear": "第6回",
+          "appear_in": [
+            "第6回",
+            "第15回",
+            "第17回",
+            "第21回"
+          ],
+          "tags": [
+            "受命于天",
+            "演义层"
+          ],
+          "summary": "洛阳井中锦囊所出，篆「受命于天，既寿永昌」。孙坚匿玺，后质袁术；术死，徐璆献曹操。",
+          "kind": "artifact"
+        },
+        {
+          "id": "倚天剑",
+          "type": "weapon",
+          "name": "倚天剑",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "曹操",
+          "abilities": [],
+          "relations": [
+            {
+              "target": "曹操",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第41回",
+          "appear_in": [
+            "第41回"
+          ],
+          "tags": [
+            "演义层"
+          ],
+          "summary": "曹操自佩宝剑，与青釭并称二口。长坂回目点名，后文少见专名。",
+          "kind": "artifact"
+        },
+        {
+          "id": "先主遗诏",
+          "type": "talisman",
+          "name": "先主遗诏",
+          "book": "三国演义",
+          "category": "告语",
+          "owner": "刘备",
+          "abilities": [
+            "托孤"
+          ],
+          "relations": [
+            {
+              "target": "刘备",
+              "type": "制造",
+              "note": "第85回永安宫写诏"
+            },
+            {
+              "target": "诸葛亮",
+              "type": "赠与",
+              "note": "递与孔明付太子"
+            },
+            {
+              "target": "刘禅",
+              "type": "赠与",
+              "note": "群臣开读"
+            }
+          ],
+          "first_appear": "第85回",
+          "appear_in": [
+            "第85回"
+          ],
+          "tags": [
+            "诏",
+            "告语类",
+            "史核演饰"
+          ],
+          "summary": "刘备永安宫托孤，写遗诏付诸葛亮。开读有「勿以恶小而为之」；「君可自为成都之主」是演义名句。",
+          "kind": "artifact"
+        },
+        {
+          "id": "军师",
+          "type": "institution",
+          "name": "军师",
+          "book": "三国演义",
+          "participants": [
+            "诸葛亮",
+            "徐庶",
+            "刘备"
+          ],
+          "procedure": [],
+          "legal_norm": "小说口语「军师」；史有军师中郎将、军师将军。不是后世戏台上的专职军师编制。",
+          "first_appear": "第36回",
+          "appear_in": [
+            "第36回",
+            "第65回"
+          ],
+          "tags": [
+            "职官",
+            "演义层"
+          ],
+          "summary": "第36回单福（徐庶）为军师。第65回诸葛亮为军师。民间军师形象由此定型，职名是演义层。",
+          "kind": "custom"
+        },
+        {
+          "id": "出师表",
+          "type": "talisman",
+          "name": "出师表",
+          "book": "三国演义",
+          "category": "告语",
+          "owner": "诸葛亮",
+          "abilities": [
+            "北伐请命"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造",
+              "note": "第91回上表出师"
+            },
+            {
+              "target": "刘禅",
+              "type": "赠与",
+              "note": "后主览表"
+            }
+          ],
+          "first_appear": "第91回",
+          "appear_in": [
+            "第91回",
+            "第104回"
+          ],
+          "tags": [
+            "表",
+            "告语类",
+            "史"
+          ],
+          "summary": "诸葛亮北征前上表后主。起句「先帝创业未半」；史传有此文，小说第91回全录。",
+          "kind": "artifact"
+        },
+        {
+          "id": "双股剑",
+          "type": "weapon",
+          "name": "双股剑",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "刘备",
+          "abilities": [
+            "近战"
+          ],
+          "relations": [
+            {
+              "target": "刘备",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回",
+            "第5回",
+            "第11回",
+            "第31回"
+          ],
+          "tags": [
+            "双锋",
+            "演义层"
+          ],
+          "summary": "刘备打造的双股剑。虎牢关「掣双股剑」助战吕布。",
+          "kind": "artifact"
+        },
+        {
+          "id": "后出师表",
+          "type": "talisman",
+          "name": "后出师表",
+          "book": "三国演义",
+          "category": "告语",
+          "owner": "诸葛亮",
+          "abilities": [
+            "再请北伐"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造",
+              "note": "第97回杨仪赍表"
+            },
+            {
+              "target": "刘禅",
+              "type": "赠与",
+              "note": "后主览表敕令出师"
+            }
+          ],
+          "first_appear": "第97回",
+          "appear_in": [
+            "第97回"
+          ],
+          "tags": [
+            "表",
+            "告语类",
+            "存疑"
+          ],
+          "summary": "二出祁山前杨仪赍表。结句「鞠躬尽瘁，死而后已」。陈寿不载，裴注引张俨《默记》，真伪有争。",
+          "kind": "artifact"
+        },
+        {
+          "id": "大都督",
+          "type": "institution",
+          "name": "大都督",
+          "book": "三国演义",
+          "participants": [
+            "周瑜",
+            "孙权",
+            "陆逊"
+          ],
+          "procedure": [],
+          "legal_norm": "孙吴有都督、督。小说「大都督」是戏曲/演义层级的全军统帅头衔。",
+          "first_appear": "第44回",
+          "appear_in": [
+            "第44回",
+            "第84回"
+          ],
+          "tags": [
+            "职官",
+            "演义层"
+          ],
+          "summary": "第44回孙权封周瑜为大都督，程普副都督，鲁肃赞军校尉。陆逊破蜀亦用都督口吻。",
+          "kind": "custom"
+        },
+        {
+          "id": "州牧与太守",
+          "type": "institution",
+          "name": "州牧与太守",
+          "book": "三国演义",
+          "participants": [
+            "刘备",
+            "刘表",
+            "刘璋",
+            "陶谦"
+          ],
+          "procedure": [],
+          "legal_norm": "东汉州牧领一州，太守领一郡。小说常把州写成城、牧守混称。",
+          "first_appear": "第2回",
+          "appear_in": [
+            "第2回",
+            "第12回",
+            "第65回"
+          ],
+          "tags": [
+            "职官",
+            "政区",
+            "演义层"
+          ],
+          "summary": "第2回刘备「守平原县令」。州牧与太守是两级；小说常混称，并与地理讹误里的「州名当城」交叉。",
+          "kind": "custom"
+        },
+        {
+          "id": "左将军",
+          "type": "institution",
+          "name": "左将军",
+          "book": "三国演义",
+          "participants": [
+            "刘备",
+            "汉献帝",
+            "曹操"
+          ],
+          "procedure": [],
+          "legal_norm": "左将军是汉杂号/重号将军。小说用它作刘备受朝命的身份，直到自领益州牧。",
+          "first_appear": "第20回",
+          "appear_in": [
+            "第20回",
+            "第21回",
+            "第65回"
+          ],
+          "tags": [
+            "职官",
+            "史核演饰"
+          ],
+          "summary": "第20回献帝拜刘备为左将军、宜城亭侯。衣带诏署名「左将军刘备」。入川后张鲁仍称「玄德只是左将军」。",
+          "kind": "custom"
+        },
+        {
+          "id": "方天画戟",
+          "type": "weapon",
+          "name": "方天画戟",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "吕布",
+          "abilities": [
+            "刺戟"
+          ],
+          "relations": [
+            {
+              "target": "吕布",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第3回",
+          "appear_in": [
+            "第3回",
+            "第5回",
+            "第16回"
+          ],
+          "tags": [
+            "画戟",
+            "演义层"
+          ],
+          "summary": "吕布主兵器。第3回执戟侍丁原；第5回虎牢关倒拖画戟而走。",
+          "kind": "artifact"
+        },
+        {
+          "id": "木牛流马",
+          "type": "implement",
+          "name": "木牛流马",
+          "book": "三国演义",
+          "category": "军器",
+          "maker": "诸葛亮",
+          "owner": "诸葛亮",
+          "abilities": [
+            "运粮",
+            "不水食"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造"
+            },
+            {
+              "target": "司马懿",
+              "type": "拥有",
+              "note": "第102回仿造，随即被劫回"
+            }
+          ],
+          "first_appear": "第102回",
+          "appear_in": [
+            "第102回",
+            "第103回",
+            "第109回"
+          ],
+          "tags": [
+            "上方谷",
+            "演义层"
+          ],
+          "summary": "诸葛亮于葫芦谷令匠作制造，牛马不水食，转运剑阁至祁山粮草。司马懿仿造，被扭转牛舌劫还。",
+          "kind": "artifact"
+        },
+        {
+          "id": "汉寿亭侯",
+          "type": "institution",
+          "name": "汉寿亭侯",
+          "book": "三国演义",
+          "participants": [
+            "关羽",
+            "曹操"
+          ],
+          "procedure": [],
+          "legal_norm": "汉寿是县名，亭侯是爵级。不是「汉朝的寿亭侯」。",
+          "first_appear": "第26回",
+          "appear_in": [
+            "第26回",
+            "第27回",
+            "第65回"
+          ],
+          "tags": [
+            "职官",
+            "爵印",
+            "版本"
+          ],
+          "summary": "毛评第26回表封汉寿亭侯。嘉靖有「寿亭侯」改铸「汉寿」关目；毛本直接作汉寿亭侯。",
+          "kind": "custom"
+        },
+        {
+          "id": "汉寿亭侯印",
+          "type": "talisman",
+          "name": "汉寿亭侯印",
+          "book": "三国演义",
+          "category": "印绶",
+          "owner": "关羽",
+          "abilities": [],
+          "relations": [
+            {
+              "target": "曹操",
+              "type": "赠与",
+              "note": "白马功后封侯"
+            },
+            {
+              "target": "关羽",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第26回",
+          "appear_in": [
+            "第26回",
+            "第27回"
+          ],
+          "tags": [
+            "挂印封金",
+            "演义层"
+          ],
+          "summary": "曹操所封汉寿亭侯印。关羽寻兄时「悬汉寿亭侯印于堂上」，与封金并称。",
+          "kind": "artifact"
+        },
+        {
+          "id": "的卢",
+          "type": "implement",
+          "name": "的卢",
+          "book": "三国演义",
+          "category": "名马",
+          "owner": "刘备",
+          "abilities": [
+            "跃檀溪"
+          ],
+          "relations": [
+            {
+              "target": "刘备",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第34回",
+          "appear_in": [
+            "第34回",
+            "第35回",
+            "第67回"
+          ],
+          "tags": [
+            "妨主",
+            "救主",
+            "演义层"
+          ],
+          "summary": "眼下泪槽、额边白点。刘备得自张武之马，檀溪一跃三丈；单福谓救主而非妨主。",
+          "kind": "artifact"
+        },
+        {
+          "id": "羽扇",
+          "type": "implement",
+          "name": "羽扇",
+          "book": "三国演义",
+          "category": "仪容",
+          "owner": "诸葛亮",
+          "abilities": [],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "拥有"
+            }
+          ],
+          "first_appear": "第52回",
+          "appear_in": [
+            "第52回",
+            "第100回",
+            "第101回",
+            "第104回"
+          ],
+          "tags": [
+            "纶巾",
+            "四轮车",
+            "演义层"
+          ],
+          "summary": "诸葛亮形象层名物：纶巾、鹤氅、手执羽扇，多与四轮车同出场。本版至取零陵始写「手执羽扇」。",
+          "kind": "artifact"
+        },
+        {
+          "id": "行军教授",
+          "type": "institution",
+          "name": "行军教授",
+          "book": "三国演义",
+          "participants": [
+            "荀攸",
+            "曹操"
+          ],
+          "procedure": [],
+          "legal_norm": "汉代无「行军教授」。小说给荀攸、吕凯的职名。",
+          "first_appear": "第10回",
+          "appear_in": [
+            "第10回",
+            "第87回"
+          ],
+          "tags": [
+            "职官",
+            "杜撰",
+            "演义层"
+          ],
+          "summary": "第10回操以荀攸为行军教授；第87回孔明用吕凯为行军教授兼向导官。汉代无此官。",
+          "kind": "custom"
+        },
+        {
+          "id": "衣带诏",
+          "type": "talisman",
+          "name": "衣带诏",
+          "book": "三国演义",
+          "category": "印诏",
+          "owner": "刘备",
+          "abilities": [
+            "讨贼盟约"
+          ],
+          "relations": [
+            {
+              "target": "刘备",
+              "type": "拥有",
+              "note": "第21回书名义状"
+            },
+            {
+              "target": "曹操",
+              "type": "盗取",
+              "note": "第23回搜出诏状"
+            }
+          ],
+          "first_appear": "第20回",
+          "appear_in": [
+            "第20回",
+            "第21回",
+            "第23回",
+            "第24回"
+          ],
+          "tags": [
+            "密诏",
+            "告语类",
+            "演义层"
+          ],
+          "summary": "献帝赐董承锦袍玉带，带中密诏讨曹操。刘备书名；事泄，操斩董承等七百余口。",
+          "kind": "artifact"
+        },
+        {
+          "id": "讨曹操檄",
+          "type": "talisman",
+          "name": "讨曹操檄",
+          "book": "三国演义",
+          "category": "告语",
+          "maker": "陈琳",
+          "owner": "袁绍",
+          "abilities": [
+            "声罪致讨"
+          ],
+          "relations": [
+            {
+              "target": "袁绍",
+              "type": "拥有",
+              "note": "第22回令陈琳草檄"
+            },
+            {
+              "target": "曹操",
+              "type": "拥有",
+              "note": "第22回见檄；第32回赦陈琳"
+            }
+          ],
+          "first_appear": "第22回",
+          "appear_in": [
+            "第22回",
+            "第32回"
+          ],
+          "tags": [
+            "檄",
+            "告语类",
+            "陈琳檄",
+            "史核演饰"
+          ],
+          "summary": "陈琳为袁绍草檄声讨曹操。小说全录其文；操见檄冷汗，头风顿愈，是演义点染。",
+          "kind": "artifact"
+        },
+        {
+          "id": "讨董檄",
+          "type": "talisman",
+          "name": "讨董檄",
+          "book": "三国演义",
+          "category": "告语",
+          "owner": "曹操",
+          "abilities": [
+            "会盟兴兵"
+          ],
+          "relations": [
+            {
+              "target": "曹操",
+              "type": "制造",
+              "note": "第5回矫诏后传檄诸郡"
+            },
+            {
+              "target": "袁绍",
+              "type": "拥有",
+              "note": "盟主宣读盟辞"
+            }
+          ],
+          "first_appear": "第5回",
+          "appear_in": [
+            "第5回"
+          ],
+          "tags": [
+            "檄",
+            "告语类",
+            "史核演饰"
+          ],
+          "summary": "曹操矫诏会盟，传檄诸郡讨董卓。文短而关目大，十七镇起兵由此起笔。",
+          "kind": "artifact"
+        },
+        {
+          "id": "赤兔马",
+          "type": "implement",
+          "name": "赤兔马",
+          "book": "三国演义",
+          "category": "名马",
+          "owner": "关羽",
+          "abilities": [
+            "日行千里"
+          ],
+          "relations": [
+            {
+              "target": "董卓",
+              "type": "拥有",
+              "note": "第3回原为卓马"
+            },
+            {
+              "target": "吕布",
+              "type": "赠与",
+              "note": "李肃奉卓命献布"
+            },
+            {
+              "target": "关羽",
+              "type": "赠与",
+              "note": "第25回曹操并鞍辔送羽"
+            }
+          ],
+          "first_appear": "第3回",
+          "appear_in": [
+            "第3回",
+            "第5回",
+            "第25回",
+            "第26回",
+            "第27回",
+            "第50回",
+            "第77回"
+          ],
+          "tags": [
+            "千里马",
+            "演义层"
+          ],
+          "summary": "浑身火炭赤。董卓用以结吕布，白门楼后归曹操，再赠关羽；麦城后数日不食而死。",
+          "kind": "artifact"
+        },
+        {
+          "id": "连弩",
+          "type": "implement",
+          "name": "连弩",
+          "book": "三国演义",
+          "category": "军器",
+          "maker": "诸葛亮",
+          "owner": "姜维",
+          "abilities": [
+            "一弩十矢"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造",
+              "note": "第104回授图本"
+            }
+          ],
+          "first_appear": "第104回",
+          "appear_in": [
+            "第104回"
+          ],
+          "tags": [
+            "遗计",
+            "演义层"
+          ],
+          "summary": "诸葛亮临终授姜维「连弩」之法：矢长八寸，一弩可发十矢，画成图本。",
+          "kind": "artifact"
+        },
+        {
+          "id": "锦囊",
+          "type": "implement",
+          "name": "锦囊",
+          "book": "三国演义",
+          "category": "谋具",
+          "maker": "诸葛亮",
+          "owner": "诸葛亮",
+          "abilities": [
+            "预伏"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造"
+            }
+          ],
+          "first_appear": "第99回",
+          "appear_in": [
+            "第99回",
+            "第104回",
+            "第105回"
+          ],
+          "tags": [
+            "遗计",
+            "演义层"
+          ],
+          "summary": "诸葛亮预付密计的锦囊。第104回嘱杨仪：魏延反时临阵方开；第105回马岱应囊斩延。",
+          "kind": "artifact"
+        },
+        {
+          "id": "隆中对",
+          "type": "talisman",
+          "name": "隆中对",
+          "book": "三国演义",
+          "category": "告语",
+          "owner": "诸葛亮",
+          "abilities": [
+            "三分决策"
+          ],
+          "relations": [
+            {
+              "target": "诸葛亮",
+              "type": "制造",
+              "note": "第38回草庐对策"
+            },
+            {
+              "target": "刘备",
+              "type": "赠与",
+              "note": "三顾后授策"
+            }
+          ],
+          "first_appear": "第38回",
+          "appear_in": [
+            "第38回"
+          ],
+          "tags": [
+            "对",
+            "告语类",
+            "史核演饰"
+          ],
+          "summary": "诸葛亮未出茅庐对刘备划定跨有荆益、结吴抗曹。史有对；小说铺三顾、挂西川图。",
+          "kind": "artifact"
+        },
+        {
+          "id": "青釭剑",
+          "type": "weapon",
+          "name": "青釭剑",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "赵云",
+          "abilities": [
+            "砍铁如泥"
+          ],
+          "relations": [
+            {
+              "target": "曹操",
+              "type": "拥有",
+              "note": "与倚天并为宝剑二口"
+            },
+            {
+              "target": "赵云",
+              "type": "盗取",
+              "note": "第41回刺死夏侯恩夺剑"
+            }
+          ],
+          "first_appear": "第41回",
+          "appear_in": [
+            "第41回",
+            "第42回",
+            "第61回"
+          ],
+          "tags": [
+            "长坂",
+            "演义层"
+          ],
+          "summary": "曹操宝剑二口之一，令夏侯恩佩。长坂坡赵云枪刺夏侯恩夺剑，后用以破围、截江。",
+          "kind": "artifact"
+        },
+        {
+          "id": "青龙偃月刀",
+          "type": "weapon",
+          "name": "青龙偃月刀",
+          "book": "三国演义",
+          "category": "兵器",
+          "owner": "关羽",
+          "weight": "八十二斤",
+          "abilities": [
+            "斩将"
+          ],
+          "relations": [
+            {
+              "target": "关羽",
+              "type": "拥有"
+            },
+            {
+              "target": "关兴",
+              "type": "拥有",
+              "note": "第83回取回亡父之刀"
+            }
+          ],
+          "first_appear": "第1回",
+          "appear_in": [
+            "第1回",
+            "第5回",
+            "第25回",
+            "第26回",
+            "第27回",
+            "第50回",
+            "第77回",
+            "第83回"
+          ],
+          "tags": [
+            "冷艳锯",
+            "演义层"
+          ],
+          "summary": "关羽主兵器，又名冷艳锯，重八十二斤。属演义层名物；史传斩颜良用「刺」。",
+          "kind": "artifact"
+        },
+        {
+          "id": "马弓手",
+          "type": "institution",
+          "name": "马弓手",
+          "book": "三国演义",
+          "participants": [
+            "关羽",
+            "刘备",
+            "袁术"
+          ],
+          "procedure": [],
+          "legal_norm": "马弓手是小说给关羽的低职，用来反衬温酒斩华雄。不是汉廷常设官名。",
+          "first_appear": "第5回",
+          "appear_in": [
+            "第5回"
+          ],
+          "tags": [
+            "职官",
+            "演义层"
+          ],
+          "summary": "第5回公孙瓒介绍关羽「跟随刘玄德充马弓手」。袁术以其职卑不许出战。演义关目。",
+          "kind": "custom"
+        }
+      ]
+    },
+    "shuihu": {
+      "book": "水浒传",
+      "slug": "shuihu",
+      "count": 0,
+      "entries": []
     }
   }
 }

@@ -1,5 +1,7 @@
 # AGENTS.md — 古典小说知识库维护规范
 
+> **Languages / 语言** · **简体中文** · [English](AGENTS.en.md) · [日本語](AGENTS.ja.md)
+
 > 本文件是知识库的「宪法」。它把一个会聊天的 LLM 约束成一个有纪律的 wiki 维护者。
 > 基于 Karpathy「LLM Wiki」模式，并借鉴 AutoSci 的 Trust Guard / 睡眠巩固机制。
 
@@ -24,19 +26,21 @@
 src/content/
   books/<书>.md          书级元信息（含 features 开关）
   chapters/<书>/NNN.md   原文，只读，真相源
+  annals/三国志/*.md     陈寿纪传+裴注（只读；挂 /sanguozhi/zhuan 阅读，不进 chapters；第五本书是史书，不是第五本演义）
   characters/<书>/*.md   人物（type: character）与妖怪（type: monster）
   locations/<书>/*.md   地点、建筑、园林（type: location | building | garden | temple | realm）
   medicines/<书>/*.md   方剂、诊脉（schema/medicine.md）
   dishes/<书>/*.md      菜品、宴席、茶酒（schema/dish.md）
   costumes/<书>/*.md    服饰、织品、首饰（schema/costume.md）
   customs/<书>/*.md     民俗、礼仪、制度（schema/custom.md，亦可仅 JSON + topic）
+  artifacts/<书>/*.md   法宝（西游）/ 兵器名物（三国，schema/artifact.md）
   topics/<书>/*.md       主题 / 对比 / 分析页（/query 回填产物）
 src/data/<书>.relations.json   关系图谱（生成产物，勿手改）
 scripts/                 Python：生成 / 校验 / 巩固
 schema/                  各实体字段定义，写页面前先对照
 ```
 
-适用书目：`红楼梦`、`金瓶梅`、`西游记`。数据按书分目录，应用（pages/components）三部共用。
+适用书目：`红楼梦`、`金瓶梅`、`西游记`、`三国演义`、`三国志`、`水浒传`。数据按书分目录，应用（pages/components）共用。纪传原文在 `annals/`，不进 `chapters/`。水浒与金瓶梅相互独立，**不把金瓶人物页当水浒页**（对标志/演）。
 
 ---
 
@@ -44,18 +48,20 @@ schema/                  各实体字段定义，写页面前先对照
 
 | 类型 | 说明 | 适用 |
 |------|------|------|
-| `character` | 人物 | 三部书 |
+| `character` | 人物 | 五部小说（三国志不另建人物页） |
 | `monster` | 妖怪（character 子类，多妖怪字段） | 西游记 |
-| `chapter` | 回目元数据 + 指向原文 | 三部书 |
-| `book` | 书级元信息 | 三部书 |
+| `chapter` | 回目元数据 + 指向原文 | 五部小说（三国志用 annals） |
+| `annal` | 陈寿纪传卷 / 裴注上表 | 三国志挂 `/sanguozhi`（schema/annal.md） |
+| `book` | 书级元信息 | 六部书 |
 | `location` | 地点 / 建筑 / 园林 | 三部书（schema/location.md） |
 | `medicine` | 方剂、诊脉 | 红楼梦等（schema/medicine.md） |
 | `dish` | 菜品、宴席、茶酒 | 红楼梦等（schema/dish.md） |
 | `costume` | 服饰、织品、首饰 | 红楼梦等（schema/costume.md） |
 | `custom` | 民俗、礼仪、制度 | 红楼梦等（schema/custom.md） |
-| `topic` | 主题 / 对比 / 分析（/query 回填） | 三部书 |
+| `topic` | 主题 / 对比 / 分析（/query 回填） | 六部书（三国志专题可仍放演义目录并互链） |
+| `artifact` | 法宝 / 兵器名物 | 西游记、三国演义（schema/artifact.md） |
 
-扩展模块由 `books/<书>.md` 的 `features` 控制：`reader` `graph` `bestiary` `items` `poems` `places`。
+扩展模块由 `books/<书>.md` 的 `features` 控制：`reader` `graph` `bestiary` `items` `poems` `places` `campaign` `stratagem` `xing`。
 妖怪图鉴只在 features 含 `bestiary` 的书出现（不为此单独建目录）。
 
 ---
@@ -86,6 +92,21 @@ schema/                  各实体字段定义，写页面前先对照
 
 每个操作都是一份分步清单，照做、不遗漏。
 
+> **维护期检索（先用工具，再读 index）**：规模已达数千页，定位相关页时先跑
+> `python scripts/search_wiki.py "<词>" [--book 书] [--kind topics,characters]`（BM25，
+> CJK 二元组，零依赖；默认只检索 wiki 维护层，`--all` 纳入 chapters 原文），再读
+> `index.md` 与具体页。来源：Karpathy「LLM 可 shell 调用的本地检索」。
+
+### 5.0 `/prefill` 背景预置（可选，ingest 前置）
+
+借鉴 AutoSci `/prefill`：先铺底层「通用概念」，避免 ingest 反复为官职、节令、
+亲属称谓、度量银钱、宗教/内丹术语、制度司法等创建重复实体页。
+
+1. 跑 `python scripts/prefill_scan.py <书> [--min N]`：报告高频出现、但尚无页承载的概念候选（按域分组）。
+2. 对值得沉淀的高频项，建 `topics/<书>/<概念>.md`，frontmatter 加 `tags: [foundation]`。
+3. 此后 ingest 时，人物 / 回目页**链到** foundation 概念页，不逐回新建重复概念。
+4. `prefill_scan.py` 只报告、不写文件（与 `/lint` 同哲学）。
+
 ### 5.1 `/ingest` 摄取一回（核心循环）
 
 1. 读 `src/content/chapters/<书>/0NN.md` 原文。
@@ -104,7 +125,7 @@ schema/                  各实体字段定义，写页面前先对照
 
 ### 5.3 `/query` 回答提问
 
-1. 先读对应书的 `index.md` 定位相关页。
+1. 先跑 `scripts/search_wiki.py` 检索候选页，再读对应书的 `index.md` 定位相关页。
 2. 深入这些页面（必要时回查 `chapters/` 原文核对）。
 3. 带出处作答，如（第27回 / chapters/西游记/027.md）。
 4. 按下方「回填判断规则」决定是否沉淀；值得回填则建新页并更新 `index.md` 与 `log.md`。
@@ -175,7 +196,13 @@ summary: 一句话说明本页价值
 - 字段缺漏：缺 `summary` / `first_appear` 等。
 - 数据空白：可补充的方向。
 
-**图鉴卡片语义**（喜好 / 信物·关键物品 / 金瓶梅·服饰）：`python scripts/audit_bestiary_semantics.py` 三书汇总；各书 `lint_report.py` 含「图鉴 · 人物…」与「图鉴 · JSON fields 语义」。规则见 `schema/character.md` · 实现见 `scripts/_item_wiki.py`。误填礼仪链/帮闲差事/部属 → `prune_*_likes.py` / `prune_*_keepsakes.py`；金瓶梅六房齐整服饰 → `prune_jpm_costumes.py`。
+**分级与主动建议**（`lint_report.py` + `lint_suggest.py`，借鉴 AutoSci `/check` 分级报告与 Karpathy「提出新问题/补来源」）：
+
+- 每个 section 标 `severity`：`阻断 blocker`（构建/正确性，必修）/`建议 advice`/`可选 optional`。
+- `passed` 仍表示「零问题」（向后兼容）；新增 `blockerClear` 表示无阻断级问题。
+- 报告末尾给「主动建议」：孤儿人物与薄页转成**值得追查的问题**（喂 `/query`、`/dream`），并列出**可联网补全的空白**（史实考据、度量换算 → 沉淀到 foundation 概念页）。
+
+**图鉴卡片语义**（喜好 / 信物·关键物品 / 金瓶梅·服饰）：`python scripts/audit_bestiary_semantics.py` 三书汇总；各书 `lint_report.py` 含「图鉴 · 人物…」与「图鉴 · JSON fields 语义」。规则见 `schema/character.md` · 实现见 `scripts/_item_wiki.py`。误填礼仪链/帮闲差事/部属 → `prune_*_likes.py` / `prune_*_keepsakes.py`；金瓶梅六房齐整服饰 → `prune_jpm_costumes.py`；三国性格词误进喜好 → `prune_sanguo_likes.py`。
 
 `/lint` 是 `/dream` 的待办来源之一。
 
@@ -227,6 +254,22 @@ summary: 一句话说明本页价值
 
 空白图谱 ≠ 数据丢失；先查 canvas 父级 `clientHeight`。人物页 404 ≠ 缺 content；先查 dev 端口与 Vite 是否报 `astro:server-app.js` 错误。
 
+### 5.7 `/i18n` 三语 wiki（UI + 元数据 + 正文）
+
+**分层**（章回原文 `chapters/` 永不译）：
+
+| 层 | 存储 | 说明 |
+|----|------|------|
+| A UI | `src/lib/i18n/messages.ts` + `data-i18n` | 导航、字段标签、模块名 |
+| B 元数据 | frontmatter `name_i18n` / `summary_i18n` / `title_i18n` | 标题与摘要 |
+| C 正文 | `src/content-i18n/{en\|ja}/<kind>/<书>/<id>.md` | wiki markdown 译文 |
+
+**ingest 默认只写中文**；英日可用 `python scripts/translate_wiki_i18n.py export` 批量外译后 `apply`。
+
+**缺译行为**：切 EN/JA 时回退中文，页面顶部显示 fallback 提示。
+
+**React 模块**：用 `useSiteLocale()` 监听 `kb-locale-change` 事件。
+
 ---
 
 ## 6. 版本与矛盾建模（本库特色）
@@ -270,6 +313,33 @@ contradicts: [情节-黛玉结局]      # 标记存在版本冲突的主题 id
 
 ## 变更记录
 
+- **2026-08-21**：水浒传星宿职司（`/shuihu/xing`；图鉴职司筛；第71回计开 JSON，不写入身份；第119回存殁；宣和遗事三十六只链。不套判词）。
+- **2026-08-21**：水浒传地点加厚（24 处 + `/shuihu/places`；小说地理，不是 GIS）。地煞 72 补页（座次 37–108，依全传第71回石碣；图鉴星宿座次含地煞二十四段。不改正文，不改挂金瓶页）。
+- **2026-08-20**：水浒传 S3（金批 71 回对勘 `/shuihu/compare`；读第五才子书法；武松杀嫂金水对照。分书不共用人物页。金批按全传回次对齐：楔子＝第1回）。
+- **2026-08-20**：水浒传 S2（`/shuihu/chain` 十条路径；图鉴星宿座次；宋江林冲武松李逵卢俊义命运曲线。不套金瓶白银）。
+- **2026-08-20**：水浒传入库（slug `shuihu`，百二十回全传 120 回；S1 人物 49 / 大事记 18 / 考证四专题；与金瓶分书，不共用人物页。金批对勘后置）。
+- **2026-08-20**：水浒与金瓶分书：不把金瓶武松等人物页当水浒页（对标志/演不复制人物 wiki）。
+- **2026-08-20**：水浒学分支与产品映射（`docs/水浒学分支与产品映射.md`；已入库。阅读底本为百二十回全传，金批对勘后置）。
+- **2026-08-20**：三国志清人补表补志目录（`topics/三国志/清人补表补志目录.md`；据《二十五史补编》；不入库、不开顶栏）。
+- **2026-08-20**：三国志大事记（`/sanguozhi/saga` 纪传编年 JSON；不进 `events/`、不进战役地图；不含桃园/华容/空城/七擒）。
+- **2026-08-20**：三国志人物图鉴 + 关系图谱（`/sanguozhi/bestiary` `/graph`；本传卡片进纪传，不复制人物页；去桃园结拜）。
+- **2026-08-20**：三国志评曰索引 + 裴注引书筛 + 书法专题（`/sanguozhi/ping`、pei `cited` 芯片、`topics/三国志/书法.md`；映射 `docs/三国志学分支与产品映射.md`。不是第五本演义）。
+- **2026-08-20**：三国志独立成书（slug `sanguozhi`，与演义并列；旧 `/sanguo/zhuan` 重定向；演义顶栏去掉「志」；人物页不复制）。
+- **2026-08-20**：三国志阅读入口（顶栏「志」模块 + 书首页 CTA「阅读三国志 · 武帝纪」；dev 下 annals store 失败时读源文件。不是第五本演义）。
+- **2026-08-20**：三国志裴注四例筛选 + 纪传互见（`/sanguo/zhuan/pei`，策展目录；不给全注自动分类，不把裴注写入演义情节）。
+- **2026-08-20**：三国志纪传入库（`annals/三国志`，`/sanguo/zhuan` 65 卷 + 裴注折叠；不进 chapters，不是第五本书）。
+
+- **2026-08-19**：三国志平话进成书链（`topics/三国志平话`，只链 raw，不进阅读器、不对勘；不与花关索混）。
+- **2026-08-19**：三国关羽崇拜专题（史传 / 演义 / 第77回玉泉；考证台芯片，不开 `quanshi`，不把关帝写入身份）。
+- **2026-08-19**：三国《读三国志法》综述专题（三绝 / 避犯 / 虚实；考证台芯片，不进 `/shi`，不编造十二妙）。
+- **2026-08-19**：三国职官纵切（`customs` institution，挂名物目录，不开民俗顶栏）。
+- **2026-08-19**：三国后人有诗 `/shi`（关目策展，不套丹道五行 / 葬花判词）。
+- **2026-08-19**：三国地理讹误层（`location.layers` / `geo_errors`，小说/沈校/今地；不改正文）。
+- **2026-08-19**：三国名物冻结（兵器 16 + 告语 7；只收原文具名器，泛称刀枪不建页）。
+- **2026-08-19**：三国智计谱续补职官/外交八计（二十九计；不套三十六计）。
+- **2026-08-19**：三国演义智计谱（`stratagem` / `/sanguo/zhi`，event subtype 与大事记隔离）。
+- **2026-08-19**：接入 `三国演义`（毛评本 120 回）与 `campaign` 地理战役地图（州郡城墙 + 事件交互）。
+- **2026-06-22**：吸收 Karpathy LLM Wiki + AutoSci 复盘——新增 `/prefill` 背景预置（§5.0，`prefill_scan.py`）、维护期 BM25 检索（`search_wiki.py`，接入 `/query` 首步）、`/lint` 严重度分级 + 主动建议（`lint_suggest.py`）。
 - **2026-06-15**：§5.7 增补底栏 flex 铁律、侧栏锚定、链接编码、三步验收与布局/路由分离（2026-06 底栏遮挡→图消失→404 连锁复盘）。
 - **2026-06-15**：§5.7 关系图谱前端布局铁律；[`docs/关系图谱-前端布局规范.md`](docs/关系图谱-前端布局规范.md)（防 ECharts 画布高度 0 复发）。
 - **2026-06-14**：`/query` 增补「回填判断规则」、主题页 `topics/` 目录与 frontmatter 规范。

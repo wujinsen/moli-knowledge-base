@@ -1,0 +1,99 @@
+---
+import { getBooks } from '../../../lib/getBooks';
+import Base from '../../../layouts/Base.astro';
+import BackLink from '../../../components/BackLink.astro';
+import SanguoPersonChip from '../../../components/SanguoPersonChip.astro';
+import { zhuanCatalog, zhuanEntries, zhuanHref, zhuanLabel, zhuanStartHref } from '../../../lib/sanguozhi';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  const host = books.find((b) => b.data.slug === 'sanguozhi');
+  if (!host) return [];
+  return [
+    { params: { book: 'sanguozhi' }, props: { book: host, redirectTo: null as string | null } },
+    { params: { book: 'sanguo' }, props: { book: host, redirectTo: '/sanguozhi/zhuan' } },
+  ];
+}
+
+const { book, redirectTo } = Astro.props;
+if (redirectTo) {
+  return Astro.redirect(redirectTo, 301);
+}
+const meta = book.data;
+const cat = zhuanCatalog();
+const entries = zhuanEntries();
+const wei = entries.filter((e) => e.part === '魏书');
+const shu = entries.filter((e) => e.part === '蜀书');
+const wu = entries.filter((e) => e.part === '吴书');
+const biao = entries.find((e) => e.kind === 'memorial');
+
+function section(title: string, rows: typeof entries) {
+  return { title, rows };
+}
+---
+
+<Base title="三国志 · 纪传" bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label="三国志" />
+  <div class="content-page">
+    <section class="surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+      <div class="flex items-start gap-4">
+        <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">志</span>
+        <div>
+          <h1 class="brand text-4xl" style="color: var(--primary)">三国志 · 纪传</h1>
+          <p class="mt-2 text-sm text-muted">
+            陈寿 {cat.count} 卷 · {cat.edition} · 裴注折叠 · 不按 120 回切
+          </p>
+        </div>
+      </div>
+      <p class="mt-5 max-w-2xl text-sm leading-relaxed" style="color: var(--ink)">
+        独立书目，与《三国演义》并列。正文是陈寿纪传，【】内裴注可折叠。不进毛评阅读器，不对勘平话，不把关帝写入人物身份。底本四库：关羽谥已改「忠义」，陈寿原作「壮缪」。
+      </p>
+      <p class="mt-3 text-sm text-muted">
+        <span class="chip-layer-tag chip-layer-tag-zhuan" aria-hidden="true">志</span>
+        有本传 → 进陈寿纪传　　
+        <span class="chip-layer-tag" aria-hidden="true">演</span>
+        无专传 → 演义人物页
+      </p>
+      <div class="mt-5 flex flex-wrap gap-3">
+        <a href={zhuanStartHref()} class="btn btn-primary">开始阅读 · 武帝纪</a>
+        <a href={`/${meta.slug}/zhuan/pei`} class="btn btn-ghost">裴注四例 · 互见</a>
+        <a href={`/${meta.slug}/ping`} class="btn btn-ghost">评曰</a>
+        <a href={`/${meta.slug}/bestiary`} class="btn btn-ghost">人物图鉴</a>
+        <a href={`/${meta.slug}/graph`} class="btn btn-ghost">人物关系</a>
+        <a href={`/${meta.slug}/saga`} class="btn btn-ghost">大事记</a>
+      </div>
+      <div class="mt-4 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/书法`} class="chip" style="color: var(--primary)">书法 · 崩殂薨卒</a>
+        <a href={`/${meta.slug}/topics/清人补表补志目录`} class="chip" style="color: var(--primary)">清人补表补志</a>
+        <a href="/sanguo/topics/史传与演义" class="chip" style="color: var(--primary)">史传与演义 · 关目对照</a>
+        <a href="/sanguo/kaozheng" class="chip" style="color: var(--primary)">考证台</a>
+        <a href="/sanguo/read/1" class="chip" style="color: var(--accent)">毛评第 1 回</a>
+        {biao && (
+          <a href={zhuanHref(biao.id)} class="chip" style="color: var(--primary)">{biao.title} →</a>
+        )}
+      </div>
+    </section>
+
+    {[section('魏书 30 卷', wei), section('蜀书 15 卷', shu), section('吴书 20 卷', wu)].map((g) => (
+      <section class="mb-10">
+        <h2 class="section-title mb-3 text-lg">{g.title}</h2>
+        <ul class="divide-y surface" style="border-color: var(--line)">
+          {g.rows.map((row) => (
+            <li class="flex flex-wrap items-baseline justify-between gap-2 px-4 py-3">
+              <a href={zhuanHref(row.id)} class="hover:underline" style="color: var(--primary)">
+                {zhuanLabel(row)}
+              </a>
+              {row.characters.length > 0 && (
+                <span class="flex flex-wrap gap-1 text-xs">
+                  {row.characters.map((id) => (
+                    <SanguoPersonChip id={id} compact />
+                  ))}
+                </span>
+              )}
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+  </div>
+</Base>

@@ -3,7 +3,9 @@
 import jpmCompare from '../data/jinpingmei.compare.json';
 import hlmCompare from '../data/honglou.compare.json';
 import xyjCompare from '../data/xiyouji.compare.json';
-import { compareChapterPath, ZHIBEN_MAX } from './editions';
+import sgyCompare from '../data/sanguo.compare.json';
+import shuihuCompare from '../data/shuihu.compare.json';
+import { beyondDualEditionSlug, compareChapterPath, JINPI_MAX, ZHIBEN_MAX } from './editions';
 
 export interface CompareVariantRow {
   id: string;
@@ -48,11 +50,14 @@ const INDEX: Record<string, CompareIndexData> = {
   honglou: hlmCompare as CompareIndexData,
   jinpingmei: jpmCompare as CompareIndexData,
   xiyouji: xyjCompare as CompareIndexData,
+  sanguo: sgyCompare as CompareIndexData,
+  shuihu: shuihuCompare as CompareIndexData,
 };
 
-/** 双栏对勘可用回目上限（脂本仅前 80 回） */
+/** 双栏对勘可用回目上限（脂本前 80；金批对齐后前 71） */
 export function dualChapterMaxFor(bookSlug: string, bookName?: string): number | undefined {
   if (bookSlug === 'honglou' || bookName === '红楼梦') return ZHIBEN_MAX;
+  if (bookSlug === 'shuihu' || bookName === '水浒传') return JINPI_MAX;
   return undefined;
 }
 
@@ -63,7 +68,7 @@ export function compareRowHref(
   dualMax?: number,
 ): string {
   if (dualMax != null && chapter > dualMax) {
-    return `/${bookSlug}/read/chenggao/${chapter}`;
+    return `/${bookSlug}/read/${beyondDualEditionSlug(bookSlug)}/${chapter}`;
   }
   return compareChapterPath(bookSlug, pairSlug, chapter);
 }
@@ -77,7 +82,7 @@ export function compareVariantLink(
 ): string {
   if (dualMax != null && chapter > dualMax) {
     if (v.topic_id) return `/${bookSlug}/topics/${encodeURIComponent(v.topic_id)}`;
-    return `/${bookSlug}/read/chenggao/${chapter}`;
+    return `/${bookSlug}/read/${beyondDualEditionSlug(bookSlug)}/${chapter}`;
   }
   const base = compareChapterPath(bookSlug, pairSlug, chapter);
   return `${base}?variant=${encodeURIComponent(v.id)}`;

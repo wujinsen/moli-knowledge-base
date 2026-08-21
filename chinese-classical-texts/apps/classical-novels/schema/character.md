@@ -9,7 +9,7 @@
 | `id` | ✅ | 规范名，全书唯一 |
 | `type` | ✅ | `character` \| `monster` |
 | `name` | ✅ | 显示名 |
-| `book` | ✅ | 红楼梦 \| 金瓶梅 \| 西游记 |
+| `book` | ✅ | 红楼梦 \| 金瓶梅 \| 西游记 \| 三国演义 \| 水浒传。**同名不同书是不同页**，禁止把金瓶 `武松` 改挂为水浒 |
 | `aliases` | | 别名数组 |
 | `gender` | | 性别 |
 | `faction` | | 阵营 / 家族（图谱着色用） |
@@ -22,6 +22,17 @@
 | `contradicts` | | 存在版本冲突的主题 id 数组 |
 | `weight` | | 0–100，由 `/consolidate` 自动重算 |
 | `summary` | | ≤ 2 句简介 |
+| `name_i18n` | | 可选 `{ en?, ja? }` 显示名译文 |
+| `summary_i18n` | | 可选 `{ en?, ja? }` 摘要译文 |
+| `title_i18n` / `note_i18n` | | `arc` 节点可选英日字段 |
+
+### 正文三语（layer C）
+
+- 中文正文仍在同文件 `## 身份` 等 markdown 段。
+- 英日正文 sidecar：`src/content-i18n/{en|ja}/characters/<书>/<id>.md`（topics/locations 等同理）。
+- 缺 sidecar 时 UI 回退中文并提示。
+
+批量：`python scripts/translate_wiki_i18n.py export` → 外译 → `apply`。
 
 ### `arc` 节点（可选）
 
@@ -38,6 +49,8 @@
 
 `stage: 结局` 节点优先用于图鉴「结局」提取（`outcome_extract.py`）。
 
+水浒图鉴：`tags` 含 `座次-NN` 与星宿名（如 `天魁星`）；图鉴分组「星宿座次」「职司」。职司在 `src/data/水浒传.xing.json`（第71回计开），**不**写入身份栏。晁盖标 `未入石碣`。不要把金批品第写入身份。卡片副行显示「天魁星 · 座次 1」。专页 `/shuihu/xing`。
+
 ## 妖怪扩展字段（type: monster）
 
 `洞府` `原型` `能力[]` `法宝[]` `结局` `收服者`
@@ -47,6 +60,10 @@
 `ximen_proximity`（亲缘 / 雇佣 / 利益交换 / 外人）· `靠山` · `依附` · `性格` · `喜好[]`（饮食/情欲/人物；**勿**填帮闲差事/店铺/部属）· `服饰[]`（**个人可辨**衣饰；**勿**填六房齐整共用如锦裙绣袄/大红妆花袍）· `关键物品[]`（物证/乐器/毒物/名场面饮食；**勿**填地点/情节链/人物 id/customs 凑分/结拜/宴饮）· `结局`
 
 数据：`scripts/jpm_bestiary_fields.py` → `build_jpm_bestiary_json.py`（`filter_jpm_costume_ids` / `filter_jpm_keepsake_ids` / `filter_jpm_like_ids`）→ `jinpingmei.bestiary.json` · 清理 `prune_jpm_costumes.py` · `prune_jpm_likes.py` · `prune_jpm_keepsakes.py`
+
+## 三国演义图鉴扩展
+
+`性格` · `喜好[]`（技艺/饮食/名物/爱才，如酒、春秋、诗、音律、人才、赤兔、弓马；**勿**填性格词/计策/地望/职分，隐忍进 `性格` 不进喜好）· `关键物品[]`（**具名**兵器 / 名马 / 印绶，须等于 `artifacts/三国演义/` 的 `id`；**勿**填泛称「宝刀」「亮银枪」——毛本无此专名）· `结局`
 
 ## 西游记图鉴扩展
 

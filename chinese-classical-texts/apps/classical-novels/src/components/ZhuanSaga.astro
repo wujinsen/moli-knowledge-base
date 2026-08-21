@@ -1,0 +1,145 @@
+---
+import SanguoPersonChip from './SanguoPersonChip.astro';
+import { graphFocusHref } from '../lib/sna';
+import {
+  juanChips,
+  peiSeeAlsoExists,
+  peiSeeHref,
+  sagaEventHref,
+  yanyiEventHref,
+  zhuanSagaCatalog,
+  zhuanSagaGrouped,
+  zhuanSagaNeighbors,
+} from '../lib/zhuanSaga';
+
+const cat = zhuanSagaCatalog();
+const grouped = zhuanSagaGrouped();
+const noById = new Map(cat.events.map((e, i) => [e.id, i + 1]));
+---
+
+<section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+  <div class="flex items-start gap-4">
+    <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">纲</span>
+    <div>
+      <h1 class="brand text-4xl" style="color: var(--primary)"><span data-i18n="pages.sagaTitle">大事记 · 主线</span></h1>
+      <p class="mt-2 text-sm">
+        {cat.events.length} 个关键节点 · 按纪传编年 · {cat.edition}
+      </p>
+    </div>
+  </div>
+  <p class="page-lead mt-5 max-w-2xl">
+    陈寿层关目，不按 120 回切。不含桃园仪式、华容义释、空城抚琴、七擒关目。点题进本卷；裴注互见另链，不倒灌本文。
+  </p>
+  <div class="mt-4 flex flex-wrap gap-2">
+    <a href="/sanguozhi/zhuan" class="chip" style="color: var(--primary)">纪传目录</a>
+    <a href="/sanguozhi/zhuan/pei" class="chip" style="color: var(--primary)">裴注互见</a>
+    <a href="/sanguozhi/ping" class="chip" style="color: var(--primary)">评曰</a>
+    <a href="/sanguozhi/topics/书法" class="chip" style="color: var(--accent)">书法 · 崩殂薨卒</a>
+    <a href="/sanguozhi/topics/清人补表补志目录" class="chip" style="color: var(--accent)">清人补表补志</a>
+    <a href="/sanguo/saga" class="chip" style="color: var(--accent)">演义大事记</a>
+  </div>
+</section>
+
+<div class="mb-8 flex flex-wrap gap-2">
+  {
+    grouped.map((g) => (
+      <span class="chip">
+        {g.phase.label} · {g.phase.span}（{g.items.length}）
+      </span>
+    ))
+  }
+</div>
+
+{
+  grouped.map((g) => (
+    <section class="mb-9">
+      <h2 class="brand mb-3 flex flex-wrap items-baseline gap-x-2 gap-y-1 text-lg" style="color: var(--primary)">
+        <span class="inline-block h-4 w-1.5 rounded-sm" style="background: var(--primary)" aria-hidden="true"></span>
+        {g.phase.label}
+        <span class="text-xs font-normal text-muted">{g.phase.span} · {g.items.length} 节</span>
+      </h2>
+      <div class="tribulation-timeline">
+        {g.items.map((ev) => {
+          const juans = juanChips(ev.juan);
+          const nav = zhuanSagaNeighbors(ev.id);
+          const titleHref = juans[0]?.href ?? '/sanguozhi/zhuan';
+          return (
+            <article class="timeline-item surface" id={`saga-${ev.id}`}>
+              <div class="timeline-marker">
+                <span class="timeline-no">{noById.get(ev.id)}</span>
+              </div>
+              <div class="timeline-body min-w-0 flex-1">
+                <div class="flex flex-wrap items-baseline gap-x-3 gap-y-1">
+                  <h3 class="brand text-xl" style="color: var(--primary)">
+                    <a href={titleHref} class="hover:underline">{ev.title}</a>
+                  </h3>
+                  <span class="text-xs text-muted">{ev.year} · {ev.when}</span>
+                </div>
+                <p class="mt-2 text-sm leading-relaxed" style="color: var(--ink)">{ev.summary}</p>
+                {
+                  ev.caution && (
+                    <p class="mt-2 text-xs leading-relaxed text-muted">{ev.caution}</p>
+                  )
+                }
+                <div class="mt-2.5 flex flex-wrap gap-2">
+                  {juans.map((j) => (
+                    <a href={j.href} class="chip hover:opacity-80">{j.label}</a>
+                  ))}
+                  {ev.characters.map((c) => (
+                    <SanguoPersonChip id={c} compact />
+                  ))}
+                  {
+                    ev.pei && peiSeeAlsoExists(ev.pei) && (
+                      <a href={peiSeeHref(ev.pei)} class="chip hover:opacity-80" style="color: var(--accent)">
+                        互见
+                      </a>
+                    )
+                  }
+                  {
+                    ev.yanyi && (
+                      <a href={yanyiEventHref(ev.yanyi)} class="chip chip-yanyi hover:opacity-80">
+                        <span class="chip-layer-tag" aria-hidden="true">演</span>演义对照
+                      </a>
+                    )
+                  }
+                  {
+                    ev.characters[0] && (
+                      <a
+                        href={graphFocusHref('sanguozhi', ev.characters[0])}
+                        class="chip hover:opacity-80"
+                        style="color: var(--accent)"
+                      >
+                        图谱 · {ev.characters[0]}
+                      </a>
+                    )
+                  }
+                </div>
+                <div class="timeline-nav mt-2.5 flex gap-3" style="color: var(--accent)">
+                  {nav.prev && (
+                    <a href={sagaEventHref(nav.prev.id)} class="hover:underline">← {nav.prev.title}</a>
+                  )}
+                  {nav.next && (
+                    <a href={sagaEventHref(nav.next.id)} class="hover:underline">{nav.next.title} →</a>
+                  )}
+                </div>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </section>
+  ))
+}
+
+<div class="surface p-4 text-sm">
+  <span class="chip">数据源</span>
+  {cat.note}
+  {' · '}
+  <a href="/sanguozhi/zhuan" class="hover:underline" style="color: var(--accent)">纪传</a>
+  {' · '}
+  <a href="/sanguozhi/graph" class="hover:underline" style="color: var(--accent)">关系图谱</a>
+  {' · '}
+  <a href="/sanguozhi/zhuan/pei" class="hover:underline" style="color: var(--accent)">裴注互见</a>
+  {' · '}
+  <a href="/sanguo/saga" class="hover:underline" style="color: var(--accent)">演义大事记</a>
+</div>

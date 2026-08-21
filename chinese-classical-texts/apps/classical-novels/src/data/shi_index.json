@@ -10182,6 +10182,917 @@
           "hasInference": true
         }
       ]
+    },
+    "sanguo": {
+      "book": "三国演义",
+      "slug": "sanguo",
+      "count": 20,
+      "byChapter": {
+        "1": [
+          {
+            "id": "sgy-p-linjiangxian",
+            "title": "临江仙",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [],
+            "hasInference": true
+          },
+          {
+            "id": "sgy-p-c001-guan-zhang",
+            "title": "英雄露颖",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [
+              "关羽",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c001-liubei",
+            "title": "运筹决算",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [
+              "刘备"
+            ],
+            "hasInference": false
+          }
+        ],
+        "5": [
+          {
+            "id": "sgy-p-c005-sanying",
+            "title": "三英战吕布",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽",
+              "刘备",
+              "吕布",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c005-huaxiong",
+            "title": "酒尚温时斩华雄",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          }
+        ],
+        "27": [
+          {
+            "id": "sgy-p-c027-wuguan",
+            "title": "挂印封金",
+            "subtype": "poem",
+            "chapters": [
+              27
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          }
+        ],
+        "38": [
+          {
+            "id": "sgy-p-c038-dameng",
+            "title": "大梦谁先觉",
+            "subtype": "poem",
+            "chapters": [
+              38
+            ],
+            "characters": [
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c038-longzhong",
+            "title": "豫州当日叹孤穷",
+            "subtype": "poem",
+            "chapters": [
+              38
+            ],
+            "characters": [
+              "刘备",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          }
+        ],
+        "41": [
+          {
+            "id": "sgy-p-c041-xiemin",
+            "title": "临难仁心存百姓",
+            "subtype": "poem",
+            "chapters": [
+              41
+            ],
+            "characters": [
+              "刘备"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c041-zhaoyun",
+            "title": "血染征袍",
+            "subtype": "poem",
+            "chapters": [
+              41
+            ],
+            "characters": [
+              "赵云"
+            ],
+            "hasInference": false
+          }
+        ],
+        "48": [
+          {
+            "id": "sgy-p-c048-duange",
+            "title": "短歌行",
+            "subtype": "poem",
+            "chapters": [
+              48
+            ],
+            "characters": [
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c048-dumu",
+            "title": "铜雀春深锁二乔",
+            "subtype": "poem",
+            "chapters": [
+              48
+            ],
+            "characters": [
+              "周瑜",
+              "曹操"
+            ],
+            "hasInference": false
+          }
+        ],
+        "50": [
+          {
+            "id": "sgy-p-c050-huarong",
+            "title": "放开金锁走蛟龙",
+            "subtype": "poem",
+            "chapters": [
+              50
+            ],
+            "characters": [
+              "关羽",
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c050-chibi",
+            "title": "赤壁楼船一扫空",
+            "subtype": "poem",
+            "chapters": [
+              50
+            ],
+            "characters": [
+              "周瑜"
+            ],
+            "hasInference": false
+          }
+        ],
+        "77": [
+          {
+            "id": "sgy-p-c077-guanyu",
+            "title": "汉末才无敌",
+            "subtype": "poem",
+            "chapters": [
+              77
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          }
+        ],
+        "84": [
+          {
+            "id": "sgy-p-c084-futong",
+            "title": "彝陵吴蜀大交兵",
+            "subtype": "poem",
+            "chapters": [
+              84
+            ],
+            "characters": [
+              "傅彤",
+              "陆逊"
+            ],
+            "hasInference": false
+          }
+        ],
+        "95": [
+          {
+            "id": "sgy-p-c095-kongcheng",
+            "title": "瑶琴三尺胜雄师",
+            "subtype": "poem",
+            "chapters": [
+              95
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          }
+        ],
+        "104": [
+          {
+            "id": "sgy-p-c104-tangshi",
+            "title": "出师表唐人诗",
+            "subtype": "poem",
+            "chapters": [
+              104
+            ],
+            "characters": [
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c104-sizhuge",
+            "title": "死诸葛走生仲达",
+            "subtype": "poem",
+            "chapters": [
+              104
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          }
+        ],
+        "120": [
+          {
+            "id": "sgy-p-c120-fenhe",
+            "title": "鼎足三分已成梦",
+            "subtype": "poem",
+            "chapters": [
+              120
+            ],
+            "characters": [],
+            "hasInference": true
+          }
+        ]
+      },
+      "byCharacter": {
+        "关羽": [
+          {
+            "id": "sgy-p-c001-guan-zhang",
+            "title": "英雄露颖",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [
+              "关羽",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c005-sanying",
+            "title": "三英战吕布",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽",
+              "刘备",
+              "吕布",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c005-huaxiong",
+            "title": "酒尚温时斩华雄",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c027-wuguan",
+            "title": "挂印封金",
+            "subtype": "poem",
+            "chapters": [
+              27
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c050-huarong",
+            "title": "放开金锁走蛟龙",
+            "subtype": "poem",
+            "chapters": [
+              50
+            ],
+            "characters": [
+              "关羽",
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c077-guanyu",
+            "title": "汉末才无敌",
+            "subtype": "poem",
+            "chapters": [
+              77
+            ],
+            "characters": [
+              "关羽"
+            ],
+            "hasInference": false
+          }
+        ],
+        "张飞": [
+          {
+            "id": "sgy-p-c001-guan-zhang",
+            "title": "英雄露颖",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [
+              "关羽",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c005-sanying",
+            "title": "三英战吕布",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽",
+              "刘备",
+              "吕布",
+              "张飞"
+            ],
+            "hasInference": false
+          }
+        ],
+        "刘备": [
+          {
+            "id": "sgy-p-c001-liubei",
+            "title": "运筹决算",
+            "subtype": "poem",
+            "chapters": [
+              1
+            ],
+            "characters": [
+              "刘备"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c005-sanying",
+            "title": "三英战吕布",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽",
+              "刘备",
+              "吕布",
+              "张飞"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c038-longzhong",
+            "title": "豫州当日叹孤穷",
+            "subtype": "poem",
+            "chapters": [
+              38
+            ],
+            "characters": [
+              "刘备",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c041-xiemin",
+            "title": "临难仁心存百姓",
+            "subtype": "poem",
+            "chapters": [
+              41
+            ],
+            "characters": [
+              "刘备"
+            ],
+            "hasInference": false
+          }
+        ],
+        "吕布": [
+          {
+            "id": "sgy-p-c005-sanying",
+            "title": "三英战吕布",
+            "subtype": "poem",
+            "chapters": [
+              5
+            ],
+            "characters": [
+              "关羽",
+              "刘备",
+              "吕布",
+              "张飞"
+            ],
+            "hasInference": false
+          }
+        ],
+        "诸葛亮": [
+          {
+            "id": "sgy-p-c038-dameng",
+            "title": "大梦谁先觉",
+            "subtype": "poem",
+            "chapters": [
+              38
+            ],
+            "characters": [
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c038-longzhong",
+            "title": "豫州当日叹孤穷",
+            "subtype": "poem",
+            "chapters": [
+              38
+            ],
+            "characters": [
+              "刘备",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c095-kongcheng",
+            "title": "瑶琴三尺胜雄师",
+            "subtype": "poem",
+            "chapters": [
+              95
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c104-tangshi",
+            "title": "出师表唐人诗",
+            "subtype": "poem",
+            "chapters": [
+              104
+            ],
+            "characters": [
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c104-sizhuge",
+            "title": "死诸葛走生仲达",
+            "subtype": "poem",
+            "chapters": [
+              104
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          }
+        ],
+        "赵云": [
+          {
+            "id": "sgy-p-c041-zhaoyun",
+            "title": "血染征袍",
+            "subtype": "poem",
+            "chapters": [
+              41
+            ],
+            "characters": [
+              "赵云"
+            ],
+            "hasInference": false
+          }
+        ],
+        "曹操": [
+          {
+            "id": "sgy-p-c048-duange",
+            "title": "短歌行",
+            "subtype": "poem",
+            "chapters": [
+              48
+            ],
+            "characters": [
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c048-dumu",
+            "title": "铜雀春深锁二乔",
+            "subtype": "poem",
+            "chapters": [
+              48
+            ],
+            "characters": [
+              "周瑜",
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c050-huarong",
+            "title": "放开金锁走蛟龙",
+            "subtype": "poem",
+            "chapters": [
+              50
+            ],
+            "characters": [
+              "关羽",
+              "曹操"
+            ],
+            "hasInference": false
+          }
+        ],
+        "周瑜": [
+          {
+            "id": "sgy-p-c048-dumu",
+            "title": "铜雀春深锁二乔",
+            "subtype": "poem",
+            "chapters": [
+              48
+            ],
+            "characters": [
+              "周瑜",
+              "曹操"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c050-chibi",
+            "title": "赤壁楼船一扫空",
+            "subtype": "poem",
+            "chapters": [
+              50
+            ],
+            "characters": [
+              "周瑜"
+            ],
+            "hasInference": false
+          }
+        ],
+        "傅彤": [
+          {
+            "id": "sgy-p-c084-futong",
+            "title": "彝陵吴蜀大交兵",
+            "subtype": "poem",
+            "chapters": [
+              84
+            ],
+            "characters": [
+              "傅彤",
+              "陆逊"
+            ],
+            "hasInference": false
+          }
+        ],
+        "陆逊": [
+          {
+            "id": "sgy-p-c084-futong",
+            "title": "彝陵吴蜀大交兵",
+            "subtype": "poem",
+            "chapters": [
+              84
+            ],
+            "characters": [
+              "傅彤",
+              "陆逊"
+            ],
+            "hasInference": false
+          }
+        ],
+        "司马懿": [
+          {
+            "id": "sgy-p-c095-kongcheng",
+            "title": "瑶琴三尺胜雄师",
+            "subtype": "poem",
+            "chapters": [
+              95
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          },
+          {
+            "id": "sgy-p-c104-sizhuge",
+            "title": "死诸葛走生仲达",
+            "subtype": "poem",
+            "chapters": [
+              104
+            ],
+            "characters": [
+              "司马懿",
+              "诸葛亮"
+            ],
+            "hasInference": false
+          }
+        ]
+      },
+      "entries": [
+        {
+          "id": "sgy-p-c001-guan-zhang",
+          "title": "英雄露颖",
+          "subtype": "poem",
+          "chapters": [
+            1
+          ],
+          "characters": [
+            "关羽",
+            "张飞"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c001-liubei",
+          "title": "运筹决算",
+          "subtype": "poem",
+          "chapters": [
+            1
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c005-huaxiong",
+          "title": "酒尚温时斩华雄",
+          "subtype": "poem",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c005-sanying",
+          "title": "三英战吕布",
+          "subtype": "poem",
+          "chapters": [
+            5
+          ],
+          "characters": [
+            "关羽",
+            "刘备",
+            "吕布",
+            "张飞"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c027-wuguan",
+          "title": "挂印封金",
+          "subtype": "poem",
+          "chapters": [
+            27
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c038-dameng",
+          "title": "大梦谁先觉",
+          "subtype": "poem",
+          "chapters": [
+            38
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c038-longzhong",
+          "title": "豫州当日叹孤穷",
+          "subtype": "poem",
+          "chapters": [
+            38
+          ],
+          "characters": [
+            "刘备",
+            "诸葛亮"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c041-xiemin",
+          "title": "临难仁心存百姓",
+          "subtype": "poem",
+          "chapters": [
+            41
+          ],
+          "characters": [
+            "刘备"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c041-zhaoyun",
+          "title": "血染征袍",
+          "subtype": "poem",
+          "chapters": [
+            41
+          ],
+          "characters": [
+            "赵云"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c048-duange",
+          "title": "短歌行",
+          "subtype": "poem",
+          "chapters": [
+            48
+          ],
+          "characters": [
+            "曹操"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c048-dumu",
+          "title": "铜雀春深锁二乔",
+          "subtype": "poem",
+          "chapters": [
+            48
+          ],
+          "characters": [
+            "周瑜",
+            "曹操"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c050-chibi",
+          "title": "赤壁楼船一扫空",
+          "subtype": "poem",
+          "chapters": [
+            50
+          ],
+          "characters": [
+            "周瑜"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c050-huarong",
+          "title": "放开金锁走蛟龙",
+          "subtype": "poem",
+          "chapters": [
+            50
+          ],
+          "characters": [
+            "关羽",
+            "曹操"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c077-guanyu",
+          "title": "汉末才无敌",
+          "subtype": "poem",
+          "chapters": [
+            77
+          ],
+          "characters": [
+            "关羽"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c084-futong",
+          "title": "彝陵吴蜀大交兵",
+          "subtype": "poem",
+          "chapters": [
+            84
+          ],
+          "characters": [
+            "傅彤",
+            "陆逊"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c095-kongcheng",
+          "title": "瑶琴三尺胜雄师",
+          "subtype": "poem",
+          "chapters": [
+            95
+          ],
+          "characters": [
+            "司马懿",
+            "诸葛亮"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c104-sizhuge",
+          "title": "死诸葛走生仲达",
+          "subtype": "poem",
+          "chapters": [
+            104
+          ],
+          "characters": [
+            "司马懿",
+            "诸葛亮"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c104-tangshi",
+          "title": "出师表唐人诗",
+          "subtype": "poem",
+          "chapters": [
+            104
+          ],
+          "characters": [
+            "诸葛亮"
+          ],
+          "hasInference": false
+        },
+        {
+          "id": "sgy-p-c120-fenhe",
+          "title": "鼎足三分已成梦",
+          "subtype": "poem",
+          "chapters": [
+            120
+          ],
+          "characters": [],
+          "hasInference": true
+        },
+        {
+          "id": "sgy-p-linjiangxian",
+          "title": "临江仙",
+          "subtype": "poem",
+          "chapters": [
+            1
+          ],
+          "characters": [],
+          "hasInference": true
+        }
+      ]
     }
   }
 }

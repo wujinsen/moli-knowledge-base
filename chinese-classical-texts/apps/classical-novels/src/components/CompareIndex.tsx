@@ -6,7 +6,7 @@ import {
   compareVariantLink,
   dualChapterMaxFor,
 } from '../lib/compareIndex';
-import { comparePairsFor } from '../lib/editions';
+import { beyondDualRowLabel, comparePairsFor } from '../lib/editions';
 
 interface Props {
   index: CompareIndexData;
@@ -131,7 +131,7 @@ export default function CompareIndex({ index, bookSlug, chapterCount, initialPai
                   >
                     {canDual
                       ? `第 ${chapter} 回 · ${pairMeta?.label}`
-                      : `第 ${chapter} 回 · 程高续书（单栏）`}
+                      : `第 ${chapter} 回 · ${beyondDualRowLabel(bookSlug)}`}
                   </a>
                 </td>
                 <td className="px-4 py-2">

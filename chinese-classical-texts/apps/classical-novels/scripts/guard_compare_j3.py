@@ -14,6 +14,7 @@ REQUIRED_PAIRS = {
     "jinpingmei": ["cihua-chongzhen", "cihua-zhupo", "chongzhen-zhupo"],
     "xiyouji": ["shide-tongben"],
     "honglou": ["zhiben-chenggao"],
+    "sanguo": ["jiajing-maoping"],
 }
 
 
@@ -55,6 +56,13 @@ def check_slug(slug: str) -> list[str]:
         if not any(c <= 80 for c in dual_chs):
             errors.append("honglou: 前80回应有对勘锚点")
 
+    if slug == "sanguo":
+        if data.get("variant_total", 0) < 20:
+            errors.append(f"sanguo variants 过少: {data.get('variant_total')}")
+        cc = data.get("chapter_count_with_variants", 0)
+        if cc < 10:
+            errors.append(f"sanguo 异文回过少: {cc}")
+
     return errors
 
 
@@ -71,9 +79,11 @@ def main() -> int:
 
     jpm = json.loads((DATA_DIR / "jinpingmei.compare.json").read_text(encoding="utf-8"))
     hlm = json.loads((DATA_DIR / "honglou.compare.json").read_text(encoding="utf-8"))
+    sgy = json.loads((DATA_DIR / "sanguo.compare.json").read_text(encoding="utf-8"))
     print(
-        f"guard_compare_j3 OK: jpm {jpm['variant_total']} · hlm {hlm['variant_total']} variants · "
-        f"{len(jpm['pairs'])}+{len(hlm['pairs'])} pairs"
+        f"guard_compare_j3 OK: jpm {jpm['variant_total']} · hlm {hlm['variant_total']} · "
+        f"sgy {sgy['variant_total']} variants · "
+        f"{len(jpm['pairs'])}+{len(hlm['pairs'])}+{len(sgy['pairs'])} pairs"
     )
     return 0
 

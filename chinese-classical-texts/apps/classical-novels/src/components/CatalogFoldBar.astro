@@ -7,10 +7,10 @@ const { label = '分组列表' } = Astro.props;
 ---
 
 <div class="catalog-fold-bar bestiary-controls mb-6">
-  <span class="bestiary-controls-label">{label}</span>
+  <span class="bestiary-controls-label" data-i18n="pages.catalogGroups">{label}</span>
   <div class="bestiary-controls-btns">
-    <button type="button" class="bestiary-control-btn" data-catalog-fold="all">全部展开</button>
-    <button type="button" class="bestiary-control-btn" data-catalog-fold="none">全部折叠</button>
+    <button type="button" class="bestiary-control-btn" data-catalog-fold="all" data-i18n="pages.expandAll">全部展开</button>
+    <button type="button" class="bestiary-control-btn" data-catalog-fold="none" data-i18n="pages.collapseAll">全部折叠</button>
   </div>
 </div>
 

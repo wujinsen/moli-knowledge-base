@@ -77,7 +77,7 @@ const lensCount = groups.reduce((n, g) => n + g.items.length, 0);
               <a href={topicHref(meta.slug, t)} class="surface block p-4 transition hover:-translate-y-0.5">
                 <div class="flex items-center gap-2">
                   <h3 class="font-bold" style="color: var(--accent)">{t.data.title}</h3>
-                  {t.data.readings.length > 0 && <span class="chip chip-mini\">{t.data.readings.length} 解读</span>}
+                  {t.data.readings.length > 0 && <span class="chip chip-mini">{t.data.readings.length} 解读</span>}
                 </div>
                 {t.data.summary && (
                   <p class="mt-1 text-sm leading-snug text-muted">{t.data.summary}</p>

@@ -1,0 +1,1004 @@
+{
+  "work": "三国志",
+  "host": "三国演义",
+  "edition": "四库全书本",
+  "source": "raw/daizhige/史藏/正史/三国志.txt",
+  "count": 65,
+  "juan": [
+    {
+      "id": "pei-biao",
+      "juan": 0,
+      "part": "裴注",
+      "title": "上三国志注表",
+      "kind": "memorial",
+      "characters": []
+    },
+    {
+      "id": "wei-01",
+      "juan": 1,
+      "global": 1,
+      "part": "魏书",
+      "title": "武帝纪",
+      "kind": "juan",
+      "characters": [
+        "曹操"
+      ]
+    },
+    {
+      "id": "wei-02",
+      "juan": 2,
+      "global": 2,
+      "part": "魏书",
+      "title": "文帝纪",
+      "kind": "juan",
+      "characters": [
+        "曹丕"
+      ]
+    },
+    {
+      "id": "wei-03",
+      "juan": 3,
+      "global": 3,
+      "part": "魏书",
+      "title": "明帝纪",
+      "kind": "juan",
+      "characters": [
+        "曹睿"
+      ]
+    },
+    {
+      "id": "wei-04",
+      "juan": 4,
+      "global": 4,
+      "part": "魏书",
+      "title": "三少帝纪",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-05",
+      "juan": 5,
+      "global": 5,
+      "part": "魏书",
+      "title": "后妃传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-06",
+      "juan": 6,
+      "global": 6,
+      "part": "魏书",
+      "title": "董卓袁绍袁术刘表传",
+      "kind": "juan",
+      "characters": [
+        "董卓",
+        "袁绍",
+        "袁术",
+        "刘表"
+      ]
+    },
+    {
+      "id": "wei-07",
+      "juan": 7,
+      "global": 7,
+      "part": "魏书",
+      "title": "吕布张邈臧洪传",
+      "kind": "juan",
+      "characters": [
+        "吕布",
+        "陈宫"
+      ]
+    },
+    {
+      "id": "wei-08",
+      "juan": 8,
+      "global": 8,
+      "part": "魏书",
+      "title": "二公孙陶张传",
+      "kind": "juan",
+      "characters": [
+        "公孙瓒",
+        "陶谦",
+        "张绣",
+        "张鲁"
+      ]
+    },
+    {
+      "id": "wei-09",
+      "juan": 9,
+      "global": 9,
+      "part": "魏书",
+      "title": "诸夏侯曹传",
+      "kind": "juan",
+      "characters": [
+        "夏侯惇",
+        "夏侯渊",
+        "曹仁",
+        "曹洪",
+        "曹真"
+      ]
+    },
+    {
+      "id": "wei-10",
+      "juan": 10,
+      "global": 10,
+      "part": "魏书",
+      "title": "荀彧荀攸贾诩传",
+      "kind": "juan",
+      "characters": [
+        "荀彧",
+        "荀攸",
+        "贾诩"
+      ]
+    },
+    {
+      "id": "wei-11",
+      "juan": 11,
+      "global": 11,
+      "part": "魏书",
+      "title": "袁张凉国田王邴管传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-12",
+      "juan": 12,
+      "global": 12,
+      "part": "魏书",
+      "title": "崔毛徐何邢鲍司马传",
+      "kind": "juan",
+      "characters": [
+        "许攸"
+      ]
+    },
+    {
+      "id": "wei-13",
+      "juan": 13,
+      "global": 13,
+      "part": "魏书",
+      "title": "钟繇华歆王朗传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-14",
+      "juan": 14,
+      "global": 14,
+      "part": "魏书",
+      "title": "程郭董刘蒋刘传",
+      "kind": "juan",
+      "characters": [
+        "程昱",
+        "郭嘉",
+        "董昭"
+      ]
+    },
+    {
+      "id": "wei-15",
+      "juan": 15,
+      "global": 15,
+      "part": "魏书",
+      "title": "刘司马梁张温贾传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-16",
+      "juan": 16,
+      "global": 16,
+      "part": "魏书",
+      "title": "任苏杜郑仓传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-17",
+      "juan": 17,
+      "global": 17,
+      "part": "魏书",
+      "title": "张乐于张徐传",
+      "kind": "juan",
+      "characters": [
+        "张辽",
+        "乐进",
+        "于禁",
+        "张郃",
+        "徐晃"
+      ]
+    },
+    {
+      "id": "wei-18",
+      "juan": 18,
+      "global": 18,
+      "part": "魏书",
+      "title": "二李臧文吕许典二庞阎传",
+      "kind": "juan",
+      "characters": [
+        "李典",
+        "文聘",
+        "许褚",
+        "典韦",
+        "庞德"
+      ]
+    },
+    {
+      "id": "wei-19",
+      "juan": 19,
+      "global": 19,
+      "part": "魏书",
+      "title": "任城陈萧王传",
+      "kind": "juan",
+      "characters": [
+        "曹彰",
+        "曹植"
+      ]
+    },
+    {
+      "id": "wei-20",
+      "juan": 20,
+      "global": 20,
+      "part": "魏书",
+      "title": "武文世王公传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-21",
+      "juan": 21,
+      "global": 21,
+      "part": "魏书",
+      "title": "王卫二刘傅传",
+      "kind": "juan",
+      "characters": [
+        "杨修"
+      ]
+    },
+    {
+      "id": "wei-22",
+      "juan": 22,
+      "global": 22,
+      "part": "魏书",
+      "title": "桓二陈徐卫卢传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-23",
+      "juan": 23,
+      "global": 23,
+      "part": "魏书",
+      "title": "和常杨杜赵裴传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-24",
+      "juan": 24,
+      "global": 24,
+      "part": "魏书",
+      "title": "韩崔高孙王传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-25",
+      "juan": 25,
+      "global": 25,
+      "part": "魏书",
+      "title": "辛毗杨阜高堂隆传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-26",
+      "juan": 26,
+      "global": 26,
+      "part": "魏书",
+      "title": "满田牵郭传",
+      "kind": "juan",
+      "characters": [
+        "满宠"
+      ]
+    },
+    {
+      "id": "wei-27",
+      "juan": 27,
+      "global": 27,
+      "part": "魏书",
+      "title": "徐胡二王传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wei-28",
+      "juan": 28,
+      "global": 28,
+      "part": "魏书",
+      "title": "王毌丘诸葛邓钟传",
+      "kind": "juan",
+      "characters": [
+        "邓艾",
+        "钟会"
+      ]
+    },
+    {
+      "id": "wei-29",
+      "juan": 29,
+      "global": 29,
+      "part": "魏书",
+      "title": "方技传",
+      "kind": "juan",
+      "characters": [
+        "华佗"
+      ]
+    },
+    {
+      "id": "wei-30",
+      "juan": 30,
+      "global": 30,
+      "part": "魏书",
+      "title": "乌丸鲜卑东夷传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "shu-01",
+      "juan": 1,
+      "global": 31,
+      "part": "蜀书",
+      "title": "刘二牧传",
+      "kind": "juan",
+      "characters": [
+        "刘璋"
+      ]
+    },
+    {
+      "id": "shu-02",
+      "juan": 2,
+      "global": 32,
+      "part": "蜀书",
+      "title": "先主传",
+      "kind": "juan",
+      "characters": [
+        "刘备"
+      ]
+    },
+    {
+      "id": "shu-03",
+      "juan": 3,
+      "global": 33,
+      "part": "蜀书",
+      "title": "后主传",
+      "kind": "juan",
+      "characters": [
+        "刘禅"
+      ]
+    },
+    {
+      "id": "shu-04",
+      "juan": 4,
+      "global": 34,
+      "part": "蜀书",
+      "title": "二主妃子传",
+      "kind": "juan",
+      "characters": [
+        "孙尚香",
+        "吴懿"
+      ]
+    },
+    {
+      "id": "shu-05",
+      "juan": 5,
+      "global": 35,
+      "part": "蜀书",
+      "title": "诸葛亮传",
+      "kind": "juan",
+      "characters": [
+        "诸葛亮"
+      ]
+    },
+    {
+      "id": "shu-06",
+      "juan": 6,
+      "global": 36,
+      "part": "蜀书",
+      "title": "关张马黄赵传",
+      "kind": "juan",
+      "characters": [
+        "关羽",
+        "张飞",
+        "马超",
+        "黄忠",
+        "赵云"
+      ]
+    },
+    {
+      "id": "shu-07",
+      "juan": 7,
+      "global": 37,
+      "part": "蜀书",
+      "title": "庞统法正传",
+      "kind": "juan",
+      "characters": [
+        "庞统",
+        "法正"
+      ]
+    },
+    {
+      "id": "shu-08",
+      "juan": 8,
+      "global": 38,
+      "part": "蜀书",
+      "title": "许麋孙简伊秦传",
+      "kind": "juan",
+      "characters": [
+        "糜竺",
+        "简雍",
+        "秦宓"
+      ]
+    },
+    {
+      "id": "shu-09",
+      "juan": 9,
+      "global": 39,
+      "part": "蜀书",
+      "title": "董刘马陈董吕传",
+      "kind": "juan",
+      "characters": [
+        "马谡"
+      ]
+    },
+    {
+      "id": "shu-10",
+      "juan": 10,
+      "global": 40,
+      "part": "蜀书",
+      "title": "刘彭廖李刘魏杨传",
+      "kind": "juan",
+      "characters": [
+        "刘封",
+        "李严",
+        "魏延",
+        "杨仪"
+      ]
+    },
+    {
+      "id": "shu-11",
+      "juan": 11,
+      "global": 41,
+      "part": "蜀书",
+      "title": "霍王向张杨费传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "shu-12",
+      "juan": 12,
+      "global": 42,
+      "part": "蜀书",
+      "title": "杜周杜许孟来尹李谯郤传",
+      "kind": "juan",
+      "characters": [
+        "谯周"
+      ]
+    },
+    {
+      "id": "shu-13",
+      "juan": 13,
+      "global": 43,
+      "part": "蜀书",
+      "title": "黄李吕马王张传",
+      "kind": "juan",
+      "characters": [
+        "黄权",
+        "马忠",
+        "王平"
+      ]
+    },
+    {
+      "id": "shu-14",
+      "juan": 14,
+      "global": 44,
+      "part": "蜀书",
+      "title": "蒋琬费祎姜维传",
+      "kind": "juan",
+      "characters": [
+        "蒋琬",
+        "费祎",
+        "姜维"
+      ]
+    },
+    {
+      "id": "shu-15",
+      "juan": 15,
+      "global": 45,
+      "part": "蜀书",
+      "title": "邓张宗杨传",
+      "kind": "juan",
+      "characters": [
+        "邓芝",
+        "廖化"
+      ]
+    },
+    {
+      "id": "wu-01",
+      "juan": 1,
+      "global": 46,
+      "part": "吴书",
+      "title": "孙破虏讨逆传",
+      "kind": "juan",
+      "characters": [
+        "孙坚",
+        "孙策"
+      ]
+    },
+    {
+      "id": "wu-02",
+      "juan": 2,
+      "global": 47,
+      "part": "吴书",
+      "title": "吴主传",
+      "kind": "juan",
+      "characters": [
+        "孙权"
+      ]
+    },
+    {
+      "id": "wu-03",
+      "juan": 3,
+      "global": 48,
+      "part": "吴书",
+      "title": "三嗣主传",
+      "kind": "juan",
+      "characters": [
+        "孙皓"
+      ]
+    },
+    {
+      "id": "wu-04",
+      "juan": 4,
+      "global": 49,
+      "part": "吴书",
+      "title": "刘繇太史慈士燮传",
+      "kind": "juan",
+      "characters": [
+        "太史慈"
+      ]
+    },
+    {
+      "id": "wu-05",
+      "juan": 5,
+      "global": 50,
+      "part": "吴书",
+      "title": "妃嫔传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-06",
+      "juan": 6,
+      "global": 51,
+      "part": "吴书",
+      "title": "宗室传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-07",
+      "juan": 7,
+      "global": 52,
+      "part": "吴书",
+      "title": "张顾诸葛步传",
+      "kind": "juan",
+      "characters": [
+        "张昭",
+        "顾雍",
+        "诸葛瑾"
+      ]
+    },
+    {
+      "id": "wu-08",
+      "juan": 8,
+      "global": 53,
+      "part": "吴书",
+      "title": "张严程阚薛传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-09",
+      "juan": 9,
+      "global": 54,
+      "part": "吴书",
+      "title": "周瑜鲁肃吕蒙传",
+      "kind": "juan",
+      "characters": [
+        "周瑜",
+        "鲁肃",
+        "吕蒙"
+      ]
+    },
+    {
+      "id": "wu-10",
+      "juan": 10,
+      "global": 55,
+      "part": "吴书",
+      "title": "程黄韩蒋周陈董甘凌徐潘丁传",
+      "kind": "juan",
+      "characters": [
+        "黄盖",
+        "蒋钦",
+        "周泰",
+        "甘宁",
+        "凌统"
+      ]
+    },
+    {
+      "id": "wu-11",
+      "juan": 11,
+      "global": 56,
+      "part": "吴书",
+      "title": "朱治朱然吕范朱桓传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-12",
+      "juan": 12,
+      "global": 57,
+      "part": "吴书",
+      "title": "虞陆张骆陆吾朱传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-13",
+      "juan": 13,
+      "global": 58,
+      "part": "吴书",
+      "title": "陆逊传",
+      "kind": "juan",
+      "characters": [
+        "陆逊"
+      ]
+    },
+    {
+      "id": "wu-14",
+      "juan": 14,
+      "global": 59,
+      "part": "吴书",
+      "title": "吴主五子传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-15",
+      "juan": 15,
+      "global": 60,
+      "part": "吴书",
+      "title": "贺全吕周钟离传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-16",
+      "juan": 16,
+      "global": 61,
+      "part": "吴书",
+      "title": "潘濬陆凯传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-17",
+      "juan": 17,
+      "global": 62,
+      "part": "吴书",
+      "title": "是仪胡综传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-18",
+      "juan": 18,
+      "global": 63,
+      "part": "吴书",
+      "title": "吴范刘惇赵达传",
+      "kind": "juan",
+      "characters": []
+    },
+    {
+      "id": "wu-19",
+      "juan": 19,
+      "global": 64,
+      "part": "吴书",
+      "title": "诸葛滕二孙濮阳传",
+      "kind": "juan",
+      "characters": [
+        "诸葛恪"
+      ]
+    },
+    {
+      "id": "wu-20",
+      "juan": 20,
+      "global": 65,
+      "part": "吴书",
+      "title": "王楼贺韦华传",
+      "kind": "juan",
+      "characters": []
+    }
+  ],
+  "by_character": {
+    "曹操": [
+      "wei-01"
+    ],
+    "曹丕": [
+      "wei-02"
+    ],
+    "曹睿": [
+      "wei-03"
+    ],
+    "董卓": [
+      "wei-06"
+    ],
+    "袁绍": [
+      "wei-06"
+    ],
+    "袁术": [
+      "wei-06"
+    ],
+    "刘表": [
+      "wei-06"
+    ],
+    "吕布": [
+      "wei-07"
+    ],
+    "陈宫": [
+      "wei-07"
+    ],
+    "公孙瓒": [
+      "wei-08"
+    ],
+    "陶谦": [
+      "wei-08"
+    ],
+    "张绣": [
+      "wei-08"
+    ],
+    "张鲁": [
+      "wei-08"
+    ],
+    "夏侯惇": [
+      "wei-09"
+    ],
+    "夏侯渊": [
+      "wei-09"
+    ],
+    "曹仁": [
+      "wei-09"
+    ],
+    "曹洪": [
+      "wei-09"
+    ],
+    "曹真": [
+      "wei-09"
+    ],
+    "荀彧": [
+      "wei-10"
+    ],
+    "荀攸": [
+      "wei-10"
+    ],
+    "贾诩": [
+      "wei-10"
+    ],
+    "许攸": [
+      "wei-12"
+    ],
+    "程昱": [
+      "wei-14"
+    ],
+    "郭嘉": [
+      "wei-14"
+    ],
+    "董昭": [
+      "wei-14"
+    ],
+    "张辽": [
+      "wei-17"
+    ],
+    "乐进": [
+      "wei-17"
+    ],
+    "于禁": [
+      "wei-17"
+    ],
+    "张郃": [
+      "wei-17"
+    ],
+    "徐晃": [
+      "wei-17"
+    ],
+    "李典": [
+      "wei-18"
+    ],
+    "文聘": [
+      "wei-18"
+    ],
+    "许褚": [
+      "wei-18"
+    ],
+    "典韦": [
+      "wei-18"
+    ],
+    "庞德": [
+      "wei-18"
+    ],
+    "曹彰": [
+      "wei-19"
+    ],
+    "曹植": [
+      "wei-19"
+    ],
+    "杨修": [
+      "wei-21"
+    ],
+    "满宠": [
+      "wei-26"
+    ],
+    "邓艾": [
+      "wei-28"
+    ],
+    "钟会": [
+      "wei-28"
+    ],
+    "华佗": [
+      "wei-29"
+    ],
+    "刘璋": [
+      "shu-01"
+    ],
+    "刘备": [
+      "shu-02"
+    ],
+    "刘禅": [
+      "shu-03"
+    ],
+    "孙尚香": [
+      "shu-04"
+    ],
+    "吴懿": [
+      "shu-04"
+    ],
+    "诸葛亮": [
+      "shu-05"
+    ],
+    "关羽": [
+      "shu-06"
+    ],
+    "张飞": [
+      "shu-06"
+    ],
+    "马超": [
+      "shu-06"
+    ],
+    "黄忠": [
+      "shu-06"
+    ],
+    "赵云": [
+      "shu-06"
+    ],
+    "庞统": [
+      "shu-07"
+    ],
+    "法正": [
+      "shu-07"
+    ],
+    "糜竺": [
+      "shu-08"
+    ],
+    "简雍": [
+      "shu-08"
+    ],
+    "秦宓": [
+      "shu-08"
+    ],
+    "马谡": [
+      "shu-09"
+    ],
+    "刘封": [
+      "shu-10"
+    ],
+    "李严": [
+      "shu-10"
+    ],
+    "魏延": [
+      "shu-10"
+    ],
+    "杨仪": [
+      "shu-10"
+    ],
+    "谯周": [
+      "shu-12"
+    ],
+    "黄权": [
+      "shu-13"
+    ],
+    "马忠": [
+      "shu-13"
+    ],
+    "王平": [
+      "shu-13"
+    ],
+    "蒋琬": [
+      "shu-14"
+    ],
+    "费祎": [
+      "shu-14"
+    ],
+    "姜维": [
+      "shu-14"
+    ],
+    "邓芝": [
+      "shu-15"
+    ],
+    "廖化": [
+      "shu-15"
+    ],
+    "孙坚": [
+      "wu-01"
+    ],
+    "孙策": [
+      "wu-01"
+    ],
+    "孙权": [
+      "wu-02"
+    ],
+    "孙皓": [
+      "wu-03"
+    ],
+    "太史慈": [
+      "wu-04"
+    ],
+    "张昭": [
+      "wu-07"
+    ],
+    "顾雍": [
+      "wu-07"
+    ],
+    "诸葛瑾": [
+      "wu-07"
+    ],
+    "周瑜": [
+      "wu-09"
+    ],
+    "鲁肃": [
+      "wu-09"
+    ],
+    "吕蒙": [
+      "wu-09"
+    ],
+    "黄盖": [
+      "wu-10"
+    ],
+    "蒋钦": [
+      "wu-10"
+    ],
+    "周泰": [
+      "wu-10"
+    ],
+    "甘宁": [
+      "wu-10"
+    ],
+    "凌统": [
+      "wu-10"
+    ],
+    "陆逊": [
+      "wu-13"
+    ],
+    "诸葛恪": [
+      "wu-19"
+    ]
+  }
+}

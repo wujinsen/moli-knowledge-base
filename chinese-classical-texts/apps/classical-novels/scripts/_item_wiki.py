@@ -11,8 +11,9 @@
 | 金瓶梅 | 关键物品 | 物证/乐器/毒物/名场面饮食 | 地点、情节链、人物 id、customs 凑分/结拜/宴饮 |
 | 西游记 | 喜好 | 饮食/人物/名物；地点仅绑定人物白名单 | 洞府职责、主仆部属、**驻地=faction 勿填**、情节词（助战/叙旧） |
 | 西游记 | 关键物品 | 主兵器/取经三宝（人物） | 地点、情节/职责链、人物 id；妖怪用 `法宝[]` |
+| 三国演义 | 喜好 | 技艺/饮食/名物/爱才（酒、春秋、诗、音律、人才、赤兔、弓马） | 性格词、计策、地望、职分（隐忍/忠勇/淡泊/火攻/江东…） |
 
-清理脚本：prune_hlm_likes · prune_hlm_keepsakes · prune_jpm_likes · prune_jpm_keepsakes · prune_jpm_costumes · prune_xyj_likes · prune_xyj_keepsakes
+清理脚本：prune_hlm_likes · prune_hlm_keepsakes · prune_jpm_likes · prune_jpm_keepsakes · prune_jpm_costumes · prune_xyj_likes · prune_xyj_keepsakes · prune_sanguo_likes
 全局审计：python scripts/audit_bestiary_semantics.py
 """
 from __future__ import annotations
@@ -408,6 +409,36 @@ def filter_jpm_costume_ids(
     return out
 
 
+# 三国演义图鉴「喜好」：技艺/饮食/名物/爱才；勿填性格、计策、地望、职分
+SANGUO_LIKE_ALLOW = frozenset(
+    {
+        "酒",
+        "春秋",
+        "诗",
+        "音律",
+        "人才",
+        "赤兔",
+        "弓马",
+    }
+)
+
+
+def is_sanguo_valid_like(iid: str) -> bool:
+    return bool(iid) and iid in SANGUO_LIKE_ALLOW
+
+
+def filter_sanguo_like_ids(ids: list[str], *args, **kwargs) -> list[str]:
+    out: list[str] = []
+    seen: set[str] = set()
+    for iid in ids:
+        if not iid or iid in seen:
+            continue
+        if is_sanguo_valid_like(iid):
+            seen.add(iid)
+            out.append(iid)
+    return out
+
+
 def validate_card_field_semantics(
     book: str,
     cid: str,
@@ -477,6 +508,10 @@ def validate_card_field_semantics(
                 issues.append(f"妖怪误填关键物品: {cid} · {keys}")
             elif filtered != keys:
                 issues.append(f"关键物品非法: {cid} · {keys} → 应 {filtered}")
+    elif book == "三国演义":
+        bad_likes = [x for x in likes if x not in filter_sanguo_like_ids([x])]
+        if bad_likes:
+            issues.append(f"喜好语义非法: {cid} · {bad_likes}")
     return issues
 
 

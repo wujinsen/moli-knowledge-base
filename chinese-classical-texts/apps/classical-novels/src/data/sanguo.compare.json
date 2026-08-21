@@ -1,0 +1,2485 @@
+{
+  "book": "三国演义",
+  "slug": "sanguo",
+  "generated_by": "build_compare.py",
+  "variant_total": 124,
+  "chapter_count_with_variants": 119,
+  "pairs": {
+    "jiajing-maoping": {
+      "left": "嘉靖壬午本",
+      "right": "毛评本",
+      "label": "嘉靖 ↔ 毛评",
+      "variant_count": 124,
+      "chapters_with_variants": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        51,
+        52,
+        53,
+        54,
+        55,
+        56,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        68,
+        69,
+        70,
+        71,
+        72,
+        73,
+        74,
+        75,
+        76,
+        77,
+        78,
+        79,
+        80,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        91,
+        92,
+        93,
+        94,
+        95,
+        96,
+        97,
+        98,
+        99,
+        100,
+        101,
+        102,
+        103,
+        104,
+        105,
+        106,
+        107,
+        108,
+        109,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120
+      ]
+    }
+  },
+  "by_chapter": {
+    "1": [
+      {
+        "id": "sgy-v-c-001",
+        "category": "删润",
+        "summary": "卷首：嘉靖无《临江仙》，毛本以杨慎词开篇。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "（卷首无词，则文直入「后汉桓帝崩，灵帝即位」）",
+        "text_b": "滚滚长江东逝水，浪花淘尽英雄。……——调寄《临江仙》",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "卷首",
+          "临江仙"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      },
+      {
+        "id": "sgy-v-c-002",
+        "category": "措辞",
+        "summary": "张飞表字：嘉靖作益德，毛本作翼德。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "某姓张，名飞，字益德。",
+        "text_b": "某姓张名飞，字翼德。",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "张飞",
+          "用字"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      },
+      {
+        "id": "sgy-v-c-003",
+        "category": "删润",
+        "summary": "曹操出场：嘉靖有长赞（好英雄、齐桓晋文），毛本缩为外貌三句。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "为首闪出一个好英雄，身长七尺，细眼长髯。胆量过人，机谋出众，笑齐桓、晋文无匡扶之才，论赵高、王莽少纵横之策。用兵仿佛孙、吴，胸内熟谙韬略。",
+        "text_b": "为首闪出一将，身长七尺，细眼长髯，官拜骑都尉，沛国谯郡人也，姓曹名操字孟德。",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "曹操",
+          "拥刘贬曹"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      },
+      {
+        "id": "sgy-v-c-004",
+        "category": "删润",
+        "summary": "灾异对策：嘉靖全录杨赐、蔡邕对；毛本压成蔡邕数句。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "召光禄大夫杨赐等诣金商门……赐对曰：臣闻《春秋》讖曰……议郎蔡邕亦对，其略曰：臣伏思诸异，皆亡国之怪也。",
+        "text_b": "帝下诏问群臣以灾异之由，议郎蔡邕上疏，以为蜺堕鸡化，乃妇寺干政之所致，言颇切直。",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "论赞",
+          "奏疏"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      },
+      {
+        "id": "sgy-v-t-001",
+        "category": "回目",
+        "summary": "第1回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "祭天地桃园结义　刘玄德斩寇立功",
+        "text_b": "宴桃园豪杰三结义　斩黄巾英雄首立功",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "2": [
+      {
+        "id": "sgy-v-t-002",
+        "category": "回目",
+        "summary": "第2回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "安喜张飞鞭督邮　何进谋杀十常侍",
+        "text_b": "张翼德怒鞭督邮　何国舅谋诛宦竖",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "3": [
+      {
+        "id": "sgy-v-t-003",
+        "category": "回目",
+        "summary": "第3回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "董卓议立陈留王　吕布刺杀丁建阳",
+        "text_b": "议温明董卓叱丁原　馈金珠李肃说吕布",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "4": [
+      {
+        "id": "sgy-v-t-004",
+        "category": "回目",
+        "summary": "第4回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "废汉君董卓弄权　曹孟德谋杀董卓",
+        "text_b": "废汉帝陈留践位　谋董贼孟德献刀",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "5": [
+      {
+        "id": "sgy-v-t-005",
+        "category": "回目",
+        "summary": "第5回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操起兵伐董卓　虎牢关三战吕布",
+        "text_b": "发矫诏诸镇应曹公　破关兵三英战吕布",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "6": [
+      {
+        "id": "sgy-v-t-006",
+        "category": "回目",
+        "summary": "第6回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "董卓火烧长乐宫　袁绍孙坚夺玉玺",
+        "text_b": "焚金阙董卓行凶　匿玉玺孙坚背约",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "7": [
+      {
+        "id": "sgy-v-t-007",
+        "category": "回目",
+        "summary": "第7回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "赵子龙磐河大战　孙坚跨江战刘表",
+        "text_b": "袁绍磐河战公孙　孙坚跨江击刘表",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "8": [
+      {
+        "id": "sgy-v-t-008",
+        "category": "回目",
+        "summary": "第8回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "司徒王允说貂蝉　凤仪亭布戏貂蝉",
+        "text_b": "王司徒巧使连环计　董太师大闹凤仪亭",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "9": [
+      {
+        "id": "sgy-v-t-009",
+        "category": "回目",
+        "summary": "第9回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "王允授计诛董卓　李傕郭汜寇长安",
+        "text_b": "除暴凶吕布助司徒　犯长安李傕听贾诩",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "10": [
+      {
+        "id": "sgy-v-t-010",
+        "category": "回目",
+        "summary": "第10回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "李傕郭汜杀樊稠　曹操兴兵报父仇",
+        "text_b": "勤王室马腾举义　报父仇曹操兴师",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "11": [
+      {
+        "id": "sgy-v-t-011",
+        "category": "回目",
+        "summary": "第11回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德北海解围　吕温侯濮阳大战",
+        "text_b": "刘皇叔北海救孔融　吕温侯濮阳破曹操",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "12": [
+      {
+        "id": "sgy-v-t-012",
+        "category": "回目",
+        "summary": "第12回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "陶恭祖三让徐州　曹操定陶破吕布",
+        "text_b": "陶恭祖三让徐州　曹孟穗大战吕布",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "13": [
+      {
+        "id": "sgy-v-t-013",
+        "category": "回目",
+        "summary": "第13回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "李傕郭汜乱长安　杨奉董承双救驾",
+        "text_b": "李傕郭汜大交兵　杨奉董承双救驾",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "14": [
+      {
+        "id": "sgy-v-t-014",
+        "category": "回目",
+        "summary": "第14回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "迁銮舆曹操秉政　吕布夜月夺徐州",
+        "text_b": "曹孟德移驾幸许都　吕奉先乘夜袭徐郡",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "15": [
+      {
+        "id": "sgy-v-t-015",
+        "category": "回目",
+        "summary": "第15回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孙策大战太史慈　孙策大战严白虎",
+        "text_b": "太史慈酣斗小霸王　孙伯符大战严白虎",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "16": [
+      {
+        "id": "sgy-v-t-016",
+        "category": "回目",
+        "summary": "第16回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "吕奉先辕门射戟　曹操兴兵击张绣",
+        "text_b": "吕奉先射戟辕门　曹孟德败师淯水",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "17": [
+      {
+        "id": "sgy-v-t-017",
+        "category": "回目",
+        "summary": "第17回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "袁术七路下徐州　曹操会兵击袁术",
+        "text_b": "袁公路大起七军　曹孟德会合三将",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "18": [
+      {
+        "id": "sgy-v-t-018",
+        "category": "回目",
+        "summary": "第18回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "决胜负贾诩谈兵　夏侯惇拔矢啖睛",
+        "text_b": "贾文和料敌决胜　夏侯惇拨矢啖睛",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "19": [
+      {
+        "id": "sgy-v-t-019",
+        "category": "回目",
+        "summary": "第19回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "吕布败走下邳城　白门曹操斩吕布",
+        "text_b": "下邳城曹操鏖兵　白门楼吕布殒命",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "20": [
+      {
+        "id": "sgy-v-t-020",
+        "category": "回目",
+        "summary": "第20回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹孟德许田射鹿　董承密受衣带诏",
+        "text_b": "曹阿瞒许田打围　董国舅内阁受诏",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "21": [
+      {
+        "id": "sgy-v-t-021",
+        "category": "回目",
+        "summary": "第21回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "青梅煮酒论英雄　关云长袭斩车胄",
+        "text_b": "曹操煮酒论英雄　关公赚城斩车胄",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "22": [
+      {
+        "id": "sgy-v-t-022",
+        "category": "回目",
+        "summary": "第22回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹公分兵拒袁绍　关张擒刘岱王忠",
+        "text_b": "袁曹各起马步三军　关张共擒王刘二将",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "23": [
+      {
+        "id": "sgy-v-t-023",
+        "category": "回目",
+        "summary": "第23回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "祢衡裸体骂曹操　曹孟德三勘吉平",
+        "text_b": "祢正平裸衣骂贼　吉太医下毒遭刑",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "24": [
+      {
+        "id": "sgy-v-t-024",
+        "category": "回目",
+        "summary": "第24回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操勒死董贵妃　玄德匹马奔冀州",
+        "text_b": "国贼行凶杀贵妃　皇叔败走投袁绍",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "25": [
+      {
+        "id": "sgy-v-t-025",
+        "category": "回目",
+        "summary": "第25回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "张辽义说关云长　云长策马刺颜良",
+        "text_b": "屯土山关公约三事　救白马曹操解重围",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "26": [
+      {
+        "id": "sgy-v-t-026",
+        "category": "回目",
+        "summary": "第26回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "云长延津诛文丑　关云长封金挂印",
+        "text_b": "袁本初败兵折将　关云长挂印封金",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "27": [
+      {
+        "id": "sgy-v-t-027",
+        "category": "回目",
+        "summary": "第27回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "关云长千里独行　关云长五关斩将",
+        "text_b": "美髯公千里走单骑　汉寿侯五关斩六将",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "28": [
+      {
+        "id": "sgy-v-t-028",
+        "category": "回目",
+        "summary": "第28回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "云长擂鼓斩蔡阳　刘玄德古城聚义",
+        "text_b": "斩蔡阳兄弟释疑　会古城主臣聚义",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "29": [
+      {
+        "id": "sgy-v-t-029",
+        "category": "回目",
+        "summary": "第29回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孙策怒斩于神仙　孙权领众据江东",
+        "text_b": "小霸王怒斩于吉　碧眼儿坐领江东",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "30": [
+      {
+        "id": "sgy-v-t-030",
+        "category": "回目",
+        "summary": "第30回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操官渡战袁绍　曹操乌巢烧粮草",
+        "text_b": "战官渡本初败绩　劫乌巢孟德烧粮",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "31": [
+      {
+        "id": "sgy-v-t-031",
+        "category": "回目",
+        "summary": "第31回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操仓亭破袁绍　刘玄德败走荆州",
+        "text_b": "曹操仓亭破本初　玄德荆州依刘表",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "32": [
+      {
+        "id": "sgy-v-t-032",
+        "category": "回目",
+        "summary": "第32回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "袁谭袁尚争冀州　曹操决水淹冀州",
+        "text_b": "夺冀州袁尚争锋　决漳河许攸献计",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "33": [
+      {
+        "id": "sgy-v-t-033",
+        "category": "回目",
+        "summary": "第33回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操引兵取壶关　郭嘉遗计定辽东",
+        "text_b": "曹丕乘乱纳甄氏　郭嘉遗计定辽东",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "34": [
+      {
+        "id": "sgy-v-t-034",
+        "category": "回目",
+        "summary": "第34回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德襄阳赴会　玄德跃马跳檀溪",
+        "text_b": "蔡夫人隔屏听密语　刘皇叔跃马过檀溪",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "35": [
+      {
+        "id": "sgy-v-t-035",
+        "category": "回目",
+        "summary": "第35回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德遇司马徽　玄德新野遇徐庶",
+        "text_b": "玄德南漳逢隐沧　单福新野遇英主",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "36": [
+      {
+        "id": "sgy-v-t-036",
+        "category": "回目",
+        "summary": "第36回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "徐庶定计取樊城　徐庶走荐诸葛亮",
+        "text_b": "玄德用计袭樊城　元直走马荐诸葛",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "37": [
+      {
+        "id": "sgy-v-t-037",
+        "category": "回目",
+        "summary": "第37回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德三顾茅庐　玄德风雪访孔明",
+        "text_b": "司马徽再荐名士　刘玄德三顾草庐",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "38": [
+      {
+        "id": "sgy-v-t-038",
+        "category": "回目",
+        "summary": "第38回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "定三分亮出茅庐　孙权跨江破黄祖",
+        "text_b": "定三分隆中决策　战长江孙氏报仇",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "39": [
+      {
+        "id": "sgy-v-t-039",
+        "category": "回目",
+        "summary": "第39回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明遗计救刘琦　诸葛亮博望烧屯",
+        "text_b": "荆州城公子三求计　博望坡军师初用兵",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "40": [
+      {
+        "id": "sgy-v-t-040",
+        "category": "回目",
+        "summary": "第40回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "献荆州粲说刘琮　诸葛亮火烧新野",
+        "text_b": "蔡夫人议献荆州　诸葛亮火烧新野",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "41": [
+      {
+        "id": "sgy-v-t-041",
+        "category": "回目",
+        "summary": "第41回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德败走江陵　长阪坡赵云救主",
+        "text_b": "刘玄德携民渡江　赵子龙单骑救主",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "42": [
+      {
+        "id": "sgy-v-t-042",
+        "category": "回目",
+        "summary": "第42回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "张益德据水断桥　刘玄德败走夏口",
+        "text_b": "张翼德大闹长坂桥　刘豫州败走汉津口",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "43": [
+      {
+        "id": "sgy-v-t-043",
+        "category": "回目",
+        "summary": "第43回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮舌战群儒　诸葛亮智激孙权",
+        "text_b": "诸葛亮舌战群儒　鲁子敬力排众议",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "44": [
+      {
+        "id": "sgy-v-t-044",
+        "category": "回目",
+        "summary": "第44回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮智说周瑜　周瑜定计破曹操",
+        "text_b": "孔明用智激周瑜　孙权决计破曹操",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "45": [
+      {
+        "id": "sgy-v-t-045",
+        "category": "回目",
+        "summary": "第45回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "周瑜三江战曹操　群英会瑜智蒋干",
+        "text_b": "三江口曹操折兵　群英会蒋干中计",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "46": [
+      {
+        "id": "sgy-v-t-046",
+        "category": "回目",
+        "summary": "第46回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮计伏周瑜　黄盖献计破曹操",
+        "text_b": "用奇谋孔明借箭　献密计黄盖受刑",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "47": [
+      {
+        "id": "sgy-v-t-047",
+        "category": "回目",
+        "summary": "第47回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "阚泽密献诈降书　庞统进献连环计",
+        "text_b": "阚泽密献诈降书　庞统巧授连环计",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "48": [
+      {
+        "id": "sgy-v-t-048",
+        "category": "回目",
+        "summary": "第48回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹孟德横槊赋诗　曹操三江调水军",
+        "text_b": "宴长江曹操赋诗　锁战船北军用武",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "49": [
+      {
+        "id": "sgy-v-t-049",
+        "category": "回目",
+        "summary": "第49回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "七星坛诸葛祭风　周公瑾赤壁鏖兵",
+        "text_b": "七星坛诸葛祭风　三江口周瑜纵火",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "50": [
+      {
+        "id": "sgy-v-t-050",
+        "category": "回目",
+        "summary": "第50回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操败走华容道　关云长义释曹操",
+        "text_b": "诸葛亮智算华容　关云长义释曹操",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "51": [
+      {
+        "id": "sgy-v-t-051",
+        "category": "回目",
+        "summary": "第51回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "周瑜南郡战曹仁　诸葛亮一气周瑜",
+        "text_b": "曹仁大战东吴兵　孔明一气周公瑾",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "52": [
+      {
+        "id": "sgy-v-t-052",
+        "category": "回目",
+        "summary": "第52回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮傍略四郡　赵子龙智取桂阳",
+        "text_b": "诸葛亮智辞鲁肃　赵子龙计取桂阳",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "53": [
+      {
+        "id": "sgy-v-t-053",
+        "category": "回目",
+        "summary": "第53回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "黄忠魏延献长沙　孙仲谋合淝大战",
+        "text_b": "关云长义释黄汉升　孙仲谋大战张文远",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "54": [
+      {
+        "id": "sgy-v-t-054",
+        "category": "回目",
+        "summary": "第54回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "周瑜定计取荊州　刘玄德娶孙夫人",
+        "text_b": "吴国太佛寺看新郎　刘皇叔洞房续佳偶",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "55": [
+      {
+        "id": "sgy-v-t-055",
+        "category": "回目",
+        "summary": "第55回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "锦嚢计赵云救主　诸葛亮二气周瑜",
+        "text_b": "玄德智激孙夫人　孔明二气周公瑾",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "56": [
+      {
+        "id": "sgy-v-t-056",
+        "category": "回目",
+        "summary": "第56回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操大宴铜雀台　诸葛亮三气周瑜",
+        "text_b": "曹操大宴铜雀台　孔明三气周公瑾",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "57": [
+      {
+        "id": "sgy-v-t-057",
+        "category": "回目",
+        "summary": "第57回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮大哭周瑜　耒阳张飞荐凤雏",
+        "text_b": "柴桑口卧龙吊丧　耒阳县凤雏理事",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "58": [
+      {
+        "id": "sgy-v-t-058",
+        "category": "回目",
+        "summary": "第58回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "马超兴兵取潼关　马孟起渭桥六战",
+        "text_b": "马孟起兴兵雪恨　曹阿瞒割须弃袍",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "59": [
+      {
+        "id": "sgy-v-t-059",
+        "category": "回目",
+        "summary": "第59回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "许褚大战马孟起　马孟起步战五将",
+        "text_b": "许诸裸衣斗马超　曹操抹书问韩遂",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "60": [
+      {
+        "id": "sgy-v-t-060",
+        "category": "回目",
+        "summary": "第60回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "张永年反难杨修　庞统献策取西川",
+        "text_b": "张永年反难杨修　庞士元议取西蜀",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "61": [
+      {
+        "id": "sgy-v-t-061",
+        "category": "回目",
+        "summary": "第61回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "赵云截江夺幼主　曹操兴兵下江南",
+        "text_b": "赵云截江夺阿斗　孙权遗书退老瞒",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "62": [
+      {
+        "id": "sgy-v-t-062",
+        "category": "回目",
+        "summary": "第62回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "玄德斩杨怀高沛　黄忠魏延大争功",
+        "text_b": "取涪关杨高授首　攻雒城黄魏争功",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "63": [
+      {
+        "id": "sgy-v-t-063",
+        "category": "回目",
+        "summary": "第63回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "落凤坡箭射庞统　张益德义释严颜",
+        "text_b": "诸葛亮痛哭庞统　张翼德义释严颜",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "65": [
+      {
+        "id": "sgy-v-t-065",
+        "category": "回目",
+        "summary": "第65回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "葭萌张飞战马超　刘玄德平定益州",
+        "text_b": "马超大战葭萌关　刘备自领益州牧",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "66": [
+      {
+        "id": "sgy-v-t-066",
+        "category": "回目",
+        "summary": "第66回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "关云长单刀赴会　曹操杖杀伏皇后",
+        "text_b": "关云长单刀赴会　伏皇后为国捐生",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "67": [
+      {
+        "id": "sgy-v-t-067",
+        "category": "回目",
+        "summary": "第67回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操汉中破张鲁　张辽大战逍遥津",
+        "text_b": "曹操平定汉中地　张辽威震逍遥津",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "68": [
+      {
+        "id": "sgy-v-t-068",
+        "category": "回目",
+        "summary": "第68回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "甘宁百骑劫曹营　魏王宫左慈掷杯",
+        "text_b": "甘宁百骑劫魏营　左慈掷杯戏曹操",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "69": [
+      {
+        "id": "sgy-v-t-069",
+        "category": "回目",
+        "summary": "第69回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操试神卜管辂　耿纪韦晃讨曹操",
+        "text_b": "卜周易管辂知机　讨汉贼五臣死节",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "70": [
+      {
+        "id": "sgy-v-t-070",
+        "category": "回目",
+        "summary": "第70回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "瓦口张飞战张郃　黄忠严颜双建功",
+        "text_b": "猛张飞智取瓦口隘　老黄忠计夺天荡山",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "71": [
+      {
+        "id": "sgy-v-t-071",
+        "category": "回目",
+        "summary": "第71回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "黄忠馘斩夏侯渊　赵子龙汉水大战",
+        "text_b": "占对山黄忠逸待劳　据汉水赵云寡胜众",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "72": [
+      {
+        "id": "sgy-v-t-072",
+        "category": "回目",
+        "summary": "第72回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘玄德智取汉中　曹孟德忌杀杨修",
+        "text_b": "诸葛亮智取汉中　曹阿瞒兵退斜谷",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "73": [
+      {
+        "id": "sgy-v-t-073",
+        "category": "回目",
+        "summary": "第73回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘备进位汉中王　关云长威震华夏",
+        "text_b": "玄德进位汉中王　云长攻拔襄阳郡",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "74": [
+      {
+        "id": "sgy-v-t-074",
+        "category": "回目",
+        "summary": "第74回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "庞德抬榇战关公　关云长水淹七军",
+        "text_b": "庞令明抬榇决死战　关云长放水淹七军",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "75": [
+      {
+        "id": "sgy-v-t-075",
+        "category": "回目",
+        "summary": "第75回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "关云长刮骨疗毒　吕子明智取荆州",
+        "text_b": "关云长刮骨疗毒　吕子明白衣渡江",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "76": [
+      {
+        "id": "sgy-v-t-076",
+        "category": "回目",
+        "summary": "第76回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "关云长大战徐晃　关云长夜走麦城",
+        "text_b": "徐公明大战沔水　关云长败走麦城",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "77": [
+      {
+        "id": "sgy-v-t-077",
+        "category": "回目",
+        "summary": "第77回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "玉泉山关公显圣　汉中王痛哭关公",
+        "text_b": "玉泉山关公显圣　洛阳城曹操感神",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "78": [
+      {
+        "id": "sgy-v-t-078",
+        "category": "回目",
+        "summary": "第78回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹操杀神医华陀　魏太子曹丕秉政",
+        "text_b": "治风疾神医身死　传遗命奸雄数终",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "79": [
+      {
+        "id": "sgy-v-t-079",
+        "category": "回目",
+        "summary": "第79回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "曹子建七步成章　汉中王怒杀刘封",
+        "text_b": "兄逼弟曹植赋诗　侄陷叔刘封伏法",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "80": [
+      {
+        "id": "sgy-v-t-080",
+        "category": "回目",
+        "summary": "第80回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "废献帝曹丕篡汉　汉中王成都称帝",
+        "text_b": "曹丕废帝篡炎刘　汉王正位续大统",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "81": [
+      {
+        "id": "sgy-v-t-081",
+        "category": "回目",
+        "summary": "第81回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "范强张达刺张飞　刘先主兴兵伐吴",
+        "text_b": "急兄仇张飞遇害　　雪弟恨先主兴兵",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "82": [
+      {
+        "id": "sgy-v-t-082",
+        "category": "回目",
+        "summary": "第82回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "吴臣赵咨说曹丕　关兴斩将救张苞",
+        "text_b": "孙权降魏受九锡　先主征吴赏六军",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "83": [
+      {
+        "id": "sgy-v-t-083",
+        "category": "回目",
+        "summary": "第83回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "刘先主猇亭大战　陆逊定计破蜀兵",
+        "text_b": "战猇亭先主得仇人　守江口书生拜大将",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "84": [
+      {
+        "id": "sgy-v-t-084",
+        "category": "回目",
+        "summary": "第84回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "先主夜走白帝城　八阵图石伏陆逊",
+        "text_b": "陆逊营烧七百里　孔明巧布八阵图",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "85": [
+      {
+        "id": "sgy-v-t-085",
+        "category": "回目",
+        "summary": "第85回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "白帝城先主托孤　曹丕五路下西川",
+        "text_b": "刘先主遗诏托孤儿　诸葛亮安居平五路",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "86": [
+      {
+        "id": "sgy-v-t-086",
+        "category": "回目",
+        "summary": "第86回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "难张温秦宓论天　泛龙舟魏主伐吴",
+        "text_b": "难张温秦宓逞天辩　破曹丕徐盛用火攻",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "87": [
+      {
+        "id": "sgy-v-t-087",
+        "category": "回目",
+        "summary": "第87回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明兴兵征孟获　诸葛亮一擒孟获",
+        "text_b": "征南寇丞相大兴师　抗天兵蛮王初受执",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "88": [
+      {
+        "id": "sgy-v-t-088",
+        "category": "回目",
+        "summary": "第88回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮二擒孟获　诸葛亮三擒孟获",
+        "text_b": "渡泸水再缚番王　识诈降三擒孟获",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "89": [
+      {
+        "id": "sgy-v-t-089",
+        "category": "回目",
+        "summary": "第89回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮四擒孟获　诸葛亮五擒孟获",
+        "text_b": "武乡侯四番用计　南蛮王五次遭擒",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "90": [
+      {
+        "id": "sgy-v-t-090",
+        "category": "回目",
+        "summary": "第90回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮六擒孟获　诸葛亮七擒孟获",
+        "text_b": "驱巨善六破蛮兵　烧藤甲七擒孟获",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "91": [
+      {
+        "id": "sgy-v-t-091",
+        "category": "回目",
+        "summary": "第91回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明秋夜祭泸水　孔明初上出师表",
+        "text_b": "祭泸水汉相班师　伐中原武侯上表",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "92": [
+      {
+        "id": "sgy-v-t-092",
+        "category": "回目",
+        "summary": "第92回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "赵子龙大破魏兵　诸葛亮智取三郡",
+        "text_b": "赵子龙力斩五将　诸葛亮智取三城",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "93": [
+      {
+        "id": "sgy-v-t-093",
+        "category": "回目",
+        "summary": "第93回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明以智伏姜维　孔明祁山破曹真",
+        "text_b": "姜伯约归降孔明　武乡侯骂死王朝",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "94": [
+      {
+        "id": "sgy-v-t-094",
+        "category": "回目",
+        "summary": "第94回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明大破铁车兵　司马懿智擒孟达",
+        "text_b": "诸葛亮乘雪破羌兵　司马懿克日擒孟达",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "95": [
+      {
+        "id": "sgy-v-t-095",
+        "category": "回目",
+        "summary": "第95回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "司马懿智取街亭　孔明智退司马懿",
+        "text_b": "马谡拒谏失街亭　武侯弹琴退仲达",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "96": [
+      {
+        "id": "sgy-v-t-096",
+        "category": "回目",
+        "summary": "第96回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明挥泪斩马谡　陆逊石亭破曹休",
+        "text_b": "孔明挥泪斩马谡　周鲂断发赚曹休",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "97": [
+      {
+        "id": "sgy-v-t-097",
+        "category": "回目",
+        "summary": "第97回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明再上出师表　诸葛亮二出祁山",
+        "text_b": "讨魏国武侯再上表　破曹兵姜维诈献书",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "98": [
+      {
+        "id": "sgy-v-t-098",
+        "category": "回目",
+        "summary": "第98回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明遗计斩王双　诸葛亮三出祁山",
+        "text_b": "追汉军王双受诛　袭陈仓武侯取胜",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "99": [
+      {
+        "id": "sgy-v-t-099",
+        "category": "回目",
+        "summary": "第99回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明智败司马懿　仲达兴兵寇汉中",
+        "text_b": "诸葛亮大破魏兵　司马懿入寇西蜀",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "100": [
+      {
+        "id": "sgy-v-t-100",
+        "category": "回目",
+        "summary": "第100回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮四出祁山　孔明祁山布八阵",
+        "text_b": "汉兵劫寨破曹真　武侯斗阵辱仲达",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "101": [
+      {
+        "id": "sgy-v-t-101",
+        "category": "回目",
+        "summary": "第101回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮五出祁山　木门道弩射张郃",
+        "text_b": "出陇上诸葛妆神　奔剑阁张郃中计",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "102": [
+      {
+        "id": "sgy-v-t-102",
+        "category": "回目",
+        "summary": "第102回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "诸葛亮六出祁山　孔明造木牛流马",
+        "text_b": "司马懿占北原渭桥　诸葛亮造木牛流马",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "103": [
+      {
+        "id": "sgy-v-t-103",
+        "category": "回目",
+        "summary": "第103回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明火烧木栅寨　孔明秋夜祭北斗",
+        "text_b": "上方谷司马受困　五丈原诸葛禳星",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "104": [
+      {
+        "id": "sgy-v-t-104",
+        "category": "回目",
+        "summary": "第104回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孔明秋风五丈原　死诸葛走活仲达",
+        "text_b": "陨大星汉丞相归天　见木像魏都督丧胆",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "105": [
+      {
+        "id": "sgy-v-t-105",
+        "category": "回目",
+        "summary": "第105回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "武侯遗计斩魏延　魏折长安承露盘",
+        "text_b": "武侯预伏锦囊计　魏主拆取承露盘",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "106": [
+      {
+        "id": "sgy-v-t-106",
+        "category": "回目",
+        "summary": "第106回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "司马懿退公孙渊　司马懿谋杀曹爽",
+        "text_b": "公孙渊兵败死襄平　司马懿诈病赚曹爽",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "107": [
+      {
+        "id": "sgy-v-t-107",
+        "category": "回目",
+        "summary": "第107回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "司马懿父子秉政　姜维大战牛头山",
+        "text_b": "魏主政归司马氏　姜维兵败牛头山",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "108": [
+      {
+        "id": "sgy-v-t-108",
+        "category": "回目",
+        "summary": "第108回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "战徐塘吴魏交兵　孙峻谋杀诸葛恪",
+        "text_b": "丁奉雪中奋短兵　孙峻席间施密计",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "109": [
+      {
+        "id": "sgy-v-t-109",
+        "category": "回目",
+        "summary": "第109回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "姜维计困司马昭　司马师废主立君",
+        "text_b": "困司马汉将奇谋　废曹芳魏家果报",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "110": [
+      {
+        "id": "sgy-v-t-110",
+        "category": "回目",
+        "summary": "第110回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "文鸯单骑退雄兵　姜维洮西败魏兵",
+        "text_b": "文鸯单骑退雄兵　姜维背水破大敌",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "111": [
+      {
+        "id": "sgy-v-t-111",
+        "category": "回目",
+        "summary": "第111回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "邓艾段谷破姜维　司马昭破诸葛诞",
+        "text_b": "邓士载智败姜伯约　诸葛诞义讨司马昭",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "112": [
+      {
+        "id": "sgy-v-t-112",
+        "category": "回目",
+        "summary": "第112回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "忠义士于诠死节　姜维长城战邓艾",
+        "text_b": "救寿春于诠死节　取长城伯约鏖兵",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "113": [
+      {
+        "id": "sgy-v-t-113",
+        "category": "回目",
+        "summary": "第113回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "孙琳废吴主孙休　姜维祁山战邓艾",
+        "text_b": "丁奉定计斩孙綝　姜维斗阵破邓艾",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "114": [
+      {
+        "id": "sgy-v-t-114",
+        "category": "回目",
+        "summary": "第114回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "司马昭弑杀曹髦　姜伯约弃车大战",
+        "text_b": "曹髦驱车死南阙　姜维弃粮胜魏兵",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "115": [
+      {
+        "id": "sgy-v-t-115",
+        "category": "回目",
+        "summary": "第115回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "姜伯约洮阳大战　姜维避祸屯田计",
+        "text_b": "诏班师后主信谗　托屯田姜维避祸",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "116": [
+      {
+        "id": "sgy-v-t-116",
+        "category": "回目",
+        "summary": "第116回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "钟会邓艾取汉中　姜维大战剑门关",
+        "text_b": "钟会分兵汉中道　武侯显圣定军山",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "117": [
+      {
+        "id": "sgy-v-t-117",
+        "category": "回目",
+        "summary": "第117回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "凿山岭邓艾袭川　诸葛瞻大战邓艾",
+        "text_b": "邓士载偷度阴平　诸葛瞻战死绵竹",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "118": [
+      {
+        "id": "sgy-v-t-118",
+        "category": "回目",
+        "summary": "第118回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "蜀后主舆榇出降　邓艾钟会大争功",
+        "text_b": "哭祖庙一王死孝　入西川二士争功",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "119": [
+      {
+        "id": "sgy-v-t-119",
+        "category": "回目",
+        "summary": "第119回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "姜维一计害三贤　司马复夺受禅台",
+        "text_b": "假投降巧计成虚话　再受禅依样画葫芦",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ],
+    "120": [
+      {
+        "id": "sgy-v-c-005",
+        "category": "删润",
+        "summary": "全书收束：毛本回扣「合久必分，分久必合」；嘉靖无此句，径入古风。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "自此三国归于晋帝司马炎，为一统之基矣。后人有古风一篇，叹曰：",
+        "text_b": "自此三国归于晋帝司马炎，为一统之基矣。此所谓「天下大势，合久必分，分久必合」者也。",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "结构",
+          "古风"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      },
+      {
+        "id": "sgy-v-t-120",
+        "category": "回目",
+        "summary": "第120回则目/回目：嘉靖两则 vs 毛评对偶。",
+        "edition_a": "嘉靖壬午本",
+        "edition_b": "毛评本",
+        "text_a": "羊祜病中荐杜预　王濬计取石头城",
+        "text_b": "荐杜预老将献新谋　降孙皓三分归一统",
+        "topic_id": "嘉靖本与毛评本",
+        "tags": [
+          "回目",
+          "则目"
+        ],
+        "pairs": [
+          "jiajing-maoping"
+        ]
+      }
+    ]
+  },
+  "topics": []
+}

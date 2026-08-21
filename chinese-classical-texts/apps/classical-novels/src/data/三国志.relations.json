@@ -1,0 +1,2132 @@
+{
+  "book": "三国志",
+  "note": "本传人物图谱。不复制演义人物页。去结拜/情人/恋慕/主仆；同卷合传补同僚。",
+  "nodes": [
+    {
+      "id": "凌统",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "吕蒙",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "周泰",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "周瑜",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "太史慈",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "孙坚",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "孙权",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "孙皓",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "孙策",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "张昭",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "甘宁",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "蒋钦",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "诸葛恪",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "诸葛瑾",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "陆逊",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "顾雍",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "鲁肃",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "黄盖",
+      "type": "character",
+      "faction": "吴书",
+      "weight": 30
+    },
+    {
+      "id": "关羽",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "刘备",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "刘封",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "刘璋",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "刘禅",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "吴懿",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "姜维",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "孙尚香",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "庞统",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "廖化",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "张飞",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "李严",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "杨仪",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "法正",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "王平",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "秦宓",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "简雍",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "糜竺",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "蒋琬",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "诸葛亮",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "谯周",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "费祎",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "赵云",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "邓芝",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "马忠",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "马谡",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "马超",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "魏延",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "黄忠",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "黄权",
+      "type": "character",
+      "faction": "蜀书",
+      "weight": 30
+    },
+    {
+      "id": "乐进",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "于禁",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "公孙瓒",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "典韦",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "刘表",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "华佗",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "吕布",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "夏侯惇",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "夏侯渊",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "庞德",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "张绣",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "张辽",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "张郃",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "张鲁",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "徐晃",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "文聘",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹丕",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹仁",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹彰",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹操",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹植",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹洪",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹真",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "曹睿",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "李典",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "杨修",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "满宠",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "程昱",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "荀彧",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "荀攸",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "董卓",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "董昭",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "袁术",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "袁绍",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "许攸",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "许褚",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "贾诩",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "邓艾",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "郭嘉",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "钟会",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "陈宫",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    },
+    {
+      "id": "陶谦",
+      "type": "character",
+      "faction": "魏书",
+      "weight": 30
+    }
+  ],
+  "edges": [
+    {
+      "source": "乐进",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "张辽",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "李典",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "孙权",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "于禁",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "于禁",
+      "target": "关羽",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "于禁",
+      "target": "庞德",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "刘备",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "赵云",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "袁绍",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "关羽",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "典韦",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "典韦",
+      "target": "吕布",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "典韦",
+      "target": "张绣",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "凌统",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "凌统",
+      "target": "甘宁",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "赵云",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "刘禅",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "孙尚香",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "庞统",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "马超",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "刘表",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "刘璋",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "刘封",
+      "target": "刘备",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "刘封",
+      "target": "关羽",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "刘璋",
+      "target": "张鲁",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "刘璋",
+      "target": "法正",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘禅",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘禅",
+      "target": "赵云",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘表",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "华佗",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "吕布",
+      "target": "董卓",
+      "type": "认干亲",
+      "contradiction": false
+    },
+    {
+      "source": "吕布",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "吕布",
+      "target": "曹操",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "吕布",
+      "target": "陈宫",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "吕布",
+      "target": "张辽",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "吕蒙",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "吕蒙",
+      "target": "鲁肃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "吕蒙",
+      "target": "关羽",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "吴懿",
+      "target": "刘璋",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "吴懿",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "吴懿",
+      "target": "法正",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周泰",
+      "target": "孙策",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "周泰",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "周泰",
+      "target": "蒋钦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "诸葛亮",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "孙策",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "黄盖",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯惇",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯惇",
+      "target": "夏侯渊",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯渊",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯渊",
+      "target": "黄忠",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "太史慈",
+      "target": "孙策",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "太史慈",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姜维",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姜维",
+      "target": "刘禅",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "姜维",
+      "target": "钟会",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "孙坚",
+      "target": "孙策",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "孙坚",
+      "target": "孙权",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "孙坚",
+      "target": "袁术",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "孙尚香",
+      "target": "孙权",
+      "type": "姐妹",
+      "contradiction": false
+    },
+    {
+      "source": "孙权",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "孙权",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "孙权",
+      "target": "孙策",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "孙权",
+      "target": "张昭",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "孙权",
+      "target": "黄盖",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "孙皓",
+      "target": "孙权",
+      "type": "祖孙",
+      "contradiction": false
+    },
+    {
+      "source": "庞德",
+      "target": "马超",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "庞德",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "庞德",
+      "target": "关羽",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "庞统",
+      "target": "诸葛亮",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "廖化",
+      "target": "关羽",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "廖化",
+      "target": "姜维",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张昭",
+      "target": "孙策",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "张绣",
+      "target": "贾诩",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "张绣",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "孙权",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "李典",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张郃",
+      "target": "袁绍",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "张郃",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "张郃",
+      "target": "诸葛亮",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "张郃",
+      "target": "马谡",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "张鲁",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "徐晃",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "徐晃",
+      "target": "满宠",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "徐晃",
+      "target": "关羽",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "文聘",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "文聘",
+      "target": "魏延",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "曹丕",
+      "target": "曹操",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "曹丕",
+      "target": "曹植",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "曹丕",
+      "target": "曹睿",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "曹丕",
+      "target": "贾诩",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹丕",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "曹仁",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹仁",
+      "target": "满宠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "曹仁",
+      "target": "关羽",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "曹彰",
+      "target": "曹操",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "曹彰",
+      "target": "曹丕",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "曹彰",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "曹操",
+      "target": "袁绍",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "曹操",
+      "target": "郭嘉",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹操",
+      "target": "荀彧",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹操",
+      "target": "许褚",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹操",
+      "target": "贾诩",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹植",
+      "target": "曹操",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "曹植",
+      "target": "杨修",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "曹洪",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹洪",
+      "target": "曹仁",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "曹洪",
+      "target": "徐晃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "曹洪",
+      "target": "马超",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "曹真",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "曹真",
+      "target": "诸葛亮",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "李严",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "李严",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "李典",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "杨仪",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "杨仪",
+      "target": "魏延",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "杨修",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "法正",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "满宠",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "王平",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "王平",
+      "target": "马谡",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "甘宁",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "秦宓",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "秦宓",
+      "target": "诸葛亮",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "秦宓",
+      "target": "邓芝",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "程昱",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "程昱",
+      "target": "荀彧",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "程昱",
+      "target": "郭嘉",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "程昱",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "简雍",
+      "target": "刘备",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "糜竺",
+      "target": "陶谦",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "糜竺",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "荀彧",
+      "target": "荀攸",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "荀攸",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "董昭",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "董昭",
+      "target": "荀彧",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "蒋琬",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "蒋琬",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "蒋钦",
+      "target": "孙策",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "蒋钦",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "蒋钦",
+      "target": "关羽",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "袁术",
+      "target": "袁绍",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "袁术",
+      "target": "曹操",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "袁术",
+      "target": "刘备",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "袁绍",
+      "target": "许攸",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "许攸",
+      "target": "曹操",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "许攸",
+      "target": "许褚",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "许褚",
+      "target": "马超",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "诸葛亮",
+      "target": "马谡",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "诸葛亮",
+      "target": "诸葛瑾",
+      "type": "兄弟",
+      "contradiction": false
+    },
+    {
+      "source": "诸葛恪",
+      "target": "诸葛瑾",
+      "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "诸葛恪",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "诸葛瑾",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "谯周",
+      "target": "刘禅",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "费祎",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "费祎",
+      "target": "蒋琬",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "邓艾",
+      "target": "钟会",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "邓艾",
+      "target": "刘禅",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "邓芝",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "郭嘉",
+      "target": "荀彧",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "陆逊",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "陈宫",
+      "target": "曹操",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "陶谦",
+      "target": "刘备",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "顾雍",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "顾雍",
+      "target": "张昭",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "马忠",
+      "target": "关羽",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "马超",
+      "target": "曹操",
+      "type": "仇敌",
+      "contradiction": false
+    },
+    {
+      "source": "魏延",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魏延",
+      "target": "诸葛亮",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "魏延",
+      "target": "黄忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "鲁肃",
+      "target": "孙权",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "鲁肃",
+      "target": "诸葛亮",
+      "type": "朋友",
+      "contradiction": false
+    },
+    {
+      "source": "鲁肃",
+      "target": "诸葛瑾",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄忠",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "黄权",
+      "target": "刘备",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "黄权",
+      "target": "刘璋",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "关羽",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "刘备",
+      "target": "张飞",
+      "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "董卓",
+      "target": "袁绍",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "董卓",
+      "target": "袁术",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "董卓",
+      "target": "刘表",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "袁绍",
+      "target": "刘表",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "袁术",
+      "target": "刘表",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "陶谦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "张绣",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "公孙瓒",
+      "target": "张鲁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "陶谦",
+      "target": "张绣",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "陶谦",
+      "target": "张鲁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张绣",
+      "target": "张鲁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯惇",
+      "target": "曹仁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯惇",
+      "target": "曹洪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯惇",
+      "target": "曹真",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯渊",
+      "target": "曹仁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯渊",
+      "target": "曹洪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "夏侯渊",
+      "target": "曹真",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "曹仁",
+      "target": "曹真",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "曹洪",
+      "target": "曹真",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "荀彧",
+      "target": "贾诩",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "荀攸",
+      "target": "贾诩",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "程昱",
+      "target": "董昭",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "郭嘉",
+      "target": "董昭",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "于禁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "张郃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张辽",
+      "target": "徐晃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "于禁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "张郃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "乐进",
+      "target": "徐晃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "于禁",
+      "target": "张郃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "于禁",
+      "target": "徐晃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张郃",
+      "target": "徐晃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李典",
+      "target": "文聘",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李典",
+      "target": "许褚",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李典",
+      "target": "典韦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李典",
+      "target": "庞德",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "文聘",
+      "target": "许褚",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "文聘",
+      "target": "典韦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "文聘",
+      "target": "庞德",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "许褚",
+      "target": "典韦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "许褚",
+      "target": "庞德",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "典韦",
+      "target": "庞德",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "曹彰",
+      "target": "曹植",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "孙尚香",
+      "target": "吴懿",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "关羽",
+      "target": "张飞",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "关羽",
+      "target": "马超",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "关羽",
+      "target": "黄忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "关羽",
+      "target": "赵云",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张飞",
+      "target": "马超",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张飞",
+      "target": "黄忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张飞",
+      "target": "赵云",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "马超",
+      "target": "黄忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "马超",
+      "target": "赵云",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄忠",
+      "target": "赵云",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "庞统",
+      "target": "法正",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "糜竺",
+      "target": "简雍",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "糜竺",
+      "target": "秦宓",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "简雍",
+      "target": "秦宓",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "刘封",
+      "target": "李严",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "刘封",
+      "target": "魏延",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "刘封",
+      "target": "杨仪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李严",
+      "target": "魏延",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "李严",
+      "target": "杨仪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄权",
+      "target": "马忠",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄权",
+      "target": "王平",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "马忠",
+      "target": "王平",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "蒋琬",
+      "target": "姜维",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "费祎",
+      "target": "姜维",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "邓芝",
+      "target": "廖化",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "张昭",
+      "target": "诸葛瑾",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "顾雍",
+      "target": "诸葛瑾",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "鲁肃",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周瑜",
+      "target": "吕蒙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄盖",
+      "target": "蒋钦",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄盖",
+      "target": "周泰",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄盖",
+      "target": "甘宁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "黄盖",
+      "target": "凌统",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "蒋钦",
+      "target": "甘宁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "蒋钦",
+      "target": "凌统",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周泰",
+      "target": "甘宁",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "周泰",
+      "target": "凌统",
+      "type": "同僚",
+      "contradiction": false
+    }
+  ]
+}

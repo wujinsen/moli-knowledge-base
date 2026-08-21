@@ -8,7 +8,6 @@ interface Props {
   total: number;
   prev?: number;
   next?: number;
-  /** 多版本书籍 URL 段，如 chenggao / zhiben */
   editionSlug?: string;
 }
 
@@ -21,6 +20,7 @@ function chapterHref(num: number) {
 
 <nav
   class="reader-nav surface sticky bottom-3 z-10 mt-10 py-3 backdrop-blur"
+  data-i18n-aria="reader.navAria"
   aria-label="章节导航"
   data-pagefind-ignore
   data-prev={prev ? chapterHref(prev) : undefined}
@@ -32,12 +32,13 @@ function chapterHref(num: number) {
         <BackLink
           href={chapterHref(prev)}
           label={`第${prev}回`}
+          chapter={prev}
           variant="reader"
           compact
           class="min-w-0 shrink"
         />
       ) : (
-        <span class="reader-nav-muted px-3 py-2">← 已是第一回</span>
+        <span class="reader-nav-muted px-3 py-2" data-i18n="reader.firstChapter">← 已是第一回</span>
       )
     }
     <span class="brand reader-nav-meta shrink-0">
@@ -48,13 +49,14 @@ function chapterHref(num: number) {
         <BackLink
           href={chapterHref(next)}
           label={`第${next}回`}
+          chapter={next}
           variant="reader"
           direction="forward"
           compact
           class="min-w-0 shrink"
         />
       ) : (
-        <span class="reader-nav-muted px-3 py-2">已是最后一回 →</span>
+        <span class="reader-nav-muted px-3 py-2" data-i18n="reader.lastChapter">已是最后一回 →</span>
       )
     }
   </div>

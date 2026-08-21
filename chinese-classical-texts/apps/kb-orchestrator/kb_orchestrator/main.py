@@ -81,6 +81,7 @@ class DreamApplyBody(BaseModel):
     confirm: bool = True
 
 
+@app.get("/health")
 @app.get("/api/studio/health")
 def health() -> dict:
     mode = agent_mode()

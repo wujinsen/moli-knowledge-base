@@ -1,3 +1,6 @@
+import { entityLabels, pageLabels } from './entity-labels';
+import { graphLabels } from './graph-labels';
+import { readerLabels } from './reader-labels';
 import { moduleCopy } from './module-copy';
 import type { BookSlug, SiteLocale } from './types';
 
@@ -22,6 +25,18 @@ const bookMeta = {
     tagline: { zh: '九九八十一难 · 明心见性', en: 'Eighty-one trials · see your true mind', ja: '九九八十一難 · 明心見性' },
     editionNote: { zh: '', en: '', ja: '' },
   },
+  sanguo: {
+    tagline: { zh: '滚滚长江 · 是非成败', en: 'The river rolls on · rise and fall turn to void', ja: '滾滾長江 · 是非成敗' },
+    editionNote: { zh: ' · 毛评本 · 可对勘嘉靖', en: ' · Mao commentary · Jiajing compare', ja: ' · 毛評本 · 嘉靖対勘可' },
+  },
+  sanguozhi: {
+    tagline: { zh: '陈寿本文 · 裴注折叠', en: 'Chen Shou’s text · Pei notes folded', ja: '陳寿本文 · 裴注を折りたたみ' },
+    editionNote: { zh: ' · 四库本 · 65 卷', en: ' · Siku edition · 65 juan', ja: ' · 四庫本 · 65 巻' },
+  },
+  shuihu: {
+    tagline: { zh: '替天行道 · 终归一梦', en: 'Act for Heaven · one dream in the end', ja: '替天行道 · 終に一夢' },
+    editionNote: { zh: ' · 百二十回全传 · 金批可对勘', en: ' · 120-chapter recension · Jinpi compare', ja: ' · 百二十回全伝 · 金批対勘可' },
+  },
 } as const;
 
 function booksFor(locale: SiteLocale) {
@@ -41,6 +56,21 @@ function booksFor(locale: SiteLocale) {
         essence: '一面照见晚明世情的照妖镜',
         summary: '以西门庆家族与市井网络写晚明世态，金银、欲望与衰败交织的长篇章回小说。',
         motifs: ['白银流转', '西门府', '市井百态'],
+      },
+      sanguo: {
+        essence: '一盘乱世英雄的三分棋局',
+        summary: '从黄巾起义到三分归晋，以州郡攻伐与英雄际会写东汉末至西晋的历史演义。',
+        motifs: ['桃园结义', '青龙偃月', '赤壁鏖兵'],
+      },
+      sanguozhi: {
+        essence: '一部据事直书的纪传史',
+        summary: '陈寿《三国志》65 卷，裴松之注折叠。四库本；按魏蜀吴纪传读。',
+        motifs: ['武帝纪', '隆中对', '裴松之注'],
+      },
+      shuihu: {
+        essence: '一场官逼民反的聚义传奇',
+        summary: '从误走妖魔到蓼儿洼聚义，写逼上梁山、招安征讨。百二十回全传；与金瓶梅分书。',
+        motifs: ['逼上梁山', '石碣排座次', '忠义招安'],
       },
     },
     en: {
@@ -62,6 +92,23 @@ function booksFor(locale: SiteLocale) {
           'The Ximen household and urban networks expose desire, silver, and decay in a full-length worldly novel.',
         motifs: ['Silver in motion', 'Ximen mansion', 'Street life'],
       },
+      sanguo: {
+        essence: 'A chessboard of heroes in a fractured age',
+        summary:
+          'From the Yellow Turban uprising to the Jin reunification: a historical romance of cities, campaigns, and sworn brotherhood.',
+        motifs: ['Peach Garden oath', 'Red Cliffs', 'Three kingdoms, one Jin'],
+      },
+      sanguozhi: {
+        essence: 'A documentary chronicle in biographical form',
+        summary: 'Chen Shou’s Sanguozhi in 65 juan, with Pei Songzhi’s notes folded. Siku edition.',
+        motifs: ['Annals of Emperor Wu', 'Longzhong Plan', 'Pei’s commentary'],
+      },
+      shuihu: {
+        essence: 'A tale of forced rebellion and marsh brotherhood',
+        summary:
+          'From loosed stars to the marsh at Liao’erwa: forced to Liangshan, amnesty, and campaigns. 120-chapter recension; separate from Jin Ping Mei.',
+        motifs: ['Forced to Liangshan', 'The stone tablet ranks', 'Loyalty and amnesty'],
+      },
     },
     ja: {
       honglou: {
@@ -79,10 +126,25 @@ function booksFor(locale: SiteLocale) {
         summary: '西门庆家と市井のネットワークで欲望・銀・衰败を描く長篇章回小説。',
         motifs: ['白銀の流れ', '西門府', '市井百態'],
       },
+      sanguo: {
+        essence: '乱世英雄の三分棋局',
+        summary: '黄巾の乱から三分帰晋まで、州郡攻伐と英雄の際会を描く歴史演義。',
+        motifs: ['桃園結義', '赤壁の戦い', '三分帰晋'],
+      },
+      sanguozhi: {
+        essence: '据事直書の紀伝体史書',
+        summary: '陳寿『三国志』65巻。裴松之注を折りたたみ。四庫本。',
+        motifs: ['武帝紀', '隆中対', '裴松之注'],
+      },
+      shuihu: {
+        essence: '官逼民反の聚義の伝奇',
+        summary: '妖魔を放ち梁山に聚義し、招安と征討へ。百二十回全伝。金瓶梅とは分書。',
+        motifs: ['逼上梁山', '石碣の座次', '忠義と招安'],
+      },
     },
   }[locale];
 
-  return (['honglou', 'xiyouji', 'jinpingmei'] as BookSlug[]).reduce(
+  return (['honglou', 'xiyouji', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu'] as BookSlug[]).reduce(
     (acc, slug) => {
       acc[slug] = {
         ...home[slug],
@@ -110,30 +172,39 @@ export const messages = {
     search: '检索',
     pageTitle: '首页',
     subtitle: '中 国 古 典 名 著 · 知 识 图 谱',
-    title: '三大奇书',
+    title: '古典名著',
     lead1: '以 raw 只读真相源为根，LLM 维护的人物、关系、名物与版本图谱。',
-    lead2: '一部贵族挽歌，一程神魔修心，一面世情照妖镜。',
+    lead2: '一部贵族挽歌，一程神魔修心，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义。',
     booksMissingTitle: '书目卡片未加载',
     booksMissingBody:
       '开发模式下 Astro 内容库写入失败（常见于 Windows 上多个 dev 进程争用 .astro/data-store.json）。请在项目目录执行 npm run dev:clean，只保留一个 dev 实例；或使用 npm run build && npm run preview。',
     enter: '入 →',
     footer: '数据由 LLM 按 AGENTS.md 维护 · 原文只读真相源 · 事实与推论分层',
     chapterUnit: '回',
+    juanUnit: '卷',
     nav: { canon: '典籍', search: '检索', modules: '探索模块' },
     ui: {
       exploreModules: '探索模块',
       chapterIndex: '回目目录',
+      juanIndex: '纪传目录',
       fullTextSearch: '全文检索',
       planned: '未做',
       searchTitle: '站内检索',
-      searchLead: '检索范围：已 ingest 的回目、人物 / 妖怪、主题页。原文随导入逐步纳入。',
-      contentNote: '条目正文与章回原文保持中文；切换语言仅影响界面导航与模块说明。',
+      searchLead: '检索人物、回目、主题、地点、名物与三国志纪传 / 裴注 / 评曰。不依赖全量 pagefind 索引。',
+      contentNote:
+        '章回原文保持中文（真相源）。wiki 条目随 ingest 逐步补齐英日译文；缺译时回退中文。',
       itemsFoldHint: '分类已折叠 — 点击「全部展开」查看名物卡片',
       itemsEmpty: '本书暂无名物实体页。',
       itemsExtraPrefix: '医药、饮食、服饰、民俗规章实体（共',
       itemsExtraSuffix: '条）',
       kaozhengEmpty: '尚无考证专题。请在 src/content/topics/ 下新建 category: 考证 的 topic。',
+      searchPlaceholder: '搜索人物 / 回目 / 主题…',
+      readSanguozhi: '阅读三国志 · 武帝纪',
     },
+    entity: entityLabels.zh,
+    pages: pageLabels.zh,
+    graph: graphLabels.zh,
+    reader: readerLabels.zh,
     books: booksFor('zh'),
     modules: moduleCopy.zh,
   },
@@ -142,30 +213,39 @@ export const messages = {
     search: 'Search',
     pageTitle: 'Home',
     subtitle: 'C L A S S I C A L · N O V E L S · K N O W L E D G E · G R A P H',
-    title: 'Three Masterworks',
+    title: 'Classical Novels',
     lead1: 'Built on read-only source texts, with LLM-curated characters, relations, artifacts, and edition graphs.',
-    lead2: 'An aristocratic elegy, a spiritual pilgrimage, and a mirror of late-Ming worldly life.',
+    lead2: 'An aristocratic elegy, a spiritual pilgrimage, a worldly mirror, a chessboard of three kingdoms, a documentary chronicle, and a marsh rebellion.',
     booksMissingTitle: 'Book cards failed to load',
     booksMissingBody:
       'Content collection sync failed in dev (often multiple dev processes on Windows). Run npm run dev:clean and keep one dev server, or npm run build && npm run preview.',
     enter: 'Enter →',
     footer: 'Curated by LLM per AGENTS.md · Read-only sources · Facts separated from inference',
     chapterUnit: 'ch.',
+    juanUnit: 'juan',
     nav: { canon: 'Canon', search: 'Search', modules: 'Modules' },
     ui: {
       exploreModules: 'Explore modules',
       chapterIndex: 'Chapter index',
+      juanIndex: 'Annals index',
       fullTextSearch: 'Full-text search',
       planned: 'Planned',
       searchTitle: 'Site search',
-      searchLead: 'Search ingested chapters, characters / monsters, and topic pages. Source text expands as imports continue.',
-      contentNote: 'Article bodies and source chapters stay in Chinese; language switch affects UI chrome and module labels only.',
+      searchLead: 'Search characters, chapters, topics, places, artifacts, and Sanguozhi annals / Pei notes / appraisals. No full Pagefind index required.',
+      contentNote:
+        'Chapter source text stays in Chinese. Wiki entries gain EN/JA over time; missing translations fall back to Chinese.',
       itemsFoldHint: 'Sections collapsed — click Expand all to show item cards',
       itemsEmpty: 'No artifact entries for this book yet.',
       itemsExtraPrefix: 'Medicine, food, costume & custom entities (',
       itemsExtraSuffix: ' total)',
       kaozhengEmpty: 'No textual-research topics yet. Add topics with category: 考证 under src/content/topics/.',
+      searchPlaceholder: 'Search characters / chapters / topics…',
+      readSanguozhi: 'Read Sanguozhi · Annals of Emperor Wu',
     },
+    entity: entityLabels.en,
+    pages: pageLabels.en,
+    graph: graphLabels.en,
+    reader: readerLabels.en,
     books: booksFor('en'),
     modules: moduleCopy.en,
   },
@@ -174,30 +254,39 @@ export const messages = {
     search: '検索',
     pageTitle: 'ホーム',
     subtitle: '中 国 古 典 小 説 · 知 識 グ ラ フ',
-    title: '三大奇書',
+    title: '古典名著',
     lead1: '只読の原文を根拠に、LLM が人物・関係・名物・版本を整理した知識图谱。',
-    lead2: '貴族の挽歌、神魔の修行の旅、晚明世情を映す鏡。',
+    lead2: '貴族の挽歌、神魔の修行の旅、晚明世情を映す鏡、三分の棋局、紀伝の史書、梁山の聚義。',
     booksMissingTitle: '書目カードを読み込めません',
     booksMissingBody:
       '開発モードでコンテンツ同期に失敗しました（Windows で dev 複数起動時に多い）。npm run dev:clean の後 dev を1つにするか、npm run build && npm run preview を使ってください。',
     enter: '入る →',
     footer: 'AGENTS.md に従い LLM が維持 · 原文は只読 · 事実と推論を分離',
     chapterUnit: '回',
+    juanUnit: '巻',
     nav: { canon: '典籍', search: '検索', modules: 'モジュール' },
     ui: {
       exploreModules: 'モジュール',
       chapterIndex: '回目一覧',
+      juanIndex: '紀伝目録',
       fullTextSearch: '全文検索',
       planned: '未実装',
       searchTitle: 'サイト内検索',
-      searchLead: '取り込み済みの回目・人物/妖怪・トピックを検索。原文は順次拡充。',
-      contentNote: '本文と章回原文は中国語のまま。言語切替は UI とモジュール説明のみに適用。',
+      searchLead: '人物・回目・トピック・地名・名物、および三国志紀伝／裴注／評曰を検索。Pagefind の全量索引は不要。',
+      contentNote:
+        '章回原文は中国語のまま（真相源）。wiki は ingest に随い英日訳を追加；未訳は中国語にフォールバック。',
       itemsFoldHint: '分類が折りたたまれています — 「全部展开」でカードを表示',
       itemsEmpty: '名物エントリはまだありません。',
       itemsExtraPrefix: '医薬・飲食・服飾・民俗エントリ（計',
       itemsExtraSuffix: '件）',
       kaozhengEmpty: '考証トピックがありません。src/content/topics/ に category: 考证 の topic を追加してください。',
+      searchPlaceholder: '人物 / 回目 / トピックを検索…',
+      readSanguozhi: '三国志を読む · 武帝紀',
     },
+    entity: entityLabels.ja,
+    pages: pageLabels.ja,
+    graph: graphLabels.ja,
+    reader: readerLabels.ja,
     books: booksFor('ja'),
     modules: moduleCopy.ja,
   },

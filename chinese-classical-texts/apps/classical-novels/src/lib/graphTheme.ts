@@ -73,6 +73,30 @@ export const GRAPH_THEME: Record<string, GraphTheme> = {
     accentSoft: '#e3d2a4',
     accentLine: 'rgba(199,172,114,0.4)',
   },
+  sanguo: {
+    base: '#0a0c10',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(154,42,42,0.28) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(36,72,108,0.22) 0%, transparent 50%), linear-gradient(180deg, #141821 0%, #08090c 100%)',
+    accent: '#d4a24a',
+    accentSoft: '#f0d392',
+    accentLine: 'rgba(212,162,74,0.42)',
+  },
+  sanguozhi: {
+    base: '#080c0e',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(44,74,90,0.32) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(74,110,128,0.18) 0%, transparent 50%), linear-gradient(180deg, #10161a 0%, #07090a 100%)',
+    accent: '#8fbfc4',
+    accentSoft: '#c5dde0',
+    accentLine: 'rgba(143,191,196,0.42)',
+  },
+  shuihu: {
+    base: '#0b0c08',
+    backdrop:
+      'radial-gradient(ellipse 80% 60% at 50% 0%, rgba(74,92,46,0.28) 0%, transparent 55%), radial-gradient(ellipse 60% 55% at 100% 100%, rgba(107,68,35,0.18) 0%, transparent 50%), linear-gradient(180deg, #14160e 0%, #080904 100%)',
+    accent: '#c4a05a',
+    accentSoft: '#e6d09a',
+    accentLine: 'rgba(196,160,90,0.42)',
+  },
 };
 
 export function graphTheme(slug?: string): GraphTheme {

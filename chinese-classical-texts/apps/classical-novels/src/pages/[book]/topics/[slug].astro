@@ -3,10 +3,13 @@ import { getCollection, render } from 'astro:content';
 import { getBooks } from '../../../lib/getBooks';
 import Base from '../../../layouts/Base.astro';
 import BackLink from '../../../components/BackLink.astro';
+import LocaleArticle from '../../../components/LocaleArticle.astro';
 import Breadcrumb from '../../../components/Breadcrumb.astro';
 import { topicSlug, LENS_GLYPH, BRANCH_GLYPH, STANCE_LABEL } from '../../../lib/topics';
 import { itemsIndexTitle } from '../../../lib/items';
 import { moduleForTopicSlug, materialCrumbs } from '../../../lib/materialModules';
+import { localeTextAttrs } from '../../../lib/i18n/content';
+import { renderI18nBodyHtml } from '../../../lib/i18n/loadBody';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -30,10 +33,16 @@ const backLabel = d.category === '考证' ? '考证台' : d.category === '诠释
 const moduleKey = moduleForTopicSlug(slug, topicSlug(entry));
 const stanceClass = (s: string) =>
   s === '主流' ? 'stance-main' : s === '少数' ? 'stance-minor' : s === '已弃' ? 'stance-dropped' : 'stance-doubt';
+const titleAttrs = localeTextAttrs(d.title, d.title_i18n);
+const summaryAttrs = localeTextAttrs(d.summary, d.summary_i18n);
+const bodyEn = await renderI18nBodyHtml('en', 'topics', d.book, topicSlug(entry));
+const bodyJa = await renderI18nBodyHtml('ja', 'topics', d.book, topicSlug(entry));
+const backI18n =
+  d.category === '考证' ? 'entity.backKaozheng' : d.category === '诠释' ? 'entity.backQuanshi' : undefined;
 ---
 
 <Base title={`${d.book} · ${d.title}`} bookSlug={slug} bookName={d.book} features={features}>
-  <div class="content-page">
+  <div class="content-page" data-page-title-locale data-zh={d.title} data-en={d.title_i18n?.en} data-ja={d.title_i18n?.ja}>
   {
     moduleKey ? (
       <Breadcrumb
@@ -45,7 +54,7 @@ const stanceClass = (s: string) =>
         })}
       />
     ) : (
-      <BackLink href={backHref} label={backLabel} history />
+      <BackLink href={backHref} label={backLabel} i18nKey={backI18n} history />
     )
   }
 
@@ -55,12 +64,12 @@ const stanceClass = (s: string) =>
         <span class="glyph" style="width:3.4rem;height:3.4rem;font-size:1.7rem">{glyph}</span>
         <div class="min-w-0">
           <div class="flex flex-wrap items-center gap-2">
-            <h1 class="brand text-3xl sm:text-4xl" style="color: var(--primary)">{d.title}</h1>
-            <span class="chip">{d.category}</span>
+            <h1 class="brand text-3xl sm:text-4xl" style="color: var(--primary)" {...titleAttrs}>{d.title}</h1>
+            <span class="chip" data-i18n="pages.topicCategory">{d.category}</span>
             {d.branch && <span class="chip">{d.branch}</span>}
             {d.lens && <span class="chip">{d.lens}</span>}
           </div>
-          {d.summary && <p class="page-lead mt-2">{d.summary}</p>}
+          {d.summary && <p class="page-lead mt-2" {...summaryAttrs}>{d.summary}</p>}
         </div>
       </div>
       {
@@ -76,7 +85,7 @@ const stanceClass = (s: string) =>
     {
       d.hypotheses.length > 0 && (
         <section class="mb-8">
-          <h2 class="section-title mb-1 text-lg">假说卡</h2>
+          <h2 class="section-title mb-1 text-lg" data-i18n="pages.hypotheses">假说卡</h2>
           <p class="mb-4 text-sm text-muted">
             以下均为学术「诠释 / 推论」，非定论；标注提出者、年代、证据与可信度。
           </p>
@@ -111,7 +120,7 @@ const stanceClass = (s: string) =>
     {
       d.readings.length > 0 && (
         <section class="mb-8">
-          <h2 class="section-title mb-1 text-lg">诠释条目</h2>
+          <h2 class="section-title mb-1 text-lg" data-i18n="pages.readings">诠释条目</h2>
           <p class="mb-4 text-sm text-muted">
             象征解读属「诠释」（inference），与原文事实分层；同一符号可有多种读法。
           </p>
@@ -145,15 +154,15 @@ const stanceClass = (s: string) =>
     {
       d.derived_from.length > 0 && (
         <div class="surface mb-6 flex flex-wrap items-center gap-x-1.5 gap-y-1 p-4 text-sm text-muted">
-          <span class="chip">综合自</span>
+          <span class="chip" data-i18n="pages.derivedFrom">综合自</span>
           <span>{d.derived_from.join(' · ')}</span>
         </div>
       )
     }
 
-    <article class="prose-cn topic-prose surface mt-2 max-w-none px-6 py-5 sm:px-8">
+    <LocaleArticle enHtml={bodyEn} jaHtml={bodyJa} class="topic-prose surface mt-2 px-6 py-5 sm:px-8">
       <Content />
-    </article>
+    </LocaleArticle>
   </div>
   </div>
 </Base>

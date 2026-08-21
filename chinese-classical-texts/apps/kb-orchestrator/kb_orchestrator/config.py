@@ -11,6 +11,7 @@ BOOK_SLUG: dict[str, str] = {
     "红楼梦": "honglou",
     "金瓶梅": "jinpingmei",
     "西游记": "xiyouji",
+    "三国演义": "sanguo",
 }
 SLUG_BOOK = {v: k for k, v in BOOK_SLUG.items()}
 
@@ -18,6 +19,7 @@ CROSSLINKS_SLUG: dict[str, str] = {
     "红楼梦": "hongloumeng",
     "金瓶梅": "jinpingmei",
     "西游记": "xiyouji",
+    "三国演义": "sanguo",
 }
 
 ITEM_DIRS = ("artifacts", "dishes", "medicines", "costumes", "customs")

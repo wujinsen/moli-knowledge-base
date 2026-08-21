@@ -1,0 +1,10 @@
+<script>
+  import { readLocale, applySiteLocale } from '../lib/i18n/apply';
+
+  function bootLocale() {
+    applySiteLocale(readLocale());
+  }
+
+  bootLocale();
+  document.addEventListener('astro:page-load', bootLocale);
+</script>

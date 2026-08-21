@@ -1,5 +1,7 @@
 # chinese-classical-texts（中国古籍）
 
+> **Languages / 语言** · **简体中文** · [English](README.en.md) · [日本語](README.ja.md)
+
 LLM Wiki 领域单元：原始文档（raw）→ wiki 维护 → 前端展示（apps）。
 
 ## 目录
@@ -24,6 +26,8 @@ chinese-classical-texts/
 | 文档 | 说明 |
 |------|------|
 | [`docs/功能总览.md`](docs/功能总览.md) | **迄今已落地 + 已规划功能一览（本文档入口）** |
+| [`docs/en/feature-overview.md`](docs/en/feature-overview.md) | Feature overview (English) |
+| [`docs/ja/feature-overview.md`](docs/ja/feature-overview.md) | 機能総覧（日本語） |
 | [`docs/红楼梦-知识图谱架构.md`](docs/红楼梦-知识图谱架构.md) | **四维图谱：人物/时空/物质/文本意象** |
 | [`docs/金学分支与产品映射.md`](docs/金学分支与产品映射.md) | **金学五维度 → 产品模块** |
 | [`docs/金瓶梅-知识图谱架构.md`](docs/金瓶梅-知识图谱架构.md) | 世情/政商/物价/名物图谱 |

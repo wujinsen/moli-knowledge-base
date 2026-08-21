@@ -1,6 +1,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import charactersIndex from '../data/characters_index.json';
 import { getBooks } from './getBooks';
+import { zhuanCatalog, zhuanPartForCharacter } from './sanguozhi';
 import { snapshotEntries, wrapEntry, type SnapshotIndex } from './contentSnapshot';
 
 export type CharacterEntry = CollectionEntry<'characters'>;
@@ -32,6 +33,7 @@ async function characterStoreByKey(): Promise<Map<string, CharacterEntry>> {
 
 /** 列出某书全部人物；content store 为空时回退 characters_index.json */
 export async function loadCharacters(book: string): Promise<CharacterEntry[]> {
+  if (book === '三国志') return loadSanguozhiCharacters();
   try {
     const fromStore = await getCollection('characters');
     if (fromStore.length > 0) {
@@ -43,6 +45,37 @@ export async function loadCharacters(book: string): Promise<CharacterEntry[]> {
     /* content store unavailable */
   }
   return fromSnapshot(book);
+}
+
+/** 三国志图鉴复用演义人物页字段，阵营改成本传所在书；不复制 markdown */
+async function loadSanguozhiCharacters(): Promise<CharacterEntry[]> {
+  const ids = new Set(Object.keys(zhuanCatalog().by_character ?? {}));
+  const yanyi = await loadYanyiCharacters();
+  return yanyi
+    .filter((c) => ids.has(c.data.id))
+    .map((c) => {
+      const part = zhuanPartForCharacter(c.data.id);
+      return {
+        ...c,
+        data: {
+          ...c.data,
+          faction: part ?? c.data.faction,
+        },
+      };
+    })
+    .sort((a, b) => (b.data.weight ?? 0) - (a.data.weight ?? 0));
+}
+
+async function loadYanyiCharacters(): Promise<CharacterEntry[]> {
+  try {
+    const fromStore = await getCollection('characters');
+    if (fromStore.length > 0) {
+      return fromStore.filter((c) => c.data.book === '三国演义');
+    }
+  } catch {
+    /* content store unavailable */
+  }
+  return fromSnapshot('三国演义');
 }
 
 /** 快照条目无正文，不可 render() */
@@ -62,6 +95,7 @@ export async function characterPageStaticPaths(): Promise<
   const paths: { params: { book: string; id: string }; props: CharacterPageProps }[] = [];
 
   for (const b of books) {
+    if (b.data.slug === 'sanguozhi') continue;
     const entries = await loadCharacters(b.data.book);
     for (const entry of entries) {
       const key = storeKey(entry.data.book, entry.data.id);

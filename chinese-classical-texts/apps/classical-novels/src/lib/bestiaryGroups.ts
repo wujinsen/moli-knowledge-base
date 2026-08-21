@@ -1,6 +1,7 @@
 /** 图鉴分组 · 三书共用 catalog 模式 */
 
 import { cardOutcome } from './bestiary';
+import { getShuihuXing, SHUIHU_OFFICE_ORDER, shuihuOfficeBucket } from './shuihuXing';
 import hlmCatalog from '../data/hongloumeng.bestiary.json';
 import jpmCatalog from '../data/jinpingmei.bestiary.json';
 import xyjCatalog from '../data/xiyouji.bestiary.json';
@@ -22,6 +23,9 @@ export const BESTIARY_CATALOGS: Record<string, BestiaryCatalog> = {
 const FACTION_ORDER: Record<string, readonly string[]> = {
   jinpingmei: ['西门府', '帮闲圈', '清河县', '朝廷'],
   xiyouji: ['取经队伍', '天界', '佛界', '仙界', '龙宫', '大唐', '西梁女国', '妖魔'],
+  sanguo: ['蜀汉', '曹魏', '东吴', '群雄', '汉廷'],
+  sanguozhi: ['魏书', '蜀书', '吴书'],
+  shuihu: ['天罡', '地煞', '朝廷', '市井', '梁山'],
 };
 
 /** 按 catalog.groups 顺序分组；未列入者归入 restLabel */
@@ -160,6 +164,7 @@ export type GroupableEntry = {
     weight?: number;
     ximen_proximity?: string;
     first_appear?: string;
+    tags?: string[];
     结局?: string;
   };
 };
@@ -182,6 +187,7 @@ export const BESTIARY_REST_BUCKETS = new Set([
   '未标回目',
   '归宿未明',
   '未归类',
+  '未入座次',
   '其他人物',
   '其他',
 ]);
@@ -273,6 +279,32 @@ function chapterBucket(fa?: string): string | undefined {
   if (!Number.isFinite(n) || n <= 0) return undefined;
   const lo = Math.floor((n - 1) / 20) * 20 + 1;
   return `第 ${lo}–${lo + 19} 回`;
+}
+
+/* —— 水浒 · 石碣座次（天罡 36；晁盖未入） —— */
+const SH_SEAT_ORDER = [
+  '天罡 · 前十二',
+  '天罡 · 中十二',
+  '天罡 · 后十二',
+  '地煞 · 前二十四',
+  '地煞 · 中二十四',
+  '地煞 · 后二十四',
+  '未入石碣',
+] as const;
+function shuihuSeatBucket(e: { data: { tags?: string[]; id: string } }): string | undefined {
+  const tags = e.data.tags ?? [];
+  if (tags.includes('未入石碣') || e.data.id === '晁盖') return '未入石碣';
+  const seatTag = tags.find((t) => t.startsWith('座次-'));
+  if (!seatTag) return undefined;
+  const n = Number(seatTag.replace('座次-', ''));
+  if (!Number.isFinite(n) || n <= 0) return undefined;
+  if (n <= 12) return '天罡 · 前十二';
+  if (n <= 24) return '天罡 · 中十二';
+  if (n <= 36) return '天罡 · 后十二';
+  if (n <= 60) return '地煞 · 前二十四';
+  if (n <= 84) return '地煞 · 中二十四';
+  if (n <= 108) return '地煞 · 后二十四';
+  return undefined;
 }
 
 /* —— 红楼 · 神话双层（太虚 / 人间） —— */
@@ -548,6 +580,33 @@ export function buildBestiaryGroupings<T extends GroupableEntry & { data: { fact
 
   // 1) 身份名册（catalog；无 groups 时回退 faction）—— 恒在
   out.push({ key: 'catalog', label: '身份名册', sections: resolveBestiarySections(bookSlug, list) });
+
+  // 1b) 星宿座次（水浒：第71回石碣；晁盖未入）
+  if (bookSlug === 'shuihu') {
+    const seatNum = (e: T) => {
+      const t = e.data.tags?.find((x) => x.startsWith('座次-'));
+      return t ? Number(t.replace('座次-', '')) || 999 : 999;
+    };
+    const seatSections = groupByKey(list, shuihuSeatBucket, SH_SEAT_ORDER, '未入座次');
+    for (const s of seatSections) s.items.sort((a, b) => seatNum(a) - seatNum(b));
+    if (seatSections.some((s) => s.label !== '未入座次' && s.items.length > 0)) {
+      out.push({ key: 'seat', label: '星宿座次', sections: seatSections });
+    }
+    const officeIndex = getShuihuXing('shuihu');
+    if (officeIndex) {
+      const officeSections = groupByKey(
+        list,
+        (e) => shuihuOfficeBucket(e.data.id),
+        SHUIHU_OFFICE_ORDER,
+        '未入计开',
+      );
+      if (officeSections.some((s) => s.label !== '未入计开' && s.items.length > 0)) {
+        const orderOf = (id: string) => officeIndex.people.find((p) => p.id === id)?.seat ?? 999;
+        for (const s of officeSections) s.items.sort((a, b) => orderOf(a.data.id) - orderOf(b.data.id));
+        out.push({ key: 'office', label: '职司', sections: officeSections });
+      }
+    }
+  }
 
   // 2) 社会阶层 / 圈层（catalog 组 → 内中外楔子等）
   const stratum = stratumSections(bookSlug, list);

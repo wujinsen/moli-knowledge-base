@@ -1,7 +1,7 @@
 {
   "book": "金瓶梅",
-  "generated": "2026-06-20",
-  "event_count": 11,
+  "generated": "2026-08-19",
+  "event_count": 12,
   "timeline": [
     {
       "id": "jpm-fe-001",
@@ -248,6 +248,37 @@
       "tags": [
         "帮闲圈",
         "借贷"
+      ]
+    },
+    {
+      "id": "jpm-fe-013",
+      "title": "苗案枉法·提刑所买办垫款",
+      "financial_kind": "贿赂",
+      "chapters": [
+        48
+      ],
+      "chapter": 48,
+      "characters": [
+        "西门庆",
+        "夏提刑",
+        "苗青",
+        "安童"
+      ],
+      "locations": [
+        "提刑千户所",
+        "清河县"
+      ],
+      "amount_liang": 200,
+      "transaction_refs": [
+        "jpm-tx-023"
+      ],
+      "prev": "jpm-pe-001",
+      "next": "jpm-pe-002",
+      "summary": "西门庆为提刑所官买办垫银二百两；同回苗青案枉法、安童告状，司法商品化关键节点。",
+      "tags": [
+        "司法",
+        "提刑所",
+        "苗天秀"
       ]
     },
     {
@@ -695,6 +726,7 @@
     "贿赂": [
       "jpm-fe-007",
       "jpm-fe-002",
+      "jpm-fe-013",
       "jpm-fe-011"
     ],
     "放债": [
@@ -948,6 +980,37 @@
       "tags": [
         "帮闲圈",
         "借贷"
+      ]
+    },
+    {
+      "id": "jpm-fe-013",
+      "title": "苗案枉法·提刑所买办垫款",
+      "financial_kind": "贿赂",
+      "chapters": [
+        48
+      ],
+      "chapter": 48,
+      "characters": [
+        "西门庆",
+        "夏提刑",
+        "苗青",
+        "安童"
+      ],
+      "locations": [
+        "提刑千户所",
+        "清河县"
+      ],
+      "amount_liang": 200,
+      "transaction_refs": [
+        "jpm-tx-023"
+      ],
+      "prev": "jpm-pe-001",
+      "next": "jpm-pe-002",
+      "summary": "西门庆为提刑所官买办垫银二百两；同回苗青案枉法、安童告状，司法商品化关键节点。",
+      "tags": [
+        "司法",
+        "提刑所",
+        "苗天秀"
       ]
     },
     {

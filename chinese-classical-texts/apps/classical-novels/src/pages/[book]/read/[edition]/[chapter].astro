@@ -172,6 +172,22 @@ const tocChapters = await listReaderChapters(book, slug, {
       <header class="reader-header mb-8 border-b pb-4">
         <p class="brand text-sm">第 {n} 回</p>
         <h1 class="mt-1 text-2xl font-bold leading-snug sm:text-3xl">{entry.data.title}</h1>
+        {
+          editionName === '嘉靖壬午本' && (
+            <p class="mt-2 text-sm text-muted">
+              嘉靖原刻 240 则；本页按毛评回数将第 {n * 2 - 1}、{n * 2} 则合读，则界见正文「嘉靖则」标记。阅读底本仍是毛评。
+            </p>
+          )
+        }
+        {
+          editionName === '金圣叹七十回' && (
+            <p class="mt-2 text-sm text-muted">
+              {n === 1
+                ? '金批作「楔子」；本库对齐全传回数，本页为第 1 回。'
+                : `金批原第 ${n - 1} 回；本库对齐全传回数，本页为第 ${n} 回。`}
+            </p>
+          )
+        }
         {shouldShowChapterSummary(entry.data.title, entry.data.summary) && (
           <p class="mt-3 text-sm leading-relaxed">{entry.data.summary}</p>
         )}
@@ -186,6 +202,11 @@ const tocChapters = await listReaderChapters(book, slug, {
         {editionName === '张竹坡评本' && (
           <p class="reader-zhipi-hint text-sm" data-pagefind-ignore>
             批语以<span class="zhupi zhupi-inline">眉批 / 旁批</span>标出（绣像批评本；张竹坡全文批语待补全）。
+          </p>
+        )}
+        {editionName === '金圣叹七十回' && (
+          <p class="reader-zhipi-hint text-sm" data-pagefind-ignore>
+            金批夹批以<span class="zhipi zhipi-inline">批</span>标出。本页按全传回次编号：楔子＝第1回，金批第 N 回＝第 N+1 回。序与《读第五才子书法》不进 chapters。
           </p>
         )}
         <Content />

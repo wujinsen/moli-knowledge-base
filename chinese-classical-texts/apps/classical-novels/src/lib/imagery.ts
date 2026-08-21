@@ -25,6 +25,7 @@ export interface ImageryData {
   chapters: number[];
   characters: string[];
   links: ImageryLink[];
+  tags?: string[];
   summary?: string;
 }
 
@@ -103,6 +104,14 @@ export const HIGHLIGHT_CHAINS: Record<string, { name: string; path: string[] }[]
     { name: '转折：雪狮子→瓶儿崩塌', path: ['jpm-obj-xueshizi', '李瓶儿', '西门庆'] },
     { name: '反噬：胡僧药→西门庆暴亡', path: ['jpm-obj-husengyao', '西门庆'] },
     { name: '散尽：陈经济败家', path: ['jpm-name-chenjingji', '陈经济', '西门庆'] },
+  ],
+  sanguo: [
+    { name: '临江仙→分合古风', path: ['sgy-p-linjiangxian', 'sgy-p-c120-fenhe'] },
+    { name: '短歌行→曹操', path: ['sgy-p-c048-duange', '曹操'] },
+    { name: '斩华雄→关羽', path: ['sgy-p-c005-huaxiong', '关羽'] },
+    { name: '华容义释', path: ['曹操', 'sgy-p-c050-huarong', '关羽'] },
+    { name: '出师表诗→诸葛亮', path: ['sgy-p-c104-tangshi', '诸葛亮'] },
+    { name: '空城抚琴', path: ['sgy-p-c095-kongcheng', '诸葛亮'] },
   ],
   xiyouji: [
     { name: '心猿→悟空（金）', path: ['xyj-dan-xinyuan', '孙悟空'] },
@@ -241,7 +250,7 @@ export function chapterLabel(chapters: number[]): string {
 }
 
 function isImageryId(id: string): boolean {
-  return id.startsWith('hl-') || id.startsWith('jpm-') || id.startsWith('xyj-');
+  return id.startsWith('hl-') || id.startsWith('jpm-') || id.startsWith('xyj-') || id.startsWith('sgy-p-');
 }
 
 /** imagery id 前缀 → 书 slug */
@@ -249,6 +258,7 @@ export function imageryBookSlugFromId(id: string): string | null {
   if (id.startsWith('hl-')) return 'honglou';
   if (id.startsWith('jpm-')) return 'jinpingmei';
   if (id.startsWith('xyj-')) return 'xiyouji';
+  if (id.startsWith('sgy-p-')) return 'sanguo';
   return null;
 }
 

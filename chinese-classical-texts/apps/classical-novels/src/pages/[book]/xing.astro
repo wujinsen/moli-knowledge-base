@@ -1,0 +1,54 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import Base from '../../layouts/Base.astro';
+import BackLink from '../../components/BackLink.astro';
+import ShuihuXing from '../../components/ShuihuXing.tsx';
+import { getShuihuXing } from '../../lib/shuihuXing';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.features.includes('xing'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+const xing = getShuihuXing(meta.slug);
+---
+
+<Base title={`${meta.book} · 星宿座次`} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
+  <BackLink href={`/${meta.slug}`} label={meta.book} />
+
+  <section class="content-page surface relative mt-3 mb-8 overflow-hidden px-6 py-7 sm:px-8">
+    <div class="flex items-start gap-4">
+      <span class="glyph" style="width:3.6rem;height:3.6rem;font-size:1.9rem">碣</span>
+      <div>
+        <h1 class="brand text-4xl" style="color: var(--primary)">石碣 · 职司</h1>
+        <p class="mt-2 text-sm">
+          {xing ? `${xing.people.length} 人 · 第71回石碣与计开 · 第119回存殁` : '无数据'}
+        </p>
+      </div>
+    </div>
+    <p class="page-lead mt-5 max-w-2xl">
+      星宿是命名仪式，职司才是山寨编制。同回菊花会上武松、李逵、鲁智深顶招安，排座次不是光荣榜的句号。不套红楼判词，不把星名读成命运谶语。
+      总览见 <a href={`/${meta.slug}/topics/星宿座次`} class="hover:underline" style="color: var(--accent)">星宿座次</a>。
+    </p>
+  </section>
+
+  <div class="kb-dashboard surface mb-10 p-4 sm:p-6">
+    {xing ? (
+      <ShuihuXing index={xing} client:load />
+    ) : (
+      <p class="text-sm text-muted">缺少 水浒传.xing.json，请运行 scripts/build_shuihu_xing.py。</p>
+    )}
+  </div>
+
+  <div class="surface p-4 text-sm">
+    <span class="chip">数据源</span>
+    百二十回全传第71回计开 · 第119回存殁表 · 宣和遗事只链 raw ·
+    <a href={`/${meta.slug}/bestiary`} class="hover:underline" style="color: var(--accent)">图鉴职司筛</a>
+    ·
+    <a href={`/${meta.slug}/read/71`} class="hover:underline" style="color: var(--accent)">第71回</a>
+  </div>
+</Base>

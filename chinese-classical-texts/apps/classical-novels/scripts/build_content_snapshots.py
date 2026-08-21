@@ -31,6 +31,8 @@ SLUG_BY_BOOK = {
     "红楼梦": "honglou",
     "金瓶梅": "jinpingmei",
     "西游记": "xiyouji",
+    "三国演义": "sanguo",
+    "水浒传": "shuihu",
 }
 
 ITEM_DIRS: dict[str, Path] = {
@@ -106,6 +108,12 @@ def load_characters(book: str) -> list[dict]:
             },
         )
         if catalog is None:
+            if book == "三国演义":
+                from _item_wiki import filter_sanguo_like_ids
+
+                likes = fm.get("喜好") or []
+                if likes:
+                    fm["喜好"] = filter_sanguo_like_ids(likes)
             continue
         rel = fm.get("relations") or []
         cid = fm.get("id") or ""
@@ -197,6 +205,8 @@ def load_locations(book: str) -> list[dict]:
                 "plants": [],
                 "appear_in": [],
                 "tags": [],
+                "control": [],
+                "geo_errors": [],
             },
         )
     rows.sort(key=lambda r: r.get("name", ""))

@@ -10,8 +10,11 @@ import {
   readChapterPath,
   readIndexPath,
   ZHIBEN_MAX,
+  JINPI_MAX,
 } from '../../lib/editions';
 import { filterChaptersByEdition, loadChapterList } from '../../lib/loadChapters';
+import type { BookSlug } from '../../lib/i18n/types';
+import { zhuanStartHref, zhuanEntries, zhuanHref, zhuanLabel } from '../../lib/sanguozhi';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -23,7 +26,6 @@ export async function getStaticPaths() {
 
 const { book } = Astro.props;
 const meta = book.data;
-type BookSlug = 'honglou' | 'xiyouji' | 'jinpingmei';
 const slug = meta.slug as BookSlug;
 
 const preferredEdition = defaultEditionForBook(meta.book);
@@ -40,6 +42,11 @@ const first = chapters[0];
 const multiEd = hasMultipleEditions(meta.book);
 const t = THEME_BY_SLUG[meta.slug];
 const modules = modulesFor(meta.slug, meta.features);
+const isZhuan = slug === 'sanguozhi';
+const juanRows = isZhuan ? zhuanEntries().filter((e) => e.kind === 'juan') : [];
+const weiJuan = juanRows.filter((e) => e.part === '魏书');
+const shuJuan = juanRows.filter((e) => e.part === '蜀书');
+const wuJuan = juanRows.filter((e) => e.part === '吴书');
 ---
 
 <Base title={meta.book} bookSlug={meta.slug} bookName={meta.book} features={meta.features}>
@@ -61,7 +68,7 @@ const modules = modulesFor(meta.slug, meta.features);
       </p>
       <p class="mt-1 text-sm text-muted">
         {meta.author} · {meta.chapter_count}
-        <span data-i18n="chapterUnit">回</span>
+        <span data-i18n={isZhuan ? 'juanUnit' : 'chapterUnit'}>{isZhuan ? '卷' : '回'}</span>
         {
           multiEd && (
             <span data-i18n={`books.${slug}.editionNote`}>
@@ -83,7 +90,27 @@ const modules = modulesFor(meta.slug, meta.features);
         条目正文与章回原文保持中文；切换语言仅影响界面导航与模块说明。
       </p>
       <div class="mt-6 flex flex-wrap gap-3">
-        {first && (
+        {isZhuan && (
+          <a href={zhuanStartHref()} class="btn btn-primary">
+            开始阅读 · 武帝纪
+          </a>
+        )}
+        {isZhuan && (
+          <a href={`/${meta.slug}/ping`} class="btn btn-ghost">
+            评曰
+          </a>
+        )}
+        {isZhuan && (
+          <>
+            <a href={`/${meta.slug}/topics/书法`} class="btn btn-ghost">
+              书法
+            </a>
+            <a href={`/${meta.slug}/topics/清人补表补志目录`} class="btn btn-ghost">
+              补表补志
+            </a>
+          </>
+        )}
+        {first && !isZhuan && (
           <a
             href={readChapterPath(meta.slug, meta.book, first.number)}
             class="btn btn-primary"
@@ -137,12 +164,39 @@ const modules = modulesFor(meta.slug, meta.features);
     }
   </div>
 
-  <h2 class="section-title mb-4 text-lg" data-i18n="ui.chapterIndex">回目目录</h2>
-  {multiEd && (
+  <h2 class="section-title mb-4 text-lg" data-i18n={isZhuan ? 'ui.juanIndex' : 'ui.chapterIndex'}>
+    {isZhuan ? '纪传目录' : '回目目录'}
+  </h2>
+  {!isZhuan && multiEd && (
     <EditionTabs slug={meta.slug} book={meta.book} currentEdition={preferredEdition} />
   )}
   {
-    chapters.length === 0 ? (
+    isZhuan ? (
+      <div class="grid gap-6 md:grid-cols-3">
+        {[
+          { title: '魏书 30 卷', rows: weiJuan },
+          { title: '蜀书 15 卷', rows: shuJuan },
+          { title: '吴书 20 卷', rows: wuJuan },
+        ].map((g) => (
+          <section>
+            <h3 class="mb-2 text-sm font-semibold" style="color: var(--primary)">{g.title}</h3>
+            <ul class="divide-y surface" style="border-color: var(--line)">
+              {g.rows.map((row) => (
+                <li>
+                  <a
+                    href={zhuanHref(row.id)}
+                    class="block truncate px-2.5 py-1.5 text-sm hover:underline"
+                    style="color: var(--ink)"
+                  >
+                    {zhuanLabel(row)}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </div>
+    ) : chapters.length === 0 ? (
       <p class="text-sm text-muted">
         暂无章节。运行：
         <code class="rounded px-1" style="background: color-mix(in srgb, var(--primary) 10%, transparent)">
@@ -173,6 +227,17 @@ const modules = modulesFor(meta.slug, meta.features);
         第 {ZHIBEN_MAX + 1}–{meta.chapter_count} 回见
         <a href={readIndexPath(meta.slug, meta.book, '程高本')} class="hover:underline" style="color: var(--primary)">
           程高本回目
+        </a>
+        。
+      </p>
+    )
+  }
+  {
+    multiEd && meta.book === '水浒传' && (
+      <p class="mt-6 text-sm text-muted">
+        第 {JINPI_MAX + 1}–{meta.chapter_count} 回金批无，见
+        <a href={readIndexPath(meta.slug, meta.book, '百二十回全传')} class="hover:underline" style="color: var(--primary)">
+          百二十回全传回目
         </a>
         。
       </p>
