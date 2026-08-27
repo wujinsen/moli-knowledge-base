@@ -104,7 +104,7 @@ const zh: Record<BookSlug, BookModules> = {
   },
   shanhai: {
     read: { title: '逐经精读', desc: '四库郭璞注十八卷' },
-    bestiary: { title: '神兽图鉴', desc: '兽 · 鸟 · 神 · 人 · 不是西游妖怪' },
+    bestiary: { title: '神兽图鉴', desc: '兽 · 鸟 · 神 · 人' },
     places: { title: '名山图鉴', desc: '昆仑 · 不周 · 玉山 · 不是今地 GIS' },
     kaozheng: { title: '考证台', desc: '四库郭注十八卷 · 禹益假说 · 校注只链' },
   },
@@ -212,7 +212,7 @@ const en: Record<BookSlug, BookModules> = {
   },
   shanhai: {
     read: { title: 'Classic reading', desc: 'Siku Guo Pu commentary · 18 juan' },
-    bestiary: { title: 'Spirit bestiary', desc: 'Beasts · birds · gods · humans · not Xiyou monsters' },
+    bestiary: { title: 'Spirit bestiary', desc: 'Beasts · birds · gods · humans' },
     places: { title: 'Named mountains', desc: 'Kunlun · Buzhou · Jade Mountain · not GIS' },
     kaozheng: { title: 'Textual research', desc: '18 juan Guo Pu · Yu/Yi hypothesis · notes linked only' },
   },
@@ -320,7 +320,7 @@ const ja: Record<BookSlug, BookModules> = {
   },
   shanhai: {
     read: { title: '逐経精読', desc: '四庫郭璞注十八巻' },
-    bestiary: { title: '神獣図鑑', desc: '獣 · 鳥 · 神 · 人 · 西遊の妖怪ではない' },
+    bestiary: { title: '神獣図鑑', desc: '獣 · 鳥 · 神 · 人' },
     places: { title: '名山図鑑', desc: '崑崙 · 不周 · 玉山 · GIS ではない' },
     kaozheng: { title: '考証台', desc: '四庫郭注十八巻 · 禹益仮説 · 校注はリンクのみ' },
   },

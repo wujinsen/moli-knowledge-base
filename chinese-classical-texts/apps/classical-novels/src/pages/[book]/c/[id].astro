@@ -26,6 +26,7 @@ import { localeTextAttrs } from '../../../lib/i18n/content';
 import { portraitFor, portraitSlides, portraitSourceHref } from '../../../lib/portraits';
 import PortraitCarousel from '../../../components/PortraitCarousel';
 import { renderI18nBodyHtml } from '../../../lib/i18n/loadBody';
+import { readerUnitFor } from '../../../lib/readerUnit';
 
 export async function getStaticPaths() {
   return characterPageStaticPaths();
@@ -99,7 +100,7 @@ const relationGroups = (() => {
   >
   <div class:list={['entity-hero', portrait && 'entity-hero--portrait']}>
     {portrait && portraitCarouselSlides.length > 0 && (
-      <PortraitCarousel client:only="react" slides={portraitCarouselSlides} credit={portrait.credit} />
+      <PortraitCarousel client:only="react" slides={portraitCarouselSlides} credit={portrait.credit} unit={readerUnitFor(slug)} />
     )}
     <div class="entity-hero-copy">
       <div class="mt-3 flex flex-wrap items-center gap-3">

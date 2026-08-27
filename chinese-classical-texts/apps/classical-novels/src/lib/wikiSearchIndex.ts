@@ -459,7 +459,7 @@ export function buildSearchCatalog(): SearchDoc[] {
     kind: '主题',
     book: '山海经',
     slug: 'shanhai',
-    summary: '兽、鸟、神、人。不是西游妖怪。',
+    summary: '兽、鸟、神、人。',
     extra: '狌狌 精卫 西王母 形天 夸父 烛龙 九尾狐 帝江',
   });
 

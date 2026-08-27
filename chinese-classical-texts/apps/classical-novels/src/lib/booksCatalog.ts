@@ -74,7 +74,7 @@ export const BOOKS_CATALOG: BookData[] = [
     author: '题禹益',
     chapter_count: 18,
     features: ['reader', 'bestiary', 'kaozheng', 'places'],
-    summary: '先秦地理博物。阅读底本为殆知阁四库郭璞注十八卷。单元是经不是回。神兽用 tags，不是西游妖怪。袁珂校注与广注只链。',
+    summary: '先秦地理博物。阅读底本为殆知阁四库郭璞注十八卷。神兽、名山与海外大荒。袁珂校注与广注见考证。',
   },
 ];
 

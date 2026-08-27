@@ -96,7 +96,7 @@ function booksFor(locale: SiteLocale) {
       },
       shanhai: {
         essence: '一部山海绝域的博物图',
-        summary: '先秦地理博物。四库郭璞注十八卷。神兽用 tags，不是西游妖怪。',
+        summary: '先秦地理博物。四库郭璞注十八卷。神兽、名山与海外大荒。',
         motifs: ['精卫填海', '夸父逐日', '西王母'],
       },
     },
@@ -151,7 +151,7 @@ function booksFor(locale: SiteLocale) {
       shanhai: {
         essence: 'A gazetteer of mountains, seas, and strange beings',
         summary:
-          'A pre-Qin geographic bestiary in 18 juan, Guo Pu’s Siku commentary. Spirits use tags, not Xiyou monster fields.',
+          'A pre-Qin geographic bestiary in 18 juan, Guo Pu’s Siku commentary. Beasts, named mountains, and the wilderness beyond the seas.',
         motifs: ['Jingwei filling the sea', 'Kuafu chasing the sun', 'Queen Mother of the West'],
       },
     },
@@ -198,7 +198,7 @@ function booksFor(locale: SiteLocale) {
       },
       shanhai: {
         essence: '山海の絶域を記す博物の図',
-        summary: '先秦の地理博物。四庫郭璞注十八巻。神獣は tags であり、西遊の妖怪ではない。',
+        summary: '先秦の地理博物。四庫郭璞注十八巻。神獣・名山と海外大荒。',
         motifs: ['精衛填海', '夸父逐日', '西王母'],
       },
     },

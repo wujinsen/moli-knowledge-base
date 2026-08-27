@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import type { PortraitSlide } from '../lib/portraits';
+import { ordinalLabel, type ReaderUnit } from '../lib/readerUnit';
 
 export interface PortraitCarouselSlide extends PortraitSlide {
   href?: string;
@@ -8,9 +9,10 @@ export interface PortraitCarouselSlide extends PortraitSlide {
 interface Props {
   slides: PortraitCarouselSlide[];
   credit?: string;
+  unit?: ReaderUnit;
 }
 
-export default function PortraitCarousel({ slides, credit }: Props) {
+export default function PortraitCarousel({ slides, credit, unit = '回' }: Props) {
   const labelId = useId();
   const dialogRef = useRef<HTMLDialogElement>(null);
   const [i, setI] = useState(0);
@@ -51,10 +53,10 @@ export default function PortraitCarousel({ slides, credit }: Props) {
           {i + 1}/{n}
         </span>
         {slide.href ? (
-          <a href={slide.href}>第{slide.chapter}回 · {slide.scene}</a>
+          <a href={slide.href}>{ordinalLabel(slide.chapter, unit)} · {slide.scene}</a>
         ) : (
           <span>
-            第{slide.chapter}回 · {slide.scene}
+            {ordinalLabel(slide.chapter, unit)} · {slide.scene}
           </span>
         )}
       </p>
@@ -106,7 +108,7 @@ export default function PortraitCarousel({ slides, credit }: Props) {
               className={idx === i ? 'is-active' : undefined}
               onClick={() => setI(idx)}
             >
-              第{s.chapter}回{s.label ? ` · ${s.label}` : ''}
+              {ordinalLabel(s.chapter, unit)}{s.label ? ` · ${s.label}` : ''}
             </button>
           ))}
         </div>

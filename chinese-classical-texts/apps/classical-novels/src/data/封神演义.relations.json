@@ -58,8 +58,8 @@
     {
       "id": "余化",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "商",
+      "weight": 56
     },
     {
       "id": "余化龙",
@@ -268,8 +268,8 @@
     {
       "id": "吴龙",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "商",
+      "weight": 48
     },
     {
       "id": "周信",
@@ -512,6 +512,12 @@
       "weight": 32
     },
     {
+      "id": "孔宣",
+      "type": "character",
+      "faction": "商",
+      "weight": 68
+    },
+    {
       "id": "孔成",
       "type": "character",
       "faction": "封神榜",
@@ -628,8 +634,8 @@
     {
       "id": "常昊",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "商",
+      "weight": 48
     },
     {
       "id": "广成子",
@@ -1234,8 +1240,8 @@
     {
       "id": "洪锦",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "周",
+      "weight": 58
     },
     {
       "id": "温良",
@@ -1570,8 +1576,8 @@
     {
       "id": "袁洪",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "商",
+      "weight": 62
     },
     {
       "id": "袁角",
@@ -2080,8 +2086,8 @@
     {
       "id": "高继能",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "商",
+      "weight": 52
     },
     {
       "id": "高衍",
@@ -2266,8 +2272,8 @@
     {
       "id": "龙吉公主",
       "type": "character",
-      "faction": "封神榜",
-      "weight": 32
+      "faction": "周",
+      "weight": 58
     },
     {
       "id": "龙安吉",
@@ -2323,6 +2329,30 @@
       "source": "云霄",
       "target": "碧霄",
       "type": "姐妹",
+      "contradiction": false
+    },
+    {
+      "source": "余元",
+      "target": "余化",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "余化",
+      "target": "余元",
+      "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "余化",
+      "target": "哪吒",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "余化",
+      "target": "杨戬",
+      "type": "敌对",
       "contradiction": false
     },
     {
@@ -2412,6 +2442,24 @@
     {
       "source": "吕岳",
       "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "吴龙",
+      "target": "袁洪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "吴龙",
+      "target": "常昊",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "吴龙",
+      "target": "杨戬",
       "type": "敌对",
       "contradiction": false
     },
@@ -2572,6 +2620,24 @@
       "contradiction": false
     },
     {
+      "source": "孔宣",
+      "target": "高继能",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "孔宣",
+      "target": "姜子牙",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "孔宣",
+      "target": "黄飞虎",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "孙良",
       "target": "闻仲",
       "type": "同僚",
@@ -2599,6 +2665,18 @@
       "source": "崇黑虎",
       "target": "姬发",
       "type": "君臣",
+      "contradiction": false
+    },
+    {
+      "source": "常昊",
+      "target": "袁洪",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "常昊",
+      "target": "杨戬",
+      "type": "敌对",
       "contradiction": false
     },
     {
@@ -2704,6 +2782,12 @@
       "contradiction": false
     },
     {
+      "source": "杨任",
+      "target": "袁洪",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "杨戬",
       "target": "姜子牙",
       "type": "同僚",
@@ -2716,6 +2800,12 @@
       "contradiction": false
     },
     {
+      "source": "杨戬",
+      "target": "袁洪",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "殷郊",
       "target": "纣王",
       "type": "父子",
@@ -2725,6 +2815,24 @@
       "source": "殷郊",
       "target": "广成子",
       "type": "师徒",
+      "contradiction": false
+    },
+    {
+      "source": "洪锦",
+      "target": "龙吉公主",
+      "type": "夫妻",
+      "contradiction": false
+    },
+    {
+      "source": "洪锦",
+      "target": "姜子牙",
+      "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "洪锦",
+      "target": "金灵圣母",
+      "type": "敌对",
       "contradiction": false
     },
     {
@@ -2839,6 +2947,12 @@
       "source": "董全",
       "target": "姜子牙",
       "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "袁洪",
+      "target": "纣王",
+      "type": "君臣",
       "contradiction": false
     },
     {
@@ -2986,6 +3100,12 @@
       "contradiction": false
     },
     {
+      "source": "金灵圣母",
+      "target": "龙吉公主",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
       "source": "闻仲",
       "target": "纣王",
       "type": "君臣",
@@ -3025,6 +3145,18 @@
       "source": "韦护",
       "target": "姜子牙",
       "type": "同僚",
+      "contradiction": false
+    },
+    {
+      "source": "高继能",
+      "target": "黄天化",
+      "type": "敌对",
+      "contradiction": false
+    },
+    {
+      "source": "高继能",
+      "target": "黄飞虎",
+      "type": "敌对",
       "contradiction": false
     },
     {
@@ -3145,6 +3277,12 @@
       "source": "黄飞虎",
       "target": "黄天化",
       "type": "父子",
+      "contradiction": false
+    },
+    {
+      "source": "龙吉公主",
+      "target": "姜子牙",
+      "type": "同僚",
       "contradiction": false
     }
   ]

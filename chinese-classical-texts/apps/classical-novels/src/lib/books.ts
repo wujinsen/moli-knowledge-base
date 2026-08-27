@@ -985,7 +985,7 @@ export function modulesFor(slug: string, features: string[]): BookModule[] {
           key: 'bestiary',
           glyph: '鉴',
           title: '神兽图鉴',
-          desc: '兽 · 鸟 · 神 · 人 · 不是西游妖怪',
+          desc: '兽 · 鸟 · 神 · 人',
           ...live(has('bestiary'), slug, 'bestiary', `/${slug}/bestiary`),
         },
         {
