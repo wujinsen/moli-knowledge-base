@@ -1,4 +1,4 @@
-export type ThemeKey = 'honglou' | 'xiyouji' | 'jinpingmei' | 'sanguo' | 'sanguozhi' | 'shuihu' | 'liaozhai' | 'fengshen' | 'shanhai';
+export type ThemeKey = 'honglou' | 'xiyouji' | 'jinpingmei' | 'sanguo' | 'sanguozhi' | 'shuihu' | 'liaozhai' | 'fengshen' | 'shanhai' | 'bencao' | 'gangmu';
 
 export interface ModulePreview {
   intro: string;
@@ -79,6 +79,18 @@ export const THEME_BY_SLUG: Record<string, BookTheme> = {
     tagline: '五藏山经 · 海外大荒',
     motifs: ['精卫填海', '夸父逐日', '西王母'],
   },
+  bencao: {
+    theme: 'bencao',
+    essence: '一部三品本草的药典种子',
+    tagline: '上中下品 · 玉石草木',
+    motifs: ['三品应天地人', '七情合和', '丹沙玉泉'],
+  },
+  gangmu: {
+    theme: 'gangmu',
+    essence: '一部十六部本草的格物通典',
+    tagline: '五十二卷 · 正名为纲',
+    motifs: ['十六部为纲', '百病主治', '气味主治'],
+  },
 };
 
 export function themeFor(slug: string | undefined): ThemeKey | undefined {
@@ -135,6 +147,12 @@ export function moduleIsActive(path: string, bookSlug: string, m: BookModule): b
       norm.startsWith(`/${bookSlug}/artifacts/`) ||
       norm.startsWith(`/${bookSlug}/i/`)
     );
+  }
+  if (m.key === 'herbs') {
+    return norm === `/${bookSlug}/herbs` || norm.startsWith(`/${bookSlug}/h/`);
+  }
+  if (m.key === 'yi') {
+    return norm === `/${bookSlug}/yi`;
   }
   if (base !== `/${bookSlug}` && norm.startsWith(`${base}/`)) return true;
   return false;
@@ -997,6 +1015,51 @@ export function modulesFor(slug: string, features: string[]): BookModule[] {
         },
         kaozhengModule(slug, has),
       ]);
+    case 'bencao':
+      return withDevStudio(slug, [
+        {
+          key: 'read',
+          glyph: '读',
+          title: '逐部精读',
+          desc: '殆知阁白文 · 序录 + 十八部品',
+          status: 'live',
+          href: `/${slug}/read/1`,
+        },
+        {
+          key: 'herbs',
+          glyph: '药',
+          title: '药材目录',
+          desc: '三品 × 六部 · 不是红楼方剂',
+          ...live(has('herbs'), slug, 'herbs', `/${slug}/herbs`),
+        },
+        kaozhengModule(slug, has),
+      ]);
+    case 'gangmu':
+      return withDevStudio(slug, [
+        {
+          key: 'read',
+          glyph: '读',
+          title: '逐卷精读',
+          desc: '殆知阁五十二卷 · 序例到人部',
+          status: 'live',
+          href: `/${slug}/read/1`,
+        },
+        {
+          key: 'herbs',
+          glyph: '药',
+          title: '药材目录',
+          desc: '十六部正名 · 不是红楼方剂',
+          ...live(has('herbs'), slug, 'herbs', `/${slug}/herbs`),
+        },
+        {
+          key: 'yi',
+          glyph: '医',
+          title: '医学内容',
+          desc: '序例格子 · 百病主治 · 不是开方',
+          ...live(has('yi'), slug, 'yi', `/${slug}/yi`),
+        },
+        kaozhengModule(slug, has),
+      ]);
     default:
       return [];
   }
@@ -1013,6 +1076,8 @@ function kaozhengModule(slug: string, has: (f: string) => boolean): BookModule {
     liaozhai: '十二卷本 · 青柯亭 · 女聊斋与俚曲',
     fengshen: '百回本 · 许/陈/陆诸说 · 平话只链',
     shanhai: '四库郭注十八卷 · 禹益假说 · 校注只链',
+    bencao: '殆知阁白文 · 托名神农 · 孙星衍/纲目另书',
+    gangmu: '殆知阁五十二卷 · 李时珍 · 与神农分书',
   };
   const sanguoPreview = {
     intro:

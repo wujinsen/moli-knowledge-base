@@ -5,6 +5,7 @@ const SLUG_ITEM_PREFIX: Record<string, string> = {
   jinpingmei: 'jinpingmei',
   xiyouji: 'xiyouji',
   sanguo: 'sanguo',
+  fengshen: 'fengshen',
 };
 
 const itemIdModules = import.meta.glob<{ default: string[] }>(

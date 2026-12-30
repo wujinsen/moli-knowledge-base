@@ -2,7 +2,7 @@ import { defineCollection, z } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { localeTextSchema } from './lib/i18n/schema';
 
-export const BOOKS = ['红楼梦', '金瓶梅', '西游记', '三国演义', '三国志', '水浒传', '聊斋志异', '封神演义', '山海经'] as const;
+export const BOOKS = ['红楼梦', '金瓶梅', '西游记', '三国演义', '三国志', '水浒传', '聊斋志异', '封神演义', '山海经', '神农本草经', '本草纲目'] as const;
 
 export const RELATION_TYPES = [
   // 亲属
@@ -115,7 +115,7 @@ const books = defineCollection({
     author: z.string(),
     chapter_count: z.number(),
     features: z.array(
-      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga', 'campaign', 'stratagem', 'xing', 'jingzhou', 'liangcao', 'hanzhong', 'sima', 'zhongyi', 'jiu', 'qian', 'nvxing', 'pindi', 'bang', 'zhen'])
+      z.enum(['reader', 'graph', 'bestiary', 'items', 'food', 'medicine', 'costume', 'custom', 'artifacts', 'diet', 'poems', 'places', 'silver', 'sna', 'compare', 'nan', 'route', 'chain', 'litigation', 'town', 'garden', 'manor', 'capital', 'scene', 'kaozheng', 'quanshi', 'saga', 'campaign', 'stratagem', 'xing', 'jingzhou', 'liangcao', 'hanzhong', 'sima', 'zhongyi', 'jiu', 'qian', 'nvxing', 'pindi', 'bang', 'zhen', 'herbs', 'yi'])
     ),
     summary: z.string().optional(),
     summary_i18n: localeTextSchema,
@@ -238,6 +238,34 @@ const dietAxesSchema = z
     alcohol: z.number().min(0).max(5),
   })
   .partial();
+
+const HERB_GRADES = ['上品', '中品', '下品'] as const;
+const HERB_CATEGORIES = [
+  '玉石', '草', '木', '虫兽', '果菜', '米谷',
+  '水', '火', '土', '金石', '谷', '菜', '果', '服器', '虫', '鳞', '介', '禽', '兽', '人',
+] as const;
+
+const herbs = defineCollection({
+  loader: glob({ pattern: '**/*.md', base: './src/content/herbs' }),
+  schema: z.object({
+    id: z.string(),
+    type: z.literal('herb'),
+    name: z.string(),
+    book: z.enum(BOOKS),
+    grade: z.enum(HERB_GRADES).optional(),
+    category: z.enum(HERB_CATEGORIES),
+    aliases: z.array(z.string()).default([]),
+    taste: z.string().nullish(),
+    toxicity: z.string().nullish(),
+    habitat: z.string().nullish(),
+    juan: z.union([z.string(), z.number()]).optional(),
+    first_appear: z.string().optional(),
+    appear_in: z.array(z.string()).default([]),
+    summary: z.string().optional(),
+    name_i18n: localeTextSchema,
+    summary_i18n: localeTextSchema,
+  }),
+});
 
 const medicines = defineCollection({
   loader: glob({ pattern: '**/*.md', base: './src/content/medicines' }),
@@ -615,6 +643,7 @@ export const collections = {
   topics,
   locations,
   artifacts,
+  herbs,
   medicines,
   dishes,
   costumes,

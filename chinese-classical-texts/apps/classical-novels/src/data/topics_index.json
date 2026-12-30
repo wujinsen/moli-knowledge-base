@@ -7336,6 +7336,230 @@
           "readings": []
         }
       ]
+    },
+    "bencao": {
+      "book": "神农本草经",
+      "slug": "bencao",
+      "count": 4,
+      "entries": [
+        {
+          "type": "topic",
+          "book": "神农本草经",
+          "title": "三品总览",
+          "category": "综述",
+          "derived_from": [
+            "序录"
+          ],
+          "created": "2026-09-01",
+          "tags": [
+            "三品",
+            "七情"
+          ],
+          "summary": "上药养命、中药养性、下药治病。七情合和。是经文分类，不是临床处方集。",
+          "_entry_id": "神农本草经/三品总览",
+          "hypotheses": [],
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "神农本草经",
+          "title": "作者公案",
+          "category": "考证",
+          "branch": "作者公案",
+          "derived_from": [
+            "序录"
+          ],
+          "created": "2026-09-01",
+          "tags": [
+            "作者公案",
+            "神农"
+          ],
+          "summary": "神农是托名。书目作者题托名神农，不写成信史。",
+          "hypotheses": [
+            {
+              "claim": "「神农」是托名，不是可考作者。",
+              "stance": "主流",
+              "evidence": [
+                "先秦子书托黄帝神农是通例",
+                "序录本身不署撰人"
+              ],
+              "source": "raw/daizhige/医藏/神农本草经.txt"
+            }
+          ],
+          "_entry_id": "神农本草经/作者公案",
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "神农本草经",
+          "title": "成书源流",
+          "category": "考证",
+          "branch": "成书史",
+          "derived_from": [
+            "序录"
+          ],
+          "created": "2026-09-01",
+          "tags": [
+            "成书史",
+            "本草"
+          ],
+          "summary": "托名神农。汉以后层累。集注只链。纲目另书 /gangmu，不改正文。",
+          "hypotheses": [
+            {
+              "claim": "今本《神农本草经》不是上古神农一次写成的药典，而是汉代以来的层累文本。",
+              "stance": "主流",
+              "evidence": [
+                "序录言三品应天地人，是汉人宇宙论口气",
+                "梁陶弘景《本草经集注》已整理三品"
+              ],
+              "source": "raw/daizhige/医藏/神农本草经.txt"
+            }
+          ],
+          "_entry_id": "神农本草经/成书源流",
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "神农本草经",
+          "title": "版本与底本",
+          "category": "考证",
+          "branch": "版本学",
+          "derived_from": [
+            "序录"
+          ],
+          "created": "2026-09-01",
+          "tags": [
+            "版本学",
+            "底本"
+          ],
+          "summary": "阅读默认殆知阁白文。清孙星衍辑本只链。不开 /compare。",
+          "hypotheses": [
+            {
+              "claim": "本库 S1 以殆知阁白文为阅读层，不把清人辑本写入经文。",
+              "stance": "主流",
+              "evidence": [
+                "raw 路径 raw/daizhige/医藏/神农本草经.txt",
+                "同目录另有 神农本草经-清-孙星衍.txt"
+              ],
+              "source": "raw/daizhige/医藏/神农本草经.txt"
+            }
+          ],
+          "_entry_id": "神农本草经/版本与底本",
+          "readings": []
+        }
+      ]
+    },
+    "gangmu": {
+      "book": "本草纲目",
+      "slug": "gangmu",
+      "count": 4,
+      "entries": [
+        {
+          "type": "topic",
+          "book": "本草纲目",
+          "title": "作者公案",
+          "category": "考证",
+          "branch": "作者公案",
+          "derived_from": [
+            "卷一 · 序例上"
+          ],
+          "created": "2026-09-02",
+          "tags": [
+            "作者公案",
+            "李时珍"
+          ],
+          "summary": "书目题李时珍。进疏为李建元代进。不改挂小说人物页。",
+          "hypotheses": [
+            {
+              "claim": "本库以李时珍为题署作者，进疏、王世贞序是成书文献，不是第二作者。",
+              "stance": "主流",
+              "evidence": [
+                "进《本草纲目》疏署李建元",
+                "王世贞原序记东璧过访"
+              ],
+              "source": "raw/daizhige/医藏/本草纲目.txt"
+            }
+          ],
+          "_entry_id": "本草纲目/作者公案",
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "本草纲目",
+          "title": "十六部总览",
+          "category": "综述",
+          "derived_from": [
+            "卷一 · 序例上"
+          ],
+          "created": "2026-09-02",
+          "tags": [
+            "十六部",
+            "纲目"
+          ],
+          "summary": "水火土金石、草谷菜果木、服器、虫鳞介禽兽人。是纲目自己的格子，不是神农六部，不是临床科室。",
+          "_entry_id": "本草纲目/十六部总览",
+          "hypotheses": [],
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "本草纲目",
+          "title": "成书源流",
+          "category": "考证",
+          "branch": "成书史",
+          "derived_from": [
+            "卷一 · 序例上"
+          ],
+          "created": "2026-09-02",
+          "tags": [
+            "成书史",
+            "本草"
+          ],
+          "summary": "李时珍以证类为底，通列十六部。本库读殆知阁五十二卷，不改正文。",
+          "hypotheses": [
+            {
+              "claim": "《本草纲目》是明代层累本草，不是神农经的同一部书。",
+              "stance": "主流",
+              "evidence": [
+                "凡例：通列一十六部为纲，六十类为目",
+                "进疏历数神农、陶弘景、唐本草、证类"
+              ],
+              "source": "raw/daizhige/医藏/本草纲目.txt"
+            }
+          ],
+          "_entry_id": "本草纲目/成书源流",
+          "readings": []
+        },
+        {
+          "type": "topic",
+          "book": "本草纲目",
+          "title": "版本与底本",
+          "category": "考证",
+          "branch": "版本学",
+          "derived_from": [
+            "卷一 · 序例上"
+          ],
+          "created": "2026-09-02",
+          "tags": [
+            "版本学",
+            "底本"
+          ],
+          "summary": "阅读默认殆知阁《本草纲目》。拾遗、备要只链。不开 /compare。",
+          "hypotheses": [
+            {
+              "claim": "本库 S2 以殆知阁五十二卷为阅读层，不把校注本写入经文。",
+              "stance": "主流",
+              "evidence": [
+                "raw 路径 raw/daizhige/医藏/本草纲目.txt",
+                "同目录另有 本草纲目拾遗.txt、本草备要.txt"
+              ],
+              "source": "raw/daizhige/医藏/本草纲目.txt"
+            }
+          ],
+          "_entry_id": "本草纲目/版本与底本",
+          "readings": []
+        }
+      ]
     }
   }
 }

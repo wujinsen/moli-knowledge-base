@@ -44,10 +44,13 @@ def main() -> None:
         if path.is_file():
             fm, body = parse_frontmatter(path)
         rel = fm.get("relations") or []
-        if base.get("喜好"):
-            base["喜好"] = filter_hlm_like_ids(
-                base["喜好"], catalog, char_ids_set, relations=rel
-            )
+        likes = filter_hlm_like_ids(
+            base.get("喜好") or [], catalog, char_ids_set, relations=rel
+        )
+        if likes:
+            base["喜好"] = likes
+        else:
+            base.pop("喜好", None)
         entry = merge_fields_with_wiki(
             base, wiki_map.get(cid), item_ids, book=BOOK, catalog=catalog
         )

@@ -32,12 +32,12 @@ CONTENT = ROOT / "src" / "content"
 # wiki 维护层（LLM 拥有并维护）；chapters / annals 为只读原文，默认排除
 WIKI_KINDS = [
     "characters", "topics", "locations", "medicines", "dishes",
-    "costumes", "customs", "artifacts", "imagery", "events",
+    "costumes", "customs", "artifacts", "herbs", "imagery", "events",
     "transactions", "variants",
 ]
 RAW_KINDS = ["chapters", "annals"]
 
-BOOKS = ["红楼梦", "金瓶梅", "西游记", "三国演义", "三国志", "水浒传", "聊斋志异", "封神演义", "山海经"]
+BOOKS = ["红楼梦", "金瓶梅", "西游记", "三国演义", "三国志", "水浒传", "聊斋志异", "封神演义", "山海经", "神农本草经", "本草纲目"]
 
 _FM_RE = re.compile(r"^---\s*\n(.*?)\n---\s*\n?(.*)$", re.S)
 _CJK = re.compile(r"[\u4e00-\u9fff]")

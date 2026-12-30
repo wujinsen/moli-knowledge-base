@@ -37,6 +37,8 @@ SLUG_BY_BOOK = {
     "聊斋志异": "liaozhai",
     "封神演义": "fengshen",
     "山海经": "shanhai",
+    "神农本草经": "bencao",
+    "本草纲目": "gangmu",
 }
 
 ITEM_DIRS: dict[str, Path] = {
@@ -55,6 +57,7 @@ OUTPUTS: dict[str, Path] = {
     "topics": DATA_DIR / "topics_index.json",
     "imagery": DATA_DIR / "imagery_index.json",
     "transactions": DATA_DIR / "transactions_index.json",
+    "herbs": DATA_DIR / "herbs_index.json",
 }
 
 
@@ -130,7 +133,11 @@ def load_characters(book: str) -> list[dict]:
                 )
             elif book == "金瓶梅":
                 fm["喜好"] = filter_jpm_like_ids(
-                    likes, catalog, char_ids, relations=rel
+                    likes,
+                    catalog,
+                    char_ids,
+                    relations=rel,
+                    keepsakes=fm.get("关键物品") or [],
                 )
             elif book == "西游记":
                 fm["喜好"] = filter_xyj_like_ids(
@@ -255,6 +262,14 @@ def load_imagery(book: str) -> list[dict]:
     return rows
 
 
+def load_herbs(book: str) -> list[dict]:
+    rows = load_book_dir(CONTENT / "herbs", book)
+    for fm in rows:
+        _defaults(fm, {"aliases": [], "appear_in": []})
+    rows.sort(key=lambda r: (r.get("category", ""), r.get("grade", ""), r.get("name", "")))
+    return rows
+
+
 def load_transactions(book: str) -> list[dict]:
     rows = load_book_dir(CONTENT / "transactions", book)
     for fm in rows:
@@ -271,6 +286,7 @@ LOADERS: dict[str, Callable[[str], list[dict]]] = {
     "topics": load_topics,
     "imagery": load_imagery,
     "transactions": load_transactions,
+    "herbs": load_herbs,
 }
 
 

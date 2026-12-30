@@ -76,6 +76,22 @@ export const BOOKS_CATALOG: BookData[] = [
     features: ['reader', 'bestiary', 'kaozheng', 'places'],
     summary: '先秦地理博物。阅读底本为殆知阁四库郭璞注十八卷。神兽、名山与海外大荒。袁珂校注与广注见考证。',
   },
+  {
+    book: '神农本草经',
+    slug: 'bencao',
+    author: '托名神农',
+    chapter_count: 19,
+    features: ['reader', 'herbs', 'kaozheng'],
+    summary: '本草百科种子书。阅读底本为殆知阁白文。药材条目，不是红楼诊脉。纲目见 /gangmu。',
+  },
+  {
+    book: '本草纲目',
+    slug: 'gangmu',
+    author: '李时珍',
+    chapter_count: 52,
+    features: ['reader', 'herbs', 'yi', 'kaozheng'],
+    summary: '本草文献百科。殆知阁五十二卷。正名药材与序例、百病主治是目录，不是问病开方。与神农分书。',
+  },
 ];
 
 export function catalogBookBySlug(slug: string): BookData | undefined {

@@ -46,14 +46,18 @@ def main() -> int:
             fm_vals = fm.get(key)
             if fm_vals:
                 base[key] = merge_item_lists(base.get(key), list(fm_vals))
-        if base.get("喜好"):
-            filtered = filter_jpm_like_ids(
-                base["喜好"], catalog, char_ids_set, relations=rel
-            )
-            if filtered:
-                base["喜好"] = filtered
-            else:
-                base.pop("喜好", None)
+        likes = list(base.get("喜好") or [])
+        filtered = filter_jpm_like_ids(
+            likes,
+            catalog,
+            char_ids_set,
+            relations=rel,
+            keepsakes=base.get("关键物品") or [],
+        )
+        if filtered:
+            base["喜好"] = filtered
+        else:
+            base.pop("喜好", None)
         if base.get("关键物品"):
             filtered_keys = filter_jpm_keepsake_ids(
                 base["关键物品"], catalog, char_ids_set, book=BOOK

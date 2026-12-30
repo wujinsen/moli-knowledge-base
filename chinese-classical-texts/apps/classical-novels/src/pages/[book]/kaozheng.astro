@@ -351,6 +351,58 @@ const stanceClass = (s: string) =>
   }
 
   {
+    meta.slug === 'gangmu' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          李时珍 →
+        </a>
+        <a href={`/${meta.slug}/topics/版本与底本`} class="chip" style="color: var(--primary)">
+          五十二卷底本 →
+        </a>
+        <a href={`/${meta.slug}/topics/十六部总览`} class="chip" style="color: var(--accent)">
+          十六部总览
+        </a>
+        <a href={`/${meta.slug}/read/1`} class="chip" style="color: var(--primary)">
+          卷一 →
+        </a>
+        <a href={`/${meta.slug}/herbs`} class="chip" style="color: var(--accent)">
+          药材目录 →
+        </a>
+        <a href={`/${meta.slug}/yi`} class="chip" style="color: var(--accent)">
+          医学内容 →
+        </a>
+      </div>
+    )
+  }
+  {
+    meta.slug === 'bencao' && (
+      <div class="mb-6 flex flex-wrap gap-2">
+        <a href={`/${meta.slug}/topics/成书源流`} class="chip" style="color: var(--primary)">
+          成书源流 →
+        </a>
+        <a href={`/${meta.slug}/topics/作者公案`} class="chip" style="color: var(--primary)">
+          托名神农 →
+        </a>
+        <a href={`/${meta.slug}/topics/版本与底本`} class="chip" style="color: var(--primary)">
+          白文底本 →
+        </a>
+        <a href={`/${meta.slug}/topics/三品总览`} class="chip" style="color: var(--accent)">
+          三品总览
+        </a>
+        <a href={`/${meta.slug}/read/1`} class="chip" style="color: var(--primary)">
+          序录 →
+        </a>
+        <a href={`/${meta.slug}/herbs`} class="chip" style="color: var(--accent)">
+          药材目录 →
+        </a>
+      </div>
+    )
+  }
+
+  {
     topics.length === 0 ? (
       <div class="surface p-8 text-center text-sm text-muted">
         尚无考证专题。请在

@@ -49,6 +49,14 @@ const bookMeta = {
     tagline: { zh: '五藏山经 · 海外大荒', en: 'Five mountain classics · seas and wilderness', ja: '五蔵山経 · 海外大荒' },
     editionNote: { zh: ' · 四库郭璞注十八卷', en: ' · Siku Guo Pu 18 juan', ja: ' · 四庫郭璞注十八巻' },
   },
+  bencao: {
+    tagline: { zh: '三品应天地人 · 白文药条', en: 'Three grades · plain-text materia medica', ja: '三品応天地人 · 白文の薬条' },
+    editionNote: { zh: ' · 殆知阁白文', en: ' · Daizhige plain text', ja: ' · 殆知閣白文' },
+  },
+  gangmu: {
+    tagline: { zh: '十六部为纲 · 五十二卷', en: 'Sixteen divisions · fifty-two juan', ja: '十六部を綱とす · 五十二巻' },
+    editionNote: { zh: ' · 殆知阁五十二卷', en: ' · Daizhige 52 juan', ja: ' · 殆知閣五十二巻' },
+  },
 } as const;
 
 function booksFor(locale: SiteLocale) {
@@ -98,6 +106,16 @@ function booksFor(locale: SiteLocale) {
         essence: '一部山海绝域的博物图',
         summary: '先秦地理博物。四库郭璞注十八卷。神兽、名山与海外大荒。',
         motifs: ['精卫填海', '夸父逐日', '西王母'],
+      },
+      bencao: {
+        essence: '一部托名神农的本草种子',
+        summary: '殆知阁白文《神农本草经》。药材条目，不是红楼诊脉。纲目见 /gangmu。',
+        motifs: ['上品养命', '七情合和', '丹沙玉泉'],
+      },
+      gangmu: {
+        essence: '一部十六部本草的格物通典',
+        summary: '李时珍《本草纲目》五十二卷。正名药材与序例、百病主治是目录，不是问病开方。',
+        motifs: ['十六部为纲', '百病主治', '气味主治'],
       },
     },
     en: {
@@ -154,6 +172,18 @@ function booksFor(locale: SiteLocale) {
           'A pre-Qin geographic bestiary in 18 juan, Guo Pu’s Siku commentary. Beasts, named mountains, and the wilderness beyond the seas.',
         motifs: ['Jingwei filling the sea', 'Kuafu chasing the sun', 'Queen Mother of the West'],
       },
+      bencao: {
+        essence: 'A seed materia medica attributed to Shennong',
+        summary:
+          'Daizhige plain-text Shennong Bencao Jing. Herb entries, not Honglou prescriptions. Bencao Gangmu is a separate book.',
+        motifs: ['Superior drugs nourish life', 'Seven affections', 'Cinnabar and jade spring'],
+      },
+      gangmu: {
+        essence: 'A encyclopedic materia medica in sixteen divisions',
+        summary:
+          'Li Shizhen’s Bencao Gangmu in 52 juan. Named drugs and medical headings are a catalogue, not a clinic.',
+        motifs: ['Sixteen divisions', 'Drugs for all diseases', 'Qi, flavor, indications'],
+      },
     },
     ja: {
       honglou: {
@@ -201,10 +231,20 @@ function booksFor(locale: SiteLocale) {
         summary: '先秦の地理博物。四庫郭璞注十八巻。神獣・名山と海外大荒。',
         motifs: ['精衛填海', '夸父逐日', '西王母'],
       },
+      bencao: {
+        essence: '神農に仮託された本草の種子',
+        summary: '殆知閣白文『神農本草経』。薬材条目であり、紅楼の方剤ではない。綱目は別書。',
+        motifs: ['上品養命', '七情合和', '丹沙玉泉'],
+      },
+      gangmu: {
+        essence: '十六部の本草による格物の通典',
+        summary: '李時珍『本草綱目』五十二巻。正名薬材と序例・百病主治は目録であり、問病開方ではない。',
+        motifs: ['十六部を綱とす', '百病主治', '気味主治'],
+      },
     },
   }[locale];
 
-  return (['honglou', 'xiyouji', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu', 'liaozhai', 'fengshen', 'shanhai'] as BookSlug[]).reduce(
+  return (['honglou', 'xiyouji', 'jinpingmei', 'sanguo', 'sanguozhi', 'shuihu', 'liaozhai', 'fengshen', 'shanhai', 'bencao', 'gangmu'] as BookSlug[]).reduce(
     (acc, slug) => {
       acc[slug] = {
         ...home[slug],
@@ -234,7 +274,7 @@ export const messages = {
     subtitle: '中 国 古 典 名 著 · 知 识 图 谱',
     title: '古典名著',
     lead1: '以 raw 只读真相源为根，LLM 维护的人物、关系、名物与版本图谱。',
-    lead2: '一部贵族挽歌，一程神魔修心，一榜商周封神，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义，一部花妖狐鬼，一部山海博物。',
+    lead2: '一部贵族挽歌，一程神魔修心，一榜商周封神，一面世情照妖镜，一盘三分棋局，一部纪传史，一场梁山聚义，一部花妖狐鬼，一部山海博物，一部本草经，一部本草纲目。',
     booksMissingTitle: '书目卡片未加载',
     booksMissingBody:
       '开发模式下 Astro 内容库写入失败（常见于 Windows 上多个 dev 进程争用 .astro/data-store.json）。请在项目目录执行 npm run dev:clean，只保留一个 dev 实例；或使用 npm run build && npm run preview。',
@@ -244,6 +284,7 @@ export const messages = {
     taleUnit: '篇',
     juanUnit: '卷',
     jingUnit: '经',
+    buUnit: '部',
     nav: { canon: '典籍', search: '检索', modules: '探索模块' },
     ui: {
       exploreModules: '探索模块',
@@ -251,6 +292,7 @@ export const messages = {
       taleIndex: '篇目目录',
       juanIndex: '纪传目录',
       jingIndex: '经目目录',
+      buIndex: '部品目录',
       fullTextSearch: '全文检索',
       planned: '未做',
       searchTitle: '站内检索',
@@ -279,7 +321,7 @@ export const messages = {
     subtitle: 'C L A S S I C A L · N O V E L S · K N O W L E D G E · G R A P H',
     title: 'Classical Novels',
     lead1: 'Built on read-only source texts, with LLM-curated characters, relations, artifacts, and edition graphs.',
-    lead2: 'An aristocratic elegy, a spiritual pilgrimage, an investiture of gods, a worldly mirror, a chessboard of three kingdoms, a documentary chronicle, a marsh rebellion, fox-ghost tales, and a mountain-sea gazetteer.',
+    lead2: 'An aristocratic elegy, a spiritual pilgrimage, an investiture of gods, a worldly mirror, a chessboard of three kingdoms, a documentary chronicle, a marsh rebellion, fox-ghost tales, a mountain-sea gazetteer, and a materia medica.',
     booksMissingTitle: 'Book cards failed to load',
     booksMissingBody:
       'Content collection sync failed in dev (often multiple dev processes on Windows). Run npm run dev:clean and keep one dev server, or npm run build && npm run preview.',
@@ -289,6 +331,7 @@ export const messages = {
     taleUnit: 'tale',
     juanUnit: 'juan',
     jingUnit: 'classic',
+    buUnit: 'section',
     nav: { canon: 'Canon', search: 'Search', modules: 'Modules' },
     ui: {
       exploreModules: 'Explore modules',
@@ -296,6 +339,7 @@ export const messages = {
       taleIndex: 'Tale index',
       juanIndex: 'Annals index',
       jingIndex: 'Classic index',
+      buIndex: 'Section index',
       fullTextSearch: 'Full-text search',
       planned: 'Planned',
       searchTitle: 'Site search',
@@ -324,7 +368,7 @@ export const messages = {
     subtitle: '中 国 古 典 小 説 · 知 識 グ ラ フ',
     title: '古典名著',
     lead1: '只読の原文を根拠に、LLM が人物・関係・名物・版本を整理した知識图谱。',
-    lead2: '貴族の挽歌、神魔の修行の旅、商周の封神、晚明世情を映す鏡、三分の棋局、紀伝の史書、梁山の聚義、花妖狐鬼、山海の博物。',
+    lead2: '貴族の挽歌、神魔の修行の旅、商周の封神、晚明世情を映す鏡、三分の棋局、紀伝の史書、梁山の聚義、花妖狐鬼、山海の博物、本草経。',
     booksMissingTitle: '書目カードを読み込めません',
     booksMissingBody:
       '開発モードでコンテンツ同期に失敗しました（Windows で dev 複数起動時に多い）。npm run dev:clean の後 dev を1つにするか、npm run build && npm run preview を使ってください。',
@@ -334,6 +378,7 @@ export const messages = {
     taleUnit: '篇',
     juanUnit: '巻',
     jingUnit: '経',
+    buUnit: '部',
     nav: { canon: '典籍', search: '検索', modules: 'モジュール' },
     ui: {
       exploreModules: 'モジュール',
@@ -341,6 +386,7 @@ export const messages = {
       taleIndex: '篇目一覧',
       juanIndex: '紀伝目録',
       jingIndex: '経目一覧',
+      buIndex: '部品一覧',
       fullTextSearch: '全文検索',
       planned: '未実装',
       searchTitle: 'サイト内検索',

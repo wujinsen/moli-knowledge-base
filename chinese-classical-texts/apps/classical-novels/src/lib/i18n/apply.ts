@@ -43,6 +43,8 @@ export function startReadingLabel(
     if (book === 'jinpingmei' && edition === 'cihua') return `Read · Cihua ed. ch. ${chapter}`;
     if (book === 'liaozhai') return `Read · tale ${chapter}`;
     if (book === 'shanhai') return `Read · classic ${chapter}`;
+    if (book === 'bencao') return `Read · section ${chapter}`;
+    if (book === 'gangmu') return `Read · juan ${chapter}`;
     return `Read · ch. ${chapter}`;
   }
   if (locale === 'ja') {
@@ -50,12 +52,16 @@ export function startReadingLabel(
     if (book === 'jinpingmei' && edition === 'cihua') return `読む · 詞話本第${chapter}回`;
     if (book === 'liaozhai') return `読む · 第${chapter}篇`;
     if (book === 'shanhai') return `読む · 第${chapter}経`;
+    if (book === 'bencao') return `読む · 第${chapter}部`;
+    if (book === 'gangmu') return `読む · 第${chapter}巻`;
     return `読む · 第${chapter}回`;
   }
   if (book === 'honglou' && edition === 'zhiben') return `开始阅读 · 脂本第${chapter}回`;
   if (book === 'jinpingmei' && edition === 'cihua') return `开始阅读 · 词话本第${chapter}回`;
   if (book === 'liaozhai') return `开始阅读 · 第${chapter}篇`;
   if (book === 'shanhai') return `开始阅读 · 第${chapter}经`;
+  if (book === 'bencao') return `开始阅读 · 第${chapter}部`;
+  if (book === 'gangmu') return `开始阅读 · 第${chapter}卷`;
   return `开始阅读 · 第${chapter}回`;
 }
 
@@ -160,13 +166,21 @@ export function applySiteLocale(locale: SiteLocale): void {
           ? (locale === 'en' ? '' : '卷')
           : bookTheme === 'shanhai'
             ? (locale === 'en' ? '' : '经')
-            : defaultSuffix;
+            : bookTheme === 'bencao'
+              ? (locale === 'en' ? '' : '部')
+              : bookTheme === 'gangmu'
+                ? (locale === 'en' ? '' : '卷')
+              : defaultSuffix;
     const prefix =
       locale === 'en' && bookTheme === 'liaozhai'
         ? 'Tale '
         : locale === 'en' && bookTheme === 'shanhai'
           ? 'Classic '
-          : chapterPrefix;
+          : locale === 'en' && bookTheme === 'bencao'
+            ? 'Section '
+            : locale === 'en' && bookTheme === 'gangmu'
+              ? 'Juan '
+            : chapterPrefix;
     document.querySelectorAll<HTMLElement>('[data-i18n-chapter]').forEach((el) => {
       if (el.hasAttribute('data-i18n-reading') || el.closest('[data-i18n-reading]')) return;
       const n = el.dataset.i18nChapter;

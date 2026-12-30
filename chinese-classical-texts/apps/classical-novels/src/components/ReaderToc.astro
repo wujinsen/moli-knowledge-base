@@ -3,6 +3,8 @@ import BackLink from './BackLink.astro';
 import type { ReaderChapterItem } from '../lib/readerChapters';
 import { groupByTaleJuan, juanOptionLabel } from '../lib/liaozhaiTales';
 import { groupByJingBu, jingBuOptionLabel } from '../lib/shanhaiJing';
+import { groupByBencaoBu, bencaoBuOptionLabel } from '../lib/bencaoBu';
+import { groupByGangmuBu, gangmuBuOptionLabel } from '../lib/gangmuBu';
 import { ordinalLabel, type ReaderUnit } from '../lib/readerUnit';
 
 interface Props {
@@ -13,12 +15,27 @@ interface Props {
 }
 
 const { chapters, current, indexHref, unit = '回' } = Astro.props;
-const tocWord = unit === '篇' ? '篇目' : unit === '卷' ? '卷目' : unit === '经' ? '经目' : '回目';
-const groups = unit === '篇' ? groupByTaleJuan(chapters) : unit === '经' ? groupByJingBu(chapters) : null;
-const groupWord = unit === '经' ? '部' : '卷';
-const itemWord = unit === '经' ? '经' : '篇';
+const tocWord = unit === '篇' ? '篇目' : unit === '卷' ? '卷目' : unit === '经' ? '经目' : unit === '部' ? '部品' : '回目';
+const groups =
+  unit === '篇'
+    ? groupByTaleJuan(chapters)
+    : unit === '经'
+      ? groupByJingBu(chapters)
+      : unit === '部'
+        ? groupByBencaoBu(chapters)
+        : unit === '卷'
+          ? groupByGangmuBu(chapters)
+          : null;
+const groupWord = unit === '经' || unit === '部' ? '部' : '卷';
+const itemWord = unit === '经' ? '经' : unit === '部' ? '部' : unit === '卷' ? '卷' : '篇';
 const groupLabel = (g: { juan: number; from: number; to: number; bu?: string }) =>
-  unit === '经' && g.bu ? jingBuOptionLabel({ bu: g.bu, from: g.from, to: g.to }) : juanOptionLabel(g);
+  unit === '经' && g.bu
+    ? jingBuOptionLabel({ bu: g.bu, from: g.from, to: g.to })
+    : unit === '部' && g.bu
+      ? bencaoBuOptionLabel({ bu: g.bu, from: g.from, to: g.to })
+      : unit === '卷' && g.bu
+        ? gangmuBuOptionLabel({ bu: g.bu, from: g.from, to: g.to })
+      : juanOptionLabel(g);
 const currentJuan = groups?.find((g) => g.items.some((c) => c.number === current))?.juan;
 const currentGroup = groups?.find((g) => g.juan === currentJuan) ?? groups?.[0];
 ---

@@ -144,6 +144,34 @@
   --line: #d8d0bc;
 }
 
+/* 本草纲目 · 墨青纸（不与神农药草绿撞车） */
+[data-book="gangmu"] {
+  --paper: #ece6d2;
+  --paper-2: #f4efe0;
+  --ink: #161410;
+  --ink-soft: #585440;
+  --primary: #2c4a3a;
+  --primary-soft: #5a7a62;
+  --accent: #8a4a28;
+  --gold: #b89448;
+  --seal: #6a3224;
+  --line: #d4ccb4;
+}
+
+/* 神农本草经 · 药草纸绿（不与山海经青铜撞车） */
+[data-book="bencao"] {
+  --paper: #efe8d4;
+  --paper-2: #f7f1e2;
+  --ink: #1a1810;
+  --ink-soft: #5c5848;
+  --primary: #3d5a28;
+  --primary-soft: #6a8a48;
+  --accent: #8a5a20;
+  --gold: #c4a04a;
+  --seal: #7a3a28;
+  --line: #d8d0b8;
+}
+
 .guo-note {
   color: var(--ink-soft);
   font-size: 0.85em;

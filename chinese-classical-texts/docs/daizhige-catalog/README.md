@@ -3,6 +3,8 @@
 > 生成日期：2026-06-14
 > 数据源：`raw/daizhige/`（只读，路径即分类）
 > 总册数：**15694**
+>
+> **2026-09-02**：表中 `classical-encyclopedia` 是旧规划建议名。医藏问病 / 工具博物前端**不在本仓建设**，另仓立项，与 `moli-knowledge-base` 无关系。本仓本草文献百科挂在 `classical-novels`（`/bencao`）。
 
 ## 按「藏」统计
 

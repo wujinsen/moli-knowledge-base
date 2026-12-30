@@ -18,6 +18,8 @@ import { zhuanStartHref, zhuanEntries, zhuanHref, zhuanLabel } from '../../lib/s
 import { i18nUnitKey, readerUnitFor } from '../../lib/readerUnit';
 import { groupByTaleJuan, juanOptionLabel } from '../../lib/liaozhaiTales';
 import { groupByJingBu, jingBuOptionLabel } from '../../lib/shanhaiJing';
+import { groupByBencaoBu, bencaoBuOptionLabel } from '../../lib/bencaoBu';
+import { groupByGangmuBu, gangmuBuOptionLabel } from '../../lib/gangmuBu';
 
 export async function getStaticPaths() {
   const books = await getBooks();
@@ -50,6 +52,8 @@ const unit = readerUnitFor(slug);
 const unitKey = i18nUnitKey(unit);
 const taleGroups = unit === '篇' ? groupByTaleJuan(chapters) : null;
 const jingGroups = unit === '经' ? groupByJingBu(chapters) : null;
+const buGroups = unit === '部' ? groupByBencaoBu(chapters) : null;
+const gangmuGroups = slug === 'gangmu' ? groupByGangmuBu(chapters) : null;
 const juanRows = isZhuan ? zhuanEntries().filter((e) => e.kind === 'juan') : [];
 const weiJuan = juanRows.filter((e) => e.part === '魏书');
 const shuJuan = juanRows.filter((e) => e.part === '蜀书');
@@ -135,8 +139,12 @@ const wuJuan = juanRows.filter((e) => e.part === '吴书');
                     : `开始阅读 · 第${first.number}回`
                 : unit === '篇'
                   ? `开始阅读 · 第${first.number}篇`
-                  : unit === '经'
-                    ? `开始阅读 · 第${first.number}经`
+                : unit === '经'
+                  ? `开始阅读 · 第${first.number}经`
+                  : unit === '部'
+                    ? `开始阅读 · 第${first.number}部`
+                    : unit === '卷'
+                      ? `开始阅读 · 第${first.number}卷`
                     : `开始阅读 · 第${first.number}回`
             }
           </a>
@@ -175,8 +183,8 @@ const wuJuan = juanRows.filter((e) => e.part === '吴书');
     }
   </div>
 
-  <h2 class="section-title mb-4 text-lg" data-i18n={isZhuan ? 'ui.juanIndex' : unit === '篇' ? 'ui.taleIndex' : unit === '经' ? 'ui.jingIndex' : 'ui.chapterIndex'}>
-    {isZhuan ? '纪传目录' : unit === '篇' ? '篇目目录' : unit === '经' ? '经目目录' : '回目目录'}
+  <h2 class="section-title mb-4 text-lg" data-i18n={isZhuan ? 'ui.juanIndex' : unit === '篇' ? 'ui.taleIndex' : unit === '经' ? 'ui.jingIndex' : unit === '部' ? 'ui.buIndex' : 'ui.chapterIndex'}>
+    {isZhuan ? '纪传目录' : unit === '篇' ? '篇目目录' : unit === '经' ? '经目目录' : unit === '部' ? '部品目录' : '回目目录'}
   </h2>
   {!isZhuan && multiEd && (
     <EditionTabs slug={meta.slug} book={meta.book} currentEdition={preferredEdition} />
@@ -227,6 +235,70 @@ const wuJuan = juanRows.filter((e) => e.part === '吴书');
           <section class="mb-8 scroll-mt-20" id={`bu-${g.juan}`}>
             <h3 class="mb-2 text-sm font-semibold" style="color: var(--primary)">
               {jingBuOptionLabel(g)} · {g.items.length} 经
+            </h3>
+            <ul class="grid gap-1 sm:grid-cols-2 lg:grid-cols-3">
+              {g.items.map((c) => (
+                <li>
+                  <a
+                    href={readChapterPath(meta.slug, meta.book, c.number, multiEd ? preferredEdition : undefined)}
+                    class="flex items-baseline gap-2 rounded px-2.5 py-1.5 text-sm transition hover:bg-[color-mix(in_srgb,var(--primary)_8%,transparent)]"
+                  >
+                    <span class="brand shrink-0 text-xs" style="color: var(--primary)">
+                      {String(c.number).padStart(2, '0')}
+                    </span>
+                    <span class="truncate" style="color: var(--ink)">{c.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    ) : gangmuGroups ? (
+      <>
+        <nav class="mb-4 flex flex-wrap gap-2" aria-label="纲目分部">
+          {gangmuGroups.map((g) => (
+            <a href={`#bu-${g.juan}`} class="chip" style="color: var(--primary)">
+              {g.bu}
+            </a>
+          ))}
+        </nav>
+        {gangmuGroups.map((g) => (
+          <section class="mb-8 scroll-mt-20" id={`bu-${g.juan}`}>
+            <h3 class="mb-2 text-sm font-semibold" style="color: var(--primary)">
+              {gangmuBuOptionLabel(g)} · {g.items.length} 卷
+            </h3>
+            <ul class="grid gap-1 sm:grid-cols-2 lg:grid-cols-3">
+              {g.items.map((c) => (
+                <li>
+                  <a
+                    href={readChapterPath(meta.slug, meta.book, c.number, multiEd ? preferredEdition : undefined)}
+                    class="flex items-baseline gap-2 rounded px-2.5 py-1.5 text-sm transition hover:bg-[color-mix(in_srgb,var(--primary)_8%,transparent)]"
+                  >
+                    <span class="brand shrink-0 text-xs" style="color: var(--primary)">
+                      {String(c.number).padStart(2, '0')}
+                    </span>
+                    <span class="truncate" style="color: var(--ink)">{c.title}</span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))}
+      </>
+    ) : buGroups ? (
+      <>
+        <nav class="mb-4 flex flex-wrap gap-2" aria-label="本草分部">
+          {buGroups.map((g) => (
+            <a href={`#bu-${g.juan}`} class="chip" style="color: var(--primary)">
+              {g.bu}
+            </a>
+          ))}
+        </nav>
+        {buGroups.map((g) => (
+          <section class="mb-8 scroll-mt-20" id={`bu-${g.juan}`}>
+            <h3 class="mb-2 text-sm font-semibold" style="color: var(--primary)">
+              {bencaoBuOptionLabel(g)} · {g.items.length} 部
             </h3>
             <ul class="grid gap-1 sm:grid-cols-2 lg:grid-cols-3">
               {g.items.map((c) => (

@@ -2,21 +2,24 @@ import { createMarkdownProcessor } from '@astrojs/markdown-remark';
 import { loadCharacters } from './loadCharacters';
 import { loadBookItems } from './items';
 import { loadBookPlaces } from './places';
+import { loadHerbs } from './loadHerbs';
 
 export type EntityIndex = {
   characters: Set<string>;
   characterAliases: Map<string, string>;
   items: Set<string>;
   locations: Set<string>;
+  herbs: Set<string>;
 };
 
 const indexCache = new Map<string, Promise<EntityIndex>>();
 
 async function loadEntityIndex(book: string): Promise<EntityIndex> {
-  const [characters, items, places] = await Promise.all([
+  const [characters, items, places, herbs] = await Promise.all([
     loadCharacters(book),
     loadBookItems(book),
     loadBookPlaces(book),
+    loadHerbs(book),
   ]);
 
   const characterIds = new Set<string>();
@@ -30,12 +33,14 @@ async function loadEntityIndex(book: string): Promise<EntityIndex> {
 
   const itemIds = new Set(items.map(({ entry }) => entry.data.id));
   const locationIds = new Set(places.map((p) => p.data.id));
+  const herbIds = new Set(herbs.map((h) => h.data.id));
 
   return {
     characters: characterIds,
     characterAliases,
     items: itemIds,
     locations: locationIds,
+    herbs: herbIds,
   };
 }
 
@@ -64,6 +69,7 @@ export function resolveEntityHref(index: EntityIndex, slug: string, target: stri
 
   if (index.items.has(trimmed)) return `/${slug}/i/${encodeURIComponent(trimmed)}`;
   if (index.locations.has(trimmed)) return `/${slug}/l/${encodeURIComponent(trimmed)}`;
+  if (index.herbs.has(trimmed)) return `/${slug}/h/${encodeURIComponent(trimmed)}`;
 
   return null;
 }

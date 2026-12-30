@@ -17,6 +17,7 @@ export const EDITION_SHORT: Record<string, string> = {
   十二卷本: '十二卷',
   百回本: '百回',
   四库郭璞注本: '郭注',
+  殆知阁白文本: '白文',
 };
 
 /** 版本名 → URL 段 */
@@ -35,6 +36,7 @@ export const EDITION_SLUG: Record<string, string> = {
   十二卷本: 'juan12',
   百回本: 'baihui',
   四库郭璞注本: 'guozhu',
+  殆知阁白文本: 'baiwen',
 };
 
 export const SLUG_TO_EDITION: Record<string, string> = Object.fromEntries(
@@ -54,6 +56,8 @@ export function readerEditions(book: string): string[] {
   if (book === '聊斋志异') return ['十二卷本'];
   if (book === '封神演义') return ['百回本'];
   if (book === '山海经') return ['四库郭璞注本'];
+  if (book === '神农本草经') return ['殆知阁白文本'];
+  if (book === '本草纲目') return ['殆知阁白文本'];
   return [DEFAULT_EDITION];
 }
 

@@ -89,21 +89,23 @@ def main() -> int:
 
     for cid, entry in list(fields.items()):
         likes = entry.get("喜好")
-        if likes:
-            path = char_dir / f"{cid}.md"
-            rel: list = []
-            faction = entry.get("faction") or ""
-            if path.is_file():
-                fm_rel, _ = parse_frontmatter(path)
-                rel = fm_rel.get("relations") or []
-                faction = fm_rel.get("faction") or faction
-            filtered = filter_xyj_like_ids(
-                likes, catalog, char_ids, char_id=cid, faction=faction, relations=rel
-            )
-            if filtered:
-                entry["喜好"] = filtered
-            else:
-                entry.pop("喜好", None)
+        if not likes:
+            entry.pop("喜好", None)
+            continue
+        path = char_dir / f"{cid}.md"
+        rel: list = []
+        faction = entry.get("faction") or ""
+        if path.is_file():
+            fm_rel, _ = parse_frontmatter(path)
+            rel = fm_rel.get("relations") or []
+            faction = fm_rel.get("faction") or faction
+        filtered = filter_xyj_like_ids(
+            likes, catalog, char_ids, char_id=cid, faction=faction, relations=rel
+        )
+        if filtered:
+            entry["喜好"] = filtered
+        else:
+            entry.pop("喜好", None)
 
     data["fields"] = fields
 

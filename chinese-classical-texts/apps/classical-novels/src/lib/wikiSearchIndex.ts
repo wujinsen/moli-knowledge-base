@@ -6,6 +6,7 @@ import locationsIndex from '../data/locations_index.json';
 import itemsIndex from '../data/items_index.json';
 import eventsIndex from '../data/events_index.json';
 import chaptersIndex from '../data/chapters_index.json';
+import herbsIndex from '../data/herbs_index.json';
 import { SLUG_BY_BOOK, type SnapshotIndex } from './contentSnapshot';
 import { characterHref } from './sna';
 import { readChapterPath, defaultEditionForBook } from './editions';
@@ -67,6 +68,16 @@ type EventRow = {
   book: string;
 };
 
+type HerbRow = {
+  id: string;
+  name: string;
+  aliases?: string[];
+  summary?: string;
+  grade?: string;
+  category?: string;
+  book: string;
+};
+
 type ChapterRow = { number: number; title: string };
 
 function walkBooks<T extends { book?: string }>(
@@ -125,6 +136,18 @@ export function buildSearchCatalog(): SearchDoc[] {
     });
   });
 
+  walkBooks(herbsIndex as SnapshotIndex<HerbRow>, (slug, book, row) => {
+    docs.push({
+      href: `/${slug}/h/${encodeURIComponent(row.id)}`,
+      title: row.name,
+      kind: '药材',
+      book,
+      slug,
+      summary: row.summary ?? '',
+      extra: extra(row.id, row.aliases, row.grade, row.category),
+    });
+  });
+
   walkBooks(itemsIndex as SnapshotIndex<ItemRow>, (slug, book, row) => {
     const kind = (row.kind ?? 'artifact') as ItemKind;
     docs.push({
@@ -160,7 +183,14 @@ export function buildSearchCatalog(): SearchDoc[] {
       docs.push({
         href: readChapterPath(slug, book, ch.number, ed),
         title: `${ordinalLabel(ch.number, readerUnitFor(book))} ${ch.title}`,
-        kind: readerUnitFor(book) === '篇' ? '篇目' : readerUnitFor(book) === '经' ? '经目' : '回目',
+        kind:
+          readerUnitFor(book) === '篇'
+            ? '篇目'
+            : readerUnitFor(book) === '经'
+              ? '经目'
+              : readerUnitFor(book) === '部'
+                ? '部品'
+                : '回目',
         book,
         slug,
         summary: '',
@@ -471,6 +501,35 @@ export function buildSearchCatalog(): SearchDoc[] {
     slug: 'shanhai',
     summary: '昆仑、不周、玉山。经文地理，不是今地 GIS。',
     extra: '招摇山 发鸠山 钟山 三危山 会稽山',
+  });
+
+  docs.push({
+    href: '/bencao/herbs',
+    title: '药材目录',
+    kind: '主题',
+    book: '神农本草经',
+    slug: 'bencao',
+    summary: '三品 × 六部。条目是药，不是红楼方剂。',
+    extra: '丹沙 玉泉 甘草 五石脂 上品 中品 下品',
+  });
+
+  docs.push({
+    href: '/gangmu/herbs',
+    title: '药材目录',
+    kind: '主题',
+    book: '本草纲目',
+    slug: 'gangmu',
+    summary: '十六部正名。条目是药，不是红楼方剂。',
+    extra: '人参 甘草 丹砂 雨水 十六部',
+  });
+  docs.push({
+    href: '/gangmu/yi',
+    title: '医学内容',
+    kind: '主题',
+    book: '本草纲目',
+    slug: 'gangmu',
+    summary: '序例格子与百病主治。不是问病开方。',
+    extra: '十剂 气味阴阳 诸风 伤寒 消渴',
   });
 
   return docs;

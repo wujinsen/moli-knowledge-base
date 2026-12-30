@@ -8,6 +8,8 @@ export const SLUG_BY_BOOK: Record<string, string> = {
   聊斋志异: 'liaozhai',
   封神演义: 'fengshen',
   山海经: 'shanhai',
+  神农本草经: 'bencao',
+  本草纲目: 'gangmu',
 };
 
 export type SnapshotBook<T> = {

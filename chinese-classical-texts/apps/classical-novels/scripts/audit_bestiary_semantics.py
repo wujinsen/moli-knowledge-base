@@ -244,7 +244,9 @@ def audit_jpm() -> dict:
             no_likes.append(cid)
         rel = fm.get("relations") or []
         for x in likes:
-            if x not in filter_jpm_like_ids([x], catalog, cids, relations=rel):
+            if x not in filter_jpm_like_ids(
+                [x], catalog, cids, relations=rel, keepsakes=fm.get("关键物品") or []
+            ):
                 bad_likes.append(f"喜好非法 {cid}: {x}")
         for x in fm.get("关键物品") or []:
             if x not in filter_jpm_keepsake_ids([x], catalog, cids, book=book):

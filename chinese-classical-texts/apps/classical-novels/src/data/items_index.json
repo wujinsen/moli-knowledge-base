@@ -10867,6 +10867,18 @@
       "slug": "shanhai",
       "count": 0,
       "entries": []
+    },
+    "bencao": {
+      "book": "神农本草经",
+      "slug": "bencao",
+      "count": 0,
+      "entries": []
+    },
+    "gangmu": {
+      "book": "本草纲目",
+      "slug": "gangmu",
+      "count": 0,
+      "entries": []
     }
   }
 }

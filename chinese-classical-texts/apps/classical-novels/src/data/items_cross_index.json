@@ -23047,6 +23047,11 @@
             "id": "金箍棒",
             "name": "金箍棒",
             "kind": "artifact"
+          },
+          {
+            "id": "风火轮",
+            "name": "风火轮",
+            "kind": "artifact"
           }
         ],
         "7": [
@@ -24929,6 +24934,7 @@
           "name": "风火轮",
           "kind": "artifact",
           "chapters": [
+            4,
             51,
             52
           ],

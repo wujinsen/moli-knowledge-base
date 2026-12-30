@@ -1446,6 +1446,218 @@
         }
       ]
     },
+    "本草纲目": {
+      "殆知阁白文本": [
+        {
+          "number": 1,
+          "title": "卷一 · 序例上"
+        },
+        {
+          "number": 2,
+          "title": "卷二 · 序例下"
+        },
+        {
+          "number": 3,
+          "title": "卷三 · 百病主治药"
+        },
+        {
+          "number": 4,
+          "title": "卷四 · 百病主治药"
+        },
+        {
+          "number": 5,
+          "title": "卷五 · 水部"
+        },
+        {
+          "number": 6,
+          "title": "卷六 · 火部"
+        },
+        {
+          "number": 7,
+          "title": "卷七 · 土部"
+        },
+        {
+          "number": 8,
+          "title": "卷八 · 金石部"
+        },
+        {
+          "number": 9,
+          "title": "卷九 · 金石部"
+        },
+        {
+          "number": 10,
+          "title": "卷十 · 金石部"
+        },
+        {
+          "number": 11,
+          "title": "卷十一 · 金石部"
+        },
+        {
+          "number": 12,
+          "title": "卷十二 · 草部"
+        },
+        {
+          "number": 13,
+          "title": "卷十三 · 草部"
+        },
+        {
+          "number": 14,
+          "title": "卷十四 · 草部"
+        },
+        {
+          "number": 15,
+          "title": "卷十五 · 草部"
+        },
+        {
+          "number": 16,
+          "title": "卷十六 · 草部"
+        },
+        {
+          "number": 17,
+          "title": "卷十七 · 草部"
+        },
+        {
+          "number": 18,
+          "title": "卷十八 · 草部"
+        },
+        {
+          "number": 19,
+          "title": "卷十九 · 草部"
+        },
+        {
+          "number": 20,
+          "title": "卷二十 · 草部"
+        },
+        {
+          "number": 21,
+          "title": "卷二十一 · 草部"
+        },
+        {
+          "number": 22,
+          "title": "卷二十二 · 谷部"
+        },
+        {
+          "number": 23,
+          "title": "卷二十三 · 谷部"
+        },
+        {
+          "number": 24,
+          "title": "卷二十四 · 谷部"
+        },
+        {
+          "number": 25,
+          "title": "卷二十五 · 谷部"
+        },
+        {
+          "number": 26,
+          "title": "卷二十六 · 菜部"
+        },
+        {
+          "number": 27,
+          "title": "卷二十七 · 菜部"
+        },
+        {
+          "number": 28,
+          "title": "卷二十八 · 菜部"
+        },
+        {
+          "number": 29,
+          "title": "卷二十九 · 果部"
+        },
+        {
+          "number": 30,
+          "title": "卷三十 · 果部"
+        },
+        {
+          "number": 31,
+          "title": "卷三十一 · 果部"
+        },
+        {
+          "number": 32,
+          "title": "卷三十二 · 果部"
+        },
+        {
+          "number": 33,
+          "title": "卷三十三 · 果部"
+        },
+        {
+          "number": 34,
+          "title": "卷三十四 · 木部"
+        },
+        {
+          "number": 35,
+          "title": "卷三十五 · 木部"
+        },
+        {
+          "number": 36,
+          "title": "卷三十六 · 木部"
+        },
+        {
+          "number": 37,
+          "title": "卷三十七 · 木部"
+        },
+        {
+          "number": 38,
+          "title": "卷三十八 · 服器部"
+        },
+        {
+          "number": 39,
+          "title": "卷三十九 · 虫部"
+        },
+        {
+          "number": 40,
+          "title": "卷四十 · 虫部"
+        },
+        {
+          "number": 41,
+          "title": "卷四十一 · 虫部"
+        },
+        {
+          "number": 42,
+          "title": "卷四十二 · 虫部"
+        },
+        {
+          "number": 43,
+          "title": "卷四十三 · 鳞部"
+        },
+        {
+          "number": 44,
+          "title": "卷四十四 · 鳞部"
+        },
+        {
+          "number": 45,
+          "title": "卷四十五 · 介部"
+        },
+        {
+          "number": 46,
+          "title": "卷四十六 · 介部"
+        },
+        {
+          "number": 47,
+          "title": "卷四十七 · 禽部"
+        },
+        {
+          "number": 48,
+          "title": "卷四十八 · 禽部"
+        },
+        {
+          "number": 49,
+          "title": "卷四十九 · 禽部"
+        },
+        {
+          "number": 50,
+          "title": "卷五十 · 兽部"
+        },
+        {
+          "number": 51,
+          "title": "卷五十一 · 兽部"
+        },
+        {
+          "number": 52,
+          "title": "卷五十二 · 人部"
+        }
+      ]
+    },
     "水浒传": {
       "百二十回全传": [
         {
@@ -2213,6 +2425,86 @@
         {
           "number": 71,
           "title": "忠义堂石碣受天文　梁山泊英雄惊恶梦"
+        }
+      ]
+    },
+    "神农本草经": {
+      "殆知阁白文本": [
+        {
+          "number": 1,
+          "title": "序录"
+        },
+        {
+          "number": 2,
+          "title": "玉石部上品"
+        },
+        {
+          "number": 3,
+          "title": "玉石部中品"
+        },
+        {
+          "number": 4,
+          "title": "玉石部下品"
+        },
+        {
+          "number": 5,
+          "title": "草部上品"
+        },
+        {
+          "number": 6,
+          "title": "草部中品"
+        },
+        {
+          "number": 7,
+          "title": "草部下品"
+        },
+        {
+          "number": 8,
+          "title": "木部上品"
+        },
+        {
+          "number": 9,
+          "title": "木部中品"
+        },
+        {
+          "number": 10,
+          "title": "木部下品"
+        },
+        {
+          "number": 11,
+          "title": "虫兽部上品"
+        },
+        {
+          "number": 12,
+          "title": "虫兽部中品"
+        },
+        {
+          "number": 13,
+          "title": "虫兽部下品"
+        },
+        {
+          "number": 14,
+          "title": "果菜部上品"
+        },
+        {
+          "number": 15,
+          "title": "果菜部中品"
+        },
+        {
+          "number": 16,
+          "title": "果菜部下品"
+        },
+        {
+          "number": 17,
+          "title": "米谷部上品"
+        },
+        {
+          "number": 18,
+          "title": "米谷部中品"
+        },
+        {
+          "number": 19,
+          "title": "米谷部下品"
         }
       ]
     },

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""红楼梦人物 frontmatter「喜好」：剔除地点/宴饮/诊脉/组织关系等误填项。
+"""红楼梦人物 frontmatter「喜好」：剔除地点/陈设/职分/亲属部属等误填项。
 
 用法:
   python scripts/prune_hlm_likes.py [--dry-run]
-  python scripts/build_hlm_bestiary_json.py && python scripts/seed_hlm_bestiary.py
+  python scripts/build_hlm_bestiary_json.py
 """
 from __future__ import annotations
 
@@ -11,18 +11,40 @@ import argparse
 import re
 import sys
 
-import yaml
-
 from _common import CHAR_DIR, parse_frontmatter
 from _item_wiki import filter_hlm_like_ids, list_item_catalog
 
 BOOK = "红楼梦"
 FIELDS_PATH = __import__("pathlib").Path(__file__).resolve().parent / "hlm_bestiary_fields.py"
 
+_LIKES_BLOCK = re.compile(r"^喜好:\n(?:- [^\n]+\n)+", re.M)
 
-def write_frontmatter(path, fm: dict, body: str) -> None:
-    fm_text = yaml.dump(fm, allow_unicode=True, default_flow_style=False, sort_keys=False)
-    path.write_text(f"---\n{fm_text}---\n{body}", encoding="utf-8")
+
+def _likes_yaml(items: list[str]) -> str:
+    if not items:
+        return ""
+    return "喜好:\n" + "".join(f"- {x}\n" for x in items)
+
+
+def patch_likes_in_frontmatter(fm_raw: str, new: list[str]) -> str:
+    fm_raw = fm_raw if fm_raw.endswith("\n") else fm_raw + "\n"
+    block = _likes_yaml(new)
+    if _LIKES_BLOCK.search(fm_raw):
+        return _LIKES_BLOCK.sub(block, fm_raw, count=1)
+    if not new:
+        return fm_raw
+    if re.search(r"^结局:", fm_raw, re.M):
+        return re.sub(r"^结局:", block + "结局:", fm_raw, count=1, flags=re.M)
+    return fm_raw.rstrip() + "\n" + block
+
+
+def write_likes(path, new: list[str]) -> None:
+    raw = path.read_text(encoding="utf-8-sig")
+    m = re.match(r"^(---\s*\n)(.*?)(\n---\s*\n?)(.*)$", raw, re.S)
+    if not m:
+        return
+    new_fm = patch_likes_in_frontmatter(m.group(2), new).rstrip() + "\n"
+    path.write_text(m.group(1) + new_fm + "---\n" + m.group(4), encoding="utf-8")
 
 
 def char_ids(book: str) -> set[str]:
@@ -57,24 +79,45 @@ def patch_fields_source(catalog: dict[str, dict], cids: set[str], *, dry_run: bo
 
 
 def prune_characters(catalog: dict[str, dict], cids: set[str], *, dry_run: bool) -> int:
-    char_dir = CHAR_DIR / BOOK
     updated = 0
-    for path in sorted(char_dir.glob("*.md")):
-        fm, body = parse_frontmatter(path)
+    for path in sorted((CHAR_DIR / BOOK).glob("*.md")):
+        fm, _ = parse_frontmatter(path)
         cid = fm.get("id") or path.stem
         old = list(fm.get("喜好") or [])
-        rel = fm.get("relations") or []
-        new = filter_hlm_like_ids(old, catalog, cids, relations=rel)
+        new = filter_hlm_like_ids(
+            old, catalog, cids, relations=fm.get("relations") or []
+        )
         if old == new:
             continue
         updated += 1
         print(f"  {cid}: {len(old)}→{len(new)}  {old} → {new}")
-        if new:
-            fm["喜好"] = new
-        else:
-            fm.pop("喜好", None)
         if not dry_run:
-            write_frontmatter(path, fm, body)
+            write_likes(path, new)
+    return updated
+
+
+def sync_fields_likes(catalog: dict[str, dict], cids: set[str], *, dry_run: bool) -> int:
+    from hlm_bestiary_fields import FIELDS
+
+    updated = 0
+    for cid, entry in FIELDS.items():
+        path = CHAR_DIR / BOOK / f"{cid}.md"
+        if not path.is_file():
+            continue
+        fm, _ = parse_frontmatter(path)
+        want = filter_hlm_like_ids(
+            list(entry.get("喜好") or []),
+            catalog,
+            cids,
+            relations=fm.get("relations") or [],
+        )
+        old = list(fm.get("喜好") or [])
+        if old == want:
+            continue
+        updated += 1
+        print(f"  sync {cid}: {old} → {want}")
+        if not dry_run:
+            write_likes(path, want)
     return updated
 
 
@@ -87,13 +130,14 @@ def main() -> None:
     cids = char_ids(BOOK)
     n_chars = prune_characters(catalog, cids, dry_run=args.dry_run)
     n_fields = patch_fields_source(catalog, cids, dry_run=args.dry_run)
+    n_sync = sync_fields_likes(catalog, cids, dry_run=args.dry_run)
     print(
         f"[{BOOK}] {'(dry-run) ' if args.dry_run else ''}"
-        f"人物 {n_chars} · hlm_bestiary_fields {n_fields}"
+        f"人物 {n_chars} · hlm_bestiary_fields {n_fields} · FIELDS 回写 {n_sync}"
     )
-    if n_chars or n_fields:
+    if n_chars or n_fields or n_sync:
         print(
-            "提示: python scripts/build_hlm_bestiary_json.py && python scripts/seed_hlm_bestiary.py",
+            "提示: python scripts/build_hlm_bestiary_json.py",
             file=sys.stderr,
         )
 

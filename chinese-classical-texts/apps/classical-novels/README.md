@@ -56,10 +56,13 @@ npm run dev
 |------|------|
 | `python scripts/search_wiki.py "<词>" [--book 书] [--kind ..]` | 维护期 BM25 检索（`/query` 首步定位候选页） |
 | `python scripts/prefill_scan.py [书] [--min N]` | `/prefill`：背景概念预扫（只报告，避免重复概念页） |
+| `python scripts/import_bencao.py` | 神农本草经：19 部 + 药材页（本草百科 S1） |
+| `python scripts/import_gangmu.py` | 本草纲目：52 卷 + 正名药材 + 序例/百病索引（S2） |
 | `python scripts/import_chapters.py <书>` | 把已有知识库原文导入 chapters |
 | `python scripts/build_relations.py [书]` | `/graph`：生成 relations.json |
 | `python scripts/build_fengshen_bang.py` | `/fengshen/bang`：第99回神位表 JSON |
 | `python scripts/seed_fengshen_items.py` | 封神法宝种子 + 十绝/诛仙/万仙阵 JSON |
+| `python scripts/build_fengshen_item_ids.py` | 封神图鉴「关键物品」chip → `/fengshen/i/` |
 | `python scripts/trust_guard.py [书]` | `/guard`：内容出处校验（防幻觉） |
 | `python scripts/lint_report.py [书] [--json]` | `/lint`：分级体检 + 主动建议（只报告） |
 | `python scripts/clean_chapter_items.py [书]` | 从 items[] 剔除 location 重复 |

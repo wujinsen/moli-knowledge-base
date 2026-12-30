@@ -108,6 +108,17 @@ const zh: Record<BookSlug, BookModules> = {
     places: { title: '名山图鉴', desc: '昆仑 · 不周 · 玉山 · 不是今地 GIS' },
     kaozheng: { title: '考证台', desc: '四库郭注十八卷 · 禹益假说 · 校注只链' },
   },
+  bencao: {
+    read: { title: '逐部精读', desc: '序录 + 十八部品 · 白文三卷' },
+    herbs: { title: '药材目录', desc: '三品 × 六部 · 不是红楼方剂' },
+    kaozheng: { title: '考证台', desc: '殆知阁白文 · 托名神农 · 孙星衍另链' },
+  },
+  gangmu: {
+    read: { title: '逐卷精读', desc: '五十二卷 · 序例到人部' },
+    herbs: { title: '药材目录', desc: '十六部正名 · 不是红楼方剂' },
+    yi: { title: '医学内容', desc: '序例格子 · 百病主治 · 不是开方' },
+    kaozheng: { title: '考证台', desc: '李时珍 · 五十二卷 · 与神农分书' },
+  },
 };
 
 const en: Record<BookSlug, BookModules> = {
@@ -216,6 +227,17 @@ const en: Record<BookSlug, BookModules> = {
     places: { title: 'Named mountains', desc: 'Kunlun · Buzhou · Jade Mountain · not GIS' },
     kaozheng: { title: 'Textual research', desc: '18 juan Guo Pu · Yu/Yi hypothesis · notes linked only' },
   },
+  bencao: {
+    read: { title: 'Section reading', desc: 'Preface + 18 materia sections · plain text' },
+    herbs: { title: 'Herb catalogue', desc: 'Three grades × six divisions · not Honglou prescriptions' },
+    kaozheng: { title: 'Textual research', desc: 'Daizhige plain text · attributed to Shennong · later recensions linked only' },
+  },
+  gangmu: {
+    read: { title: 'Juan reading', desc: '52 juan · from preface to the human division' },
+    herbs: { title: 'Herb catalogue', desc: 'Sixteen divisions · not Honglou prescriptions' },
+    yi: { title: 'Medical headings', desc: 'Prefatory grid · drugs by disease · not a clinic' },
+    kaozheng: { title: 'Textual research', desc: 'Li Shizhen · 52 juan · separate from Shennong' },
+  },
 };
 
 const ja: Record<BookSlug, BookModules> = {
@@ -323,6 +345,17 @@ const ja: Record<BookSlug, BookModules> = {
     bestiary: { title: '神獣図鑑', desc: '獣 · 鳥 · 神 · 人' },
     places: { title: '名山図鑑', desc: '崑崙 · 不周 · 玉山 · GIS ではない' },
     kaozheng: { title: '考証台', desc: '四庫郭注十八巻 · 禹益仮説 · 校注はリンクのみ' },
+  },
+  bencao: {
+    read: { title: '逐部精読', desc: '序録 + 十八部品 · 白文三巻' },
+    herbs: { title: '薬材目録', desc: '三品 × 六部 · 紅楼の方剤ではない' },
+    kaozheng: { title: '考証台', desc: '殆知閣白文 · 神農仮託 · 孫星衍は別リンク' },
+  },
+  gangmu: {
+    read: { title: '逐巻精読', desc: '五十二巻 · 序例から人部' },
+    herbs: { title: '薬材目録', desc: '十六部の正名 · 紅楼の方剤ではない' },
+    yi: { title: '医学内容', desc: '序例の格子 · 百病主治 · 開方ではない' },
+    kaozheng: { title: '考証台', desc: '李時珍 · 五十二巻 · 神農とは分書' },
   },
 };
 

@@ -7,6 +7,7 @@ interface Props {
   items?: string[];
   hasPlaces?: boolean;
   hasItems?: boolean;
+  hasHerbs?: boolean;
   hasSilver?: boolean;
   hasPoems?: boolean;
   itemRefs?: { id: string; name: string }[];
@@ -23,6 +24,7 @@ const {
   items = [],
   hasPlaces = false,
   hasItems = false,
+  hasHerbs = false,
   hasSilver = false,
   hasPoems = false,
   itemRefs = [],
@@ -35,6 +37,7 @@ const {
 const show =
   (hasPlaces && locations.length > 0) ||
   (hasItems && itemRefs.length > 0) ||
+  (hasHerbs && items.length > 0) ||
   (hasSilver && txRefs.length > 0) ||
   (hasPoems && imageryRefs.length > 0) ||
   characters.length > 0;
@@ -42,7 +45,8 @@ const show =
 if (!show) return null;
 
 const itemNameById = new Map(itemRefs.map((r) => [r.id, r.name]));
-const relatedTitle = slug === 'liaozhai' ? '本篇关联' : slug === 'shanhai' ? '本经关联' : '本回关联';
+const relatedTitle =
+  slug === 'liaozhai' ? '本篇关联' : slug === 'shanhai' ? '本经关联' : slug === 'bencao' ? '本部关联' : slug === 'gangmu' ? '本卷关联' : '本回关联';
 ---
 
 <aside class="reader-chapter-links reader-chapter-links--footer mt-8 rounded-lg p-4" data-pagefind-ignore>
@@ -74,6 +78,20 @@ const relatedTitle = slug === 'liaozhai' ? '本篇关联' : slug === 'shanhai' ?
                 title={`查看名物：${itemNameById.get(id) ?? id}`}
               >
                 {itemNameById.get(id) ?? id}
+              </a>
+            ))}
+          </div>
+        </div>
+      )
+    }
+    {
+      hasHerbs && items.length > 0 && (
+        <div class="reader-chapter-links-group">
+          <span class="reader-chapter-links-label">药材</span>
+          <div class="reader-chapter-links-tags">
+            {items.map((id) => (
+              <a href={`/${slug}/h/${encodeURIComponent(id)}`} class="reader-chapter-links-tag" title={`查看药材：${id}`}>
+                {id}
               </a>
             ))}
           </div>
