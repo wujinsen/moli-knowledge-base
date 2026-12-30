@@ -1,6 +1,7 @@
 """潇湘馆离线材质。木纹取自 Poly Haven 的 CC0 dark_wood，其他表面由高度场生成。"""
 from hashlib import sha256
 from io import BytesIO
+from math import cos, pi, sin
 from pathlib import Path
 import random
 from urllib.request import Request, urlopen
@@ -33,6 +34,9 @@ def timber(cache: Path):
 def prepare_surfaces(cache: Path):
     """在可平铺的高度场上求切线空间法线。颜色、粗糙度与裂隙共用同一组采样。"""
     cache.mkdir(parents=True, exist_ok=True)
+    # 也可从打包的 .blend 解出同名成套材质，离线重建房间时不再请求原图。
+    if all((cache / f"{name}{suffix}.png").is_file() for name in PBR for suffix in ("", "-normal", "-rough")):
+        return
     rng = np.random.default_rng(1723)
     size = 1024
 
@@ -82,12 +86,103 @@ ATLAS = {
     "scroll": (192, 256, 624, 1024),
     "page": (624, 256, 1024, 560),
     "frieze": (624, 560, 1024, 704),
-    "silk": (624, 704, 1024, 1024),
+    "innerUpper": (624, 704, 688, 1024),
+    "innerLower": (688, 704, 752, 1024),
+    "kerchief": (752, 704, 1024, 1024),
 }
 
 
+def textiles(cache: Path):
+    """帐幔与椅披用可平铺暗花绫，明间席面单独绘制边饰。"""
+    rng = np.random.default_rng(40)
+
+    def rosette(pen, x, y, r, colors):
+        for i in range(8):
+            a = i*pi/4
+            petals = [(0.16, 0), (0.49, -0.18), (0.78, -0.16), (1, 0), (0.78, 0.16), (0.49, 0.18)]
+            points = [(x+r*(u*cos(a)-v*sin(a)), y+r*(v*cos(a)+u*sin(a))) for u, v in petals]
+            pen.polygon(points, fill=colors[i % 2], outline=colors[2], width=2)
+            pen.line((points[0], points[3]), colors[2], 1)
+        pen.ellipse((x-0.16*r, y-0.16*r, x+0.16*r, y+0.16*r), fill=colors[2])
+
+    def weave(image, name):
+        w, h = image.size
+        y, x = np.indices((h, w))
+        noise = rng.normal(0, 4, (h, w)) + (x % 3 == 0)*4 - (y % 4 == 0)*6
+        data = np.asarray(image) + noise[:, :, None]
+        Image.fromarray(data.clip(0, 255).astype('uint8')).save(cache / f"{name}.png")
+
+    silk = Image.new("RGB", (512, 512), "#f9f8eb")
+    pen = ImageDraw.Draw(silk)
+    for x in range(-128, 640, 128):
+        for y in range(-128, 640, 128):
+            pen.line([(x, y-128), (x+128, y), (x, y+128), (x-128, y), (x, y-128)], "#dfd4b8", 2)
+            if (x+y) % 256 == 0:
+                rosette(pen, x, y, 68, ("#fffaea", "#eadfca", "#bfab8b"))
+            else:
+                pen.ellipse((x-11, y-11, x+11, y+11), outline="#dacbac", width=3)
+    weave(silk, "Brocade")
+    gauze = Image.new("RGB", (512, 512), "#f7f6ef")
+    yarn = ImageDraw.Draw(gauze)
+    for i in range(0, 512, 8):
+        yarn.line((i, 0, i, 512), "#c5c3b9", 1)
+        yarn.line((0, i, 512, i), "#ece8d9", 2)
+    weave(gauze, "WindowSilk")
+
+    mat = Image.new("RGB", (768, 768), "#71867b")
+    pen = ImageDraw.Draw(mat)
+    for inset, width, ink in [(0, 38, "#33534f"), (8, 3, "#d2b789"), (20, 5, "#996650"),
+                              (38, 40, "#b9986d"), (80, 4, "#d8bc87"), (92, 5, "#405954")]:
+        pen.rectangle((inset, inset, 767-inset, 767-inset), outline=ink, width=width)
+    for t in range(58, 711, 31):
+        for v in (58, 710):
+            rosette(pen, t, v, 14, ("#8b5943", "#cbae79", "#496057"))
+            rosette(pen, v, t, 14, ("#8b5943", "#cbae79", "#496057"))
+    for x in range(144, 625, 80):
+        for y in range(144, 625, 80):
+            if abs(x-384)+abs(y-384) > 165:
+                rosette(pen, x, y, 22 if (x+y) % 160 else 11, ("#afa57b", "#9c8567", "#52695b"))
+    for radius, ink in [(135, "#b5ae88"), (130, "#445f56"), (120, "#b2a271")]:
+        pen.ellipse((384-radius, 384-radius, 384+radius, 384+radius), outline=ink, width=2)
+    for i in range(12):
+        rosette(pen, 384+91*cos(i*pi/6), 384+91*sin(i*pi/6), 23, ("#667869", "#c5ac83", "#546453"))
+    rosette(pen, 384, 384, 67, ("#748777", "#af9979", "#dbc092"))
+    weave(mat, "FloorMat")
+
+
+def bamboo_scroll(rng):
+    """竖幅墨竹：分层铺淡墨、画竹节和收尖的叶，再加纸纹与印色。"""
+    paper = Image.new("RGB", (432, 768), "#ede5cf")
+    for i, ink in enumerate(("#d1d0b8", "#a4b19a", "#758673", "#394e43", "#233c32")):
+        pen = ImageDraw.Draw(paper)
+        x, y = [370, 228, 38, 287, 103][i], 790
+        drift = [-14, 11, 26, -18, 19][i]
+        for j in range(9):
+            nx, ny = x+drift+rng.randint(-8, 8), y-rng.randint(66, 101)
+            width = 13-j
+            pen.line((x, y, nx, ny), ink, width)
+            pen.line((nx-width*0.7, ny, nx+width*0.7, ny-2), ink, 3)
+            if 1 <= j <= 6 and rng.random() < 0.76:
+                sign = rng.choice((-1, 1))
+                end = nx+sign*rng.uniform(68, 144), ny-rng.uniform(21, 63)
+                pen.line(((nx, ny), end), ink, 2)
+                for k in range(9):
+                    f = rng.uniform(0.23, 1)
+                    px, py = nx+(end[0]-nx)*f, ny+(end[1]-ny)*f
+                    a = rng.uniform(-1.22, 1.45)
+                    dx, dy = sign*cos(a)*rng.uniform(29, 78), sin(a)*rng.uniform(29, 64)
+                    pen.polygon([(px, py), (px+dx*0.44-dy*0.09, py+dy*0.44+dx*0.09),
+                                 (px+dx, py+dy), (px+dx*0.46+dy*0.055, py+dy*0.46-dx*0.055)], ink)
+            x, y = nx, ny
+        if i < 2:
+            paper = paper.filter(ImageFilter.GaussianBlur(2))
+    pen.rectangle((363, 661, 389, 694), fill="#a84b37")
+    pen.rectangle((367, 665, 385, 690), outline="#e6cb9d", width=2)
+    return paper
+
+
 def paint_atlas(cache: Path, font: Path, location: dict, poem: str):
-    """匾联取自地点快照，画心、蕉叶窗影和纹样原绘；只输出字形栅格，不分发字体。"""
+    """匾联取自地点快照，画心与纹样原绘；只输出字形栅格，不分发字体。"""
     atlas = Image.new("RGB", (1024, 1024), "#40301f")
     rng = random.Random(1723)
     for key, text in (("tablet", location["plaque"]), *location["couplet"].items()):
@@ -106,48 +201,31 @@ def paint_atlas(cache: Path, font: Path, location: dict, poem: str):
                 pen.text((x, y + dy), char, font=face, anchor="mm", fill=ink)
         atlas.paste(panel, (x0, y0))
 
-    art = Image.new("RGB", (432, 768), "#f0e6cb")
-    pen = ImageDraw.Draw(art)
-    for y, ink in [(155, "#cdcebc"), (237, "#afb9aa"), (332, "#869e93"), (470, "#678374")]:
-        ridge = []
-        height = y
-        for x in range(-2, 435, 2):
-            height += rng.uniform(-11, 11) + (y - height) * 0.03
-            ridge.append((x, height + 0.4 * min(x, 432 - x)))
-        pen.polygon(ridge + [(432, y + 172), (0, y + 172)], fill=ink)
-        for x, top in ridge[::2]:
-            pen.line((x, top, x - rng.randrange(23), y + 136), fill=ink, width=rng.randint(2, 8))
-        art = art.filter(ImageFilter.GaussianBlur(1.4))
-        pen = ImageDraw.Draw(art)
-    pen.ellipse((267, 105, 314, 152), fill="#c58261")
-    for i in range(14):
-        x, y = rng.randrange(180, 388), rng.randrange(160, 297)
-        pen.line((x - 11, y - 4, x, y, x + 7, y - 6), fill="#344d45", width=2)
-    for i in range(39):
-        x, y = rng.randint(-20, 402), rng.randint(557, 763)
-        pen.line((x, y, x + rng.randint(16, 76), y), fill="#adaf94", width=1)
-    for i in range(3):
-        x, y = 24 + 31 * i, 720
-        for _ in range(12):
-            xx, yy = x + rng.randint(-12, 25), y - rng.randrange(27, 52)
-            pen.line((x, y, xx, yy), fill="#334b3a", width=6)
-            for side in [-1, 1]:
-                ex, ey = xx + side * rng.randint(25, 106), yy + rng.randint(-30, 28)
-                pen.polygon([(x, y), (ex, ey), ((x + ex) / 2, (y + ey) / 2 - 11)], fill="#2f483a")
-            x, y = xx, yy
-    pen.rectangle((372, 619, 398, 650), fill="#ae4a39")
-    atlas.paste(art, ATLAS["scroll"][:2])
-    atlas.paste(art.crop((10, 255, 410, 575)).filter(ImageFilter.GaussianBlur(6)), ATLAS["silk"][:2])
+    atlas.paste(bamboo_scroll(rng), ATLAS["scroll"][:2])
     pen = ImageDraw.Draw(atlas)
     pen.rectangle(ATLAS["page"], fill="#f5edcf")
-    face = ImageFont.truetype(str(font), 31)
-    for i, char in enumerate(poem[:54]):
-        pen.text((964 - 40 * (i // 7), 301 + 34 * (i % 7)), char, font=face, fill="#342f26", anchor="mm")
+    face = ImageFont.truetype(str(font), 36)
+    for i, char in enumerate(poem[:56]):
+        pen.text((974 - 44 * (i // 7), 300 + 36 * (i % 7)), char, font=face, fill="#211f19", anchor="mm")
+    pen.rectangle((637, 509, 665, 539), outline="#a8442e", width=4)
     pen.rectangle(ATLAS["frieze"], fill="#18433d")
     for x in range(664, 1024, 80):
         for r in (25, 36):
             pen.line((x, 632 - r, x + r, 632, x, 632 + r, x - r, 632, x, 632 - r), fill="#d9ad64", width=4)
         pen.ellipse((x - 10, 622, x + 10, 642), fill="#cab178")
+    # 程高本第 89 回的里间小对与第 34 回题帕第三首，按直行从右向左排。
+    for key, text in (("innerUpper", "绿窗明月在"), ("innerLower", "青史古人空")):
+        l, t, r, b = ATLAS[key]
+        pen.rectangle((l, t, r, b), fill="#473044")
+        pen.rectangle((l+5, t+6, r-5, b-6), outline="#a07b57", width=2)
+        face = ImageFont.truetype(str(font), 45)
+        for i, char in enumerate(text):
+            pen.text((l+32, t+48+56*i), char, font=face, fill="#f2d698", anchor="mm")
+    pen.rectangle(ATLAS["kerchief"], fill="#f6eddd")
+    pen.rectangle((761, 713, 1015, 1015), outline="#bc958a", width=3)
+    face = ImageFont.truetype(str(font), 31)
+    for i, char in enumerate("彩线难收面上珠湘江旧迹已模糊窗前亦有千竿竹不识香痕渍也无"):
+        pen.text((969-47*(i//7), 752+36*(i % 7)), char, font=face, fill="#4c4344", anchor="mm")
     grain = np.random.default_rng(17).normal(0, 4.5, (1024, 1024, 1))
     Image.fromarray((np.asarray(atlas) + grain).clip(0, 255).astype(np.uint8)).save(cache / "Ornament.png")
 
@@ -175,8 +253,22 @@ def material(name: str, cache: Path):
             node.image.colorspace_settings.name = "Non-Color"
         return node.outputs["Color"]
 
-    if name in PBR or name == "Ornament":
+    if name in ("WindowSilk", "Glass"):
+        mat.surface_render_method = "BLENDED"
+        color = (0.28, 0.59, 0.44, 1) if name == "WindowSilk" else (0.9, 0.78, 0.53, 1)
+        shader.inputs["Base Color"].default_value = color
+        shader.inputs["Alpha"].default_value = 0.57 if name == "WindowSilk" else 0.32
+        shader.inputs["Roughness"].default_value = 0.78 if name == "WindowSilk" else 0.19
+    if name in PBR or name in {"Ornament", "Brocade", "FloorMat", "WindowSilk"}:
         base = texture(f"{name}.png", 520)
+        if name == "WindowSilk":
+            tint = nodes.new("ShaderNodeMixRGB")
+            tint.blend_type = "MULTIPLY"
+            tint.inputs[0].default_value = 1
+            tint.inputs[1].default_value = shader.inputs["Base Color"].default_value
+            tint.location = (-400, 310)
+            link(base, tint.inputs[2])
+            base = tint.outputs[0]
         link(base, shader.inputs["Base Color"])
         if name == "Ornament":
             link(base, shader.inputs["Emission Color"])

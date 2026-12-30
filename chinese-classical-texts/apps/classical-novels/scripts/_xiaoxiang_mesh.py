@@ -90,11 +90,17 @@ class Batch:
     def rod(self, a, b, r, color=0xffffff, n=10, end=None):
         self.spindle(a, b, [(0, r), (1, r if end is None else end)], color, n)
 
-    def panel(self, key, x, y, z, w, h, horizontal=False):
+    def panel(self, key, x, y, z, w, h, horizontal=False, side=False):
         left, top, right, bottom = ATLAS[key]
         l, t, r, b = (left+3)/1024, 1-(top+3)/1024, (right-3)/1024, 1-(bottom-3)/1024
-        pts = [(x+i*w, y, z-j*h) if horizontal else (x+i*w, y+j*h, z)
-               for i, j in [(-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5)]]
+        pts = []
+        for i, j in [(-0.5, -0.5), (0.5, -0.5), (0.5, 0.5), (-0.5, 0.5)]:
+            if horizontal:
+                pts.append((x+i*w, y, z-j*h))
+            elif side:
+                pts.append((x, y+j*h, z+i*w))
+            else:
+                pts.append((x+i*w, y+j*h, z))
         self.face(pts, uv=[(l, b), (r, b), (r, t), (l, t)])
 
     def mesh(self, cache):
@@ -159,7 +165,7 @@ def show_vertex_colors(obj):
     multiply.blend_type = "MULTIPLY"
     multiply.location = (-410, 620)
     multiply.inputs[0].default_value = 1
-    multiply.inputs[1].default_value = (1, 1, 1, 1)
+    multiply.inputs[1].default_value = base.default_value
     if base.is_linked:
         link(base.links[0].from_socket, multiply.inputs[1])
     link(color.outputs["Color"], multiply.inputs[2])

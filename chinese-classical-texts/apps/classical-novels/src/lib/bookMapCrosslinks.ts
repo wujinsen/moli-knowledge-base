@@ -36,7 +36,7 @@ const BRIDGE_NODES: Record<string, MapLayerKey[]> = {
   东角门: ['manor', 'garden', 'digital-tour'],
   角门: ['manor', 'garden', 'digital-tour'],
   夹道: ['manor', 'garden'],
-  大观园: ['manor', 'garden', 'digital-tour', 'scene'],
+  大观园: ['manor', 'garden', 'digital-tour', 'scene', 'scene3d'],
 };
 
 export const BRIDGE_NODE_IDS = Object.keys(BRIDGE_NODE_REASONS);
@@ -67,7 +67,9 @@ export function relatedMapLinks(
     const layer = HONGLOU_MAP_LAYERS.find((l) => l.key === key);
     if (!layer) return;
     if (out.some((x) => x.key === key)) return;
-    const query = key === 'scene3d' && opts?.nodeId ? `?place=${encodeURIComponent(opts.nodeId)}` : '';
+    // 两府图中的「大观园」是整座园子，不是园内 36 个地点之一。
+    const query = key !== 'scene3d' || !opts?.nodeId ? ''
+      : opts.nodeId === '大观园' ? '?view=main-gate' : `?place=${encodeURIComponent(opts.nodeId)}`;
     out.push({
       key,
       label: layer.title,

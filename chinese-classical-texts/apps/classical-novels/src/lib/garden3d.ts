@@ -1,6 +1,7 @@
 import type mapData from '../data/红楼梦.garden_map.json';
 import type sceneData from '../data/红楼梦.garden_scene_full.json';
 import courtyard from '../data/honglou.court3d.json' with { type: 'json' };
+import entrance from '../data/honglou.gate3d.json' with { type: 'json' };
 import { mulberry32 } from './gardenSceneCoords.ts';
 
 type Node = (typeof mapData.nodes)[number];
@@ -25,6 +26,85 @@ export const COURT_VIEWS = courtyard.views;
 export const EYE_HEIGHT = courtyard.eye;
 export const FIELD_OF_VIEW = courtyard.fov;
 export const STUDY_VIEW: Viewpoint = COURT_VIEWS.study;
+export const ROOM_STOPS = {
+  study: {
+    label: '明间奉茶', chapters: [17, 40, 64, 89],
+    note: '第十七回写“一明两暗”。入门左手是书案，右手是里间。茶盘和盖碗取自第四十回，鲜果见第六十四回，壁上短琴见程高本第八十九回。',
+  },
+  desk: {
+    label: '窗下书案', chapters: [40, 45, 64],
+    note: '刘姥姥见窗下笔砚、满架书卷，误认是哥儿的书房。架上的玻璃绣球灯和案头《秋窗风雨夕》见第四十五回，砚下露出的纸角取意于第六十四回。',
+  },
+  bedroom: {
+    label: '里间帐榻', chapters: [26, 34, 52, 89],
+    note: '第二十六回写宝玉隔碧纱窗望见床榻。镜台锦袱、题诗旧帕见第三十四回，玉石条盆水仙见第五十二回。门边小对取自程高本第八十九回。',
+  },
+  rear: {
+    label: '梨蕉后院', chapters: [17],
+    note: '从里间小门出来，可见梨树、芭蕉和两间小退步。泉水从墙下引入，沿屋边窄沟流向前院。',
+  },
+};
+export type RoomStop = keyof typeof ROOM_STOPS;
+export type WindowSilk = 'green' | 'rose';
+
+/** 园正门是「曲径通幽」南侧的建筑，不新增地点，也不复用潇湘馆月洞门的机位。 */
+export const GATE = entrance;
+export type GateView = keyof typeof entrance.views;
+export const GATE_VIEWS: Record<GateView, string> = {
+  'main-gate': '门外正观',
+  'gate-eaves': '卷棚侧观',
+  'gate-carving': '台矶石刻',
+  'gate-open': '开门见山',
+  'gate-path': '山口题石',
+};
+export type DoorState = 'closed' | 'opening' | 'open' | 'closing';
+export type GateZone = 'outside' | 'steps' | 'swing' | 'inside' | 'path';
+export const PORTRAIT_FOV = 78;
+// 容纳门环的凸出量与访客半径，闭门阻挡与转动时的最外缘须一致。
+const DOOR_CLEARANCE = 0.45;
+
+export function gateView(value: string | null) {
+  return Object.keys(GATE_VIEWS).find((key): key is GateView => key === value);
+}
+
+export function gatePose(center: GroundPoint, view: GateView, aspect = 16 / 9): Viewpoint {
+  const pose = entrance.views[view];
+  // 只后退门外全景机位，让窄屏也能看到两端的檐角，近景仍按实际行走尺度。
+  const halfFov = (aspect < 1 ? PORTRAIT_FOV : FIELD_OF_VIEW) * Math.PI / 360;
+  const z = view === 'main-gate'
+    ? Math.max(pose.z, Math.min(entrance.apron - 1, 3.9 + 11.1 / (aspect * Math.tan(halfFov))))
+    : pose.z;
+  return { x: center.x + pose.x, z: center.z + z, pitch: pose.pitch * pose.z / z, yaw: pose.yaw };
+}
+
+export function gateZone(center: GroundPoint, point: GroundPoint): GateZone | undefined {
+  const x = Math.abs(point.x - center.x), z = point.z - center.z;
+  if (x > entrance.wing || z > entrance.apron || z < -entrance.screen - 6) return undefined;
+  if (z < -8) return x < 12 ? 'path' : undefined;
+  if (x < entrance.hinge + 0.36 && z > -entrance.hinge - 0.4 && z < DOOR_CLEARANCE) return 'swing';
+  if (z >= 0 && z <= entrance.stepEnd && x < entrance.stair) return 'steps';
+  return z >= 0 ? 'outside' : 'inside';
+}
+
+export function gateElevation(center: GroundPoint, point: GroundPoint) {
+  if (Math.abs(point.x - center.x) > entrance.stair) return 0;
+  const run = entrance.stepEnd - Math.abs(point.z - center.z);
+  return entrance.base * Math.max(0, Math.min(1, run / (entrance.stepEnd - entrance.landing)));
+}
+
+export function roomStop(value: string | null) {
+  return Object.keys(ROOM_STOPS).find((key): key is RoomStop => key === value);
+}
+
+export function roomAt({ x, z }: GroundPoint): RoomStop | undefined {
+  const { divider, back, width, rearWall } = courtyard.rooms;
+  if (z < back && z > rearWall && Math.abs(x) < 10.5) return 'rear';
+  if (z >= 0 || z <= back || Math.abs(x) > width / 2) return undefined;
+  if (x < -divider) return 'desk';
+  if (x > divider) return 'bedroom';
+  return 'study';
+}
+
 const WOOD = '#71392b';
 const BEAM = '#482a22';
 const TILE = '#354949';
@@ -134,18 +214,19 @@ function bamboo({ add, random, block }: Kit, x: number, z: number) {
 
 /** 俯瞰、远景与加载失败时使用的简模。行走边界始终以精模为准。 */
 function buildCourtyardProxy(kit: Kit) {
-  const { add, box, wall, roof, pillar, lantern, random, block, pool, deck, tree } = kit;
+  const { add, box, wall, roof, pillar, lantern, random, pool, deck, tree } = kit;
+  const { rearWall, back, width } = courtyard.rooms;
   for (const s of [-1, 1]) {
-    wall(s * 10.5, 1, 0.26, 23, 2.35);
+    wall(s * 10.5, (12.5 + rearWall) / 2, 0.26, 12.5 - rearWall, 2.35);
     wall(s * 6, 12.5, 9, 0.26, 2.35);
     pillar(s * 1.5, 12.5, 3);
     wall(s * 5.8, -3, 0.24, 6.2, 3.48);
     wall(s * 3.66, 0, 4.34, 0.2, 3.48);
     lantern(s * 2.8, 2.44, 1.44);
-    tree(s * 4.7, -8.8, 6.8, 'pear');
   }
-  wall(0, -10.5, 21, 0.28, 2.35);
-  wall(0, -6, 11.6, 0.24, 3.48);
+  tree(-0.475, -8.071, 5.25, 'pear');
+  wall(0, rearWall, 21, 0.28, 2.35);
+  box(0, 2.95, back, width, 1.06, 0.24, PLASTER);
   roof(0, 3, 12.5, 4.9, 2.4, 1.1);
   tree(8.4, -3.1, 7.6, 'pear');
   roof(0, 3.5, -2.55, 14.4, 9.25, 2.12);
@@ -166,7 +247,6 @@ function buildCourtyardProxy(kit: Kit) {
   for (const s of [-1, 1]) {
     windowGrid(s * 3.68, 0.16);
     windowGrid(s * 3.68, -0.16);
-    windowGrid(s * 3.68, -5.81);
     box(s * 1.5, 1.7, 0, 0.18, 3.18, 0.35, WOOD);
     box(s * 1.31, 1.75, -0.12, 0.19, 2.99, 0.18, '#597e70');
   }
@@ -202,6 +282,9 @@ function buildCourtyardProxy(kit: Kit) {
     pool(x, z, 0.82);
     for (const s of [-1, 1]) add('stone', x + s * 0.93, 0.085, z, 0.45, 0.32, 0.64, '#68796a', random());
   }
+  for (const { x, z, radius } of courtyard.water) {
+    if (z < 2.86) add('post', x, 0.032, z, radius * 2.3, 0.052, radius * 2.3, '#519f9b');
+  }
   deck(4.6, 6, 4.5, 1.35);
   for (let i = 0; i < 54; i++) {
     const x = i < 24 ? -5.9 + random() * 3.55 : 6.7 + random() * 3.1;
@@ -214,48 +297,79 @@ function buildCourtyardProxy(kit: Kit) {
     add('leaf', x, 0.14, z, 0.61, 0.14, 0.11, i % 3 ? '#548348' : '#a3ae56', random() * TAU, random() * 1.4);
   }
 
-  // 靠墙书架与案头笔墨，给门口到黛玉之间留出通道。
-  for (const x of [-4.18, 4.18]) {
-    block(x, -5.16, 2.7, 0.74);
-    box(x, 1.52, -5.16, 2.7, 2.8, 0.62, BEAM);
-    for (let i = 0; i < 5; i++) {
-      const y = 0.32 + i * 0.51;
-      box(x, y, -4.92, 2.66, 0.08, 0.39, WOOD);
-      for (let j = 0; j < 12; j++) {
-        const h = 0.24 + random() * 0.19;
-        const spine = x - 1.14 + j * 0.21;
-        box(spine, y + 0.04 + h / 2, -4.84, 0.18, h, 0.18, ['#415966', '#d6b483', '#894836', '#728272'][j % 4]);
-        box(spine, y + h - 0.046, -4.744, 0.076, 0.11, 0.014, '#ebd5a6');
-      }
+  // 简模沿用精模的家具轮廓，避免旧墙封住后门或留下看不见的障碍。
+  for (const { x, z, width: w, depth: d, fixture } of courtyard.walls) {
+    if (fixture === 'partition' || fixture === 'backWall') {
+      wall(x, z, w, d, 3.3);
+    } else if (fixture === 'door') {
+      box(x, 1.3, z, w, 2.18, d, WOOD);
+    } else if (fixture === 'retreat') {
+      wall(x, z, w, d, 2.12);
+      roof(x, 2.16, z, w + 0.2, d + 0.45, 0.81);
+    } else if (fixture === 'shelf') {
+      box(x, 1.51, z, w, 2.7, d, BEAM);
+      for (let j = 0; j < 5; j++) box(x, 0.53 + j * 0.49, z, w + 0.03, 0.31, d + 0.03, '#b7a37a');
+    } else if (fixture === 'table' || fixture === 'desk' || fixture === 'chair') {
+      const y = fixture === 'chair' ? 0.63 : 0.93;
+      box(x, y, z, w, 0.12, d, WOOD);
+      for (const a of [-1, 1]) for (const b of [-1, 1]) box(x + a * w * 0.4, y / 2, z + b * d * 0.4, 0.09, y, 0.09, BEAM);
+      if (fixture === 'chair') box(x, 0.94, z - 0.27, w, 0.61, 0.08, WOOD);
+      if (fixture === 'desk') box(x, y + 0.08, z, 0.89, 0.03, 0.5, '#f7eac4');
+    } else if (fixture === 'bed') {
+      box(x, 0.54, z, w, 0.74, d, WOOD);
+      box(x, 0.96, z, w, 0.13, d, '#d59789');
+      for (const s of [-1, 1]) box(x, 1.64, z + s * (d / 2 - 0.09), w, 1.68, 0.17, '#719887');
+      box(x, 2.49, z, w, 0.14, d, WOOD);
+    } else if (fixture === 'step') {
+      box(x, 0.23, z, w, 0.19, d, WOOD);
     }
   }
-  block(-1.54, -3.36, 2.38, 1.06);
-  box(-1.54, 0.89, -3.36, 2.38, 0.14, 1.06, WOOD);
-  for (const x of [-2.55, -0.53]) for (const z of [-3.74, -2.98]) box(x, 0.5, z, 0.13, 0.8, 0.13, BEAM);
-  box(-1.5, 0.977, -3.32, 0.9, 0.029, 0.58, '#fff4cc', 0.14);
-  for (let i = 0; i < 4; i++) {
-    for (let j = 0; j < 6; j++) box(-1.23 - i * 0.085 + j * 0.01, 0.994, -3.55 + j * 0.072 + i * 0.012,
-      0.041, 0.004, 0.024 + j % 3 * 0.01, '#514b34', 0.14);
+}
+
+/** 门外与园内共用的低精度替身，所有构件相对门轴定位，开口与精模一致。 */
+function buildGateProxy() {
+  const { parts, box, add, tree } = constructionKit();
+  const { posts, hinge, base, wing, landing, stepEnd, stair, screen } = entrance;
+  box(0, 0.012, (entrance.apron + landing) / 2, 21.6, 0.042, entrance.apron - landing, '#aba898');
+  box(0, 0.019, -6.19, 4.34, 0.042, 7.21, '#aaa599');
+  for (const trail of entrance.trails) {
+    for (let i = 1; i < trail.length; i++) {
+      const [x, z] = trail[i - 1], dx = trail[i][0] - x, dz = trail[i][1] - z;
+      box(x + dx / 2, 0.019, z + dz / 2, 1.31, 0.042, Math.hypot(dx, dz) + 0.12, '#aba899', Math.atan2(dx, dz));
+    }
   }
-  add('post', -1.95, 1, -3.31, 0.028, 0.79, 0.028, BEAM, Math.PI / 2 - 0.14, Math.PI / 2);
-  box(-0.77, 0.996, -3.46, 0.28, 0.07, 0.36, '#283530');
-  add('post', -2.28, 1.1, -3.55, 0.19, 0.29, 0.19, '#426963');
-  for (let i = -1; i <= 1; i++) add('post', -2.28 + i * 0.046, 1.29, -3.55, 0.025, 0.43, 0.025, BEAM, 0, -i * 0.22);
-  add('post', -1.9, 0.39, -2.27, 0.61, 0.48, 0.61, WOOD);
-  block(-1.9, -2.27, 0.61, 0.61);
+  for (const t of entrance.trees) tree(t.x, t.z, t.height);
+  for (const s of [-1, 1]) {
+    box(s * 2.36, 0.028, (entrance.apron + stepEnd) / 2, 0.14, 0.022, entrance.apron - stepEnd, '#7c7c70');
+    box(s * (wing + 8.8) / 2, 1.54, 0, wing - 8.8, 3.08, 0.45, '#e4e1d2');
+    box(s * (wing + 8.8) / 2, 0.45, 0, wing - 8.8, 0.9, 0.56, '#716851');
+    box(s * (wing + 8.8) / 2, 3.12, 0, wing - 8.8, 0.21, 0.76, TILE);
+    box(s * (hinge + 8.87) / 2, 2.94, 0, 8.87 - hinge, 4.38, 2.69, '#928478');
+    for (let i = 0; i < 5; i++) {
+      const run = (stepEnd - landing) / 5;
+      box(0, base * (i + 1) / 10, s * (stepEnd - (i + 0.5) * run), 2 * stair, base * (i + 1) / 5, run, '#e1ddd0');
+    }
+    for (const x of posts) add('post', x, 2.95, s * 2.12, 0.38, 4.4, 0.38, '#76533b');
+    for (const x of [-7.2, -3.9, 3.9, 7.2]) {
+      box(x, 2.89, s * 1.36, 2.82, 2.34, 0.08, '#dfd1ab');
+      for (let i = -3; i <= 3; i++) box(x + i * 0.44, 2.89, s * 1.44, 0.056, 2.38, 0.08, BEAM);
+    }
+    add('box', 0, 6.56, s * 1.9, 4.52, 0.26, 20.19, TILE, Math.PI / 2, s * 0.55);
+  }
+  box(0, base / 2, 0, 18.28, base, 2 * landing, '#dfddd2');
+  box(0, 4.81, 0, 17.94, 1.19, 4.66, '#694d3a');
+  for (const r of entrance.walls) {
+    if (r.z > -screen + 4 || r.width < 0.7) continue;
+    const height = Math.max(1.42, r.width * 1.85);
+    add('stone', r.x, height * 0.41, r.z, r.width, height, r.depth, '#839080');
+  }
+  add('stone', -6.18, 3.58, -screen - 0.68, 4.8, 1.82, 2.52, '#7b8b71');
+  return parts;
 }
 
 function buildExterior(kit: Kit, { x, z, node }: GardenSite) {
-  const { box, roof, pillar, wall, tree, deck, add, block } = kit;
+  const { box, roof, pillar, wall, tree, deck } = kit;
   const { id, zone, category } = node;
-  if (id === '曲径通幽') {
-    for (let i = -3; i <= 3; i++) {
-      const h = 4.8 - Math.abs(i) * 0.67;
-      add('stone', x + i * 1.4, h * 0.39, z, 3, h, 3, i % 2 ? '#657768' : '#859184', i);
-    }
-    block(x, z, 10, 2.7);
-    return;
-  }
   if (id === '云步石梯') {
     for (let i = 0; i < 7; i++) box(x, 0, z - i * 0.48, 3.6, 0.23 + i * 0.15, 0.46, '#afa994');
     return;
@@ -337,13 +451,22 @@ export function buildGarden(nodes: Node[], actors: Actor[]) {
   const depth = Math.max(...zs) - Math.min(...zs) + 32;
   const cx = Math.min(...xs) + width / 2 - 16, cz = Math.min(...zs) + depth / 2 - 16;
   const bounds = { x: cx, z: cz, width, depth };
+  const gateSite = sites.find((s) => s.node.id === '曲径通幽');
+  if (!gateSite) throw new Error('园林快照缺少正门锚点「曲径通幽」');
+  const gate = { x: gateSite.x, z: gateSite.z + entrance.screen, site: gateSite, proxy: buildGateProxy() };
+  gateSite.entry = gatePose(gate, 'gate-path');
+  const forecourt = { x: gate.x, z: gate.z + entrance.apron / 2 - 1, width: 2 * entrance.wing, depth: entrance.apron + 2 };
   box(cx, -1.85, cz, width + 1.2, 3.6, depth + 1.2, '#425d4a');
   box(cx, -0.76, cz, width + 1.36, 0.3, depth + 1.36, BRASS);
   box(cx, -0.1, cz, width, 0.2, depth, '#9aac71');
+  box(gate.x, -1.86, forecourt.z, forecourt.width + 1, 3.7, forecourt.depth + 2, '#8b986b');
+  wall(cx, cz - depth / 2, width, 0.4, 2.6);
   for (const s of [-1, 1]) {
-    wall(cx, cz + s * depth / 2, width, 0.4, 2.6);
+    const end = cx + s * width / 2, start = gate.x + s * entrance.wing;
+    wall((start + end) / 2, gate.z, Math.abs(end - start), 0.4, 2.6);
     wall(cx + s * width / 2, cz, 0.4, depth, 2.6);
   }
+  for (const r of entrance.walls) block(gate.x + r.x, gate.z + r.z, r.width, r.depth);
   for (let i = 0; i < 52; i++) {
     const a = i / 52 * TAU;
     add('hill', cx + Math.sin(a) * (width * 0.8), -9, cz + Math.cos(a) * (depth * 0.86),
@@ -368,7 +491,8 @@ export function buildGarden(nodes: Node[], actors: Actor[]) {
   line('bank', at('沁芳亭', 0, -13), at('沁芳亭'), at('沁芳闸'), at('沁芳闸', 0, 14), at('翠烟桥'), at('柳叶渚'));
   line('bank', at('沁芳亭', 0, 7), at('蓼溆'), at('船坞'));
   line('bank', at('沁芳闸', 0, 14), at('蜂腰桥'), at('蜂腰桥', 12, 2));
-  line('path', at('曲径通幽', 0, 10), at('曲径通幽', -10, 3), at('怡红院', -16, 8), at('沁芳闸', -14, 3), at('沁芳亭', -9), at('沁芳亭'));
+  const [exitX, exitZ] = entrance.trails[0].at(-1)!;
+  line('path', { x: gate.x + exitX, z: gate.z + exitZ }, at('曲径通幽', -10, -8), at('怡红院', -16, 8), at('沁芳闸', -14, 3), at('沁芳亭', -9), at('沁芳亭'));
   line('path', at('潇湘馆', 0, 12.5), at('潇湘馆', 0, 21), at('回廊', 0, 5), at('沁芳亭', -9), at('省亲别墅', 0, 10));
   line('path', at('潇湘馆', 0, 21), at('紫菱洲', 0, 6), at('柳叶渚', 0, 4));
   line('path', at('芦雪庵', 0, 6), at('稻香村', 0, 6), at('省亲别墅', 0, 10), at('栊翠庵', 0, 6), at('玉皇庙', 0, 5));
@@ -380,7 +504,7 @@ export function buildGarden(nodes: Node[], actors: Actor[]) {
   walls.push(...courtyard.walls);
   water.push(...courtyard.water);
   decks.push(...courtyard.decks);
-  for (const site of sites) if (site.node.id !== origin.id) buildExterior(kit, site);
+  for (const site of sites) if (site.node.id !== origin.id && site !== gateSite) buildExterior(kit, site);
 
   const residents = actors.map((actor) => {
     const point = actor.at === origin.id ? courtyard.resident : at(actor.at, 0.62, 3.67);
@@ -395,25 +519,39 @@ export function buildGarden(nodes: Node[], actors: Actor[]) {
     if (sites.some((s) => Math.hypot(s.x - x, s.z - z) < 9)) continue;
     if (pathPoints.some((p) => (p.x - x) ** 2 + (p.z - z) ** 2 < 4)) continue;
     if (water.some((w) => Math.hypot(w.x - x, w.z - z) < w.radius + 0.4)) continue;
-    tree(x, z, 3.6 + random() * 4.6, i % 12 === 0 ? 'pink' : false);
+    // 先取高度再留出门区视线，不让剔除一棵近树改变后续全园的随机序列。
+    const height = 3.6 + random() * 4.6;
+    const fromGate = Math.abs(x - gate.x);
+    if (fromGate < entrance.wing + 9 && z > gate.z - entrance.screen - 6) continue;
+    if (fromGate < 12 && z > gate.z - entrance.screen - 15) continue;
+    tree(x, z, height, i % 12 === 0 ? 'pink' : false);
   }
   const home = sites.find((site) => site.node === origin)!;
-  return { sites, home, residents, parts, proxy: proxy.parts, bounds, walls, decks, water };
+  return { sites, home, residents, parts, proxy: proxy.parts, gate, forecourt, bounds, walls, decks, water };
 }
 
 export type GardenWorld = ReturnType<typeof buildGarden>;
 
-export function canStand(world: GardenWorld, point: GroundPoint): boolean {
-  if (!inside(point, world.bounds, -0.25) || world.walls.some((wall) => inside(point, wall, 0.22))) return false;
+export function canStand(world: GardenWorld, point: GroundPoint, door: DoorState = 'closed'): boolean {
+  if (!inside(point, world.bounds, -0.25) && !inside(point, world.forecourt, -0.25)) return false;
+  // 正面走到门环前仍能推门；向内转动时访客不能站在门后。
+  const offset = Math.abs(point.x - world.gate.x);
+  if (door === 'closed' && offset < entrance.hinge + 0.22 && Math.abs(point.z - world.gate.z) < DOOR_CLEARANCE) return false;
+  // 开合过程中保留两扇门的扫掠区，避免低帧率下挤进门板或被关在墙里。
+  if (gateZone(world.gate, point) === 'swing') {
+    if (door === 'open' && offset > entrance.hinge - 0.37) return false;
+    if (door === 'opening' || door === 'closing') return false;
+  }
+  if (world.walls.some((wall) => inside(point, wall, 0.22))) return false;
   if (world.decks.some((deck) => inside(point, deck, -0.1))) return true;
   return !world.water.some((w) => Math.hypot(point.x - w.x, point.z - w.z) < w.radius + 0.08);
 }
 
 /** 分轴滑动，长帧也不能一步跨过薄墙。 */
-export function walk(world: GardenWorld, point: GroundPoint, dx: number, dz: number) {
+export function walk(world: GardenWorld, point: GroundPoint, dx: number, dz: number, door: DoorState = 'closed') {
   const steps = Math.ceil(Math.hypot(dx, dz) / 0.18);
   for (let i = 0; i < steps; i++) {
-    if (canStand(world, { x: point.x + dx / steps, z: point.z })) point.x += dx / steps;
-    if (canStand(world, { x: point.x, z: point.z + dz / steps })) point.z += dz / steps;
+    if (canStand(world, { x: point.x + dx / steps, z: point.z }, door)) point.x += dx / steps;
+    if (canStand(world, { x: point.x, z: point.z + dz / steps }, door)) point.z += dz / steps;
   }
 }

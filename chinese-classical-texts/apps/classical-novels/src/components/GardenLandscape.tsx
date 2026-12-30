@@ -2,9 +2,9 @@ import { Suspense, useEffect, useLayoutEffect, useMemo, useRef, useState, type R
 import { useFrame, useLoader, useThree, type ThreeEvent } from '@react-three/fiber';
 import {
   BufferGeometry, CanvasTexture, Color, DoubleSide, Float32BufferAttribute,
-  InstancedMesh, Mesh, Object3D, SRGBColorSpace, TextureLoader, type Group,
+  InstancedMesh, Mesh, MeshStandardMaterial, Object3D, SRGBColorSpace, TextureLoader, type Group,
 } from 'three';
-import type { GardenPart, GardenWorld } from '../lib/garden3d';
+import { GATE, type DoorState, type GardenPart, type GardenWorld, type WindowSilk } from '../lib/garden3d';
 import type { createGardenLoader, GardenModel } from '../lib/loadXiaoxiang';
 
 /** 同类构件只提交一批实例，竹叶、瓦顶等不各自占用一次绘制调用。 */
@@ -144,9 +144,16 @@ interface Props {
   overview: boolean;
   inspecting: boolean;
   actorFailed: boolean;
+  visitingGate: boolean;
+  door: DoorState;
+  onToggleDoor: () => void;
+  onDoorEnd: (state: 'closed' | 'open') => void;
+  onGateRead: () => void;
+  silk: WindowSilk;
   onRead: () => void;
   onTalk: (actor: Resident) => void;
   onStatus: (status: CourtStatus) => void;
+  onGateStatus: (status: CourtStatus) => void;
   onActorStatus: (status: CourtStatus) => void;
 }
 
@@ -174,20 +181,31 @@ function useModel(loader: ModelLoader | undefined, name: GardenModel, onStatus: 
   return model;
 }
 
-/** 近观、漫游使用同一个人物对象；只有进入院落范围才加载建筑和光照。 */
-function useCourtyard({ overview, inspecting, onStatus, onActorStatus }: Props) {
-  const { gl, invalidate } = useThree();
+/** 进入实景范围才请求资源，退出时多留十个场景单位，避免在分界处反复切换。 */
+function useRange(x: number, z: number, radius: number, walking: boolean) {
   const [range, setRange] = useState<'unvisited' | 'near' | 'far'>('unvisited');
-  const [loader, setLoader] = useState<ModelLoader>();
   useFrame(({ camera }) => {
-    if (overview || inspecting) return;
-    const distance = Math.hypot(camera.position.x, camera.position.z);
-    if (range !== 'near' && distance < 38) setRange('near');
-    if (range === 'near' && distance > 48) setRange('far');
+    if (!walking) return;
+    const distance = Math.hypot(camera.position.x - x, camera.position.z - z);
+    if (range !== 'near' && distance < radius) setRange('near');
+    if (range === 'near' && distance > radius + 10) setRange('far');
   });
-  const requested = range !== 'unvisited';
-  // 从人物深链回书房时，要等下一帧才知道相机已入园，这一帧也保留解码器。
-  const wantAssets = requested || inspecting || loader !== undefined;
+  return range;
+}
+
+/** 正门、潇湘馆和人物共用解码器，不互相触发下载。离开后只卸下显示对象，重访复用。 */
+function useGardenModels({ world, overview, inspecting, onStatus, onGateStatus, onActorStatus }: Props) {
+  const { gl, invalidate } = useThree();
+  const walking = !overview && !inspecting;
+  const courtRange = useRange(0, 0, 38, walking);
+  const gateRange = useRange(world.gate.x, world.gate.z + 6, 40, walking);
+  const [loader, setLoader] = useState<ModelLoader>();
+  const [fromPortrait] = useState(inspecting);
+  const wantCourt = courtRange !== 'unvisited';
+  const wantGate = gateRange !== 'unvisited';
+  // 从人物深链回到书房时，下一帧才会检测到已在潇湘馆内。
+  const wantActor = wantCourt || inspecting || fromPortrait;
+  const wantAssets = wantGate || wantActor;
   useEffect(() => {
     if (!wantAssets) return;
     let active = true;
@@ -200,25 +218,107 @@ function useCourtyard({ overview, inspecting, onStatus, onActorStatus }: Props) 
       console.error('三维解码器加载失败', error);
       if (active) {
         onStatus('failed');
+        onGateStatus('failed');
         onActorStatus('failed');
       }
     });
     return () => { active = false; decoder?.dispose(); };
-  }, [gl, wantAssets, onStatus, onActorStatus]);
-  const model = useModel(requested ? loader : undefined, 'xiaoxiang', onStatus);
-  const actor = useModel(loader, 'lin-daiyu', onActorStatus);
-  const near = range === 'near' && !overview;
+  }, [gl, wantAssets, onStatus, onGateStatus, onActorStatus]);
+  const court = useModel(wantCourt ? loader : undefined, 'xiaoxiang', onStatus);
+  const gate = useModel(wantGate ? loader : undefined, 'main-gate', onGateStatus);
+  const actor = useModel(wantActor ? loader : undefined, 'lin-daiyu', onActorStatus);
+  const nearCourt = courtRange === 'near' && walking;
+  const nearGate = gateRange === 'near' && walking;
   useLayoutEffect(() => {
     gl.shadowMap.needsUpdate = true;
     invalidate();
-  }, [gl, model, actor, near, inspecting, invalidate]);
-  return { court: near ? model : undefined, daiyu: near || inspecting ? actor : undefined };
+  }, [gl, court, gate, actor, nearCourt, nearGate, inspecting, invalidate]);
+  return {
+    court: nearCourt ? court : undefined, gate: nearGate ? gate : undefined,
+    daiyu: nearCourt || inspecting ? actor : undefined, nearGate,
+  };
+}
+
+const hinges = ['WestLeaf', 'EastLeaf'];
+
+function swingDoors(root: Group, fraction: number) {
+  const angle = fraction * Math.PI / 2;
+  root.getObjectByName(hinges[0])!.rotation.y = angle;
+  root.getObjectByName(hinges[1])!.rotation.y = -angle;
+}
+
+/** 两个命名门轴同时带动木雕和铜件。简模也使用相同门轴与开合状态。 */
+function MainGate({ world: { gate }, model, door, onToggleDoor, onDoorEnd, onGateRead, visitingGate }:
+  Pick<Props, 'world' | 'door' | 'onToggleDoor' | 'onDoorEnd' | 'onGateRead' | 'visitingGate'> & { model?: Group }) {
+  const root = useRef<Group>(null);
+  const started = useRef(0);
+  const { gl, invalidate } = useThree();
+  const { box, post, stone } = gate.proxy;
+  useLayoutEffect(() => {
+    started.current = performance.now();
+  }, [door]);
+  useLayoutEffect(() => {
+    if (door === 'open' || door === 'closed') swingDoors(root.current!, door === 'open' ? 1 : 0);
+    gl.shadowMap.needsUpdate = true;
+    invalidate();
+  }, [door, model, gl, invalidate]);
+  useFrame(() => {
+    if (door !== 'opening' && door !== 'closing') return;
+    const t = Math.min(1, (performance.now() - started.current) / 1050);
+    const eased = t * t * (3 - 2 * t);
+    swingDoors(root.current!, door === 'opening' ? eased : 1 - eased);
+    gl.shadowMap.needsUpdate = true;
+    if (t < 1) invalidate();
+    else onDoorEnd(door === 'opening' ? 'open' : 'closed');
+  });
+  function select(e: ThreeEvent<MouseEvent>) {
+    e.stopPropagation();
+    if (e.delta >= 5) return;
+    if (hinges.some((name) => root.current?.getObjectByName(name)?.getObjectById(e.object.id))) onToggleDoor();
+    else if (e.object instanceof Mesh && e.object.material.name === 'Inscription') onGateRead();
+  }
+  return (
+    <group ref={root} position={[gate.x, 0, gate.z]} onClick={visitingGate ? select : undefined}>
+      {model ? <primitive object={model} /> : (
+        <>
+          <Instances parts={box}><boxGeometry /></Instances>
+          <Instances parts={post}><cylinderGeometry args={[0.5, 0.5, 1, 12]} /></Instances>
+          <Instances parts={stone}><dodecahedronGeometry args={[0.56]} /></Instances>
+          {hinges.map((name, i) => {
+            const x = (i * 2 - 1) * GATE.hinge;
+            return (
+              <group key={name} name={name} position-x={x}>
+                <mesh castShadow receiveShadow position={[-x / 2, GATE.base + 1.75, 0]}>
+                  <boxGeometry args={[GATE.hinge, 3.5, 0.17]} />
+                  <meshLambertMaterial color="#72503b" />
+                </mesh>
+              </group>
+            );
+          })}
+        </>
+      )}
+    </group>
+  );
 }
 
 export default function GardenLandscape(props: Props) {
-  const { world, overview, inspecting, actorFailed, onRead, onTalk } = props;
+  const { world, overview, inspecting, actorFailed, silk, onRead, onTalk } = props;
   const { parts, residents, proxy } = world;
-  const { court, daiyu } = useCourtyard(props);
+  const { court, gate, daiyu, nearGate } = useGardenModels(props);
+  const sunTarget = useMemo(() => new Object3D(), []);
+  const invalidate = useThree((state) => state.invalidate);
+  useLayoutEffect(() => {
+    if (!court) return;
+    court.traverse((obj) => {
+      if (!(obj instanceof Mesh) || !(obj.material instanceof MeshStandardMaterial) || obj.material.name !== 'WindowSilk') return;
+      // 窗纱背光的漫射只落在纱面，保留窗外竹影，不给整间屋子套色。
+      const fabric = obj.material;
+      fabric.color.set(silk === 'green' ? '#79d5bf' : '#ffa1a0');
+      fabric.emissive.copy(fabric.color).multiplyScalar(0.16);
+      fabric.opacity = 0.66;
+    });
+    invalidate();
+  }, [court, silk, invalidate]);
   const roof = useMemo(tiledRoof, []);
   useEffect(() => () => roof.dispose(), [roof]);
   const house = world.home.node;
@@ -235,24 +335,37 @@ export default function GardenLandscape(props: Props) {
   }
   return (
     <>
-      {!overview && <fog attach="fog" args={['#e4ebd6', 15, court ? 64 : 129]} />}
-      <hemisphereLight args={['#fffbee', '#d4c6ad', court ? 1.1 : 1.95]} />
-      <directionalLight position={[-12, 19, 14]} intensity={court ? 3.35 : 2.24} color="#ffefce" castShadow
-        shadow-mapSize={[2048, 2048]} shadow-camera-left={-17} shadow-camera-right={17}
-        shadow-camera-top={17} shadow-camera-bottom={-17} shadow-camera-far={68}
-        shadow-normalBias={0.022} shadow-bias={-0.00015} />
+      {!overview && <fog attach="fog" args={['#e4ebd6', nearGate ? 24 : 15, nearGate ? 68 : court ? 64 : 129]} />}
+      <hemisphereLight args={[gate ? '#f2f7ff' : '#fffbee', '#d4c6ad', court ? 1.1 : gate ? 1.2 : 1.95]} />
+      <group position={nearGate ? [world.gate.x, 1, world.gate.z - 3] : [0, 0, 0]}>
+        <primitive object={sunTarget} />
+        <directionalLight target={sunTarget} position={nearGate ? [-13, 15, 22] : court ? [-8, 11.6, 18] : [-12, 19, 14]}
+          intensity={gate ? 3.15 : court ? 3.35 : 2.24} color={gate ? '#fff0d8' : '#ffefce'} castShadow
+          shadow-mapSize={[2048, 2048]} shadow-camera-left={nearGate ? -22 : -17} shadow-camera-right={nearGate ? 22 : 17}
+          shadow-camera-top={17} shadow-camera-bottom={-17} shadow-camera-far={68}
+          shadow-normalBias={0.022} shadow-bias={-0.00015} />
+      </group>
+      {nearGate && (
+        <mesh position={[world.gate.x, -0.07, world.gate.z + 50]} rotation-x={-Math.PI / 2} receiveShadow>
+          <planeGeometry args={[world.bounds.width, 102]} />
+          <meshLambertMaterial color="#67694a" />
+        </mesh>
+      )}
       <Instances parts={parts.box}><boxGeometry /></Instances>
       <Instances parts={parts.post}><cylinderGeometry args={[0.5, 0.5, 1, 10]} /></Instances>
       <Instances parts={parts.stone}><dodecahedronGeometry args={[0.56]} /></Instances>
-      {!overview && <Instances parts={parts.hill}><dodecahedronGeometry args={[0.56]} /></Instances>}
+      {!overview && !court && !nearGate && <Instances parts={parts.hill}><dodecahedronGeometry args={[0.56]} /></Instances>}
       <Instances parts={parts.roof}><primitive object={roof} attach="geometry" /></Instances>
+      <MainGate {...props} model={gate} />
       {court ? (
         <>
           <primitive object={court} onClick={(e: ThreeEvent<MouseEvent>) => {
             e.stopPropagation();
-            if (e.delta < 5 && e.object instanceof Mesh && e.object.material.name === 'Ornament') onRead();
+            if (e.delta < 5 && e.object instanceof Mesh && ['Ornament', 'Glass', 'WindowSilk'].includes(e.object.material.name)) onRead();
           }} />
-          <pointLight position={[0, 2.91, -2.3]} color="#ffe3b3" intensity={5} distance={7} />
+          <pointLight position={[0, 2.91, -2.3]} color="#ffe7c0" intensity={4.2} distance={6} />
+          <pointLight position={[-3.82, 2.36, -0.63]} color="#fff0d8" intensity={3.2} distance={5.5} />
+          <pointLight position={[3.85, 2.36, -0.63]} color="#ffedd1" intensity={3.2} distance={5.5} />
         </>
       ) : (
         <>
@@ -275,7 +388,7 @@ export default function GardenLandscape(props: Props) {
           )}
         </>
       )}
-      {!overview && residents.map((actor) => {
+      {!overview && !props.visitingGate && residents.map((actor) => {
         if (actor.id !== '林黛玉' || actorFailed) {
           return (
             <Suspense key={actor.id} fallback={null}>

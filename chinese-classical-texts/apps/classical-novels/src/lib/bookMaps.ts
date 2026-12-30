@@ -52,10 +52,10 @@ export function bookMapEntries(slug: string, features: string[]): BookMapEntry[]
     {
       key: 'scene3d',
       title: '大观园 3D 漫游',
-      desc: '俯瞰全园 36 处景点，穿过月洞门、沿竹径走进潇湘馆书房，点人物读原著。',
+      desc: '俯瞰全园 36 景。推开园门看翠嶂，循石径穿过山口，走进潇湘馆的一明两暗与梨蕉后院。',
       href: `/${slug}/scene3d`,
       status: has('scene') ? 'live' : 'planned',
-      badge: '潇湘馆精模',
+      badge: '正门 · 潇湘馆精模',
     },
     {
       key: 'capital',

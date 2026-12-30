@@ -20,9 +20,9 @@ function releaseModel(scene: Group) {
   for (const texture of textures) texture.dispose();
 }
 
-export type GardenModel = 'xiaoxiang' | 'lin-daiyu';
+export type GardenModel = 'xiaoxiang' | 'lin-daiyu' | 'main-gate';
 
-/** 院落和角色共用一个转码器，单独近观人物时不下载整座院落。 */
+/** 正门、院落和角色共用转码器，各自加载模型，只有建筑需要本区的 HDR。 */
 export function createGardenLoader(gl: WebGLRenderer) {
   const manager = new LoadingManager();
   manager.setURLModifier((url) => {
@@ -45,7 +45,7 @@ async function loadModel(name: GardenModel, gl: WebGLRenderer, basis: KTX2Loader
   const loader = new GLTFLoader(manager).setMeshoptDecoder(MeshoptDecoder).setKTX2Loader(basis);
   const [model, light] = await Promise.allSettled([
     loader.loadAsync(`/honglou/scene3d/${name}.glb`),
-    name === 'xiaoxiang' ? new HDRLoader().loadAsync('/honglou/scene3d/xiaoxiang.hdr') : null,
+    name === 'lin-daiyu' ? null : new HDRLoader().loadAsync(`/honglou/scene3d/${name}.hdr`),
   ]);
   if (model.status === 'rejected') {
     if (light.status === 'fulfilled') light.value?.dispose();
@@ -61,12 +61,15 @@ async function loadModel(name: GardenModel, gl: WebGLRenderer, basis: KTX2Loader
   const anisotropy = Math.min(4, gl.capabilities.getMaxAnisotropy());
   scene.traverse((obj) => {
     if (!(obj instanceof Mesh)) return;
-    obj.castShadow = obj.receiveShadow = true;
     const mat = obj.material;
+    // 单层窗纱和绣球灯的玻璃要透光，阴影只由真实窗棂和灯骨遮挡。
+    obj.castShadow = !mat.transparent;
+    obj.receiveShadow = true;
     if (!(mat instanceof MeshStandardMaterial)) return;
+    if (mat.transparent) mat.depthWrite = false;
     if (probe) {
       mat.envMap = probe;
-      mat.envMapIntensity = mat.name === 'Water' || mat.name === 'Bronze' ? 1.1 : 0.46;
+      mat.envMapIntensity = mat.name === 'Water' || mat.name.startsWith('Bronze') ? 1.1 : 0.46;
     }
     if (mat.map) mat.map.anisotropy = anisotropy;
     if (name === 'lin-daiyu' && ['Eyes', 'Complexion', 'Wisteria', 'Celadon', 'Hair'].includes(mat.name) && !mat.map) {
@@ -77,6 +80,10 @@ async function loadModel(name: GardenModel, gl: WebGLRenderer, basis: KTX2Loader
   if (failedTexture) {
     releaseModel(scene);
     throw new Error(`${name} 材质不完整，请核对 GLB 与 KTX2 解码器。`);
+  }
+  if (name === 'main-gate' && (!scene.getObjectByName('WestLeaf') || !scene.getObjectByName('EastLeaf'))) {
+    releaseModel(scene);
+    throw new Error('正门模型缺少独立门轴，请保留节点名称后重新导出。');
   }
   return scene;
 }
