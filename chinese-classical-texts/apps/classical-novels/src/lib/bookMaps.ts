@@ -50,6 +50,14 @@ export function bookMapEntries(slug: string, features: string[]): BookMapEntry[]
       badge: '2.5D',
     },
     {
+      key: 'scene3d',
+      title: '大观园 3D 漫游',
+      desc: '俯瞰全园 36 景。推开园门看翠嶂，循石径穿过山口，走进潇湘馆的一明两暗与梨蕉后院。',
+      href: `/${slug}/scene3d`,
+      status: has('scene') ? 'live' : 'planned',
+      badge: '正门 · 潇湘馆精模',
+    },
+    {
       key: 'capital',
       title: '都外与王公',
       desc: '王府侯伯 · 清虚观/铁槛寺 · 路祭/打醮/封妃导览',

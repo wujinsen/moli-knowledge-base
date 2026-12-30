@@ -193,8 +193,18 @@ export default defineConfig({
   build: { concurrency: 1 },
   vite: {
     plugins: [tailwindcss()],
+    // Astro 构建同步内容时也会创建 Vite 服务，不能用生产 JSX 运行时覆盖在用的开发缓存。
+    cacheDir: process.env.NODE_ENV === 'production' ? path.join('node_modules', '.vite-production') : undefined,
     optimizeDeps: {
-      include: ['leaflet', 'react', 'react-dom', 'echarts/core'],
+      // Windows 下临时依赖目录回收时，避免 esbuild 仍在写独立的 .js.map 文件。
+      esbuildOptions: process.platform === 'win32' ? { sourcemap: false } : {},
+      // 近景加载器在进入院落后才导入，开发时先统一预构建，避免途中重新优化导致页面刷新。
+      include: process.env.NODE_ENV === 'development' ? [
+        'leaflet', 'react', 'react-dom', 'echarts/core',
+        '@react-three/fiber', 'three', 'three/addons/capabilities/WebGL.js',
+        'three/addons/loaders/GLTFLoader.js', 'three/addons/loaders/HDRLoader.js',
+        'three/addons/loaders/KTX2Loader.js', 'three/addons/libs/meshopt_decoder.module.js',
+      ] : [],
     },
     ssr: {
       noExternal: ['leaflet'],

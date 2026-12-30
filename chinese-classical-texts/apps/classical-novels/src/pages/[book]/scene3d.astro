@@ -1,0 +1,31 @@
+---
+import { getBooks } from '../../lib/getBooks';
+import GraphLayout from '../../layouts/GraphLayout.astro';
+import Garden3D from '../../components/Garden3D';
+
+export async function getStaticPaths() {
+  const books = await getBooks();
+  return books
+    .filter((b) => b.data.slug === 'honglou' && b.data.features.includes('scene'))
+    .map((b) => ({ params: { book: b.data.slug }, props: { book: b } }));
+}
+
+const { book } = Astro.props;
+const meta = book.data;
+---
+
+<GraphLayout
+  title={`${meta.book} 大观园 3D 漫游`}
+  bookSlug={meta.slug}
+  bookName={meta.book}
+  features={meta.features}
+  moduleKey="maps"
+  moduleLabel="大观园 3D 漫游"
+>
+  <Garden3D client:only="react">
+    <div slot="fallback" role="status" class="graph-explorer flex flex-col items-center justify-center gap-4">
+      <p class="brand text-3xl text-amber-100">正在布置大观园…</p>
+      <a href="/honglou/scene" class="text-sm text-amber-100 underline">改用 2.5D 导览</a>
+    </div>
+  </Garden3D>
+</GraphLayout>

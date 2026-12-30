@@ -28,6 +28,7 @@ const gt = graphTheme(bookSlug);
 const navModules = modulesFor(bookSlug, features).filter((m) => m.status === 'live');
 const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 const moduleI18nKey = moduleKey ? `modules.${bookSlug}.${moduleKey}.title` : undefined;
+const mapView = moduleKey === 'maps';
 ---
 
 <!doctype html>
@@ -76,11 +77,11 @@ const moduleI18nKey = moduleKey ? `modules.${bookSlug}.${moduleKey}.title` : und
       })();
     </script>
     <header
-      class="graph-topbar z-30 border-b backdrop-blur-md"
+      class:list={['graph-topbar z-30 border-b backdrop-blur-md', mapView && 'min-w-0']}
       style={`background-color:${gt.base}f2;border-color:${gt.accentLine}`}
     >
       <div class="mx-auto max-w-6xl px-4">
-        <nav class="flex items-center gap-3 py-2.5" aria-label="站点导航">
+        <nav class:list={['flex items-center gap-3 py-2.5', mapView && 'max-sm:gap-2 max-sm:whitespace-nowrap']} aria-label="站点导航">
           <a href="/" class="text-sm opacity-80 hover:opacity-100" style="color: color-mix(in srgb, #fdf7ec 75%, transparent)" data-i18n="nav.canon">
             典籍
           </a>
@@ -88,7 +89,7 @@ const moduleI18nKey = moduleKey ? `modules.${bookSlug}.${moduleKey}.title` : und
           <a href={`/${bookSlug}`} class="brand text-xl" style={`color:${gt.accentSoft}`}>
             {bookName}
           </a>
-          <span class="ml-1 text-sm opacity-60" style={`color:${gt.accent}`} data-i18n={moduleI18nKey}>
+          <span class:list={['ml-1 text-sm opacity-60', mapView && 'max-sm:hidden']} style={`color:${gt.accent}`} data-i18n={moduleI18nKey}>
             {moduleLabel}
           </span>
           <div class="ml-auto flex items-center gap-2">
@@ -97,7 +98,7 @@ const moduleI18nKey = moduleKey ? `modules.${bookSlug}.${moduleKey}.title` : und
               <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
                 <path fill-rule="evenodd" d="M9 3.5a5.5 5.5 0 1 0 0 11 5.5 5.5 0 0 0 0-11ZM2 9a7 7 0 1 1 12.452 4.391l3.328 3.329a.75.75 0 1 1-1.06 1.06l-3.329-3.328A7 7 0 0 1 2 9Z" clip-rule="evenodd" />
               </svg>
-              <span data-i18n="nav.search">检索</span>
+              <span class:list={[mapView && 'max-sm:sr-only']} data-i18n="nav.search">检索</span>
             </a>
           </div>
         </nav>

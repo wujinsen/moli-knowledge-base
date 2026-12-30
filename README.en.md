@@ -82,6 +82,7 @@ Site root: `chinese-classical-texts/apps/classical-novels`
 | Material hub | `/{book}/items` | Food / medicine / costume / custom / artifacts |
 | Inference | `/{book}/food/inference` etc. | Sociological inference dashboards |
 | Spatial maps | `/{book}/map` · `/{book}/scene` | Topology + isometric tourism |
+| Grand View Garden 3D | `/honglou/scene3d` | WebGL 2 walk through 36 locations, with an accessible study at Xiaoxiang Lodge and chapter links for Daiyu and Baoyu |
 | Search | `/search` | Pagefind Chinese index |
 
 **Stack**: Astro 6 · React 19 · Tailwind CSS 4 · ECharts 6 · TypeScript · Python
@@ -103,7 +104,7 @@ Visit the **[live demo](https://chinese-classical-texts.wu-jinsen.com/)** — no
 
 ### Local development
 
-Requirements: Node.js 20+, Python 3.10+, Git
+Requirements: Node.js 22.12+ (Astro 6), Python 3.10+, Git
 
 ```bash
 cd chinese-classical-texts/apps/classical-novels

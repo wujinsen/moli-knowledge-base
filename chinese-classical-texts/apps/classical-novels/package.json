@@ -23,6 +23,7 @@
   },
   "dependencies": {
     "@astrojs/react": "^5.0.7",
+    "@react-three/fiber": "^9.8.2",
     "@types/leaflet": "^1.9.21",
     "astro": "^6.4.6",
     "echarts": "^6.1.0",
@@ -30,12 +31,14 @@
     "pixi.js": "^8.19.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
-    "tailwindcss": "^4.3.1"
+    "tailwindcss": "^4.3.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.1",
     "@types/react": "^19.2.17",
     "@types/react-dom": "^19.2.3",
+    "@types/three": "^0.188.0",
     "astro-pagefind": "^2.0.0",
     "pagefind": "^1.5.2",
     "typescript": "^6.0.3"

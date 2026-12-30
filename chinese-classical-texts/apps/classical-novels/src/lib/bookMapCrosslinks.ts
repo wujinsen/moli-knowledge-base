@@ -1,6 +1,6 @@
-/** 红楼梦空间地图五图层 · 跨图互链 */
+/** 红楼梦空间地图 · 跨图互链 */
 
-export type MapLayerKey = 'garden' | 'manor' | 'capital' | 'digital-tour' | 'scene';
+export type MapLayerKey = 'garden' | 'manor' | 'capital' | 'digital-tour' | 'scene' | 'scene3d';
 
 export interface MapLayerMeta {
   key: MapLayerKey;
@@ -14,6 +14,7 @@ export const HONGLOU_MAP_LAYERS: MapLayerMeta[] = [
   { key: 'garden', title: '大观园', path: '/map' },
   { key: 'digital-tour', title: '大观园数字文旅', path: '/digital-tour' },
   { key: 'scene', title: '大观园2.5D', path: '/scene' },
+  { key: 'scene3d', title: '大观园 3D 漫游', path: '/scene3d' },
 ];
 
 /** 桥接节点：多图层共现或叙事接点 */
@@ -35,7 +36,7 @@ const BRIDGE_NODES: Record<string, MapLayerKey[]> = {
   东角门: ['manor', 'garden', 'digital-tour'],
   角门: ['manor', 'garden', 'digital-tour'],
   夹道: ['manor', 'garden'],
-  大观园: ['manor', 'garden', 'digital-tour', 'scene'],
+  大观园: ['manor', 'garden', 'digital-tour', 'scene', 'scene3d'],
 };
 
 export const BRIDGE_NODE_IDS = Object.keys(BRIDGE_NODE_REASONS);
@@ -66,10 +67,13 @@ export function relatedMapLinks(
     const layer = HONGLOU_MAP_LAYERS.find((l) => l.key === key);
     if (!layer) return;
     if (out.some((x) => x.key === key)) return;
+    // 两府图中的「大观园」是整座园子，不是园内 36 个地点之一。
+    const query = key !== 'scene3d' || !opts?.nodeId ? ''
+      : opts.nodeId === '大观园' ? '?view=main-gate' : `?place=${encodeURIComponent(opts.nodeId)}`;
     out.push({
       key,
       label: layer.title,
-      href: `${base}${layer.path}`,
+      href: `${base}${layer.path}${query}`,
       reason,
     });
   };
@@ -82,6 +86,7 @@ export function relatedMapLinks(
     for (const key of bridgeLayers) add(key, reason);
   } else {
     if (current === 'garden' || current === 'digital-tour' || current === 'scene') {
+      add('scene3d', '从此处开始漫游');
       add('manor', '荣府侧院');
       add('capital', '宁荣街以北');
     }
@@ -98,7 +103,8 @@ export function relatedMapLinks(
     }
 
     if (current === 'digital-tour') add('garden', '逻辑拓扑');
-    if (current === 'scene') {
+    if (current === 'scene3d') add('scene', '等距全园');
+    if (current === 'scene' || current === 'scene3d') {
       add('garden', '逻辑拓扑');
       add('digital-tour', 'Archviz 底图');
     }
@@ -113,7 +119,7 @@ export function relatedMapLinks(
 
 /** maps 索引页 · 图层嵌套关系（文案用） */
 export const MAP_LAYER_NESTING =
-  '都外与王公 → 宁荣街 → 宁荣两府 → 大观园（荣府侧院）→ 数字文旅 / 2.5D';
+  '都外与王公 → 宁荣街 → 宁荣两府 → 大观园（荣府侧院）→ 数字文旅 / 2.5D / 3D 漫游';
 
 export const MAP_BRIDGE_SUMMARY =
   '桥接节点：宁荣街、家塾（都外↔两府）；梨香院、东角门、角门、夹道（两府↔大观园）';
