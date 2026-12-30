@@ -116,6 +116,7 @@ export function moduleIsActive(path: string, bookSlug: string, m: BookModule): b
     if (norm === `/${bookSlug}/manor`) return true;
     if (norm === `/${bookSlug}/digital-tour`) return true;
     if (norm === `/${bookSlug}/scene`) return true;
+    if (norm === `/${bookSlug}/scene3d`) return true;
     if (norm === `/${bookSlug}/capital`) return true;
     return false;
   }
@@ -158,7 +159,7 @@ function honglouMapsModule(features: string[]): BookModule {
     key: 'maps',
     glyph: '图',
     title: '空间地图',
-    desc: '大观园 · 宁荣两府 · 都外王公 · 数字文旅 · 2.5D',
+    desc: '大观园 · 宁荣两府 · 都外王公 · 数字文旅 · 2.5D / 3D 漫游',
     ...live(has('garden') || has('manor') || has('capital'), 'honglou', 'maps', '/honglou/maps'),
   };
 }

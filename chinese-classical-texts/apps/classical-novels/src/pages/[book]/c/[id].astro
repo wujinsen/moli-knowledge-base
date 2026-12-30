@@ -117,6 +117,9 @@ const relationGroups = (() => {
         >
           {d.type === 'monster' ? '妖怪' : slug === 'sanguo' ? '演义人物' : '人物'}
         </span>
+        {slug === 'honglou' && d.id === '林黛玉' && features.includes('scene') && (
+          <a class="chip chip-md hover:underline" href="/honglou/scene3d?view=daiyu" data-i18n="entity.daiyu3D">黛玉近观 · 3D →</a>
+        )}
         {
           import.meta.env.DEV && (
             <a

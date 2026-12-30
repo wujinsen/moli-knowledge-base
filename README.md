@@ -84,6 +84,7 @@
 | 名物百科 | `/{book}/items` | 饮食/医药/服饰/民俗/法宝目录与横切索引 |
 | 推演面板 | `/{book}/food/inference` 等 | 饮食、医药、服饰、民俗、讼狱等 sociological 推演 |
 | 空间地图 | `/{book}/map` · `/{book}/scene` | 大观园示意拓扑 + 等距数字文旅漫游 |
+| 大观园 3D 漫游 | `/honglou/scene3d` | WebGL 2 · 潇湘馆近景精模、其余 35 处外景简模；点黛玉、宝玉查看原著摘句 |
 | 全文搜索 | `/search` | Pagefind 中文索引 |
 
 **技术栈**：Astro 6 · React 19 · Tailwind CSS 4 · ECharts 6 · TypeScript · Python（数据脚本）
@@ -105,7 +106,7 @@
 
 ### 环境要求
 
-- Node.js 20+
+- Node.js 22.12+（Astro 6）
 - Python 3.10+（运行维护脚本）
 - Git
 

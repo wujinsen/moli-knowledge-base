@@ -80,6 +80,7 @@
 | 名物百科 | `/{book}/items` | 飲食/医薬/服饰/民俗/法宝 |
 | 推演 | `/{book}/food/inference` 等 | 社会学推演 dashboard |
 | 空間地図 | `/{book}/map` · `/{book}/scene` | トポロジ + 等角漫游 |
+| 大観園 3D 散策 | `/honglou/scene3d` | WebGL 2 で園内 36 か所を巡り、瀟湘館の書斎に入って黛玉や宝玉の台詞から原文を参照 |
 | 全文検索 | `/search` | Pagefind 中文索引 |
 
 **技術スタック**：Astro 6 · React 19 · Tailwind CSS 4 · ECharts 6 · TypeScript · Python
@@ -101,7 +102,7 @@
 
 ### ローカル開発
 
-Node.js 20+ · Python 3.10+ · Git
+Node.js 22.12+（Astro 6）· Python 3.10+ · Git
 
 ```bash
 cd chinese-classical-texts/apps/classical-novels

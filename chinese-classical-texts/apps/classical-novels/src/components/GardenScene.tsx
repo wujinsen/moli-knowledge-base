@@ -18,6 +18,8 @@ import {
   GARDEN_LAYOUT_DISCLAIMER,
   logicalSteps,
   logicalToScene,
+  mulberry32,
+  type DialogueLine,
   type LogicalPoint,
 } from '../lib/gardenSceneCoords';
 
@@ -71,11 +73,7 @@ export interface GardenSceneData {
   paths: ScenePath[];
 }
 
-export interface DialogueLine {
-  text: string;
-  chapter: number;
-  source: string;
-}
+export type { DialogueLine };
 
 interface Props {
   scene: GardenSceneData;
@@ -154,18 +152,6 @@ function archetypeFor(b: { id: string; name: string; zone: string }): ArchetypeK
 
 function center(b: SceneBuilding) {
   return { x: b.x + b.w / 2, y: b.y + b.h / 2 };
-}
-
-/** 确定性随机（沙盘林木散点用，保证每次构建一致、可复现） */
-function mulberry32(seed: number): () => number {
-  let a = seed >>> 0;
-  return () => {
-    a |= 0;
-    a = (a + 0x6d2b79f5) | 0;
-    let t = Math.imul(a ^ (a >>> 15), 1 | a);
-    t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
 }
 
 /** 点到线段最近距离及投影点 */
@@ -1465,7 +1451,7 @@ export default function GardenScene({ scene, pools, bookSlug }: Props) {
       {/* 建筑详情 */}
       {!routeMode && selected && (
         <aside
-          className="absolute right-3 top-16 z-10 w-72 rounded-xl border bg-slate-900/90 p-4 shadow-xl backdrop-blur-md"
+          className="absolute right-3 top-16 z-10 max-h-[calc(100%-5rem)] w-72 overflow-y-auto rounded-xl border bg-slate-900/90 p-4 shadow-xl backdrop-blur-md"
           style={{ borderColor: gt.accentLine }}
         >
           <div className="mb-1 flex items-baseline justify-between">
